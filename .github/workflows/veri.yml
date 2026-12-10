@@ -1,0 +1,45 @@
+name: Veri guncelle (CortenScore)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['veri/**', '.github/workflows/veri.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veri
+  cancel-in-progress: false
+
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: veri
+          path: veri-dal
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: CortenScore verilerini cek
+        run: node veri/calistir.mjs veri-dal
+        env:
+          CS_KEY1: ${{ secrets.CS_KEY1 }}
+          CS_KEY2: ${{ secrets.CS_KEY2 }}
+      - name: Kaydet
+        if: always()
+        run: |
+          cd veri-dal
+          git config user.name "px-veri-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "degisiklik yok"; exit 0; fi
+          git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q
