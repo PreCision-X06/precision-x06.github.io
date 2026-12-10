@@ -16,9 +16,10 @@ jobs:
       - run: |
           mkdir -p sonda
           UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36"
-          for u in "https://www.mackolik.com/iddaa" "https://arsiv.mackolik.com/Genis-Iddaa-Programi" "https://www.nesine.com/iddaa"; do
-            f=sonda/$(echo "$u" | sed 's#[^A-Za-z0-9]#_#g').html
-            curl -sL -A "$UA" -H "Accept-Language: tr-TR,tr;q=0.9" -o "$f" -w "%{http_code} %{size_download} $u\n" "$u" | tee -a sonda/ozet.txt || true
+          B=https://www.mackolik.com
+          for u in "$B/js/pages/iddaa-index.13986453f4.js" "$B/ajax/iddaa/events/soccer" "$B/ajax/iddaa/events/soccer?date=11.12.2026" "$B/ajax/iddaa/events/soccer?day=11.12.2026" "$B/ajax/iddaa/events/soccer?date=all" "$B/iddaa?date=11.12.2026"; do
+            f=sonda/$(echo "$u" | sed 's#[^A-Za-z0-9]#_#g' | cut -c1-120).txt
+            curl -sL -A "$UA" -H "Accept-Language: tr-TR,tr;q=0.9" -H "X-Requested-With: XMLHttpRequest" -o "$f" -w "%{http_code} %{size_download} $u\n" "$u" | tee -a sonda/ozet2.txt || true
           done
           git config user.name px-veri-bot; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add sonda && git commit -qm "sonda" && (git push -q || (git pull -q --rebase && git push -q))
