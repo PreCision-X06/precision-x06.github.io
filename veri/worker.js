@@ -19,16 +19,16 @@ const IKINCI_TARAMA_SAAT = 12;      // g\u00fcn i\u00e7inde eklenen ma\u00e7lar 
 
 // list_matches aramalar\u0131 (\u00fclke etiketi metni)
 const ARAMALAR = ['Turkey', 'England', 'Spain', 'Italy', 'Germany', 'France', 'Greece', 'Austria',
-  'Netherlands', 'Scotland', 'Saudi Arabia', 'Australia', 'Brazil', 'Argentina', 'USA',
+  'Netherlands', 'Scotland', 'Saudi Arabia', 'Australia', 'Brazil', 'Argentina', 'USA', 'Poland', 'Norway', 'Finland', 'Hungary',
   'Europe', 'Asia', 'Africa', 'South America', 'North & Central America', 'World', 'Friendly'];
 
 // \u00dclke ligleri: [\u00fclke etiketi, lig ad\u0131 kal\u0131b\u0131]
 const LIGLER = [
-  ['England', /^(premier league|championship)$/i],
+  ['England', /^(premier league|championship|league one|league two)$/i],
   ['Spain', /^(laliga|laliga2|laliga hypermotion|laliga ea sports)$/i],
   ['Italy', /^serie [ab]$/i],
-  ['Germany', /^(2\. )?bundesliga$/i],
-  ['France', /^ligue [12]$/i],
+  ['Germany', /^((2\. )?bundesliga|3\. liga)$/i],
+  ['France', /^(ligue [12]|national)$/i],
   ['Turkey', /^(super lig|s\u00fcper lig|1\. lig)$/i],
   ['Greece', /^super league( 1| 2)?$/i],
   ['Austria', /^(bundesliga|2\. liga)$/i],
@@ -39,10 +39,15 @@ const LIGLER = [
   ['Brazil', /^(serie a|serie b|brasileirao)/i],
   ['Argentina', /^(liga profesional|torneo betano|copa de la liga)/i],
   ['USA', /^mls$/i],
+  ['Poland', /^(ekstraklasa|1\. liga|i liga)$/i],
+  ['Norway', /^(eliteserien|obos-ligaen|1\. division)$/i],
+  ['Finland', /^veikkausliiga$/i],
+  ['Hungary', /^(nb i\.?|otp bank liga)$/i],
 ];
 // K\u0131ta / d\u00fcnya etiketleri: kad\u0131n-altya\u015f-rezerv hari\u00e7 her \u015fey (CL, EL, ECL, AFC, CAF, Libertadores, milli ma\u00e7lar...)
 const KITALAR = /^(europe|asia|africa|south america|north & central america|world|australia & oceania)$/i;
-const DISLA = /(\bW\b|women|female|\bU-?\d{2}\b|youth|reserve|\bII\b|\bB\b$|\s2$|amateur|futsal|beach)/i;
+const DISLA = /(\bW\b|women|female|\bU-?\d{2}\b|youth|reserve|amateur|futsal|beach)/i;
+const REZERV = /(\bII\b|\sB$|\s2$)/i; // sadece takım adlarında
 const HAZIRLIK = /friendly/i;
 const MILLI = /international|nations|world cup|euro|qualif|copa america|asian cup|africa cup|gold cup/i;
 
@@ -59,7 +64,9 @@ async function kvJson(env, k) { const v = await env.PX.get(k); return v ? JSON.p
 
 function kapsam(m, takimlar) {
   const c = m.country || '', l = m.league || '', h = m.homeTeam || '', a = m.awayTeam || '';
+  const ulkeLigi = LIGLER.some(([ulke, re]) => c === ulke && re.test(l));
   if (DISLA.test(l) || DISLA.test(h) || DISLA.test(a)) return 0;
+  if (!ulkeLigi && (REZERV.test(h) || REZERV.test(a))) return 0; // 3. Liga'daki Dortmund II gibi lig maçları kalır
   if (HAZIRLIK.test(l) && !MILLI.test(l)) {               // kul\u00fcp haz\u0131rl\u0131k ma\u00e7\u0131
     return (takimlar.has(h) || takimlar.has(a)) ? 2 : 0; // tak\u0131mlardan biri kapsamdaki liglerden olmal\u0131
   }
