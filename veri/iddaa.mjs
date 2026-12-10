@@ -70,9 +70,13 @@ export async function iddaaCalis(kok, now = Date.now()) {
   const hepsi = () => Object.values(gunler).flatMap(g => Object.values(g.m));
 
   // ne zaman indirilecek: 10 dakikada bir; 15 dk içinde başlayacak maç varsa her turda
+  // Maçkolik 403 (engel) verirse 3 saat boyunca yavaş mod: 25 dakikada bir + maça 15 dk kala, en sık 10 dakikada bir
   const yakin = hepsi().some(m => !m.kilit && m.ko - now <= 15 * 60e3 && m.ko > now - 5 * 60e3);
+  const yavas = now < (durum.yavasBitis || 0);
+  const aralik = yavas ? 25 * 60e3 : 9.5 * 60e3, enAz = yavas ? 9.5 * 60e3 : 0;
   let indirildi = false, hata = null;
-  if (now - durum.son >= 9.5 * 60e3 || yakin) {
+  if (now - (durum.sonDeneme || 0) >= enAz && (now - durum.son >= aralik || yakin)) {
+    durum.sonDeneme = now;
     try {
       const r = await fetch(URL_, { headers: { 'user-agent': UA, 'accept-language': 'tr-TR,tr;q=0.9' } });
       if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -87,7 +91,7 @@ export async function iddaaCalis(kok, now = Date.now()) {
         if (x.kg) { m.acKG = m.acKG || x.kg; m.guKG = x.kg; }
       }
       durum.son = now; indirildi = true;
-    } catch (e) { hata = String(e.message || e); }
+    } catch (e) { hata = String(e.message || e); if (/HTTP 403|HTTP 429/.test(hata)) { durum.yavasBitis = now + 3 * 3600e3; hata += ' (yavaş mod 3 saat)'; } }
   }
   // kapanış kilidi: başlama saati geçince son görülen oran
   for (const m of hepsi()) if (!m.kilit && now >= m.ko) { m.kilit = 1; m.kp = m.gu || null; m.kpAU = m.guAU || null; m.kpKG = m.guKG || null; m.kZ = m.guZ || null; }
