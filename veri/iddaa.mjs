@@ -1,0 +1,141 @@
+// İddaa açılış / kapanış oranları: Maçkolik iddaa bülteni (günün bülteni, sayfada gömülü JSON)
+// Açılış = maçın bültende ilk görüldüğü oran, kapanış = maç başlamadan önce görülen son oran.
+// Skorlar CortenScore (Bet365) kayıtlarından, aynı saat + benzer takım adı ile eşleştirilerek alınır.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const URL_ = 'https://www.mackolik.com/iddaa';
+const UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36';
+const TZ = 3 * 3600e3;
+const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
+const istSaat = ms => new Date(ms + TZ).toISOString().slice(11, 16);
+const unesc = s => s.replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const temiz = s => unesc(s).replace(/\s+/g, ' ').trim();
+const num = v => { const x = parseFloat(String(v).replace(',', '.')); return x > 1 ? x : null; };
+
+export function ayikla(html) {
+  const out = [];
+  const re = /data-settings="(\{&quot;[^"]*)"\s+data-event-id="([^"]+)" data-iddaa-code="(\d+)"/g;
+  const satirlar = [...html.matchAll(/<tr class="widget-iddaa-events__row widget-iddaa-events__row--markets-summary"[\s\S]*?<\/tr>/g)];
+  // takım adları ve lig: özet satırlarından (iddaa kodu sırası ile aynı sırada gelir)
+  const ozet = satirlar.map(m => {
+    const t = m[0];
+    const ev = (t.match(/team-name--home"[^>]*>([^<]+)</) || [])[1], dep = (t.match(/team-name--away"[^>]*>([^<]+)</) || [])[1];
+    const lig = (t.match(/competition-short" title="([^"]+)"/) || [])[1], kisa = (t.match(/competition-short"[^>]*>([^<]+)</) || [])[1];
+    const utc = +(t.match(/data-utc="(\d+)"/) || [])[1];
+    return { ev: ev && temiz(ev), dep: dep && temiz(dep), lig: lig && temiz(lig), kisa: kisa && temiz(kisa), utc };
+  });
+  let i = 0;
+  for (const m of html.matchAll(re)) {
+    let j; try { j = JSON.parse(unesc(m[1])).iddaaEventId; } catch { i++; continue; }
+    const o = ozet[i++] || {};
+    const pz = {};
+    for (const mk of Object.values(j.marketCollection || {})) pz[mk.name] = Object.values(mk.selectionCollection || {}).map(x => ({ ad: x.name, oran: num(x.odd) }));
+    const al = (ad, sec) => { const p = pz[ad]; if (!p) return null; const v = sec.map(s => (p.find(x => x.ad === s) || {}).oran); return v.every(Boolean) ? v : null; };
+    out.push({
+      kod: String(j.code || m[3]), ko: (j.time ? j.time * 1000 : o.utc), ev: o.ev, dep: o.dep, lig: o.lig || '', kisa: o.kisa || '',
+      ms: al('Maç Sonucu', ['1', 'X', '2']), au: al('2,5 Alt/Üst', ['Üst', 'Alt']), kg: al('Karşılıklı Gol', ['Var', 'Yok']),
+    });
+  }
+  return out.filter(x => x.ev && x.dep && x.ko);
+}
+
+// ---- takım adı eşleştirme
+const KATLA = { 'ş': 's', 'ı': 'i', 'ğ': 'g', 'ü': 'u', 'ö': 'o', 'ç': 'c', 'â': 'a', 'é': 'e', 'á': 'a', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ñ': 'n', 'ã': 'a' };
+const DOLGU = new Set(['fc', 'sk', 'fk', 'ac', 'cf', 'sc', 'as', 'afc', 'club', 'kulubu', 'cd', 'ca', 'ud', 'rc', 'sv', 'vfb', 'vfl', 'tsg', 'bk', 'if', 'ff', 'de', 'la', 'the', 'united', 'city', 'utd', 'real', 'sporting', 'athletic', 'atletico', 'st', 'saint', 'al']);
+const norm = s => String(s || '').toLowerCase().replace(/[şığüöçâéáíóúñã]/g, c => KATLA[c]).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+function benzer(a, b) {
+  const A = norm(a), B = norm(b);
+  const As = A.filter(x => !DOLGU.has(x) && x.length >= 3), Bs = B.filter(x => !DOLGU.has(x) && x.length >= 3);
+  for (const x of As.length ? As : A) for (const y of Bs.length ? Bs : B) {
+    if (x === y) return true;
+    if (x.length >= 4 && y.length >= 4 && (x.startsWith(y.slice(0, 5)) || y.startsWith(x.slice(0, 5)))) return true;
+  }
+  return false;
+}
+
+function iyms(iy, ms) {
+  const s = x => { const [a, b] = String(x).split('-').map(Number); return a > b ? '1' : a < b ? '2' : 'X'; };
+  return iy && ms ? s(iy) + '/' + s(ms) : '';
+}
+
+export async function iddaaCalis(kok, now = Date.now()) {
+  const kv = path.join(kok, 'kv'), pub = path.join(kok, 'public');
+  const oku = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(kv, f), 'utf8')); } catch { return d; } };
+  const yaz = (f, v) => fs.writeFileSync(path.join(kv, f), JSON.stringify(v));
+  const durum = oku('iddaa_durum.json', { son: 0, log: [] });
+  const bugun = istTarih(now), dun = istTarih(now - 864e5);
+  const gunler = { [dun]: oku(`iddaa_gun_${dun}.json`, null), [bugun]: oku(`iddaa_gun_${bugun}.json`, null) };
+  for (const t of [dun, bugun]) gunler[t] = gunler[t] || { tarih: t, m: {} };
+  const hepsi = () => Object.values(gunler).flatMap(g => Object.values(g.m));
+
+  // ne zaman indirilecek: 10 dakikada bir; 15 dk içinde başlayacak maç varsa her turda
+  const yakin = hepsi().some(m => !m.kilit && m.ko - now <= 15 * 60e3 && m.ko > now - 5 * 60e3);
+  let indirildi = false, hata = null;
+  if (now - durum.son >= 9.5 * 60e3 || yakin) {
+    try {
+      const r = await fetch(URL_, { headers: { 'user-agent': UA, 'accept-language': 'tr-TR,tr;q=0.9' } });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const liste = ayikla(await r.text());
+      if (!liste.length) throw new Error('sayfada maç bulunamadı (yapı değişmiş olabilir)');
+      for (const x of liste) {
+        const t = istTarih(x.ko); if (!gunler[t]) gunler[t] = oku(`iddaa_gun_${t}.json`, null) || { tarih: t, m: {} };
+        const g = gunler[t], m = g.m[x.kod] || (g.m[x.kod] = { kod: x.kod, d: t, s: istSaat(x.ko), ko: x.ko, ev: x.ev, dep: x.dep, lig: x.lig, kisa: x.kisa });
+        if (m.kilit || now >= m.ko) continue;
+        if (x.ms) { m.ac = m.ac || x.ms; m.gu = x.ms; m.guZ = now; }
+        if (x.au) { m.acAU = m.acAU || x.au; m.guAU = x.au; }
+        if (x.kg) { m.acKG = m.acKG || x.kg; m.guKG = x.kg; }
+      }
+      durum.son = now; indirildi = true;
+    } catch (e) { hata = String(e.message || e); }
+  }
+  // kapanış kilidi: başlama saati geçince son görülen oran
+  for (const m of hepsi()) if (!m.kilit && now >= m.ko) { m.kilit = 1; m.kp = m.gu || null; m.kpAU = m.guAU || null; m.kpKG = m.guKG || null; m.kZ = m.guZ || null; }
+
+  // skorlar: CortenScore kayıtlarından eşleştir
+  for (const g of Object.values(gunler)) {
+    const b = oku(`gun_${g.tarih}.json`, null); if (!b) continue;
+    const bm = Object.values(b.m);
+    for (const m of Object.values(g.m)) {
+      if (m.bitti || !m.kilit) continue;
+      const k = bm.find(x => Math.abs(x.ko - m.ko) <= 10 * 60e3 && (benzer(x.h, m.ev) || benzer(x.a, m.dep)));
+      if (!k) continue;
+      m.es = k.h + ' - ' + k.a;
+      if (k.supheli) { m.supheli = k.supheli; continue; }
+      if (k.bitti && k.iy && k.ms) { m.iy = k.iy; m.ms = k.ms; m.bitti = 1; }
+    }
+  }
+  // arşiv
+  const arsiv = oku('iddaa_arsiv.json', []), varK = new Map(arsiv.map((r, i) => [r[0] + r[4] + r[5], i]));
+  for (const g of Object.values(gunler)) for (const m of Object.values(g.m)) {
+    if (!m.bitti || m.supheli || !m.ac || !m.kp) continue;
+    const r = [m.d, m.s, '', m.lig, m.ev, m.dep, m.iy, m.ms, ...m.ac, ...m.kp, iyms(m.iy, m.ms),
+      ...(m.acAU || ['', '']), ...(m.kpAU || ['', '']), ...(m.acKG || ['', '']), ...(m.kpKG || ['', ''])];
+    const k = r[0] + r[4] + r[5];
+    if (varK.has(k)) arsiv[varK.get(k)] = r; else { varK.set(k, arsiv.length); arsiv.push(r); }
+  }
+  // kaydet
+  for (const g of Object.values(gunler)) if (Object.keys(g.m).length) yaz(`iddaa_gun_${g.tarih}.json`, g);
+  if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
+  yaz('iddaa_durum.json', durum); yaz('iddaa_arsiv.json', arsiv);
+
+  const liste = g => ({ tarih: g.tarih, simdi: istSaat(now), maclar: Object.values(g.m).sort((a, b) => a.ko - b.ko).map(m => ({
+    kod: m.kod, saat: m.s, ulke: '', lig: m.lig, ev: m.ev, dep: m.dep,
+    durum: m.bitti ? 'bitti' : now >= m.ko ? 'basladi' : 'bekliyor',
+    acilis: m.ac || null, kapanis: m.kilit ? (m.kp || null) : (m.gu || null), kapanisKilitli: m.kilit ? 1 : 0,
+    kapanisSaat: (m.kilit ? m.kZ : m.guZ) ? istSaat(m.kilit ? m.kZ : m.guZ) : null,
+    acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
+    acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
+    iy: m.iy || null, ms: m.ms || null, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null, eslesme: m.es || null,
+  })) });
+  fs.writeFileSync(path.join(pub, 'iddaa_bugun.json'), JSON.stringify(liste(gunler[bugun])));
+  fs.writeFileSync(path.join(pub, 'iddaa_dun.json'), JSON.stringify(liste(gunler[dun])));
+  fs.writeFileSync(path.join(pub, 'iddaa_arsiv.json'), JSON.stringify(arsiv));
+  const q = v => { const s = String(v ?? ''); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const csv = tur => '﻿' + ['tarih,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,kgvar,kgyok',
+    ...arsiv.map(r => { const [ih, ia] = r[6].split('-'), [mh, ma] = r[7].split('-'), k = tur === 'kapanis';
+      return [r[0], r[4], r[5], ih, ia, mh, ma, ...(k ? r.slice(11, 14) : r.slice(8, 11)), r[14], ...(k ? r.slice(17, 19) : r.slice(15, 17)), ...(k ? r.slice(21, 23) : r.slice(19, 21))].map(q).join(','); })].join('\n') + '\n';
+  fs.writeFileSync(path.join(pub, 'iddaa_arsiv_acilis.csv'), csv('acilis'));
+  fs.writeFileSync(path.join(pub, 'iddaa_arsiv_kapanis.csv'), csv('kapanis'));
+  return { indirildi, hata, mac: Object.keys(gunler[bugun].m).length, arsiv: arsiv.length };
+}

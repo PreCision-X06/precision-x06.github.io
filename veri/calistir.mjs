@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import worker from './worker.js';
+import { iddaaCalis } from './iddaa.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -33,7 +34,10 @@ fs.writeFileSync(path.join(pubDir, 'arsiv.json'), await uc('/arsiv'));
 fs.writeFileSync(path.join(pubDir, 'durum.json'), await uc('/durum'));
 for (const tur of ['acilis', 'kapanis', 'tam']) fs.writeFileSync(path.join(pubDir, `arsiv_${tur}.csv`), await uc('/arsiv.csv?tur=' + tur));
 
+// İddaa (Maçkolik)
+try { console.log('iddaa:', JSON.stringify(await iddaaCalis(kok))); } catch (e) { console.error('iddaa hatası', e); }
+
 // 40 günden eski gün dosyalarını temizle
 const sinir = T.istTarih(simdi - 40 * 864e5);
-for (const f of fs.readdirSync(kvDir)) { const m = f.match(/^gun_(\d{4}-\d{2}-\d{2})\.json$/); if (m && m[1] < sinir) fs.unlinkSync(path.join(kvDir, f)); }
+for (const f of fs.readdirSync(kvDir)) { const m = f.match(/^(?:iddaa_)?gun_(\d{4}-\d{2}-\d{2})\.json$/); if (m && m[1] < sinir) fs.unlinkSync(path.join(kvDir, f)); }
 if (sonuc && sonuc.hata) { console.error(sonuc.hata); process.exitCode = 1; }

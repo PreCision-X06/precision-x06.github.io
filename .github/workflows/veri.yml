@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: veri
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   calis:
@@ -43,6 +43,7 @@ jobs:
           BITIS=$((SECONDS + 330*60 - 600))
           while [ $SECONDS -lt $BITIS ]; do
             BAS=$SECONDS
+            git pull -q --ff-only origin main || true
             node veri/calistir.mjs veri-dal || echo "calistirma hatasi"
             (
               cd veri-dal
