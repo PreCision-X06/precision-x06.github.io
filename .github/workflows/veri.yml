@@ -1,8 +1,10 @@
 name: Veri guncelle (CortenScore)
 
+# Tek bir is 5,5 saat boyunca 5 dakikada bir veri ceker, bitince kendini yeniden baslatir.
+# GitHub zamanlayicisi (cron) yalnizca zincir koparsa yeniden baslatmak icin yedektir.
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: veri
@@ -18,7 +21,7 @@ concurrency:
 jobs:
   calis:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -28,18 +31,32 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: CortenScore verilerini cek
-        run: node veri/calistir.mjs veri-dal
+      - name: 5 dakikada bir CortenScore verisi
         env:
           CS_KEY1: ${{ secrets.CS_KEY1 }}
           CS_KEY2: ${{ secrets.CS_KEY2 }}
-      - name: Kaydet
-        if: always()
         run: |
           cd veri-dal
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then echo "degisiklik yok"; exit 0; fi
-          git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q
+          cd ..
+          BITIS=$((SECONDS + 330*60 - 600))
+          while [ $SECONDS -lt $BITIS ]; do
+            BAS=$SECONDS
+            node veri/calistir.mjs veri-dal || echo "calistirma hatasi"
+            (
+              cd veri-dal
+              git add -A
+              if ! git diff --cached --quiet; then
+                git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
+                git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push basarisiz"
+              fi
+            )
+            KALAN=$((300 - (SECONDS - BAS)))
+            if [ $KALAN -gt 0 ]; then sleep $KALAN; fi
+          done
+      - name: Kendini yeniden baslat
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run veri.yml --ref main -R "${{ github.repository }}" || echo "yeniden baslatilamadi"
