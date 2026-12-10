@@ -154,7 +154,7 @@ async function arac(ctx, ad, args) {
       if (kod === 'RATE_LIMITED') {
         const sn = (veri && veri.retryAfterSeconds) || 60;
         if (sn > 600) { ctx.sayac[i] = ANAHTAR_LIMIT; ctx.not(`anahtar ${i + 1} g\u00fcnl\u00fck s\u0131n\u0131rda`); continue; }
-        if (sn <= 65 && (ctx.bekleme || 0) < +(env.BEKLEME_MAX || 240)) { ctx.bekleme = (ctx.bekleme || 0) + sn + 1; await new Promise(r => setTimeout(r, (sn + 1) * 1000)); deneme--; continue; }
+        if (sn <= 65 && (ctx.bekleme || 0) < +(ctx.env.BEKLEME_MAX || 240)) { ctx.bekleme = (ctx.bekleme || 0) + sn + 1; await new Promise(r => setTimeout(r, (sn + 1) * 1000)); deneme--; continue; }
         ctx.butce = 0; ctx.not(`dakikal\u0131k s\u0131n\u0131r, ${sn} sn`); throw new Butce();
       }
       if (kod === 'TOO_MANY_CONCURRENT') { ctx.butce = 0; throw new Butce(); }
