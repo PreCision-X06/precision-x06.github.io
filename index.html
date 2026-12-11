@@ -69,7 +69,8 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .kaynak{display:flex;gap:6px;margin:-2px 0 10px;background:#121316;border:1px solid var(--line);border-radius:12px;padding:4px}
 .kb{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
 .og{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
-.og.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
+.og.on,.ag.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
+.ag{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
 .kb.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 #defterBtn{margin-right:4px;color:var(--acc2)!important;text-decoration:none}
 .dsecler{display:grid;grid-template-columns:1fr 1fr;gap:6px}
@@ -97,7 +98,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 </div></div>
 <div class="hd"><img class="logo" src="data:image/webp;base64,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" alt=""><div class="hdt"><h1>Oran Hafızası</h1><small>PreCision-X · Veri Analitik</small></div><button id="defterBtn" class="link" title="Not defteri">📒 Defter</button><button id="cikis" class="link" title="Çıkış">Çıkış</button></div>
 <div id="main">
-<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="m">🔎 Mercek</button></div><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="i">İddaa</button></div>
+<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="m">🔎 Mercek</button></div><div class="kaynak" id="acGorus"><button class="ag" data-g="b">🎯 v68 V2</button><button class="ag on" data-g="h">📊 v68 V3</button></div><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="i">İddaa</button></div>
 <div class="card">
   <div id="secim" class="hide"><select id="mac" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px"></select><div class="mut" id="macnot" style="margin-bottom:8px"></div></div>
     <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="1 X 2  →  2.10 3.30 3.40" style="font-family:ui-monospace,Menlo,Consolas,monospace;text-align:left;padding:12px;font-size:18px">
@@ -560,7 +561,7 @@ setInterval(maclariYukle,120000);
 
 document.querySelectorAll('.tab').forEach((b,i)=>b.addEventListener('click',()=>{
   MODE=i;document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i));
-  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3);$('#oaGorus').classList.toggle('hide',i!==3);$('#kaynakSec').classList.toggle('hide',i===3);
+  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3);$('#oaGorus').classList.toggle('hide',i!==3);$('#acGorus').classList.toggle('hide',i!==0);$('#kaynakSec').classList.toggle('hide',i===3);
   if(i===3&&KAYNAK!=='b'){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   bilgi();$('#out').innerHTML='';listeyiCiz();if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
@@ -585,7 +586,7 @@ async function run(){
     else{X=D;ad='Bet365 açılış'}
     let canli=null;
     if(MODE===2){const raw=$('#iy').value.trim().replace(/[:–]/g,'-').match(/^(\d{1,2})\s*-\s*(\d{1,2})$/);if(raw)canli=[+raw[1],+raw[2]];else ad+=' (İY skoru girilmedi, maç öncesi)'}
-    globalThis.SON=null;html=v4Panel(X,t,ad,canli);
+    globalThis.SON=null;html=(MODE===0&&AC_GORUS==='b')?v2Panel(X,t,ad):v4Panel(X,t,MODE===0?ad+' · v68 V3':ad,canli);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY);
     html+=defterKarti({kaynak:KAYNAK,mod:MODE,etiket:ad,oranlar:t,canli,mac:sm?{tarih:sm.tarih,saat:sm.saat,ev:sm.ev,dep:sm.dep,lig:sm.lig}:null});
   }catch(err){html=WARN('Hata: '+err.message)}
@@ -733,6 +734,61 @@ async function oaCalis(){
   return html}
 document.querySelectorAll('.og').forEach(b=>b.addEventListener('click',()=>{
   OA_GORUS=b.dataset.g;document.querySelectorAll('.og').forEach(x=>x.classList.toggle('on',x===b));if(SECKEY)run()}));
+
+/* ---------- 🎯 Reversal v2 · Bant filtresi (v68 REVERSAL PRO v2, Python'dan birebir) ---------- */
+let AC_GORUS='h';
+const V2={MIN_ORNEKLEM:8,HEDEF_K:15,MAKS_GENISLETME:3};
+function v2Filtre(o1,ox,o2){ // dinamik_filtre_hesapla
+  const fav=Math.min(o1,o2),evFav=o1<o2;
+  const ana=fav<=1.45?0.05:fav<=2.00?fav*0.06:fav<=3.00?fav*0.08:fav*0.10;
+  let fh,fa;if(evFav){fh=ana;fa=o2>3.0?o2*0.10:o2*0.08}else{fa=ana;fh=o1>3.0?o1*0.10:o1*0.08}
+  const fd=ox<=3.40?ox*0.08:ox*0.12,r=x=>Math.round(x*100)/100;
+  return[r(fh),r(fd),r(fa)]}
+function v2Hesapla(X,o1,ox,o2){
+  const[fh0,fd0,fa0]=v2Filtre(o1,ox,o2),n=X.n;
+  if(!X.O2||X.O2[0].length!==n)X.O2=X.O.map(A=>Float64Array.from(A,v=>Math.round(v*100)/100)); // CSV'deki 2 haneli oranla aynı (float32 sınır hatası olmasın)
+  const O=X.O2;
+  let carpan=1,gen=0,idx=[];
+  while(gen<=V2.MAKS_GENISLETME){const fh=fh0*carpan,fd=fd0*carpan,fa=fa0*carpan;idx=[];
+    for(let i=0;i<n;i++){const a=O[0][i],b=O[1][i],c=O[2][i];
+      if(a>=o1-fh&&a<=o1+fh&&b>=ox-fd&&b<=ox+fd&&c>=o2-fa&&c<=o2+fa)idx.push(i)}
+    if(idx.length>=V2.MIN_ORNEKLEM||gen===V2.MAKS_GENISLETME)break;carpan*=1.5;gen++}
+  if(!idx.length)return{bant:[fh0,fd0,fa0],carpan,gen,havuz:0,liste:[]};
+  const t=1/o1+1/ox+1/o2,q1=1/o1/t,qx=1/ox/t,q2=1/o2/t;
+  const M=idx.map(i=>{const r1=1/O[0][i],rx=1/O[1][i],r2=1/O[2][i],m=r1+rx+r2,d=(r1/m-q1)**2+(rx/m-qx)**2+(r2/m-q2)**2;
+    return[d/(X.W[i]||1),i]});
+  M.sort((a,b)=>a[0]-b[0]||X.dt[b[1]]-X.dt[a[1]]||b[1]-a[1]); // eşit mesafede yeni maç önce
+  const havuz=M.length;let k=havuz<V2.HEDEF_K?havuz:V2.HEDEF_K;if(havuz>=V2.HEDEF_K*3)k=Math.min(havuz,20);
+  return{bant:[fh0,fd0,fa0],carpan,gen,havuz,liste:M.slice(0,k).map(x=>x[1]),probs:[q1,qx,q2]}}
+function v2GenelHF(X){if(X.genelHF)return X.genelHF;const G=new Float64Array(9);let c=0;
+  for(let i=0;i<X.n;i++){if(!(X.O[0][i]>1))continue;G[hfNo(X.S,i)]++;c++}return X.genelHF=Array.from(G,v=>v/(c||1))}
+function v2Panel(X,o,etiket){
+  const r=v2Hesapla(X,o[0],o[1],o[2]),S=X.S,[fh,fd,fa]=r.bant;
+  const bantNot=`Ön-filtre bandı: 1 ±${fh.toFixed(2)} · X ±${fd.toFixed(2)} · 2 ±${fa.toFixed(2)}`;
+  if(!r.liste.length){globalThis.SON=null;return`<div class="card warn">${bantNot}<br>Bu oran bandına uygun geçmiş maç bulunamadı (genişletme sonrası bile).</div>`}
+  const L=r.liste,n=L.length,e=new Uint8Array(13),T=new Float64Array(13),HF=new Float64Array(9),iyL=[],msL=[];
+  for(const i of L){olayDoldur(S,i,e);for(let q=0;q<13;q++)T[q]+=e[q];HF[hfNo(S,i)]++;iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
+  const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
+  globalThis.SON={oran,genel:{},ne:n,probs:r.probs,katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
+  const sat=(ad,key)=>`<div><span>${ad}</span>${pct(oran[key]*n,n)}</div>`;
+  let satirlar='';
+  for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6;
+    satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,17)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':''}</td></tr>`}
+  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/n*100)})</small></b></div>`).join('');
+  const[p1,pX,p2]=r.probs;
+  return`<div class="card"><div class="mut">🎯 ${etiket} · v68 V2 · ${n} maçlık istatistik paneli (havuz: ${r.havuz.toLocaleString('tr-TR')} maç)</div>
+<div class="mut">Piyasa (arındırılmış) → 1: %${(p1*100).toFixed(0)} X: %${(pX*100).toFixed(0)} 2: %${(p2*100).toFixed(0)} · ${bantNot}</div>
+${r.gen>0?`<div class="warn" style="margin-top:6px">⚙️ Örneklem azdı, bant x${r.carpan.toFixed(1)} genişletildi (${r.havuz} maç bulundu).</div>`:''}
+${n<V2.MIN_ORNEKLEM?`<div class="warn" style="margin-top:6px">⚠️ Sadece ${n} maç bulundu — istatistikler güvenilir olmayabilir (güven aralığına dikkat).</div>`:''}
+<div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
+<div class="mut" style="margin-top:6px">%yüzde [%95 güven aralığı] · bant içindeki en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı)</div></div>
+${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan')}
+<div class="card"><div class="mut">LİG / EV SAHİBİ (en yakın ${n})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>HT/FT</th></tr>${satirlar}</table></div>
+<div class="card"><div class="g">${col('📊 İY skor trendi',skorK(iyL))}${col('📊 MS skor trendi',skorK(msL))}</div></div>`}
+document.querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>{
+  AC_GORUS=b.dataset.g;document.querySelectorAll('.ag').forEach(x=>x.classList.toggle('on',x===b));
+  if($('#q').value.trim())run()}));
 
 defterSayac();$('#defterBtn').addEventListener('click',defterAc);
 $('#go').addEventListener('click',run);
