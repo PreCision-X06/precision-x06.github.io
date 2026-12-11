@@ -68,6 +68,8 @@ tr.hot td{color:var(--hot)}.warn{color:var(--hot)}
 body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .kaynak{display:flex;gap:6px;margin:-2px 0 10px;background:#121316;border:1px solid var(--line);border-radius:12px;padding:4px}
 .kb{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
+.og{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
+.og.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 .kb.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 #defterBtn{margin-right:4px;color:var(--acc2)!important;text-decoration:none}
 .dsecler{display:grid;grid-template-columns:1fr 1fr;gap:6px}
@@ -95,7 +97,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 </div></div>
 <div class="hd"><img class="logo" src="data:image/webp;base64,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" alt=""><div class="hdt"><h1>Oran Hafızası</h1><small>PreCision-X · Veri Analitik</small></div><button id="defterBtn" class="link" title="Not defteri">📒 Defter</button><button id="cikis" class="link" title="Çıkış">Çıkış</button></div>
 <div id="main">
-<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button></div><div class="kaynak"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="i">İddaa</button></div>
+<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="m">🔎 Mercek</button></div><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="i">İddaa</button></div>
 <div class="card">
   <div id="secim" class="hide"><select id="mac" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px"></select><div class="mut" id="macnot" style="margin-bottom:8px"></div></div>
     <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="1 X 2  →  2.10 3.30 3.40" style="font-family:ui-monospace,Menlo,Consolas,monospace;text-align:left;padding:12px;font-size:18px">
@@ -346,8 +348,8 @@ function v4Hesapla(X,o1,ox,o2,canli){
   const liste=sira.slice(0,V4.LISTE_K).map(j=>idx[j]);
   return{oran,genel,ne,liste,probs:[p1,pX,p2],lambda:[lh,la],m,marj:1/o1+1/ox+1/o2-1}}
 // ---- panel (Python paneli_yaz)
-function v4Panel(X,o,etiket,canli){
-  const r=v4Hesapla(X,o[0],o[1],o[2],canli);
+function v4Panel(X,o,etiket,canli,rHazir){
+  const r=arguments.length>4?rHazir:v4Hesapla(X,o[0],o[1],o[2],canli);
   if(!r)return`<div class="card warn">${canli?`Bu oranlara yakın, İY ${canli[0]}-${canli[1]} ile biten yeterli maç yok.`:'Bu oranlara yakın geçmiş maç bulunamadı.'}</div>`;
   const{oran:O,ne}=r,[p1,pX,p2]=r.probs,[lh,la]=r.lambda,S=X.S;
   const sat=(ad,k)=>`<div><span>${ad}</span>${pct(O[k]*ne,ne)}</div>`;
@@ -364,7 +366,7 @@ function v4Panel(X,o,etiket,canli){
   for(const i of r.liste){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt;
     iyL.push(a+'-'+b);msL.push(c+'-'+d);
     const ates=hf==='2/1'||hf==='1/2'||c+d>=6,yildiz=hf==='1/X'||hf==='2/X';
-    satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,18)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yildiz?' ***':''}</td></tr>`}
+    satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,X.R?16:18)}</td>${X.R?`<td><small>${[0,1,2].map(q=>Math.round(X.R[q][i])).join('·')}</small></td>`:''}<td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yildiz?' ***':''}</td></tr>`}
   const nl=r.liste.length,say=L=>{const c={};L.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran:O,genel:r.genel,ne,probs:r.probs,lambda:r.lambda,katlar,iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli};
   const skorK=L=>say(L).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
@@ -373,7 +375,7 @@ function v4Panel(X,o,etiket,canli){
 ${ne<30?'<div class="warn">Etkin örneklem az; aralıklar geniş, dikkatli yorumla.</div>':''}
 <div class="g" style="margin-top:8px">${ustGrid}</div><div class="mut" style="margin-top:6px">%yüzde [%95 güven aralığı] · havuzdan</div></div>
 <div class="card"><div class="mut">🎯 SÜRPRİZ RADARI${canli?' (aynı İY skorundaki maçlara göre)':''}</div><table><tr><th>Olay</th><th>Tahmin</th><th>Genel</th><th>Kat</th></tr>${radar}</table></div>
-<div class="card"><div class="mut">İKİZ MAÇLAR (en benzer ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${satirlar}</table></div>
+<div class="card"><div class="mut">İKİZ MAÇLAR (en benzer ${nl})</div><table><tr><th>Ev sahibi</th>${X.R?'<th>Rasyo</th>':''}<th>İY</th><th>MS</th><th>İY/MS</th></tr>${satirlar}</table></div>
 <div class="card"><div class="g">${canli?'':col('İY skor olasılığı',skorK(iyL))}${col('MS skor olasılığı',skorK(msL))}</div>
 <div class="mut" style="margin-top:6px">Üst panel ve radar havuzdan; skor olasılığı listedeki ${nl} maçtan.</div></div>`}
 
@@ -386,7 +388,7 @@ const PAZAR=[ // [anahtar, ad, olay(iyEv,iyDep,msEv,msDep), canlıda mı, maç �
   ['ms25','2.5 Üst',(a,b,c,d)=>c+d>=3,1,1],['ms35','3.5 Üst',(a,b,c,d)=>c+d>=4,1,1],['alti','6+ Gol',(a,b,c,d)=>c+d>=6,1,1],
   ['t21','İY/MS 2/1',(a,b,c,d)=>a<b&&c>d,1,1],['t12','İY/MS 1/2',(a,b,c,d)=>a>b&&c<d,1,1]];
 const PZ=Object.fromEntries(PAZAR.map(p=>[p[0],p]));
-const SEKME_AD=['Açılış','Kapanış','Canlı'],KAYNAK_AD={b:'Bet365',i:'İddaa'};
+const SEKME_AD=['Açılış','Kapanış','Canlı','Oran Akışı'],KAYNAK_AD={b:'Bet365',i:'İddaa'};
 function defterOku(){try{return JSON.parse(localStorage.getItem(DEFTER_ANAHTAR)||'[]')}catch(_){return[]}}
 function defterYaz(L){try{localStorage.setItem(DEFTER_ANAHTAR,JSON.stringify(L))}catch(_){alert('Not defteri kaydedilemedi (tarayıcı depolaması kapalı olabilir).')}defterSayac()}
 function defterSayac(){const b=$('#defterBtn');if(b)b.textContent='📒 Defter ('+defterOku().length+')'}
@@ -473,7 +475,7 @@ function defterCiz(){
       <div class="mut" style="margin-top:6px">En olası skor: MS ${k.tahmin.msTop.join(', ')} ${e.ms1?'✓':e.ms3?'(ilk 3 ✓)':'✗'}${k.canli?'':` · İY ${k.tahmin.iyTop.join(', ')} ${e.iy1?'✓':e.iy3?'(ilk 3 ✓)':'✗'}`}</div></div>`}).join('');
   $('#defter').innerHTML=`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:17px">📒 Not Defteri</b><button class="link" id="dgeri" style="width:auto;margin:0">← Analize dön</button></div>
     <div class="row" style="margin-top:8px"><select id="dfk" class="dsel"><option value="">Tüm kaynaklar</option><option value="b">Bet365</option><option value="i">İddaa</option></select>
-    <select id="dfm" class="dsel"><option value="">Tüm sekmeler</option><option value="0">Açılış</option><option value="1">Kapanış</option><option value="2">Canlı</option></select></div>
+    <select id="dfm" class="dsel"><option value="">Tüm sekmeler</option><option value="0">Açılış</option><option value="1">Kapanış</option><option value="2">Canlı</option><option value="3">Oran Akışı</option></select></div>
     <div class="mut" style="margin-top:6px">Defter sadece bu cihazda, bu tarayıcıda saklanır. Yedek için dışa aktar.</div>
     <div class="row"><button class="link" id="ddisa" style="margin:4px 0 0">⬇ Dışa aktar</button><button class="link" id="dice" style="margin:4px 0 0">⬆ İçe aktar</button><input id="dicedosya" type="file" accept=".json,application/json" class="hide"></div></div>
     ${ozet}${kartlar||'<div class="card mut">Defter boş. Bir analiz yap, sonucun altındaki "📒 Not defterine ekle" ile kaydet.</div>'}`;
@@ -493,7 +495,7 @@ function defterCiz(){
 
 /* ---------- Arayüz ---------- */
 let MODE=0,KAYNAK='b',EKI=[],D4=null;
-const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.']};
+const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Mercek: aynı akış imzasındaki tüm maçlar.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.','']};
 let INFOI='';
 function bilgi(){$('#info').textContent=KAYNAK==='i'?(INFOI||'Yerel Oran Hafızası · iddaa · 380.668 maç'):INFO0;$('#not').textContent=NOTLAR[KAYNAK][MODE]}
 const TAG=['Açılış','Kapanış','Canlı'];
@@ -530,9 +532,9 @@ function listeyiCiz(){
   const sel=$('#mac');if(!sel)return;
   const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]};
   if(MODE===2)MACLAR=[...dun.maclar.map(m=>({...m,tarih:dun.tarih})),...bugun.maclar.map(m=>({...m,tarih:bugun.tarih}))].filter(canliMi);
-  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih}));
+  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE!==3||m.acilis);
   const gun=String(bugun.tarih||'').split('-').reverse().join('.');
-  const kn=KAYNAK==='i'?'İddaa':'Bet365',bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
+  const kn=MODE===3?'🌊 Oran Akışı · Bet365':KAYNAK==='i'?'İddaa':'Bet365',bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
   sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?'(dün) ':''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
   if(SECKEY&&MACLAR.some(m=>mkey(m)===SECKEY)){sel.value=SECKEY;macDoldur(false)}else if(SECKEY){SECKEY='';$('#macnot').textContent=''}
   $('#secim').classList.remove('hide');
@@ -546,6 +548,7 @@ async function maclariYukle(){
 }
 function macDoldur(calistir){
   const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m){$('#macnot').textContent='';return}
+  if(MODE===3){$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran otomatik`;if(calistir)run();return}
   let o,not;
   if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:'kapanış oranı henüz yok'}
   else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':'Bet365 açılış'):'açılış oranı henüz yok'}
@@ -557,11 +560,15 @@ setInterval(maclariYukle,120000);
 
 document.querySelectorAll('.tab').forEach((b,i)=>b.addEventListener('click',()=>{
   MODE=i;document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i));
-  $('#iy').classList.toggle('hide',i!==2);bilgi();$('#out').innerHTML='';listeyiCiz();if(SECKEY)macDoldur(true);else $('#q').focus()}));
+  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3);$('#oaGorus').classList.toggle('hide',i!==3);$('#kaynakSec').classList.toggle('hide',i===3);
+  if(i===3&&KAYNAK!=='b'){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
+  bilgi();$('#out').innerHTML='';listeyiCiz();if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
   KAYNAK=b.dataset.k;document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x===b));
   SECKEY='';$('#macnot').textContent='';$('#q').value='';$('#iy').value='';$('#out').innerHTML='';bilgi();listeyiCiz();$('#q').focus()}));
 async function run(){
+  if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
+    $('#go').disabled=false;$('#go').textContent='Sorgula';$('#out').innerHTML=h;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});return}
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
   if(t.length!==3||t.some(x=>!(x>1))){$('#out').innerHTML=WARN('Üç oranı yaz: 2.10 3.30 3.40');return}
   let html;
@@ -585,6 +592,148 @@ async function run(){
   $('#go').disabled=false;$('#go').textContent='Sorgula';
   $('#out').innerHTML=html;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});
 }
+/* ---------- 🌊 Oran Akışı (Panorama · Mercek) — Bet365 ilk oran → şimdiki oran ---------- */
+let OA=null,OA_YUK=null,OA_GORUS='p';
+const OA_DOSYA='oa.bin?v=1',OA_HAREKET=3.5; // hareketin açılış konumuna göre ağırlığı
+async function oaYukle(){
+  if(OA)return OA;if(OA_YUK)return OA_YUK;
+  return OA_YUK=(async()=>{
+    const r=await fetch(OA_DOSYA);if(!r.ok)throw new Error('Oran Akışı arşivi alınamadı ('+r.status+')');
+    const u=await coz(new Uint8Array(await r.arrayBuffer()));
+    const ham=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+    const dl=new Int16Array(ham.buffer,0,ham.byteLength>>1);if(dl.length!==3*N)throw new Error('Oran Akışı arşivi sürümü uyuşmuyor');
+    const satir=[];// [o1,ox,o2,k1,kx,k2,iyE,iyD,msE,msD,gün,takım]
+    for(let i=0;i<N;i++){if(dl[3*i]===-32768)continue;const o=[D.O[0][i],D.O[1][i],D.O[2][i]];
+      const k=[o[0]+dl[3*i]/100,o[1]+dl[3*i+1]/100,o[2]+dl[3*i+2]/100];
+      satir.push([o,k,D.S[4*i],D.S[4*i+1],D.S[4*i+2],D.S[4*i+3],D.dt[i],D.team[i]])}
+    for(const r of EK||[]){const o=[+r[8],+r[9],+r[10]],k=[+r[11],+r[12],+r[13]],iy=String(r[6]).split('-').map(Number),ms=String(r[7]).split('-').map(Number);
+      if(o.concat(k).some(x=>!(x>1))||iy.length!==2||ms.length!==2||[...iy,...ms].some(x=>!(x>=0&&x<100)))continue;
+      const[y,mo,d]=String(r[0]).split('-').map(Number);satir.push([o,k,iy[0],iy[1],ms[0],ms[1],Math.round(Date.UTC(y,mo-1,d)/864e5),String(r[4])])}
+    const n=satir.length,S=new Int8Array(4*n),dt=new Uint16Array(n),team=new Array(n),OO=[0,1,2].map(()=>new Float32Array(n)),KK=[0,1,2].map(()=>new Float32Array(n));
+    const a1=new Float64Array(n),a2=new Float64Array(n),d1=new Float64Array(n),d2=new Float64Array(n),R=[0,1,2].map(()=>new Float32Array(n)),z=new Float64Array(n),gecerli=new Uint8Array(n);
+    let tmax=0;satir.forEach(s=>{if(s[6]>tmax)tmax=s[6]});
+    const e=new Uint8Array(13),G=new Float64Array(13);let ng=0;
+    satir.forEach((s,i)=>{const[o,k,a,b,c,d,t,tm]=s;S[4*i]=a;S[4*i+1]=b;S[4*i+2]=c;S[4*i+3]=d;dt[i]=t;team[i]=tm;
+      for(let q=0;q<3;q++){OO[q][i]=o[q];KK[q][i]=k[q];R[q][i]=o[q]/k[q]*100}
+      const p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]);a1[i]=Math.log(p[0]/p[1]);a2[i]=Math.log(p[2]/p[1]);
+      d1[i]=Math.log(pk[0]/pk[1])-a1[i];d2[i]=Math.log(pk[2]/pk[1])-a2[i];
+      z[i]=Math.pow(0.5,(tmax-t)/365.25/V4.YARI_OMUR_YIL);gecerli[i]=isFinite(a1[i]+a2[i]+d1[i]+d2[i])?1:0;
+      if(gecerli[i]){ng++;olayDoldur(S,i,e);for(let q=0;q<13;q++)G[q]+=e[q]}});
+    for(let q=0;q<13;q++)G[q]/=ng||1;
+    const GH=new Float64Array(9);for(let i=0;i<n;i++)if(gecerli[i])GH[hfNo(S,i)]++;for(let j=0;j<9;j++)GH[j]/=ng||1;
+    OA={n,S,dt,team,OO,KK,R,a1,a2,d1,d2,z,gecerli,genel:G,genelHF:Array.from(GH)};OA.v4={iyGenel:{}};return OA})().finally(()=>{OA_YUK=null})}
+
+const HF_AD=['1/1','1/X','1/2','X/1','X/X','X/2','2/1','2/X','2/2'];
+const hfNo=(S,i)=>{const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3];return(a>b?0:a===b?1:2)*3+(c>d?0:c===d?1:2)};
+function iymsKart(H,G,n,baslik){ // H: 9 oran (toplam 1), G: genel 9 oran
+  const sira=[...H.keys()].sort((a,b)=>H[b]-H[a]),ilk3=sira.slice(0,3);
+  const hucre=j=>{const kat=G[j]>0?H[j]/G[j]:0,ok=kat>=1.25?' <span style="color:#4ade80">⬆</span>':kat<=0.8?' <span style="color:#f87171">⬇</span>':'';
+    const vurgu=ilk3.includes(j)?'background:#c27a4b22;border-radius:8px;':'';
+    return`<td style="text-align:center;${vurgu}"><b>%${(H[j]*100).toFixed(0)}</b>${ok}<br><small class="mut">${HF_AD[j]} · ${kat.toFixed(1)}x</small></td>`};
+  const sat=r=>`<tr><td class="mut">İY ${['1','X','2'][r]}</td>${[0,1,2].map(c=>hucre(r*3+c)).join('')}</tr>`;
+  return`<div class="card"><div class="mut">⏱️ İY/MS TRENDİ · ${baslik}</div>
+<div style="margin:6px 0"><b>${ilk3.map(j=>`${HF_AD[j]} %${(H[j]*100).toFixed(0)}`).join(' · ')}</b></div>
+<table><tr><th></th><th style="text-align:center">MS 1</th><th style="text-align:center">MS X</th><th style="text-align:center">MS 2</th></tr>${sat(0)}${sat(1)}${sat(2)}</table>
+<div class="mut" style="margin-top:6px">x = arşiv geneline göre kat · ⬆ 1.25x ve üstü · ⬇ 0.8x ve altı · ${n<30?'örneklem az, kaba fikir verir':'yüzdeler '+baslik.toLowerCase()}</div></div>`}
+
+function oaAkisYonu(o,k){
+  const p=guc(o[0],o[1],o[2]),q=guc(k[0],k[1],k[2]),dp=[q[0]-p[0],q[1]-p[1],q[2]-p[2]];
+  const j=dp.indexOf(Math.max(...dp)),m=dp[j];
+  if(m<0.01)return{ad:'Sabit · oranlar yerinde',dp};
+  const yon=['Ev sahibi','Beraberlik','Deplasman'][j],guc_=m>=0.07?'güçlü':m>=0.03?'orta':'hafif';
+  return{ad:`${yon} yönüne ${guc_} akış (+${(m*100).toFixed(1)} puan)`,dp}}
+
+function oaKart(m,o,k,gorus,kapanisYok){
+  const R=o.map((x,q)=>x/k[q]*100),yon=oaAkisYonu(o,k);
+  const ok=r=>r>100.5?'<span style="color:#4ade80">▼</span>':r<99.5?'<span style="color:#f87171">▲</span>':'<span class="mut">=</span>';
+  const td=(a,s='')=>`<td style="text-align:center${s}">${a}</td>`;
+  return`<div class="card"><div class="mut">🌊 ORAN AKIŞI · ${gorus==='p'?'PANORAMA':'MERCEK'}${m?` · ${esc(m.ev)} - ${esc(m.dep)}`:''}</div>
+<table style="margin-top:6px"><tr><th></th><th style="text-align:center">1</th><th style="text-align:center">X</th><th style="text-align:center">2</th></tr>
+<tr><td class="mut">İlk</td>${o.map(x=>td((+x).toFixed(2))).join('')}</tr>
+<tr><td class="mut">Şimdi</td>${k.map(x=>td('<b>'+(+x).toFixed(2)+'</b>')).join('')}</tr>
+<tr><td class="mut">Rasyo</td>${R.map(r=>td(r.toFixed(1)+' '+ok(r))).join('')}</tr></table>
+<div style="margin-top:8px"><b>${yon.ad}</b></div>
+${kapanisYok?'<div class="mut" style="margin-top:4px">Şimdiki oran henüz gelmedi; ilk oranla hesaplandı (hareket yok sayıldı).</div>':''}
+<div class="mut" style="margin-top:4px">Rasyo = ilk oran ÷ şimdiki oran × 100 · 100'ün üstü: o tarafa para girmiş (▼ oran düştü)</div></div>`}
+
+// Panorama: açılış konumu + hareket yönü/şiddeti → v68 çekirdeği (havuz + en benzer 20)
+function oaHesapla(X,o,k){
+  const n=X.n,S=X.S,p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]);
+  const q1=Math.log(p[0]/p[1]),q2=Math.log(p[2]/p[1]),h1=Math.log(pk[0]/pk[1])-q1,h2=Math.log(pk[2]/pk[1])-q2,W=OA_HAREKET*OA_HAREKET;
+  const idx=[],d2=[];
+  for(let i=0;i<n;i++){if(!X.gecerli[i])continue;const a=X.a1[i]-q1,b=X.a2[i]-q2,c=X.d1[i]-h1,d=X.d2[i]-h2;idx.push(i);d2.push(a*a+b*b+W*(c*c+d*d))}
+  const m=idx.length;if(m<50)return null;
+  const kk=Math.max(1,Math.min(V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[kk-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
+  const w=new Float64Array(m),e=new Uint8Array(13),T=new Float64Array(13);let sw=0,sq=0;
+  const HF=new Float64Array(9);
+  for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*X.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;HF[hfNo(S,idx[j])]+=x;olayDoldur(S,idx[j],e);for(let q=0;q<13;q++)if(e[q])T[q]+=x}
+  if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=X.genel[q]});
+  const[lh,la]=lambdaCoz(pk[0],pk[2]);
+  const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
+  sira.sort((a,b)=>(w[b]-w[a])||(X.z[idx[b]]-X.z[idx[a]])||(idx[b]-idx[a]));
+  return{iyms:Array.from(HF,v=>v/sw),oran,genel,ne,liste:sira.slice(0,V4.LISTE_K).map(j=>idx[j]),probs:pk,lambda:[lh,la],m,marj:1/k[0]+1/k[1]+1/k[2]-1}}
+
+// Mercek: rasyo imzası ±tolerans içinde ve ilk oranları yakın maçların TAMAMI
+// Mercek: önce BİREBİR aynı maçlar (ilk + şimdiki 6 oran aynı), yetmezse kademe kademe en yakınlar
+const OA_KADEME=[[0,0,'★ birebir'],[1,2,'±1'],[2,3,'±2'],[3,5,'±3'],[5,8,'±5']],OA_HEDEF=20; // [rasyo puanı, ilk oran %, etiket]
+function oaMercek(X,o,k){
+  const R0=o.map((x,q)=>x/k[q]*100),K=OA_KADEME.map(()=>[]);
+  for(let i=0;i<X.n;i++){if(!X.gecerli[i])continue;let dr=0,dor=0,ayni=true;
+    for(let q=0;q<3;q++){dr=Math.max(dr,Math.abs(X.R[q][i]-R0[q]));dor=Math.max(dor,Math.abs(X.OO[q][i]/o[q]-1));
+      if(Math.abs(X.OO[q][i]-o[q])>0.005||Math.abs(X.KK[q][i]-k[q])>0.005)ayni=false}
+    let s=-1;if(ayni)s=0;else for(let j=1;j<OA_KADEME.length;j++)if(dr<=OA_KADEME[j][0]&&dor<=OA_KADEME[j][1]/100){s=j;break}
+    if(s>=0)K[s].push([dr+dor*100,i])}
+  const liste=[],seviye=[],sayac=[];let son=0;
+  for(let j=0;j<K.length;j++){K[j].sort((a,b)=>a[0]-b[0]||X.dt[b[1]]-X.dt[a[1]]);sayac.push(K[j].length);
+    for(const[,i]of K[j]){liste.push(i);seviye.push(j)}son=j;if(liste.length>=OA_HEDEF)break}
+  return{liste,seviye,sayac,son}}
+
+function oaMercekPanel(X,o,k){
+  const{liste:L,seviye:V,sayac,son}=oaMercek(X,o,k),n=L.length,S=X.S,birebir=sayac[0];
+  const dokum=sayac.map((c,j)=>`${OA_KADEME[j][2]}: ${c}`).join(' · ');
+  if(!n){globalThis.SON=null;return`<div class="card warn">Bu akış imzasına uyan maç bulunamadı (en geniş kademe ±${OA_KADEME[son][0]} puan, ilk oran ±%${OA_KADEME[son][1]}). Panorama görünümüne bak.</div>`}
+  const e=new Uint8Array(13),T=new Float64Array(13),iyL=[],msL=[];
+  const HF=new Float64Array(9);for(const i of L){HF[hfNo(S,i)]++;olayDoldur(S,i,e);for(let q=0;q<13;q++)T[q]+=e[q];iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
+  const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
+  globalThis.SON={oran,genel:Object.fromEntries(OLAYLAR.map((ad,q)=>[ad,X.genel[q]])),ne:n,probs:guc(k[0],k[1],k[2]),katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
+  const sat=(ad,key)=>`<div><span>${ad}</span>${pct(oran[key]*n,n)}</div>`;
+  let bb='';if(birebir){let a=0,x=0,d=0;for(let j=0;j<birebir;j++){const i=L[j],c=S[4*i+2],f=S[4*i+3];if(c>f)a++;else if(c===f)x++;else d++}
+    bb=`<div style="margin-top:8px"><b>★ Birebir aynı ${birebir} maç</b> → MS1: ${a} · X: ${x} · MS2: ${d}</div>`}
+  const GOSTER=150;let satirlar='',onceki=-1;
+  L.slice(0,GOSTER).forEach((i,j)=>{const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt;
+    const ates=hf==='2/1'||hf==='1/2'||c+d>=6,yildiz=hf==='1/X'||hf==='2/X';
+    if(V[j]!==onceki){onceki=V[j];satirlar+=`<tr><td colspan="5" class="mut" style="padding-top:8px">${V[j]===0?'★ BİREBİR (6 oran aynı)':`${OA_KADEME[V[j]][2]} puan · ilk oran ±%${OA_KADEME[V[j]][1]}`}</td></tr>`}
+    const r=[0,1,2].map(q=>Math.round(X.R[q][i])).join('·');
+    satirlar+=`<tr class="${ates?'hot':''}"><td>${V[j]===0?'★ ':''}${esc(X.team[i]).slice(0,16)}</td><td><small>${r}</small></td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yildiz?' ***':''}</td></tr>`});
+  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/n*100)})</small></b></div>`).join('');
+  const t=(k2)=>T[OLAYLAR.indexOf(k2)];
+  return`<div class="card"><div class="mut">🔎 MERCEK · ${n.toLocaleString('tr-TR')} maç · ${dokum}</div>
+${birebir?bb:'<div class="mut" style="margin-top:6px">Birebir aynı maç yok; en yakın kademelerden tamamlandı.</div>'}
+${n<30?'<div class="warn" style="margin-top:6px">Örneklem az; yüzdeler kaba fikir verir, aralıklar geniş.</div>':''}
+<div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
+<div class="mut" style="margin-top:6px">%yüzde [%95 güven aralığı] · listedeki tüm maçlardan · İY/MS 2/1: ${t('t21')} · 1/2: ${t('t12')} · 6+ gol: ${t('alti')}</div></div>
+${iymsKart(Array.from(HF,v=>v/n),X.genelHF,n,'Mercek · '+n.toLocaleString('tr-TR')+' maçtan')}
+<div class="card"><div class="mut">AYNI AKIŞTAKİ MAÇLAR (${n>GOSTER?`ilk ${GOSTER} / ${n.toLocaleString('tr-TR')}`:n}) · önce birebirler</div><table><tr><th>Ev sahibi</th><th>Rasyo</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${satirlar}</table></div>
+<div class="card"><div class="g">${col('İY skor dağılımı',skorK(iyL))}${col('MS skor dağılımı',skorK(msL))}</div>
+<div class="mut" style="margin-top:6px">Dağılımlar listedeki ${n.toLocaleString('tr-TR')} maçın tamamından.</div></div>`}
+
+async function oaCalis(){
+  const m=MACLAR.find(x=>mkey(x)===SECKEY);
+  if(!m||!m.acilis)return WARN('Listeden bir maç seç; ilk oran ve şimdiki oran otomatik gelir.');
+  const o=m.acilis.map(Number),kapanisYok=!m.kapanis,k=(m.kapanis||m.acilis).map(Number);
+  $('#go').textContent=OA?'Hesaplanıyor…':'Arşiv açılıyor…';
+  const X=await oaYukle();$('#info').textContent=X.n.toLocaleString('tr-TR')+' eşli maç (ilk + şimdiki oran)';
+  let html=oaKart(m,o,k,OA_GORUS,kapanisYok);globalThis.SON=null;
+  if(OA_GORUS==='p'){const r=oaHesapla(X,o,k);let p=v4Panel(X,k,'Oran Akışı · Panorama',null,r);
+    if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,X.genelHF,r.ne,'Panorama havuzundan');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
+    html+=p}
+  else html+=oaMercekPanel(X,o,k);
+  html+=defterKarti({kaynak:'b',mod:3,etiket:'Oran Akışı · '+(OA_GORUS==='p'?'Panorama':'Mercek'),oranlar:k,canli:null,mac:{tarih:m.tarih,saat:m.saat,ev:m.ev,dep:m.dep,lig:m.lig}});
+  return html}
+document.querySelectorAll('.og').forEach(b=>b.addEventListener('click',()=>{
+  OA_GORUS=b.dataset.g;document.querySelectorAll('.og').forEach(x=>x.classList.toggle('on',x===b));if(SECKEY)run()}));
+
 defterSayac();$('#defterBtn').addEventListener('click',defterAc);
 $('#go').addEventListener('click',run);
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
