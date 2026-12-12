@@ -74,6 +74,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .kb.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 #defterBtn{margin-right:4px;color:var(--acc2)!important;text-decoration:none}
 .dsecler{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.dben{display:flex;align-items:center;gap:6px;margin:6px 0 8px;font-size:14px}.dben span{flex:1;white-space:nowrap}.dben input{width:84px!important;flex:none;font-size:15px!important;padding:8px!important;text-align:center;margin:0!important}
 .dsec{display:flex;align-items:center;gap:8px;text-align:left;font-size:14px;color:var(--fg);margin:0;padding:8px;border:1px solid var(--line);border-radius:9px;background:#121316}
 .dsec input{width:18px;height:18px;accent-color:var(--acc)}.dsec small{color:var(--mut)}
 .rzler{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.rz{font-size:12px;padding:3px 7px;border-radius:7px;border:1px solid var(--line)}
@@ -452,16 +453,20 @@ function defterKarti(baglam){
     :`<input id="dad" type="text" placeholder="Maç adı (örn. Ev - Deplasman)" style="font-size:15px;text-align:left;margin:6px 0">`}
   <div class="mut" style="margin:6px 0">Oynamayı düşündüğün seçimleri işaretle (isteğe bağlı):</div>
   <div class="dsecler">${secim}</div>
+  <div class="dben"><span>✍️ Skor tahminim</span><input id="dbIY" type="text" inputmode="numeric" placeholder="İY 1-0" ${canli?'disabled':''} autocomplete="off"><input id="dbMS" type="text" inputmode="numeric" placeholder="MS 2-1" autocomplete="off"></div>
   <button id="dekle">📒 Not defterine ekle</button></div>`}
+function benSkor(){const n=id=>{const e=$(id),v=e&&!e.disabled?skorAyir(e.value):null;return v?v[0]+'-'+v[1]:''};return{iy:n('#dbIY'),ms:n('#dbMS')}}
+function secAdi(k,s){return s==='iyskor'?'İY skor '+k.tahmin.iyTop[0]:s==='msskor'?'MS skor '+k.tahmin.msTop[0]:s==='iyben'?'İY skor (benim) '+((k.kendi||{}).iy||''):s==='msben'?'MS skor (benim) '+((k.kendi||{}).ms||''):PZ[s][1]}
 function defterBagla(){
   const b=$('#dekle');if(!b)return;
   b.addEventListener('click',()=>{
     const B=SON_BAGLAM;if(!B)return;const L=defterOku();
-    const secimler=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>x.value);
+    const secimler=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>x.value),kendi=benSkor();
+    if(kendi.iy)secimler.push('iyben');if(kendi.ms)secimler.push('msben');
     const ad=B.mac?`${B.mac.ev} - ${B.mac.dep}`:(($('#dad')||{}).value||'').trim()||'Adsız maç';
     const T=B.tahmin;
     L.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),zaman:Date.now(),kaynak:B.kaynak,mod:B.mod,etiket:B.etiket,oranlar:B.oranlar,
-      canli:B.canli||null,mac:B.mac||null,ad,secimler,
+      canli:B.canli||null,mac:B.mac||null,ad,secimler,kendi,
       tahmin:{oran:T.oran,genel:T.genel,ne:T.ne,katlar:T.katlar,iyTop:T.iyTop,msTop:T.msTop},sonuc:null});
     defterYaz(L);b.textContent='✓ Deftere eklendi';b.disabled=true;setTimeout(()=>{b.textContent='📒 Bir kez daha ekle';b.disabled=false},2500)})}
 // sonuçları otomatik bul: günlük listeler + arşiv satırları
@@ -477,7 +482,7 @@ function degerlendir(k){
   for(const p of PAZAR){if(!(canli?p[3]:p[4]))continue;const olay=!!p[2](a,b,c,d),pr=k.tahmin.oran[p[0]];P[p[0]]={olay,p:pr,sistem:(pr>=0.5)===olay}}
   const iyS=a+'-'+b,msS=c+'-'+d;
   return{P,iyS,msS,iy1:k.tahmin.iyTop[0]===iyS,iy3:k.tahmin.iyTop.includes(iyS),ms1:k.tahmin.msTop[0]===msS,ms3:k.tahmin.msTop.includes(msS),
-    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:P[s]?P[s].olay:false])}}
+    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:s==='iyben'?(k.kendi||{}).iy===iyS:s==='msben'?(k.kendi||{}).ms===msS:P[s]?P[s].olay:false])}}
 let DFILTRE={k:'',m:''};
 function defterAc(){$('#main').classList.add('hide');$('#defter').classList.remove('hide');defterCiz();scrollTo(0,0)}
 function defterKapat(){$('#defter').classList.add('hide');$('#main').classList.remove('hide')}
@@ -495,7 +500,7 @@ function defterCiz(){
       const olay=v.filter(([,e])=>e.P[p[0]].olay).length,sis=v.filter(([,e])=>e.P[p[0]].sistem).length,ort=v.reduce((s,[,e])=>s+e.P[p[0]].p,0)/v.length;
       satir.push(`<tr><td>${p[1]}</td><td>${olay}/${v.length}</td><td>${sis}/${v.length}</td><td>%${Math.round(ort*100)} → %${Math.round(olay/v.length*100)}</td></tr>`)}
     const sec=biten.flatMap(([,e])=>e.secim),secT=sec.filter(x=>x[1]).length;
-    const secAd={};for(const[k2,ok]of sec){const ad=k2==='iyskor'?'İY skor':k2==='msskor'?'MS skor':PZ[k2][1];secAd[ad]=secAd[ad]||[0,0];secAd[ad][1]++;if(ok)secAd[ad][0]++}
+    const secAd={};for(const[k2,ok]of sec){const ad=k2==='iyskor'?'İY skor':k2==='msskor'?'MS skor':k2==='iyben'?'İY skor (benim)':k2==='msben'?'MS skor (benim)':PZ[k2][1];secAd[ad]=secAd[ad]||[0,0];secAd[ad][1]++;if(ok)secAd[ad][0]++}
     const iy=biten.filter(([k])=>!k.canli),ms1=biten.filter(([,e])=>e.ms1).length,ms3=biten.filter(([,e])=>e.ms3).length;
     const radar=[];for(const[rk,ad,esik]of[['alti','6+ Gol',1.5],['t21','İY/MS 2/1',1.3],['t12','İY/MS 1/2',1.3]]){
       const v=biten.filter(([k])=>(k.tahmin.katlar||{})[rk]>=esik);if(v.length)radar.push(`${ad} ⬆ ${v.length} maç → ${v.filter(([,e])=>e.P[rk]&&e.P[rk].olay).length} kez geldi`)}
@@ -515,7 +520,7 @@ function defterCiz(){
       <div class="row" style="margin-top:6px"><input class="dsonuc" data-id="${k.id}" data-a="iy" type="text" placeholder="İY 1-0" style="font-size:15px"><input class="dsonuc" data-id="${k.id}" data-a="ms" type="text" placeholder="MS 2-1" style="font-size:15px"></div>
       <button class="dkaydet" data-id="${k.id}" style="padding:8px;font-size:14px">Sonucu kaydet</button></div>`;
     const rozet=Object.entries(e.P).map(([pk,v])=>`<span class="rz ${v.olay?'ok':'no'}">${PZ[pk][1]} ${v.olay?'✓':'✗'}<small> %${Math.round(v.p*100)}</small></span>`).join('');
-    const sec=e.secim.length?`<div style="margin-top:6px"><b>Seçimlerin:</b> ${e.secim.map(([s,ok])=>`${s==='iyskor'?'İY skor '+k.tahmin.iyTop[0]:s==='msskor'?'MS skor '+k.tahmin.msTop[0]:PZ[s][1]} ${ok?'✓':'✗'}`).join(' · ')}</div>`:'';
+    const sec=e.secim.length?`<div style="margin-top:6px"><b>Seçimlerin:</b> ${e.secim.map(([s,ok])=>`${esc(secAdi(k,s))} ${ok?'✓':'✗'}`).join(' · ')}</div>`:'';
     return`<div class="card">${ust}<div style="margin:8px 0;font-size:17px">İY <b>${e.iyS}</b> · MS <b>${e.msS}</b> ${k.sonuc.oto?'':'<small class="mut">(elle)</small>'}</div>${sec}
       <div class="rzler">${rozet}</div>
       <div class="mut" style="margin-top:6px">En olası skor: MS ${k.tahmin.msTop.join(', ')} ${e.ms1?'✓':e.ms3?'(ilk 3 ✓)':'✗'}${k.canli?'':` · İY ${k.tahmin.iyTop.join(', ')} ${e.iy1?'✓':e.iy3?'(ilk 3 ✓)':'✗'}`}</div></div>`}).join('');
@@ -971,6 +976,7 @@ async function tgYakala(out){
   }finally{out.classList.remove('tg-yakala')}}
 function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
   const L=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>{const t=(x.closest('label')||x).textContent.replace(/\s+/g,' ').trim();return'✅ '+t.replace(/ %(\d+)$/,' (%$1)')});
+  const b=benSkor();if(b.iy)L.push('✍️ İY skor tahminim: '+b.iy);if(b.ms)L.push('✍️ MS skor tahminim: '+b.ms);
   return L.length?'\n\n🎯 Seçimlerim:\n'+L.join('\n'):''}
 async function tgGonder(){
   const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
