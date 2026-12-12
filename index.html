@@ -1044,6 +1044,9 @@ async function tgGonder(){
     const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
+    else if(MODE!==4){ // analizler: parçalar alt alta ayrı fotoğraf (albümde yan yana kırpılmasın), yazı en sonda
+      for(let i=0;i<bloblar.length;i++){const f=tgKonuEkle(new FormData(),a);f.append('chat_id',a.c);f.append('photo',bloblar[i],`analiz${i+1}.jpg`);
+        if(i===bloblar.length-1)f.append('caption',yazi);b.textContent=`Gönderiliyor… ${i+1}/${bloblar.length}`;await tgPost(a.t,'sendPhoto',f)}}
     else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
     b.textContent='✅ Gruba gönderildi';setTimeout(()=>{b.textContent=eski},2500)}
   catch(e){b.textContent='⚠️ '+e.message;setTimeout(()=>{b.textContent=eski},4000)}
