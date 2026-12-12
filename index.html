@@ -83,7 +83,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .rdgrid{display:grid;grid-template-columns:1fr 1fr 1fr}
 .rg{margin:0;padding:8px 2px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
 .rg.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
-.rd-ok{color:#4ade80;font-weight:600}.rd-no{color:#f87171}.rd-ttl{font-weight:700;font-size:14px;color:var(--acc2);margin-bottom:6px}
+.rd-g td:nth-child(2),.rd-g th:nth-child(2){text-align:left}.rd-g td small{white-space:nowrap}.rd-ok{color:#4ade80;font-weight:600}.rd-no{color:#f87171}.rd-ttl{font-weight:700;font-size:14px;color:var(--acc2);margin-bottom:6px}
 #out.kagit .rd-ttl{color:#000}#out.kagit .rd-bas{display:none}#out.kagit .rd-ok,#out.kagit .rd-no{color:#111}
 .ara-s{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;margin:0 0 4px;padding:9px 10px;font-size:14px;background:#1d1e22!important;color:var(--fg)!important;border:1px solid var(--line);border-radius:9px}
 .ara-s small{color:var(--mut);white-space:nowrap}.ara-s b{font-weight:600}
@@ -880,10 +880,47 @@ const RD_IZIN=new RegExp('^(?:'+[String.raw`İngiltere - (Premier Lig|Championsh
 const ligUygun=l=>!!l&&!RD_DIS.test(l)&&RD_IZIN.test(l.trim());
 let RD_SEKME='t21',RADAR_SON=null;const RADAR_ON={};
 const RD_AD={t21:'İY/MS 2/1',t12:'İY/MS 1/2',alti:'6+ GOL',ms25:'2.5 ÜST',kg:'KG VAR',ms35:'3.5 ÜST'};
-const RD_LISTE=[['t21',8,'s',5],['t12',9,'s',5],['alti',10,'s',5],['ms25',5,'k',3],['kg',7,'k',3],['ms35',6,'k',3]];
+const RD_LISTE=[['t21',8,'s',5],['t12',9,'s',5],['alti',10,'s',5],['ms25',0,'g',10],['kg',2,'g',10],['ms35',1,'g',10]]; // g: İdeal gol motoru, q = IDEAL çıktısındaki sıra
 const RD_TEST={ // geriye dönük test: hafıza 1 Tem 2025 öncesi, test sonrası (motor sonucu bilmeden)
-  b:{gun:443,mac:37636,t21:[2.8,3.9,1.4],t12:[2.3,3.2,1.4],alti:[7.1,14.9,2.1],ms25:[59.7,26,15],kg:[61.5,24,16],ms35:[39.1,10,3]},
-  i:{gun:358,mac:42044,t21:[2.8,4.8,1.7],t12:[2.3,3.7,1.6],alti:[6.4,12.2,1.9],ms25:[58.4,27,14],kg:[63.1,27,16],ms35:[36.3,10,3]}};
+  b:{gun:443,mac:37636,t21:[2.8,4.0,1.4],t12:[2.3,3.4,1.5],alti:[7.1,17.0,2.4]},
+  i:{gun:358,mac:42044,t21:[2.8,4.8,1.7],t12:[2.3,3.9,1.7],alti:[6.4,12.6,2.0]},
+  // İdeal gol motoru: Bet365 Alt/Üst arşivi, hafıza 1 Tem 2025 öncesi; [tüm maçlar, İdeal günlük ilk 10, eski 1X2 radarı ilk 10, İdeal ilk 3 birlikte]
+  g:{gun:368,mac:28940,ms25:[52.8,67.3,65.5,41.0],kg:[53.4,60.4,59.3,24.2],ms35:[30.5,44.8,43.8,15.8]}};
+/* ---------- ⚽ v68 REVERSAL PRO İDEAL — gol piyasası motoru (Eray'ın kodu) ----------
+   1X2 + 2.5 Ü/A oranları power method ile arındırılır; benzerlik olasılık uzayında (her piyasa eşit ağırlık).
+   Gauss çekirdek, bant genişliği etkin örneklem ≈ 1000 olacak şekilde; havuz 2.5 Üst piyasa olasılığına kalibre edilir. */
+const IDEAL_DOSYA='ideal.bin?v=1';let IDEAL=null,IDEAL_YUK=null;
+function guc2(o1,o2){const l=[Math.log(1/o1),Math.log(1/o2)];let lo=1,hi=8;for(let k=0;k<50;k++){const c=(lo+hi)/2;if(Math.exp(l[0]*c)+Math.exp(l[1]*c)>1)lo=c;else hi=c}const c=(lo+hi)/2,a=Math.exp(l[0]*c),b=Math.exp(l[1]*c);return[a/(a+b),b/(a+b)]}
+const lgt=p=>{p=Math.min(Math.max(p,1e-4),1-1e-4);return Math.log(p/(1-p))},alrK=x=>Math.min(Math.max(x,-4.5),4.5);
+async function idealYukle(){
+  if(IDEAL)return IDEAL;if(IDEAL_YUK)return IDEAL_YUK;
+  return IDEAL_YUK=(async()=>{
+    const r=await fetch(IDEAL_DOSYA);if(!r.ok)throw new Error('İdeal arşivi alınamadı ('+r.status+')');
+    const u=await coz(new Uint8Array(await r.arrayBuffer()));
+    const ham=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+    const n=new Uint32Array(ham.buffer,0,1)[0],O=k=>new Uint16Array(ham.buffer,4+k*n*2,n),S=new Int8Array(ham.buffer,4+10*n,4*n);
+    const o=[O(0),O(1),O(2),O(3),O(4)],a1=new Float32Array(n),a2=new Float32Array(n),lg=new Float32Array(n),bit=new Uint8Array(n);
+    let m=[0,0,0],v=[0,0,0];
+    for(let i=0;i<n;i++){const[p1,pX,p2]=guc(o[0][i]/100,o[1][i]/100,o[2][i]/100),[pu]=guc2(o[3][i]/100,o[4][i]/100);
+      a1[i]=alrK(Math.log(p1/pX));a2[i]=alrK(Math.log(p2/pX));lg[i]=lgt(pu);
+      const fh=S[4*i+2],fa=S[4*i+3];bit[i]=(fh+fa>=3?1:0)|(fh+fa>=4?2:0)|(fh>0&&fa>0?4:0);
+      m[0]+=a1[i];m[1]+=a2[i];m[2]+=lg[i];v[0]+=a1[i]*a1[i];v[1]+=a2[i]*a2[i];v[2]+=lg[i]*lg[i]}
+    const sd=m.map((x,k)=>Math.max(Math.sqrt(v[k]/n-(x/n)**2),1e-6));
+    return IDEAL={n,a1,a2,lg,bit,sd,d:new Float64Array(n),t:new Float64Array(n),ix:new Int32Array(20000)}})()}
+function idealHesap(I,o,au){ // o: 1X2, au: [2.5 Üst, 2.5 Alt] → [p2.5Ü, p3.5Ü, pKG, nEff, piyasa2.5Ü]
+  const[p1,pX,p2]=guc(o[0],o[1],o[2]),[qu]=guc2(au[0],au[1]),x1=alrK(Math.log(p1/pX)),x2=alrK(Math.log(p2/pX)),xl=lgt(qu);
+  const{n,a1,a2,lg,bit,sd,d,t,ix}=I,P=ix.length;
+  for(let i=0;i<n;i++){const u=(a1[i]-x1)/sd[0],v=(a2[i]-x2)/sd[1],w=(lg[i]-xl)/sd[2];d[i]=(u*u+v*v)/2+w*w;t[i]=d[i]}
+  const kes=rdSec(t,P-1);let c=0;for(let i=0;i<n&&c<P;i++)if(d[i]<=kes)ix[c++]=i;
+  let lo=1e-12,hi=kes/6.25+1e-12;
+  for(let it=0;it<40;it++){const h2=it?Math.sqrt(lo*hi):(lo+hi)/2;let a=0,b=0;for(let j=0;j<c;j++){const x=d[ix[j]];if(x>6.25*h2)continue;const w=Math.exp(-0.5*x/h2);a+=w;b+=w*w}if((b>0?a*a/b:0)<1000)lo=h2;else hi=h2}
+  let So=0,Su=0,Wo=0,Wu=0;const Eo=[0,0,0],Eu=[0,0,0];
+  for(let j=0;j<c;j++){const i=ix[j],x=d[i];if(x>6.25*hi)continue;const w=Math.exp(-0.5*x/hi),b=bit[i];
+    if(b&1){So+=w;Wo+=w*w;for(let k=0;k<3;k++)if(b>>k&1)Eo[k]+=w}else{Su+=w;Wu+=w*w;for(let k=0;k<3;k++)if(b>>k&1)Eu[k]+=w}}
+  const q=Math.min(Math.max(qu,0.01),0.99),fo=So>0?q/So:0,fu=Su>0?(1-q)/Su:0; // 2.5 Üst piyasa olasılığına kalibrasyon
+  const pr=[0,1,2].map(k=>Eo[k]*fo+Eu[k]*fu),ne=1/(Wo*fo*fo+Wu*fu*fu||1);
+  return[pr[0],pr[1],pr[2],ne,qu]}
+const wilsonA=(p,n,z=1.96)=>{if(!(n>0))return[0,0];const dd=1+z*z/n,m=p+z*z/(2*n),pay=z*Math.sqrt(Math.max(p*(1-p)+z*z/(4*n),0)/n);return[Math.max(0,(m-pay)/dd*100),Math.min(100,(m+pay)/dd*100)]};
 function rdSec(a,k){let l=0,r=a.length-1;while(l<r){const x=a[(l+r)>>1];let i=l,j=r;while(i<=j){while(a[i]<x)i++;while(a[j]>x)j--;if(i<=j){const t=a[i];a[i]=a[j];a[j]=t;i++;j--}}if(k<=j)r=j;else if(k>=i)l=i;else break}return a[k]}
 function radarMac(X,H,o,d2,tmp,e){
   const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),n=X.n,S=X.S,T=new Float64Array(OLN);let m=0;
@@ -903,27 +940,33 @@ async function radarCalis(){
     const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
     for(let j=0;j<ML.length;j++){const m=ML[j],r=radarMac(X,H,m.acilis.map(Number),d2,tmp,e);L.push({...m,...r});
       if(j%8===7){$('#go').textContent=`Bülten taranıyor… ${j+1}/${ML.length}`;await new Promise(z=>setTimeout(z,0))}}
+    try{const I=await idealYukle();for(let j=0;j<L.length;j++){const x=L[j],au=(x.acilisAltUst||[]).map(Number);
+        if(au.length===2&&au.every(v=>v>1))x.id=idealHesap(I,x.acilis.map(Number),au);
+        if(x.acilisKG&&x.acilisKG.every(v=>+v>1))x.pKG=guc2(+x.acilisKG[0],+x.acilisKG[1])[0];
+        if(j%10===9){$('#go').textContent=`İdeal gol motoru… ${j+1}/${L.length}`;await new Promise(z=>setTimeout(z,0))}}}
+    catch(err){console.warn(err)}
     R=RADAR_ON[anahtar]={L,top:B.maclar.filter(m=>m.acilis).length,G:H.genel,sig:B.maclar.filter(m=>m.acilis).length,tarih:B.tarih}}
   // sonuçlar (maç bitti mi) her seferinde güncel bültenden
   const durum=Object.fromEntries(B.maclar.map(m=>[m.ev+'|'+m.dep,m]));R.L.forEach(x=>{const g=durum[x.ev+'|'+x.dep];if(g){x.durum=g.durum;x.iy=g.iy;x.ms=g.ms}});
   // farklı maç ataması: her listede sıraya diz, en iyi sıradan başlayarak maç tek listeye
-  const ad=[];RD_LISTE.forEach(([key,q,tur,adet],li)=>{const sk=x=>tur==='s'?x.p[q]/(R.G[q]||1):x.p[q];
+  const ad=[];RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur==='g')return;const sk=x=>tur==='s'?x.p[q]/(R.G[q]||1):x.p[q];
     const sira=R.L.map((x,j)=>[sk(x),j]).sort((a,b)=>b[0]-a[0]),med=sira.length?sira[sira.length>>1][0]:1;
     sira.forEach(([v,j],r)=>ad.push([r,-(v/(med||1)),li,j]))});
   ad.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
   const kul=new Set(),SEC=RD_LISTE.map(()=>[]),LIG=RD_LISTE.map(()=>({}));
   for(const[,,li,j]of ad){if(kul.has(j))continue;const[,, tur,adet]=RD_LISTE[li];if(SEC[li].length>=adet)continue;
     const lg=R.L[j].lig;if(tur==='k'&&(LIG[li][lg]||0)>=2)continue;SEC[li].push(j);kul.add(j);if(tur==='k')LIG[li][lg]=(LIG[li][lg]||0)+1;
-    if(SEC.every((x,i)=>x.length>=RD_LISTE[i][3]))break}
+    if(SEC.every((x,i)=>RD_LISTE[i][2]==='g'||x.length>=RD_LISTE[i][3]))break}
+  RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=R.L.map((x,j)=>[x.id?x.id[q]:-1,j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1])});
   const gun=String(R.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:R.L.length};
-  const li=RD_LISTE.findIndex(x=>x[0]===RD_SEKME),[key,q,tur]=RD_LISTE[li],TS=RD_TEST[KAYNAK],ts=TS[key],G=R.G[q];
+  const li=RD_LISTE.findIndex(x=>x[0]===RD_SEKME),[key,q,tur]=RD_LISTE[li],TS=tur==='g'?RD_TEST.g:RD_TEST[KAYNAK],ts=TS[key],G=tur==='g'?0:R.G[q];
   const olay=(x)=>{const iy=skorAyir(x.iy),ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti')return null;const[a,b]=iy||[0,0],[c,d]=ms;
     return{t21:a<b&&c>d,t12:a>b&&c<d,alti:c+d>=6,ms25:c+d>=3,kg:c>0&&d>0,ms35:c+d>=4}[key]};
   const son=x=>{const y=olay(x);return y===null?`<span class="mut">${x.durum==='basladi'?'●':'⏳'}</span>`:`<span class="${y?'rd-ok':'rd-no'}">${y?'✓':'✗'} ${esc(x.ms)}</span>`};
   const mac=x=>`<b>${esc(x.ev)} - ${esc(x.dep)}</b><br><small class="mut">${esc(x.saat)} · ${esc(x.lig)} · ${x.acilis.map(v=>(+v).toFixed(2)).join(' ')}</small>${key==='alti'&&x.bn>=10&&x.b6/x.bn>=0.25?`<br><small style="color:var(--hot)">🔥 birebir oran: ${x.bn} maçta ${x.b6} kez 6+</small>`:''}`;
   const S=SEC[li].map(j=>R.L[j]);
   let h=`<div class="card rd-bas"><div class="mut">🛰️ GÜNÜN RADARI · ${KAYNAK==='i'?'İddaa':'Bet365'} açılış · ${gun} · ${KAYNAK==='i'?`${R.top} maçtan seçili liglerdeki ${R.L.length} maç`:`${R.L.length} maç`} tarandı</div>
-<div class="mut" style="margin-top:4px">Her maç yalnız bir listede: en güçlü olduğu yerde. Oranlar günün açılış oranı.</div></div>`;
+<div class="mut" style="margin-top:4px">${tur==='g'?'İdeal gol motoru: 1X2 + 2.5 Alt/Üst açılış oranlarından, benzer maçların gol dağılımı.':'Sürpriz listelerinde her maç yalnız bir listede. Oranlar günün açılış oranı.'}</div></div>`;
   if(!S.length)return h+WARN('Bugün bu liste için yeterli maç yok.');
   if(tur==='s'){
     h+=`<div class="card"><div class="rd-ttl">${RD_AD[key]} adayları <span class="mut" style="font-weight:400">· arşiv geneli %${(G*100).toFixed(1)}</span></div>
@@ -932,13 +975,14 @@ async function radarCalis(){
 <div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · motor sonuçları bilmeden tahmin etti</div>
 <div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>Radarın seçtiği maçlarda</span><b>%${ts[1]}</b></div><div><span>Fark</span><b>${ts[2]}x daha sık</b></div></div></div>`}
   else{
-    const top=S.reduce((a,x)=>a*x.p[q],1);
-    h+=`<div class="card"><div class="rd-ttl">Günün ${RD_AD[key]} kombinesi</div>
-<table><tr><th>Maç</th><th>Olasılık</th><th></th></tr>${S.map(x=>`<tr><td>${mac(x)}</td><td><b>%${Math.round(x.p[q]*100)}</b></td><td>${son(x)}</td></tr>`).join('')}</table>
-<div style="margin-top:8px">${S.length}'ünün birden tutma olasılığı ≈ <b>%${Math.round(top*100)}</b></div>
-<div class="mut" style="margin-top:4px">Bir kombinede aynı ligden en fazla 2 maç.</div></div>
-<div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · motor sonuçları bilmeden seçti</div>
-<div class="g g1" style="margin-top:6px"><div><span>Seçilen maçların tek tek tutması</span><b>%${ts[0]}</b></div><div><span>3'ünün birden tutması</span><b>%${ts[1]}</b></div><div><span>Rastgele 3 maç</span><b>%${ts[2]}</b></div></div></div>`}
+    const top3=S.slice(0,3).reduce((a,x)=>a*x.id[q],1),pkey={ms25:'Piyasa',kg:'Piyasa',ms35:''}[key];
+    const piy=x=>key==='ms25'?`%${Math.round(x.id[4]*100)}`:key==='kg'&&x.pKG!=null?`%${Math.round(x.pKG*100)}`:'';
+    h+=`<div class="card"><div class="rd-ttl">Günün ${RD_AD[key]} listesi · ilk ${S.length}</div>
+<table class="rd-g"><tr><th>#</th><th>Maç</th><th>İdeal</th>${pkey?'<th>Piyasa</th>':''}<th></th></tr>${S.map((x,k)=>{const[lo,hi]=wilsonA(x.id[q],x.id[3]);return`<tr><td>${k+1}</td><td>${mac(x)}</td><td><b>%${Math.round(x.id[q]*100)}</b><br><small class="mut">[${lo.toFixed(0)}-${hi.toFixed(0)}]</small></td>${pkey?`<td>${piy(x)}</td>`:''}<td>${son(x)}</td></tr>`}).join('')}</table>
+<div style="margin-top:8px">İlk 3'ün birlikte tutma olasılığı ≈ <b>%${Math.round(top3*100)}</b></div>
+<div class="mut" style="margin-top:4px">İdeal = benzer maçların ağırlıklı havuzu, [%95 güven aralığı]. ${key==='ms25'?'2.5 Üst piyasa olasılığına kalibre edildiği için ikisi yakın çıkar.':key==='kg'?'Piyasa = KG oranının marjsız olasılığı.':'3.5 Üst, 2.5 Ü/A piyasasından türetilir.'}</div></div>
+<div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · Bet365 Alt/Üst arşivi · motor sonuçları bilmeden seçti</div>
+<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%${ts[1]}</b></div><div><span>Eski 1X2 radarının ilk 10'unda</span><b>%${ts[2]}</b></div><div><span>İlk 3'ün birlikte tutması</span><b>%${ts[3]}</b></div></div></div>`}
   return h}
 document.querySelectorAll('.rg').forEach(b=>b.addEventListener('click',()=>{RD_SEKME=b.dataset.r;document.querySelectorAll('.rg').forEach(x=>x.classList.toggle('on',x===b));run()}));
 
