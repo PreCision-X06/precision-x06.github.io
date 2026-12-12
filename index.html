@@ -84,6 +84,8 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .rg.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 .rd-ok{color:#4ade80;font-weight:600}.rd-no{color:#f87171}.rd-ttl{font-weight:700;font-size:14px;color:var(--acc2);margin-bottom:6px}
 #out.kagit .rd-ttl{color:#000}#out.kagit .rd-bas{display:none}#out.kagit .rd-ok,#out.kagit .rd-no{color:#111}
+.ara-s{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;margin:0 0 4px;padding:9px 10px;font-size:14px;background:#1d1e22!important;color:var(--fg)!important;border:1px solid var(--line);border-radius:9px}
+.ara-s small{color:var(--mut);white-space:nowrap}.ara-s b{font-weight:600}
 .hide{display:none!important}
 /* ---------- 📄 Kağıt görünümü (Pydroid terminal çıktısı gibi) ---------- */
 .gv{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
@@ -132,7 +134,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 <div id="main">
 <div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button><button class="tab">Radar</button></div><div class="kaynak hide rdgrid" id="rdGorus"><button class="rg on" data-r="t21">🔄 2/1</button><button class="rg" data-r="t12">🔃 1/2</button><button class="rg" data-r="alti">🔥 6+ Gol</button><button class="rg" data-r="ms25">⚽ 2.5 Üst</button><button class="rg" data-r="kg">🤝 KG Var</button><button class="rg" data-r="ms35">💥 3.5 Üst</button></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="m">🔎 Mercek</button></div><div class="kaynak" id="acGorus"><button class="ag" data-g="b">🎯 v68 V2</button><button class="ag on" data-g="h">📊 v68 V3</button></div><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="i">İddaa</button></div>
 <div class="card">
-  <div id="secim" class="hide"><select id="mac" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px"></select><div class="mut" id="macnot" style="margin-bottom:8px"></div></div>
+  <div id="secim" class="hide"><input id="macAra" type="search" placeholder="🔎 Takım ya da lig ara… (ör. Galatasaray)" autocomplete="off" spellcheck="false" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px;box-sizing:border-box"><div id="araSonuc" style="margin-bottom:6px"></div><select id="mac" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px"></select><div class="mut" id="macnot" style="margin-bottom:8px"></div></div>
     <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="1 X 2  →  2.10 3.30 3.40" style="font-family:ui-monospace,Menlo,Consolas,monospace;text-align:left;padding:12px;font-size:18px">
   <input id="iy" class="hide" type="text" autocomplete="off" placeholder="Canlı İY skoru (örn 1-0), boşsa maç öncesi" style="margin-top:8px;font-family:ui-monospace,Menlo,Consolas,monospace;text-align:left;padding:12px;font-size:16px">
   <button id="go" disabled>Arşiv yükleniyor…</button>
@@ -582,6 +584,7 @@ function listeyiCiz(){
   sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?'(dün) ':''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
   if(SECKEY&&MACLAR.some(m=>mkey(m)===SECKEY)){sel.value=SECKEY;macDoldur(false)}else if(SECKEY){SECKEY='';$('#macnot').textContent=''}
   $('#secim').classList.toggle('hide',MODE===4);
+  if($('#macAra')&&$('#macAra').value)araCiz();
 }
 async function maclariYukle(){
   if(!VERI_URL.startsWith('http'))return;
@@ -983,6 +986,16 @@ async function tgGonder(){
   finally{if(!kagitti)out.classList.remove('kagit');b.disabled=false}}
 $('#tgGonder').addEventListener('click',tgGonder);
 if(location.hash==='#yonetici')tgPanelAc();addEventListener('hashchange',()=>{if(location.hash==='#yonetici')tgPanelAc()});
+
+/* ---------- 🔎 Maç arama: takım ya da lig adı yaz, sonuca dokun → maç seçilir ---------- */
+const araNorm=t=>String(t||'').toLocaleLowerCase('tr-TR').replace(/ı/g,'i').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ');
+function araCiz(){
+  const q=araNorm($('#macAra').value).trim(),k=$('#araSonuc');if(q.length<2){k.innerHTML='';return}
+  const P=q.split(/\s+/),L=MACLAR.filter(m=>{const t=araNorm(`${m.ev} ${m.dep} ${m.lig} ${m.ulke||''}`);return P.every(p=>t.includes(p))});
+  k.innerHTML=L.length?L.slice(0,8).map(m=>`<button class="ara-s" data-k="${esc(mkey(m))}"><span><b>${esc(m.ev)} - ${esc(m.dep)}</b><br><small>${esc(m.lig)}</small></span><small>${m.tarih!==((GUNLER[KAYNAK]||{}).bugun||{}).tarih?'dün ':''}${esc(m.saat)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</small></button>`).join('')+(L.length>8?`<div class="mut">+${L.length-8} maç daha, biraz daha yaz…</div>`:'')
+    :`<div class="mut">Bu sekmenin bülteninde "${esc($('#macAra').value)}" bulunamadı.</div>`;
+  k.querySelectorAll('.ara-s').forEach(b=>b.addEventListener('click',()=>{const sel=$('#mac');sel.value=b.dataset.k;sel.dispatchEvent(new Event('change'));$('#macAra').value='';k.innerHTML='';$('#macAra').blur()}))}
+$('#macAra').addEventListener('input',araCiz);
 defterSayac();$('#defterBtn').addEventListener('click',defterAc);
 $('#go').addEventListener('click',run);
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
