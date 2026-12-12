@@ -618,7 +618,7 @@ setInterval(maclariYukle,120000);
 
 document.querySelectorAll('.tab').forEach((b,i)=>b.addEventListener('click',()=>{
   MODE=i;document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i));
-  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.toggle('hide',i!==3);$('#acGorus').classList.toggle('hide',i!==0);$('#kaynakSec').classList.toggle('hide',i===3);
+  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.add('hide');$('#acGorus').classList.toggle('hide',i!==0);$('#kaynakSec').classList.toggle('hide',i===3);
   if(i===3&&KAYNAK!=='b'){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
@@ -628,7 +628,7 @@ async function run(){
   if(MODE===4){$('#go').disabled=true;$('#go').textContent='Bülten taranıyor…';let h;try{h=await radarCalis()}catch(err){h=WARN('Hata: '+err.message)}
     $('#go').disabled=false;$('#go').textContent='🛰️ Radarı yenile';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
   if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
-    $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});return}
+    $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;defterBagla();tgDugme();$('#out').scrollIntoView({behavior:'smooth'});return}
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
   if(t.length!==3||t.some(x=>!(x>1))){$('#out').innerHTML=WARN('Üç oranı yaz: 2.10 3.30 3.40');return}
   let html;
@@ -654,7 +654,7 @@ async function run(){
   $('#out').innerHTML=html;defterBagla();tgDugme();$('#out').scrollIntoView({behavior:'smooth'});
 }
 /* ---------- 🌊 Oran Akışı (Panorama · Mercek) — Bet365 ilk oran → şimdiki oran ---------- */
-let OA=null,OA_YUK=null,OA_GORUS='p';
+let OA=null,OA_YUK=null,OA_GORUS='p'; // Mercek kaldırıldı (2026-12-13): yalnız Panorama
 const OA_DOSYA='oa.bin?v=1',OA_HAREKET=3.5; // hareketin açılış konumuna göre ağırlığı
 async function oaYukle(){
   if(OA)return OA;if(OA_YUK)return OA_YUK;
@@ -998,7 +998,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgKonu').value=a.k||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=2||MODE===4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?'📤 Günün Radarı\'nı gruba gönder (6 liste)':'📤 Telegram grubuna gönder (kağıt görünümü)'}
+function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?'📤 Günün Radarı\'nı gruba gönder (6 liste)':'📤 Telegram grubuna gönder (kağıt görünümü)'}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -1040,7 +1040,7 @@ async function tgGonder(){
     else bloblar=await tgYakala(out);
     bloblar=bloblar.slice(0,10);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
-    const tgBas=MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
+    const tgBas=MODE===3?'🌊 ORAN AKIŞI · Panorama':MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'&&MODE!==3?'İddaa':'Bet365';
     const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
