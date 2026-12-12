@@ -74,7 +74,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .kb.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 #defterBtn{margin-right:4px;color:var(--acc2)!important;text-decoration:none}
 .dsecler{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.dben{display:flex;align-items:center;gap:6px;margin:6px 0 8px;font-size:14px}.dben span{flex:1;white-space:nowrap}.dben input{width:84px!important;flex:none;font-size:15px!important;padding:8px!important;text-align:center;margin:0!important}
+.dben{display:flex;align-items:center;gap:6px;margin:6px 0 8px;font-size:14px}.dben span{flex:1;white-space:nowrap;padding-left:4px}.dben input{width:84px!important;flex:none;font-size:15px!important;padding:8px!important;text-align:center;margin:0!important}
 .dsec{display:flex;align-items:center;gap:8px;text-align:left;font-size:14px;color:var(--fg);margin:0;padding:8px;border:1px solid var(--line);border-radius:9px;background:#121316}
 .dsec input{width:18px;height:18px;accent-color:var(--acc)}.dsec small{color:var(--mut)}
 .rzler{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.rz{font-size:12px;padding:3px 7px;border-radius:7px;border:1px solid var(--line)}
@@ -336,7 +336,7 @@ ${tab(['Ev sahibi','İY','MS','2Y'],rows)}
    Wilson %95 · Dixon-Coles λ · sürpriz radarı · 20 ikiz maç · İY/MS skor olasılığı listeden */
 const V4={HAVUZ_K:1500,SIGMA_CARPANI:0.7,SIGMA_TABAN:0.004,YARI_OMUR_YIL:8,LISTE_K:20,DC_RHO:-0.08,SKOR_N:13,
   ESIK_6_GUCLU:2.0,ESIK_6_YUKSEK:1.5,ESIK_21_YUKSEK:1.3};
-const OLAYLAR=['ms1','msx','ms2','iy05','iy15','ms25','ms35','kg','t21','t12','alti','y2g','y2g2'];
+const OLAYLAR=['ms1','msx','ms2','iy05','iy15','ms25','ms35','kg','t21','t12','alti','y2g','y2g2','t1x','t2x'],OLN=OLAYLAR.length;
 function guc(o1,ox,o2){ // POWER: sum((1/o)^c)=1, Newton
   const l=[Math.log(1/o1),Math.log(1/ox),Math.log(1/o2)];let c=1;
   for(let k=0;k<40;k++){const p=l.map(x=>Math.exp(x*c)),f=p[0]+p[1]+p[2]-1;if(Math.abs(f)<1e-12)break;
@@ -344,21 +344,21 @@ function guc(o1,ox,o2){ // POWER: sum((1/o)^c)=1, Newton
   const p=l.map(x=>Math.exp(x*c)),s=p[0]+p[1]+p[2];return[p[0]/s,p[1]/s,p[2]/s]}
 function olayDoldur(S,i,e){const hh=S[4*i],ha=S[4*i+1],fh=S[4*i+2],fa=S[4*i+3],iy=Math.sign(hh-ha),ms=Math.sign(fh-fa),y2=fh+fa-hh-ha;
   e[0]=fh>fa;e[1]=fh===fa;e[2]=fh<fa;e[3]=hh+ha>=1;e[4]=hh+ha>=2;e[5]=fh+fa>=3;e[6]=fh+fa>=4;e[7]=fh>0&&fa>0;
-  e[8]=iy<0&&ms>0;e[9]=iy>0&&ms<0;e[10]=fh+fa>=6;e[11]=y2>=1;e[12]=y2>=2}
+  e[8]=iy<0&&ms>0;e[9]=iy>0&&ms<0;e[10]=fh+fa>=6;e[11]=y2>=1;e[12]=y2>=2;e[13]=iy>0&&ms===0;e[14]=iy<0&&ms===0}
 function v4Hazirla(X){
   if(X.v4)return X.v4;const n=X.n,S=X.S,a1=new Float64Array(n),a2=new Float64Array(n),z=new Float64Array(n),gecerli=new Uint8Array(n);
   let tmax=0;const yaslar=[];for(let i=0;i<n;i++)if(X.dt[i]>tmax)tmax=X.dt[i];
   for(let i=0;i<n;i++)if(X.dt[i])yaslar.push((tmax-X.dt[i])/365.25);
   yaslar.sort((a,b)=>a-b);const med=yaslar.length?yaslar[yaslar.length>>1]:0;
-  const e=new Uint8Array(13),G=new Float64Array(13);let sh=0,sf=0,ng=0;
+  const e=new Uint8Array(OLN),G=new Float64Array(OLN);let sh=0,sf=0,ng=0;
   for(let i=0;i<n;i++){
     const o1=Math.round(X.O[0][i]*100)/100,ox=Math.round(X.O[1][i]*100)/100,o2=Math.round(X.O[2][i]*100)/100;
     if(!(o1>1&&ox>1&&o2>1))continue;
     const p=guc(o1,ox,o2);a1[i]=Math.log(p[0]/p[1]);a2[i]=Math.log(p[2]/p[1]);
     const yas=X.dt[i]?(tmax-X.dt[i])/365.25:med;z[i]=Math.pow(0.5,yas/V4.YARI_OMUR_YIL);
-    gecerli[i]=1;ng++;olayDoldur(S,i,e);for(let k=0;k<13;k++)G[k]+=e[k];
+    gecerli[i]=1;ng++;olayDoldur(S,i,e);for(let k=0;k<OLN;k++)G[k]+=e[k];
     sh+=S[4*i]+S[4*i+1];sf+=S[4*i+2]+S[4*i+3]}
-  for(let k=0;k<13;k++)G[k]/=ng||1;
+  for(let k=0;k<OLN;k++)G[k]/=ng||1;
   return X.v4={a1,a2,z,gecerli,genel:G,ht_oran:sf>0?sh/sf:0.44,iyGenel:{}}}
 // ---- Dixon-Coles
 const LGAM=Array.from({length:13},(_,j)=>{let s=0;for(let k=2;k<=j;k++)s+=Math.log(k);return s});
@@ -383,10 +383,10 @@ function v4Hesapla(X,o1,ox,o2,canli){
   const m=idx.length;if(m<50)return null;
   const d2=new Float64Array(m);for(let j=0;j<m;j++){const i=idx[j],a=H.a1[i]-q1,b=H.a2[i]-q2;d2[j]=a*a+b*b}
   const k=Math.max(1,Math.min(V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[k-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
-  const w=new Float64Array(m),e=new Uint8Array(13),T=new Float64Array(13);let sw=0,sq=0;
+  const w=new Float64Array(m),e=new Uint8Array(OLN),T=new Float64Array(OLN);let sw=0,sq=0;
   let G=H.genel;
-  if(canli){const key=canli.join('-');if(!H.iyGenel[key]){const g=new Float64Array(13);for(const i of idx){olayDoldur(S,i,e);for(let q=0;q<13;q++)g[q]+=e[q]}for(let q=0;q<13;q++)g[q]/=m;H.iyGenel[key]=g}G=H.iyGenel[key]}
-  for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*H.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;olayDoldur(S,idx[j],e);for(let q=0;q<13;q++)if(e[q])T[q]+=x}
+  if(canli){const key=canli.join('-');if(!H.iyGenel[key]){const g=new Float64Array(OLN);for(const i of idx){olayDoldur(S,i,e);for(let q=0;q<OLN;q++)g[q]+=e[q]}for(let q=0;q<OLN;q++)g[q]/=m;H.iyGenel[key]=g}G=H.iyGenel[key]}
+  for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*H.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}
   if(!(sw>0))return null;const ne=sw*sw/sq,oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/sw);const genel={};OLAYLAR.forEach((ad,q)=>genel[ad]=G[q]);
   const[lh,la]=lambdaCoz(p1,p2);
   // liste: en ağır 400 aday → ağırlık, sonra zaman (yeni), sonra sıra no; ilk 20
@@ -433,7 +433,8 @@ const PAZAR=[ // [anahtar, ad, olay(iyEv,iyDep,msEv,msDep), canlıda mı, maç �
   ['kg','KG Var',(a,b,c,d)=>c>0&&d>0,1,1],['iy05','İY 0.5 Üst',(a,b)=>a+b>=1,0,1],['iy15','İY 1.5 Üst',(a,b)=>a+b>=2,0,1],
   ['y2g','2Y gol olur',(a,b,c,d)=>c+d-a-b>=1,1,0],['y2g2','2Y 2+ gol',(a,b,c,d)=>c+d-a-b>=2,1,0],
   ['ms25','2.5 Üst',(a,b,c,d)=>c+d>=3,1,1],['ms35','3.5 Üst',(a,b,c,d)=>c+d>=4,1,1],['alti','6+ Gol',(a,b,c,d)=>c+d>=6,1,1],
-  ['t21','İY/MS 2/1',(a,b,c,d)=>a<b&&c>d,1,1],['t12','İY/MS 1/2',(a,b,c,d)=>a>b&&c<d,1,1]];
+  ['t21','İY/MS 2/1',(a,b,c,d)=>a<b&&c>d,1,1],['t12','İY/MS 1/2',(a,b,c,d)=>a>b&&c<d,1,1],
+  ['t1x','İY/MS 1/X',(a,b,c,d)=>a>b&&c===d,1,1],['t2x','İY/MS 2/X',(a,b,c,d)=>a<b&&c===d,1,1]];
 const PZ=Object.fromEntries(PAZAR.map(p=>[p[0],p]));
 const SEKME_AD=['Açılış','Kapanış','Canlı','Oran Akışı','Günün Radarı'],KAYNAK_AD={b:'Bet365',i:'İddaa'};
 function defterOku(){try{return JSON.parse(localStorage.getItem(DEFTER_ANAHTAR)||'[]')}catch(_){return[]}}
@@ -444,7 +445,7 @@ let SON_BAGLAM=null;
 function defterKarti(baglam){
   if(!globalThis.SON)return'';SON_BAGLAM={...baglam,tahmin:globalThis.SON};
   const canli=!!baglam.canli,liste=PAZAR.filter(p=>canli?p[3]:p[4]);
-  const secim=liste.map(p=>`<label class="dsec"><input type="checkbox" value="${p[0]}"><span>${p[1]} <small>%${Math.round(globalThis.SON.oran[p[0]]*100)}</small></span></label>`).join('')
+  const secim=liste.filter(p=>globalThis.SON.oran[p[0]]!=null).map(p=>`<label class="dsec"><input type="checkbox" value="${p[0]}"><span>${p[1]} <small>%${Math.round(globalThis.SON.oran[p[0]]*100)}</small></span></label>`).join('')
     +`<label class="dsec"><input type="checkbox" value="iyskor" ${canli?'disabled':''}><span>İY skor ${esc(globalThis.SON.iyTop[0]||'-')}</span></label>`
     +`<label class="dsec"><input type="checkbox" value="msskor"><span>MS skor ${esc(globalThis.SON.msTop[0]||'-')}</span></label>`;
   const ad=baglam.mac?`${baglam.mac.saat} ${baglam.mac.ev} - ${baglam.mac.dep}`:'';
@@ -453,16 +454,19 @@ function defterKarti(baglam){
     :`<input id="dad" type="text" placeholder="Maç adı (örn. Ev - Deplasman)" style="font-size:15px;text-align:left;margin:6px 0">`}
   <div class="mut" style="margin:6px 0">Oynamayı düşündüğün seçimleri işaretle (isteğe bağlı):</div>
   <div class="dsecler">${secim}</div>
-  <div class="dben"><span>✍️ Skor tahminim</span><input id="dbIY" type="text" inputmode="numeric" placeholder="İY 1-0" ${canli?'disabled':''} autocomplete="off"><input id="dbMS" type="text" inputmode="numeric" placeholder="MS 2-1" autocomplete="off"></div>
+  <div class="mut" style="margin:8px 0 2px">✍️ Skor tahminlerim (iki yönlü yazabilirsin, ör. 2-4 / 4-2):</div>
+  ${canli?'':`<div class="dben"><span>İY skor</span><input class="dbIY" type="text" inputmode="numeric" placeholder="1-0" autocomplete="off"><input class="dbIY" type="text" inputmode="numeric" placeholder="0-1" autocomplete="off"></div>`}
+  <div class="dben"><span>MS skor</span><input class="dbMS" type="text" inputmode="numeric" placeholder="2-1" autocomplete="off"><input class="dbMS" type="text" inputmode="numeric" placeholder="1-2" autocomplete="off"></div>
   <button id="dekle">📒 Not defterine ekle</button></div>`}
-function benSkor(){const n=id=>{const e=$(id),v=e&&!e.disabled?skorAyir(e.value):null;return v?v[0]+'-'+v[1]:''};return{iy:n('#dbIY'),ms:n('#dbMS')}}
-function secAdi(k,s){return s==='iyskor'?'İY skor '+k.tahmin.iyTop[0]:s==='msskor'?'MS skor '+k.tahmin.msTop[0]:s==='iyben'?'İY skor (benim) '+((k.kendi||{}).iy||''):s==='msben'?'MS skor (benim) '+((k.kendi||{}).ms||''):PZ[s][1]}
+function benSkor(){const n=c=>[...new Set([...document.querySelectorAll('#dkart '+c)].map(e=>{const v=skorAyir(e.value);return v?v[0]+'-'+v[1]:''}).filter(Boolean))];return{iy:n('.dbIY'),ms:n('.dbMS')}}
+const skorListe=v=>Array.isArray(v)?v:v?[v]:[];
+function secAdi(k,s){return s==='iyskor'?'İY skor '+k.tahmin.iyTop[0]:s==='msskor'?'MS skor '+k.tahmin.msTop[0]:s==='iyben'?'İY skor (benim) '+skorListe((k.kendi||{}).iy).join(' / '):s==='msben'?'MS skor (benim) '+skorListe((k.kendi||{}).ms).join(' / '):PZ[s][1]}
 function defterBagla(){
   const b=$('#dekle');if(!b)return;
   b.addEventListener('click',()=>{
     const B=SON_BAGLAM;if(!B)return;const L=defterOku();
     const secimler=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>x.value),kendi=benSkor();
-    if(kendi.iy)secimler.push('iyben');if(kendi.ms)secimler.push('msben');
+    if(kendi.iy.length)secimler.push('iyben');if(kendi.ms.length)secimler.push('msben');
     const ad=B.mac?`${B.mac.ev} - ${B.mac.dep}`:(($('#dad')||{}).value||'').trim()||'Adsız maç';
     const T=B.tahmin;
     L.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),zaman:Date.now(),kaynak:B.kaynak,mod:B.mod,etiket:B.etiket,oranlar:B.oranlar,
@@ -479,10 +483,10 @@ function sonucBul(k){
 function degerlendir(k){
   const iy=skorAyir(k.sonuc&&k.sonuc.iy),ms=skorAyir(k.sonuc&&k.sonuc.ms);if(!iy||!ms)return null;
   const[a,b]=iy,[c,d]=ms,canli=!!k.canli,P={};
-  for(const p of PAZAR){if(!(canli?p[3]:p[4]))continue;const olay=!!p[2](a,b,c,d),pr=k.tahmin.oran[p[0]];P[p[0]]={olay,p:pr,sistem:(pr>=0.5)===olay}}
+  for(const p of PAZAR){if(!(canli?p[3]:p[4])||k.tahmin.oran[p[0]]==null)continue;const olay=!!p[2](a,b,c,d),pr=k.tahmin.oran[p[0]];P[p[0]]={olay,p:pr,sistem:(pr>=0.5)===olay}}
   const iyS=a+'-'+b,msS=c+'-'+d;
   return{P,iyS,msS,iy1:k.tahmin.iyTop[0]===iyS,iy3:k.tahmin.iyTop.includes(iyS),ms1:k.tahmin.msTop[0]===msS,ms3:k.tahmin.msTop.includes(msS),
-    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:s==='iyben'?(k.kendi||{}).iy===iyS:s==='msben'?(k.kendi||{}).ms===msS:P[s]?P[s].olay:false])}}
+    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:s==='iyben'?skorListe((k.kendi||{}).iy).includes(iyS):s==='msben'?skorListe((k.kendi||{}).ms).includes(msS):P[s]?P[s].olay:false])}}
 let DFILTRE={k:'',m:''};
 function defterAc(){$('#main').classList.add('hide');$('#defter').classList.remove('hide');defterCiz();scrollTo(0,0)}
 function defterKapat(){$('#defter').classList.add('hide');$('#main').classList.remove('hide')}
@@ -667,14 +671,14 @@ async function oaYukle(){
     const n=satir.length,S=new Int8Array(4*n),dt=new Uint16Array(n),team=new Array(n),OO=[0,1,2].map(()=>new Float32Array(n)),KK=[0,1,2].map(()=>new Float32Array(n));
     const a1=new Float64Array(n),a2=new Float64Array(n),d1=new Float64Array(n),d2=new Float64Array(n),R=[0,1,2].map(()=>new Float32Array(n)),z=new Float64Array(n),gecerli=new Uint8Array(n);
     let tmax=0;satir.forEach(s=>{if(s[6]>tmax)tmax=s[6]});
-    const e=new Uint8Array(13),G=new Float64Array(13);let ng=0;
+    const e=new Uint8Array(OLN),G=new Float64Array(OLN);let ng=0;
     satir.forEach((s,i)=>{const[o,k,a,b,c,d,t,tm]=s;S[4*i]=a;S[4*i+1]=b;S[4*i+2]=c;S[4*i+3]=d;dt[i]=t;team[i]=tm;
       for(let q=0;q<3;q++){OO[q][i]=o[q];KK[q][i]=k[q];R[q][i]=o[q]/k[q]*100}
       const p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]);a1[i]=Math.log(p[0]/p[1]);a2[i]=Math.log(p[2]/p[1]);
       d1[i]=Math.log(pk[0]/pk[1])-a1[i];d2[i]=Math.log(pk[2]/pk[1])-a2[i];
       z[i]=Math.pow(0.5,(tmax-t)/365.25/V4.YARI_OMUR_YIL);gecerli[i]=isFinite(a1[i]+a2[i]+d1[i]+d2[i])?1:0;
-      if(gecerli[i]){ng++;olayDoldur(S,i,e);for(let q=0;q<13;q++)G[q]+=e[q]}});
-    for(let q=0;q<13;q++)G[q]/=ng||1;
+      if(gecerli[i]){ng++;olayDoldur(S,i,e);for(let q=0;q<OLN;q++)G[q]+=e[q]}});
+    for(let q=0;q<OLN;q++)G[q]/=ng||1;
     const GH=new Float64Array(9);for(let i=0;i<n;i++)if(gecerli[i])GH[hfNo(S,i)]++;for(let j=0;j<9;j++)GH[j]/=ng||1;
     OA={n,S,dt,team,OO,KK,R,a1,a2,d1,d2,z,gecerli,genel:G,genelHF:Array.from(GH)};OA.v4={iyGenel:{}};return OA})().finally(()=>{OA_YUK=null})}
 
@@ -719,9 +723,9 @@ function oaHesapla(X,o,k){
   for(let i=0;i<n;i++){if(!X.gecerli[i])continue;const a=X.a1[i]-q1,b=X.a2[i]-q2,c=X.d1[i]-h1,d=X.d2[i]-h2;idx.push(i);d2.push(a*a+b*b+W*(c*c+d*d))}
   const m=idx.length;if(m<50)return null;
   const kk=Math.max(1,Math.min(V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[kk-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
-  const w=new Float64Array(m),e=new Uint8Array(13),T=new Float64Array(13);let sw=0,sq=0;
+  const w=new Float64Array(m),e=new Uint8Array(OLN),T=new Float64Array(OLN);let sw=0,sq=0;
   const HF=new Float64Array(9);
-  for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*X.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;HF[hfNo(S,idx[j])]+=x;olayDoldur(S,idx[j],e);for(let q=0;q<13;q++)if(e[q])T[q]+=x}
+  for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*X.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;HF[hfNo(S,idx[j])]+=x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}
   if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=X.genel[q]});
   const[lh,la]=lambdaCoz(pk[0],pk[2]);
   const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
@@ -747,8 +751,8 @@ function oaMercekPanel(X,o,k){
   const{liste:L,seviye:V,sayac,son}=oaMercek(X,o,k),n=L.length,S=X.S,birebir=sayac[0];
   const dokum=sayac.map((c,j)=>`${OA_KADEME[j][2]}: ${c}`).join(' · ');
   if(!n){globalThis.SON=null;return`<div class="card warn">Bu akış imzasına uyan maç bulunamadı (en geniş kademe ±${OA_KADEME[son][0]} puan, ilk oran ±%${OA_KADEME[son][1]}). Panorama görünümüne bak.</div>`}
-  const e=new Uint8Array(13),T=new Float64Array(13),iyL=[],msL=[];
-  const HF=new Float64Array(9);for(const i of L){HF[hfNo(S,i)]++;olayDoldur(S,i,e);for(let q=0;q<13;q++)T[q]+=e[q];iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  const e=new Uint8Array(OLN),T=new Float64Array(OLN),iyL=[],msL=[];
+  const HF=new Float64Array(9);for(const i of L){HF[hfNo(S,i)]++;olayDoldur(S,i,e);for(let q=0;q<OLN;q++)T[q]+=e[q];iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
   const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran,genel:Object.fromEntries(OLAYLAR.map((ad,q)=>[ad,X.genel[q]])),ne:n,probs:guc(k[0],k[1],k[2]),katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
@@ -820,8 +824,8 @@ function v2Panel(X,o,etiket){
   const r=v2Hesapla(X,o[0],o[1],o[2]),S=X.S,[fh,fd,fa]=r.bant;
   const bantNot=`Ön-filtre bandı: 1 ±${fh.toFixed(2)} · X ±${fd.toFixed(2)} · 2 ±${fa.toFixed(2)}`;
   if(!r.liste.length){globalThis.SON=null;return`<div class="card warn">${bantNot}<br>Bu oran bandına uygun geçmiş maç bulunamadı (genişletme sonrası bile).</div>`}
-  const L=r.liste,n=L.length,e=new Uint8Array(13),T=new Float64Array(13),HF=new Float64Array(9),iyL=[],msL=[];
-  for(const i of L){olayDoldur(S,i,e);for(let q=0;q<13;q++)T[q]+=e[q];HF[hfNo(S,i)]++;iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  const L=r.liste,n=L.length,e=new Uint8Array(OLN),T=new Float64Array(OLN),HF=new Float64Array(9),iyL=[],msL=[];
+  for(const i of L){olayDoldur(S,i,e);for(let q=0;q<OLN;q++)T[q]+=e[q];HF[hfNo(S,i)]++;iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
   const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran,genel:{},ne:n,probs:r.probs,katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
@@ -882,20 +886,20 @@ const RD_TEST={ // geriye dönük test: hafıza 1 Tem 2025 öncesi, test sonras�
   i:{gun:358,mac:42044,t21:[2.8,4.8,1.7],t12:[2.3,3.7,1.6],alti:[6.4,12.2,1.9],ms25:[58.4,27,14],kg:[63.1,27,16],ms35:[36.3,10,3]}};
 function rdSec(a,k){let l=0,r=a.length-1;while(l<r){const x=a[(l+r)>>1];let i=l,j=r;while(i<=j){while(a[i]<x)i++;while(a[j]>x)j--;if(i<=j){const t=a[i];a[i]=a[j];a[j]=t;i++;j--}}if(k<=j)r=j;else if(k>=i)l=i;else break}return a[k]}
 function radarMac(X,H,o,d2,tmp,e){
-  const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),n=X.n,S=X.S,T=new Float64Array(13);let m=0;
+  const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),n=X.n,S=X.S,T=new Float64Array(OLN);let m=0;
   const r2=x=>Math.round(x*100);const a=r2(o[0]),b=r2(o[1]),c=r2(o[2]);let bn=0,b6=0;
   for(let i=0;i<n;i++){if(!H.gecerli[i]){d2[i]=1e9;continue}const u=H.a1[i]-q1,v=H.a2[i]-q2;d2[i]=u*u+v*v;tmp[m++]=d2[i];
     if(r2(X.O[0][i])===a&&r2(X.O[1][i])===b&&r2(X.O[2][i])===c){bn++;if(S[4*i+2]+S[4*i+3]>=6)b6++}}
   const k=Math.min(V4.HAVUZ_K,m),kk=rdSec(tmp.subarray(0,m),k-1),sg=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kk),V4.SIGMA_TABAN),s2=2*sg*sg;let sw=0;
-  for(let i=0;i<n;i++){if(d2[i]>=1e9)continue;const w=Math.exp(-d2[i]/s2)*H.z[i];if(!(w>1e-300))continue;sw+=w;olayDoldur(S,i,e);for(let q=0;q<13;q++)if(e[q])T[q]+=w}
-  for(let q=0;q<13;q++)T[q]/=sw;return{p:T,bn,b6}}
+  for(let i=0;i<n;i++){if(d2[i]>=1e9)continue;const w=Math.exp(-d2[i]/s2)*H.z[i];if(!(w>1e-300))continue;sw+=w;olayDoldur(S,i,e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=w}
+  for(let q=0;q<OLN;q++)T[q]/=sw;return{p:T,bn,b6}}
 async function radarCalis(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
   const B=(GUNLER[KAYNAK]||{}).bugun;if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
   const anahtar=KAYNAK+'|'+B.tarih;let R=RADAR_ON[anahtar];
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
     let X;if(KAYNAK==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}X=D4;INFOI='Yerel Oran Hafızası · iddaa açılış · '+D4.n.toLocaleString('tr-TR')+' maç';bilgi()}else X=D;
-    const H=v4Hazirla(X),d2=new Float64Array(X.n),tmp=new Float64Array(X.n),e=new Uint8Array(13),L=[];
+    const H=v4Hazirla(X),d2=new Float64Array(X.n),tmp=new Float64Array(X.n),e=new Uint8Array(OLN),L=[];
     const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
     for(let j=0;j<ML.length;j++){const m=ML[j],r=radarMac(X,H,m.acilis.map(Number),d2,tmp,e);L.push({...m,...r});
       if(j%8===7){$('#go').textContent=`Bülten taranıyor… ${j+1}/${ML.length}`;await new Promise(z=>setTimeout(z,0))}}
@@ -976,7 +980,7 @@ async function tgYakala(out){
   }finally{out.classList.remove('tg-yakala')}}
 function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
   const L=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>{const t=(x.closest('label')||x).textContent.replace(/\s+/g,' ').trim();return'✅ '+t.replace(/ %(\d+)$/,' (%$1)')});
-  const b=benSkor();if(b.iy)L.push('✍️ İY skor tahminim: '+b.iy);if(b.ms)L.push('✍️ MS skor tahminim: '+b.ms);
+  const b=benSkor();if(b.iy.length)L.push('✍️ İY skor tahminim: '+b.iy.join(' / '));if(b.ms.length)L.push('✍️ MS skor tahminim: '+b.ms.join(' / '));
   return L.length?'\n\n🎯 Seçimlerim:\n'+L.join('\n'):''}
 async function tgGonder(){
   const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
