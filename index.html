@@ -92,7 +92,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .gv.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 .kp-bas,.kp-son{display:none}
 #out.kagit{background:#fdfcf8;color:#111;font-family:ui-monospace,"Roboto Mono","DejaVu Sans Mono",Menlo,Consolas,monospace;font-size:13px;line-height:1.5;padding:12px 10px 14px;border-radius:3px;box-shadow:0 6px 24px #000a;margin-bottom:14px;color-scheme:light}
-#out.kagit:empty{display:none}#out.kagit .kp-bas,#out.kagit .kp-son{display:block}
+#out.kagit:empty{display:none}#out.tg-yakala .tg-gizle{display:none}#out.kagit .kp-bas,#out.kagit .kp-son{display:block}
 #out.kagit .kp-bas{border-top:3px double #111;border-bottom:3px double #111;padding:6px 0 8px;margin-bottom:4px}
 #out.kagit .kp-t{display:flex;justify-content:space-between;align-items:center;font-weight:700;letter-spacing:.4px;font-size:13.5px}
 #out.kagit .kp-a{color:#333;font-size:12px;margin:2px 0 6px}
@@ -832,7 +832,7 @@ ${r.gen>0?`<div class="warn" style="margin-top:6px">⚙️ Örneklem azdı, bant
 ${n<V2.MIN_ORNEKLEM?`<div class="warn" style="margin-top:6px">⚠️ Sadece ${n} maç bulundu — istatistikler güvenilir olmayabilir (güven aralığına dikkat).</div>`:''}
 <div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
 <div class="mut" style="margin-top:6px">%yüzde [%95 güven aralığı] · bant içindeki en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı)</div></div>
-${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan')}
+${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan').replace('<div class="card"','<div class="card tg-gizle"')}
 <div class="card"><div class="mut">LİG / EV SAHİBİ (en yakın ${n})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>HT/FT</th></tr>${satirlar}</table></div>
 <div class="card"><div class="g">${col('📊 İY skor trendi',skorK(iyL))}${col('📊 MS skor trendi',skorK(msL))}</div></div>`}
 document.querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>{
@@ -958,15 +958,17 @@ $('#tgTest').addEventListener('click',async()=>{const t=$('#tgToken').value.trim
 function tgYukleH2C(){return window.html2canvas?Promise.resolve():new Promise((ok,no)=>{const kaynak=['https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'];let i=0;
   const dene=()=>{if(i>=kaynak.length)return no(new Error('Resim aracı yüklenemedi'));const sc=document.createElement('script');sc.src=kaynak[i++];sc.onload=()=>ok();sc.onerror=dene;document.head.appendChild(sc)};dene()})}
 async function tgYakala(out){
-  out.classList.add('kagit');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));
+  out.classList.add('kagit','tg-yakala');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));try{
     const olc=2,ust=out.getBoundingClientRect().top+scrollY;
     const cv=await html2canvas(out,{scale:olc,backgroundColor:'#fdfcf8',ignoreElements:el=>el.id==='dkart',windowWidth:document.documentElement.clientWidth});
     // kart sınırlarından böl: her parça en fazla ~2400px (Telegram tam netlik)
     const sinir=[...out.querySelectorAll(':scope > .card:not(#dkart), :scope > .kp-son')].map(el=>Math.round((el.getBoundingClientRect().top+scrollY-ust)*olc));
     const dk=out.querySelector('#dkart'),bit=dk?Math.round((dk.getBoundingClientRect().top+scrollY-ust)*olc):cv.height,MAX=2400,P=[];let bas=0;
-    while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const s=sinir.filter(y=>y>bas+300&&y<=bas+MAX).pop();if(s)son=s}P.push([bas,son]);bas=son}
+    // parçaları eşit boya yakın kes (albümde küçük, kırpılmış parça kalmasın)
+    const adet=Math.max(1,Math.ceil(bit/MAX)),hedef=bit/adet;
+    while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const aday=sinir.filter(y=>y>bas+300&&y<=bas+MAX);if(aday.length){const t=bas+hedef;son=aday.reduce((a,y)=>Math.abs(y-t)<Math.abs(a-t)?y:a)}}P.push([bas,son]);bas=son}
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
-}
+  }finally{out.classList.remove('tg-yakala')}}
 async function tgGonder(){
   const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
   const out=$('#out'),kagitti=out.classList.contains('kagit');
