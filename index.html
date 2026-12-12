@@ -938,7 +938,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){$('#tgGonder').classList.toggle('hide',!(MODE===2&&tgOku()&&$('#out').querySelector('.card')))}
+function tgDugme(){$('#tgGonder').classList.toggle('hide',!(MODE<=2&&tgOku()&&$('#out').querySelector('.card')))}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   try{localStorage.setItem('px_tg',JSON.stringify({t,c}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -966,7 +966,8 @@ async function tgGonder(){
     while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const s=sinir.filter(y=>y>bas+300&&y<=bas+MAX).pop();if(s)son=s}P.push([bas,son]);bas=son}
     const bloblar=await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
-    const yazi=`🔴 CANLI · İY ${iy||'?'}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''}`:'⚽ '+$('#q').value.trim()}\n\n📊 PreCision-X · Oran Hafızası`;
+    const tgBas=MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
+    const yazi=`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
     else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
