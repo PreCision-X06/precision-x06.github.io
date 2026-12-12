@@ -150,7 +150,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 <div class="mut" style="margin-bottom:8px">Bu bilgiler yalnızca bu cihazın tarayıcısında saklanır; siteye ya da GitHub'a gitmez.</div>
 <input id="tgToken" type="text" placeholder="Bot token (BotFather'dan)" autocomplete="off" spellcheck="false" style="margin-bottom:8px;-webkit-text-security:disc">
 <input id="tgChat" type="text" placeholder="Grup ID (ör. -1001234567890)" autocomplete="off" style="margin-bottom:8px">
-<input id="tgKonu" type="text" inputmode="numeric" placeholder="Konu (topic) ID — isteğe bağlı, ör. 20432" autocomplete="off" style="margin-bottom:8px">
+<input id="tgKonu" type="text" placeholder="Konu ID ya da mesaj linki (isteğe bağlı)" autocomplete="off" style="margin-bottom:8px">
 <div class="mut" style="margin:-4px 0 8px">Konu ID: mesaj linkindeki ortadaki sayı (t.me/c/grup/<b>KONU</b>/mesaj). Ya da linkin tamamını grup ID kutusuna yapıştır, ikisi de otomatik dolar.</div>
 <div class="kaynak" style="margin-bottom:8px"><button class="gv" id="tgBul">🔎 Grubu bul</button><button class="gv" id="tgTest">✉️ Test mesajı</button></div>
 <div id="tgBulList" class="mut" style="margin-bottom:8px"></div>
@@ -1002,7 +1002,7 @@ function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=2||
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
-$('#tgChat').addEventListener('change',tgLinkCoz);$('#tgChat').addEventListener('paste',()=>setTimeout(tgLinkCoz,0));
+$('#tgChat').addEventListener('change',tgLinkCoz);$('#tgKonu').addEventListener('change',()=>{const v=$('#tgKonu').value;if(/t\.me\/c\//.test(v)){$('#tgChat').value=v;tgLinkCoz()}});$('#tgChat').addEventListener('paste',()=>setTimeout(tgLinkCoz,0));
 $('#tgSil').addEventListener('click',()=>{try{localStorage.removeItem('px_tg')}catch(_){}$('#tgToken').value='';$('#tgChat').value='';$('#tgKonu').value='';$('#tgDurum').textContent='Bu cihazdaki ayar silindi.';tgDugme()});
 $('#tgBul').addEventListener('click',async()=>{const t=$('#tgToken').value.trim();if(!t){$('#tgDurum').textContent='Önce token yaz.';return}
   $('#tgBulList').textContent='Aranıyor…';try{const r=await fetch(tgApi(t,'getUpdates'));const j=await r.json();if(!j.ok)throw new Error(j.description);
