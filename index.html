@@ -80,6 +80,33 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .rz.ok{background:#1f3a2a;border-color:#2f6b45}.rz.no{background:#1b1c20;color:var(--mut)}.rz small{opacity:.7}
 .dsel{flex:1;padding:9px;font-size:14px;border-radius:9px}
 .hide{display:none!important}
+/* ---------- 📄 Kağıt görünümü (Pydroid terminal çıktısı gibi) ---------- */
+.gv{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
+.gv.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
+.kp-bas,.kp-son{display:none}
+#out.kagit{background:#fdfcf8;color:#111;font-family:ui-monospace,"Roboto Mono","DejaVu Sans Mono",Menlo,Consolas,monospace;font-size:13px;line-height:1.5;padding:12px 10px 14px;border-radius:3px;box-shadow:0 6px 24px #000a;margin-bottom:14px;color-scheme:light}
+#out.kagit .kp-bas,#out.kagit .kp-son{display:block}
+#out.kagit .kp-bas{border-top:3px double #111;border-bottom:3px double #111;padding:6px 0 8px;margin-bottom:4px}
+#out.kagit .kp-t{display:flex;justify-content:space-between;align-items:center;font-weight:700;letter-spacing:.4px;font-size:13.5px}
+#out.kagit .kp-a{color:#333;font-size:12px;margin:2px 0 6px}
+#out.kagit .kp-o{white-space:pre;margin:0;font:inherit}
+#out.kagit .kp-son{padding:10px 0 2px;font-weight:600}
+#out.kagit .card{background:none;border:0;border-radius:0;box-shadow:none;padding:8px 0;margin:0;border-bottom:3px double #111}
+#out.kagit .card#dkart{border-bottom:0}
+#out.kagit .mut{color:#333;font-size:12px}
+#out.kagit .card>.mut:first-child{color:#000;font-weight:700;font-size:13px;letter-spacing:.3px}
+#out.kagit .g{gap:0 14px}
+#out.kagit .g div{border-bottom:0;padding:1px 0}
+#out.kagit small,#out.kagit .g small{color:#555}
+#out.kagit table{font-size:13px;font-family:inherit}
+#out.kagit th{font-weight:400;border-bottom:1.5px solid #111;padding:2px 5px}
+#out.kagit td{border-bottom:0;padding:1px 5px}
+#out.kagit td+td,#out.kagit th+th{border-left:1.5px solid #111}
+#out.kagit tr.hot td,#out.kagit .warn{color:#111}
+#out.kagit .warn{font-weight:600}
+#out.kagit .dsec{background:#fff;color:#111;border-color:#bbb}
+#out.kagit .dsec small{color:#555}
+#out.kagit input[type=text]{background:#fff!important;color:#111!important;border-color:#bbb!important}
 </style>
 </head>
 <body>
@@ -107,6 +134,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
   <div class="mut" id="info" style="margin-top:8px"></div>
   <div class="mut" id="not" style="margin-top:6px;font-style:italic"></div>
 </div>
+<div class="kaynak" id="gorunumSec"><button class="gv" data-v="e">🖥️ Ekran görünümü</button><button class="gv" data-v="k">📄 Kağıt görünümü</button></div>
 <div id="out"></div>
 </div>
 <div id="defter" class="hide"></div>
@@ -569,7 +597,7 @@ document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
   SECKEY='';$('#macnot').textContent='';$('#q').value='';$('#iy').value='';$('#out').innerHTML='';bilgi();listeyiCiz();$('#q').focus()}));
 async function run(){
   if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
-    $('#go').disabled=false;$('#go').textContent='Sorgula';$('#out').innerHTML=h;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});return}
+    $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});return}
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
   if(t.length!==3||t.some(x=>!(x>1))){$('#out').innerHTML=WARN('Üç oranı yaz: 2.10 3.30 3.40');return}
   let html;
@@ -589,6 +617,7 @@ async function run(){
     globalThis.SON=null;html=(MODE===0&&AC_GORUS==='b')?v2Panel(X,t,ad):v4Panel(X,t,MODE===0?ad+' · v68 V3':ad,canli);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY);
     html+=defterKarti({kaynak:KAYNAK,mod:MODE,etiket:ad,oranlar:t,canli,mac:sm?{tarih:sm.tarih,saat:sm.saat,ev:sm.ev,dep:sm.dep,lig:sm.lig}:null});
+    html=kagitSar(html,...kagitBaslik(t));
   }catch(err){html=WARN('Hata: '+err.message)}
   $('#go').disabled=false;$('#go').textContent='Sorgula';
   $('#out').innerHTML=html;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});
@@ -790,6 +819,27 @@ document.querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>{
   AC_GORUS=b.dataset.g;document.querySelectorAll('.ag').forEach(x=>x.classList.toggle('on',x===b));
   if($('#q').value.trim())run()}));
 
+
+/* ---------- 📄 Görünüm seçimi (Ekran / Kağıt) — bu cihazda hatırlanır ---------- */
+let GORUNUM='e';try{GORUNUM=localStorage.getItem('px_gorunum')==='k'?'k':'e'}catch(_){}
+function gorunumUygula(){$('#out').classList.toggle('kagit',GORUNUM==='k');document.querySelectorAll('.gv').forEach(x=>x.classList.toggle('on',x.dataset.v===GORUNUM))}
+document.querySelectorAll('.gv').forEach(b=>b.addEventListener('click',()=>{GORUNUM=b.dataset.v;try{localStorage.setItem('px_gorunum',GORUNUM)}catch(_){}gorunumUygula()}));
+gorunumUygula();
+const o2=x=>(+x).toFixed(2);
+function kagitSar(html,baslik,alt,oranMetni){
+  const bas=`<div class="kp-bas"><div class="kp-t"><span>🎯</span><span>${esc(baslik)}</span><span>🎯</span></div><div class="kp-a" style="text-align:center">${esc(alt)}</div><pre class="kp-o">${esc(oranMetni)}</pre></div>`;
+  const son='<div class="kp-son">✅ Analiz tamamlandı • Bol şans!</div>',i=html.indexOf('<div class="card" id="dkart">');
+  return bas+(i>=0?html.slice(0,i)+son+html.slice(i):html+son)}
+function kagitBaslik(t){
+  const sm=MACLAR.find(x=>mkey(x)===SECKEY),mac=sm?`${sm.saat} ${sm.ev} - ${sm.dep}`:'';
+  if(MODE===3){const o=sm&&sm.acilis?sm.acilis:[0,0,0],k=sm&&(sm.kapanis||sm.acilis)||o;
+    return[`ORAN AKIŞI · ${OA_GORUS==='p'?'PANORAMA':'MERCEK'}`,mac||'Bet365',
+      `          1      X      2\nİlk   : ${o.map(o2).join('  ')}\nŞimdi : ${k.map(o2).join('  ')}`]}
+  const kay=KAYNAK==='i'?'İddaa':'Bet365',sek=SEKME_AD[MODE],
+    bas=MODE===0&&AC_GORUS==='b'?'v68 REVERSAL PRO v2 (OLASILIK UZAYI + GA)':MODE===0?'v68 REVERSAL PRO · V3':`v68 REVERSAL PRO · ${sek.toLocaleUpperCase('tr-TR')}`;
+  let met=`1 Oranı  : ${o2(t[0])}\nX Oranı  : ${o2(t[1])}\n2 Oranı  : ${o2(t[2])}`;
+  if(MODE===2&&$('#iy').value.trim())met+=`\nİY Skoru : ${$('#iy').value.trim()}`;
+  return[bas,[kay+' · '+sek,mac].filter(Boolean).join(' · '),met]}
 defterSayac();$('#defterBtn').addEventListener('click',defterAc);
 $('#go').addEventListener('click',run);
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
