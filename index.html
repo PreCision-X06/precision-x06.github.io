@@ -861,6 +861,11 @@ function kagitBaslik(t){
 
 /* ---------- 🛰️ Günün Radarı: günün bülteni v68 havuzundan geçer, öne çıkanlar ayrı listelerde ----------
    Her maç en fazla bir listede (farklı güçlü maçlar). Sürpriz listeleri kata (tahmin ÷ genel), kombineler olasılığa göre. */
+
+/* iddaa radarında yalnız seçili ligler (Bet365 kapsamı + üst ligler + kupalar). Eklemek/çıkarmak için listeyi düzenle. */
+const RD_DIS=/Kadın|W-Lig|Gençler|U1\d|U2\d|Rezerv|Premier Lig 2|Premier Lig Kupası|Non League|Bölgesel|Trophy/;
+const RD_IZIN=new RegExp('^(?:'+[String.raw`İngiltere - (Premier Lig|Championship|1\. Lig|2\. Lig|FA Kupası|Lig Kupası|EFL Kupası)`,String.raw`İspanya - (La Liga|2\. Lig|Kral Kupası)`,String.raw`İtalya - (Serie A|Serie B|İtalya Kupası)`,String.raw`Almanya - (Bundesliga|2\. Bundesliga|3\. Lig|DFB Kupası|Almanya Kupası)`,String.raw`Fransa - (Ligue 1|Ligue 2|Ulusal Lig 1|Fransa Kupası)`,String.raw`Türkiye - (Süper Lig|TFF 1\. Lig|Türkiye Kupası)`,String.raw`Yunanistan - (Süper Lig|Süper Lig 2)`,String.raw`Avusturya - (Bundesliga|2\. Liga)`,String.raw`Hollanda - (Eredivisie|2\. Lig)`,String.raw`İskoçya - (Premiership|Championship)`,String.raw`Portekiz - (Primeira Liga|2\. Lig)`,String.raw`Belçika - 1\. Lig A`,String.raw`Polonya - (Ekstraklasa|1\. Lig)`,String.raw`Norveç - (Eliteserien|1\. Lig|OBOS.*)`,String.raw`Finlandiya - (Veikkausliiga|Premier Lig)`,String.raw`Macaristan - NB I`,String.raw`Suudi Arabistan - Pro Lig`,String.raw`Avustralya - A Lig`,String.raw`Brezilya - (Serie A|Serie B|Brasileir.*)`,String.raw`Arjantin - (Lig Profesyonel.*|Primera.*|Copa de la Liga.*)`,String.raw`(ABD|Amerika) - (MLS|Major League Soccer)`,String.raw`(İsviçre - Süper Lig|Danimarka - Süper ?[Ll]ig|İsveç - Allsvenskan|Çek Cumhuriyeti - Czech Liga)`,String.raw`(Avrupa|UEFA) - .*(Şampiyonlar|Avrupa Ligi|Konferans|Uluslar|Avrupa Şampiyonası|Eleme)`,String.raw`(Dünya|FIFA) - .*(Dünya Kupası|Kulüpler Kupası|Eleme)`,String.raw`Asya - .*(AFC|Şampiyonlar)`,String.raw`Güney Amerika - .*(Libertadores|Sudamericana|Eleme)`].join('|')+')$');
+const ligUygun=l=>!!l&&!RD_DIS.test(l)&&RD_IZIN.test(l.trim());
 let RD_SEKME='t21',RADAR_SON=null;const RADAR_ON={};
 const RD_AD={t21:'İY/MS 2/1',t12:'İY/MS 1/2',alti:'6+ GOL',ms25:'2.5 ÜST',kg:'KG VAR',ms35:'3.5 ÜST'};
 const RD_LISTE=[['t21',8,'s',5],['t12',9,'s',5],['alti',10,'s',5],['ms25',5,'k',3],['kg',7,'k',3],['ms35',6,'k',3]];
@@ -883,10 +888,10 @@ async function radarCalis(){
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
     let X;if(KAYNAK==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}X=D4;INFOI='Yerel Oran Hafızası · iddaa açılış · '+D4.n.toLocaleString('tr-TR')+' maç';bilgi()}else X=D;
     const H=v4Hazirla(X),d2=new Float64Array(X.n),tmp=new Float64Array(X.n),e=new Uint8Array(13),L=[];
-    const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1));
+    const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
     for(let j=0;j<ML.length;j++){const m=ML[j],r=radarMac(X,H,m.acilis.map(Number),d2,tmp,e);L.push({...m,...r});
       if(j%8===7){$('#go').textContent=`Bülten taranıyor… ${j+1}/${ML.length}`;await new Promise(z=>setTimeout(z,0))}}
-    R=RADAR_ON[anahtar]={L,G:H.genel,sig:B.maclar.filter(m=>m.acilis).length,tarih:B.tarih}}
+    R=RADAR_ON[anahtar]={L,top:B.maclar.filter(m=>m.acilis).length,G:H.genel,sig:B.maclar.filter(m=>m.acilis).length,tarih:B.tarih}}
   // sonuçlar (maç bitti mi) her seferinde güncel bültenden
   const durum=Object.fromEntries(B.maclar.map(m=>[m.ev+'|'+m.dep,m]));R.L.forEach(x=>{const g=durum[x.ev+'|'+x.dep];if(g){x.durum=g.durum;x.iy=g.iy;x.ms=g.ms}});
   // farklı maç ataması: her listede sıraya diz, en iyi sıradan başlayarak maç tek listeye
@@ -905,7 +910,7 @@ async function radarCalis(){
   const son=x=>{const y=olay(x);return y===null?`<span class="mut">${x.durum==='basladi'?'●':'⏳'}</span>`:`<span class="${y?'rd-ok':'rd-no'}">${y?'✓':'✗'} ${esc(x.ms)}</span>`};
   const mac=x=>`<b>${esc(x.ev)} - ${esc(x.dep)}</b><br><small class="mut">${esc(x.saat)} · ${esc(x.lig)} · ${x.acilis.map(v=>(+v).toFixed(2)).join(' ')}</small>${key==='alti'&&x.bn>=10&&x.b6/x.bn>=0.25?`<br><small style="color:var(--hot)">🔥 birebir oran: ${x.bn} maçta ${x.b6} kez 6+</small>`:''}`;
   const S=SEC[li].map(j=>R.L[j]);
-  let h=`<div class="card rd-bas"><div class="mut">🛰️ GÜNÜN RADARI · ${KAYNAK==='i'?'İddaa':'Bet365'} açılış · ${gun} · ${R.L.length} maç tarandı</div>
+  let h=`<div class="card rd-bas"><div class="mut">🛰️ GÜNÜN RADARI · ${KAYNAK==='i'?'İddaa':'Bet365'} açılış · ${gun} · ${KAYNAK==='i'?`${R.top} maçtan seçili liglerdeki ${R.L.length} maç`:`${R.L.length} maç`} tarandı</div>
 <div class="mut" style="margin-top:4px">Her maç yalnız bir listede: en güçlü olduğu yerde. Oranlar günün açılış oranı.</div></div>`;
   if(!S.length)return h+WARN('Bugün bu liste için yeterli maç yok.');
   if(tur==='s'){
