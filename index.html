@@ -612,7 +612,7 @@ document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
   SECKEY='';$('#macnot').textContent='';$('#q').value='';$('#iy').value='';$('#out').innerHTML='';bilgi();listeyiCiz();if(MODE===4){run();return}$('#q').focus()}));
 async function run(){
   if(MODE===4){$('#go').disabled=true;$('#go').textContent='Bülten taranıyor…';let h;try{h=await radarCalis()}catch(err){h=WARN('Hata: '+err.message)}
-    $('#go').disabled=false;$('#go').textContent='🛰️ Radarı yenile';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;return}
+    $('#go').disabled=false;$('#go').textContent='🛰️ Radarı yenile';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
   if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
     $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;defterBagla();$('#out').scrollIntoView({behavior:'smooth'});return}
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
@@ -938,7 +938,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){$('#tgGonder').classList.toggle('hide',!(MODE<=2&&tgOku()&&$('#out').querySelector('.card')))}
+function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=2||MODE===4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?'📤 Günün Radarı\'nı gruba gönder (6 liste)':'📤 Telegram grubuna gönder (kağıt görünümü)'}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   try{localStorage.setItem('px_tg',JSON.stringify({t,c}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -954,20 +954,27 @@ $('#tgTest').addEventListener('click',async()=>{const t=$('#tgToken').value.trim
   const fd=new FormData();fd.append('chat_id',c);fd.append('text','✅ PreCision-X bağlantı testi');try{const r=await tgPost(t,'sendMessage',fd);$('#tgDurum').textContent=r.belirsiz?'Gönderildi (onay okunamadı) — grubu kontrol et.':'✅ Test mesajı gruba gitti.'}catch(e){$('#tgDurum').textContent='Hata: '+e.message}});
 function tgYukleH2C(){return window.html2canvas?Promise.resolve():new Promise((ok,no)=>{const kaynak=['https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'];let i=0;
   const dene=()=>{if(i>=kaynak.length)return no(new Error('Resim aracı yüklenemedi'));const sc=document.createElement('script');sc.src=kaynak[i++];sc.onload=()=>ok();sc.onerror=dene;document.head.appendChild(sc)};dene()})}
-async function tgGonder(){
-  const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
-  const out=$('#out'),kagitti=out.classList.contains('kagit');
-  try{await tgYukleH2C();out.classList.add('kagit');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));
+async function tgYakala(out){
+  out.classList.add('kagit');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));
     const olc=2,ust=out.getBoundingClientRect().top+scrollY;
     const cv=await html2canvas(out,{scale:olc,backgroundColor:'#fdfcf8',ignoreElements:el=>el.id==='dkart',windowWidth:document.documentElement.clientWidth});
     // kart sınırlarından böl: her parça en fazla ~2400px (Telegram tam netlik)
     const sinir=[...out.querySelectorAll(':scope > .card:not(#dkart), :scope > .kp-son')].map(el=>Math.round((el.getBoundingClientRect().top+scrollY-ust)*olc));
     const dk=out.querySelector('#dkart'),bit=dk?Math.round((dk.getBoundingClientRect().top+scrollY-ust)*olc):cv.height,MAX=2400,P=[];let bas=0;
     while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const s=sinir.filter(y=>y>bas+300&&y<=bas+MAX).pop();if(s)son=s}P.push([bas,son]);bas=son}
-    const bloblar=await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
+    return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
+}
+async function tgGonder(){
+  const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
+  const out=$('#out'),kagitti=out.classList.contains('kagit');
+  try{await tgYukleH2C();let bloblar=[];
+    if(MODE===4){const eskiR=RD_SEKME;try{for(const[key]of RD_LISTE){RD_SEKME=key;b.textContent=`Resim hazırlanıyor… ${RD_AD[key]}`;let h=await radarCalis();h=kagitSar(h,...kagitBaslik(null));out.innerHTML=h;bloblar.push(...await tgYakala(out))}}
+      finally{RD_SEKME=eskiR;let h=await radarCalis();try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}out.innerHTML=h}}
+    else bloblar=await tgYakala(out);
+    bloblar=bloblar.slice(0,10);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
-    const tgBas=MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
-    const yazi=`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}\n\n📊 PreCision-X · Oran Hafızası`;
+    const tgBas=MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
+    const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
     else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
