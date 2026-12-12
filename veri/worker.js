@@ -20,7 +20,8 @@ const IKINCI_TARAMA_SAAT = 12;      // g\u00fcn i\u00e7inde eklenen ma\u00e7lar 
 // list_matches aramalar\u0131 (\u00fclke etiketi metni)
 const ARAMALAR = ['Turkey', 'England', 'Spain', 'Italy', 'Germany', 'France', 'Greece', 'Austria',
   'Netherlands', 'Scotland', 'Saudi Arabia', 'Australia', 'Brazil', 'Argentina', 'USA', 'Poland', 'Norway', 'Finland', 'Hungary', 'Japan', 'Mexico', 'South Korea',
-  'Europe', 'Asia', 'Africa', 'South America', 'North & Central America', 'World', 'Friendly'];
+  'Europe', 'Asia', 'Africa', 'South America', 'North & Central America', 'World', 'Friendly',
+  'Switzerland']; // yeni ülkeler sona eklenir: günün taraması kaldığı yerden devam ettiği için bugün de taranır
 
 // \u00dclke ligleri: [\u00fclke etiketi, lig ad\u0131 kal\u0131b\u0131]
 const LIGLER = [
@@ -46,6 +47,7 @@ const LIGLER = [
   ['Japan', /^j1 league$/i],
   ['Mexico', /^liga mx\b/i],
   ['South Korea', /^k league 1\b/i],
+  ['Switzerland', /^super league$/i],
 ];
 // K\u0131ta / d\u00fcnya etiketleri: kad\u0131n-altya\u015f-rezerv hari\u00e7 her \u015fey (CL, EL, ECL, AFC, CAF, Libertadores, milli ma\u00e7lar...)
 const KITALAR = /^(europe|asia|africa|south america|north & central america|world|australia & oceania)$/i;
