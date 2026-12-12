@@ -969,6 +969,9 @@ async function tgYakala(out){
     while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const aday=sinir.filter(y=>y>bas+300&&y<=bas+MAX);if(aday.length){const t=bas+hedef;son=aday.reduce((a,y)=>Math.abs(y-t)<Math.abs(a-t)?y:a)}}P.push([bas,son]);bas=son}
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
+function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
+  const L=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>{const t=(x.closest('label')||x).textContent.replace(/\s+/g,' ').trim();return'✅ '+t.replace(/ %(\d+)$/,' (%$1)')});
+  return L.length?'\n\n🎯 Seçimlerim:\n'+L.join('\n'):''}
 async function tgGonder(){
   const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
   const out=$('#out'),kagitti=out.classList.contains('kagit');
@@ -979,7 +982,7 @@ async function tgGonder(){
     bloblar=bloblar.slice(0,10);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
     const tgBas=MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
-    const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}\n\n📊 PreCision-X · Oran Hafızası`;
+    const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
     else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
