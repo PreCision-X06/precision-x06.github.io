@@ -150,6 +150,8 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 <div class="mut" style="margin-bottom:8px">Bu bilgiler yalnızca bu cihazın tarayıcısında saklanır; siteye ya da GitHub'a gitmez.</div>
 <input id="tgToken" type="text" placeholder="Bot token (BotFather'dan)" autocomplete="off" spellcheck="false" style="margin-bottom:8px;-webkit-text-security:disc">
 <input id="tgChat" type="text" placeholder="Grup ID (ör. -1001234567890)" autocomplete="off" style="margin-bottom:8px">
+<input id="tgKonu" type="text" inputmode="numeric" placeholder="Konu (topic) ID — isteğe bağlı, ör. 20432" autocomplete="off" style="margin-bottom:8px">
+<div class="mut" style="margin:-4px 0 8px">Konu ID: mesaj linkindeki ortadaki sayı (t.me/c/grup/<b>KONU</b>/mesaj). Ya da linkin tamamını grup ID kutusuna yapıştır, ikisi de otomatik dolar.</div>
 <div class="kaynak" style="margin-bottom:8px"><button class="gv" id="tgBul">🔎 Grubu bul</button><button class="gv" id="tgTest">✉️ Test mesajı</button></div>
 <div id="tgBulList" class="mut" style="margin-bottom:8px"></div>
 <div class="kaynak"><button class="gv" id="tgKaydet" style="color:var(--acc2)!important">💾 Kaydet</button><button class="gv" id="tgSil">🗑 Sil</button><button class="gv" id="tgKapat">✕ Kapat</button></div>
@@ -989,16 +991,19 @@ document.querySelectorAll('.rg').forEach(b=>b.addEventListener('click',()=>{RD_S
 /* ---------- 📤 Telegram: sadece yöneticinin cihazında (token localStorage'da, kodda yok) ----------
    Ayar ekranı: siteyi sonuna #yonetici ekleyerek aç. Canlı sekmesinde analizden sonra "Gönder" düğmesi çıkar. */
 const tgOku=()=>{try{const j=JSON.parse(localStorage.getItem('px_tg')||'null');return j&&j.t&&j.c?j:null}catch(_){return null}};
+const tgKonuEkle=(fd,a)=>{if(a&&a.k)fd.append('message_thread_id',a.k);return fd};
+function tgLinkCoz(){const m=$('#tgChat').value.match(/t\.me\/c\/(\d+)(?:\/(\d+))?(?:\/(\d+))?/);if(!m)return;$('#tgChat').value='-100'+m[1];if(m[3])$('#tgKonu').value=m[2];$('#tgDurum').textContent=m[3]?'Linkten grup ve konu ID alındı.':'Linkten grup ID alındı.'}
 const tgApi=(t,m)=>'https://api.telegram.org/bot'+t+'/'+m;
 async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
-function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
+function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgKonu').value=a.k||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
 function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=2||MODE===4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?'📤 Günün Radarı\'nı gruba gönder (6 liste)':'📤 Telegram grubuna gönder (kağıt görünümü)'}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
-  try{localStorage.setItem('px_tg',JSON.stringify({t,c}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
-$('#tgSil').addEventListener('click',()=>{try{localStorage.removeItem('px_tg')}catch(_){}$('#tgToken').value='';$('#tgChat').value='';$('#tgDurum').textContent='Bu cihazdaki ayar silindi.';tgDugme()});
+  const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
+$('#tgChat').addEventListener('change',tgLinkCoz);$('#tgChat').addEventListener('paste',()=>setTimeout(tgLinkCoz,0));
+$('#tgSil').addEventListener('click',()=>{try{localStorage.removeItem('px_tg')}catch(_){}$('#tgToken').value='';$('#tgChat').value='';$('#tgKonu').value='';$('#tgDurum').textContent='Bu cihazdaki ayar silindi.';tgDugme()});
 $('#tgBul').addEventListener('click',async()=>{const t=$('#tgToken').value.trim();if(!t){$('#tgDurum').textContent='Önce token yaz.';return}
   $('#tgBulList').textContent='Aranıyor…';try{const r=await fetch(tgApi(t,'getUpdates'));const j=await r.json();if(!j.ok)throw new Error(j.description);
     const G={};(j.result||[]).forEach(u=>{const c=(u.message||u.channel_post||u.my_chat_member||u.edited_message||{}).chat;if(c&&c.type!=='private')G[c.id]=c.title||c.id});
@@ -1007,7 +1012,7 @@ $('#tgBul').addEventListener('click',async()=>{const t=$('#tgToken').value.trim(
     document.querySelectorAll('.tgg').forEach(b=>b.addEventListener('click',()=>{$('#tgChat').value=b.dataset.id;$('#tgDurum').textContent='Grup seçildi, Kaydet\'e bas.'}))}
   catch(e){$('#tgBulList').textContent='Hata: '+e.message}});
 $('#tgTest').addEventListener('click',async()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
-  const fd=new FormData();fd.append('chat_id',c);fd.append('text','✅ PreCision-X bağlantı testi');try{const r=await tgPost(t,'sendMessage',fd);$('#tgDurum').textContent=r.belirsiz?'Gönderildi (onay okunamadı) — grubu kontrol et.':'✅ Test mesajı gruba gitti.'}catch(e){$('#tgDurum').textContent='Hata: '+e.message}});
+  const fd=new FormData();fd.append('chat_id',c);tgKonuEkle(fd,{k:$('#tgKonu').value.trim().replace(/\D/g,'')});fd.append('text','✅ PreCision-X bağlantı testi');try{const r=await tgPost(t,'sendMessage',fd);$('#tgDurum').textContent=r.belirsiz?'Gönderildi (onay okunamadı) — grubu kontrol et.':'✅ Test mesajı gruba gitti.'}catch(e){$('#tgDurum').textContent='Hata: '+e.message}});
 function tgYukleH2C(){return window.html2canvas?Promise.resolve():new Promise((ok,no)=>{const kaynak=['https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'];let i=0;
   const dene=()=>{if(i>=kaynak.length)return no(new Error('Resim aracı yüklenemedi'));const sc=document.createElement('script');sc.src=kaynak[i++];sc.onload=()=>ok();sc.onerror=dene;document.head.appendChild(sc)};dene()})}
 async function tgYakala(out){
@@ -1037,7 +1042,7 @@ async function tgGonder(){
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
     const tgBas=MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'?'İddaa':'Bet365';
     const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
-    b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);
+    b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
     else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
     b.textContent='✅ Gruba gönderildi';setTimeout(()=>{b.textContent=eski},2500)}
