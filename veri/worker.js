@@ -144,7 +144,7 @@ async function arac(ctx, ad, args) {
     try {
       if (!ctx.durum.oturum[i]) await oturumAc(ctx, i);
     } catch (e) {
-      if (e.kod === 'YETKI') { ctx.sayac[i] = ANAHTAR_LIMIT; ctx.not(e.message); continue; }
+      if (e.kod === 'YETKI') { ctx.durum.bekle = ctx.durum.bekle || {}; ctx.durum.bekle[i] = ctx.now + 15 * 60e3; ctx.not(e.message + ', 15 dk sonra yeniden'); continue; }
       throw e;
     }
     const o = ctx.durum.oturum[i];
@@ -152,7 +152,7 @@ async function arac(ctx, ad, args) {
     const r = await rpc(ctx.env, ctx.keys[i], { jsonrpc: '2.0', id, method: 'tools/call', params: { name: ad, arguments: args } }, o.sid, o.pv);
     ctx.altIstek++;
     if ((r.durum === 400 || r.durum === 404) && o.sid) { delete ctx.durum.oturum[i]; continue; } // oturum d\u00fc\u015ft\u00fc
-    if (r.durum === 401 || r.durum === 403) { delete ctx.durum.oturum[i]; ctx.sayac[i] = ANAHTAR_LIMIT; ctx.not(`anahtar ${i + 1} HTTP ${r.durum}`); continue; }
+    if (r.durum === 401 || r.durum === 403) { delete ctx.durum.oturum[i]; ctx.durum.bekle = ctx.durum.bekle || {}; ctx.durum.bekle[i] = ctx.now + 15 * 60e3; ctx.not(`anahtar ${i + 1} HTTP ${r.durum} (yetki), 15 dk sonra yeniden`); continue; }
     ctx.sayac[i] = (ctx.sayac[i] || 0) + 1; ctx.butce--; ctx.kullanilan++;
     if (!r.msg) throw new CsHata('BAGLANTI', `yan\u0131t okunamad\u0131 (HTTP ${r.durum}) ${r.metin}`);
     if (r.msg.error) throw new CsHata('RPC', r.msg.error.message || JSON.stringify(r.msg.error));
