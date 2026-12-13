@@ -603,6 +603,7 @@ async function maclariYukle(){
   const[b,d,ib,id]=await Promise.all([al('/bugun'),al('/dun'),al('/iddaa_bugun'),al('/iddaa_dun')]);
   GUNLER.b=GUNLER.b||{};GUNLER.i=GUNLER.i||{};if(b)GUNLER.b.bugun=b;if(d)GUNLER.b.dun=d;if(ib)GUNLER.i.bugun=ib;if(id)GUNLER.i.dun=id;
   listeyiCiz();
+  if(MODE===4&&$('#out .rd-ttl')&&!$('#go').disabled)run(); // radar açıksa sonuçlar (✓/✗) kendiliğinden yenilensin
 }
 function macDoldur(calistir){
   const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m){$('#macnot').textContent='';return}
@@ -954,8 +955,10 @@ async function radarCalis(){
   // Her liste bağımsız: o sürpriz için günün en yüksek ihtimalli maçları (aynı maç birden fazla listede olabilir)
   // 6+: 2.5 Ü/A oranı varsa İdeal gol motoru (testte daha iyi), yoksa 1X2 v68
   const rdP=(x,key,q)=>key==='alti'&&x.id&&x.id[5]!=null?x.id[5]:x.p[q];
-  const SEC=RD_LISTE.map(([key,q,tur,adet])=>tur!=='s'?[]:R.L.map((x,j)=>[rdP(x,key,q),j]).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1]));
-  RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=R.L.map((x,j)=>[x.id?x.id[q]:-1,j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1])});
+  // Bir listede aynı ligden en fazla 2 maç
+  const ligSinir=(sira,adet)=>{const c={},o=[];for(const[,j]of sira){const x=R.L[j],lg=(x.ulke||'')+'|'+x.lig;if((c[lg]||0)>=2)continue;c[lg]=(c[lg]||0)+1;o.push(j);if(o.length>=adet)break}return o};
+  const SEC=RD_LISTE.map(([key,q,tur,adet])=>tur!=='s'?[]:ligSinir(R.L.map((x,j)=>[rdP(x,key,q),j]).sort((a,b)=>b[0]-a[0]),adet));
+  RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=ligSinir(R.L.map((x,j)=>[x.id?x.id[q]:-1,j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]),adet)});
   const gun=String(R.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:R.L.length};
   const li=RD_LISTE.findIndex(x=>x[0]===RD_SEKME),[key,q,tur]=RD_LISTE[li],TS=tur==='g'?RD_TEST.g:RD_TEST[KAYNAK],ts=TS[key],G=tur==='g'?0:R.G[q];
   const olay=(x)=>{const iy=skorAyir(x.iy),ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti')return null;const[a,b]=iy||[0,0],[c,d]=ms;
@@ -969,7 +972,7 @@ async function radarCalis(){
   if(tur==='s'){
     h+=`<div class="card"><div class="rd-ttl">${RD_AD[key]} adayları <span class="mut" style="font-weight:400">· arşiv geneli %${(G*100).toFixed(1)}</span></div>
 <table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(x=>{const pv=rdP(x,key,q);return`<tr><td>${mac(x)}</td><td>%${(pv*100).toFixed(1)}</td><td><b>${(pv/G).toFixed(1)}x</b></td><td>${son(x)}</td></tr>`}).join('')}</table>
-<div class="mut" style="margin-top:6px">Kat = bu maçın tahmini ÷ arşiv geneli. Öne çıkan maç daha sık çıkan maçtır, kesin çıkan değil.</div></div>
+<div class="mut" style="margin-top:6px">Bir listede aynı ligden en fazla 2 maç. Kat = bu maçın tahmini ÷ arşiv geneli. Öne çıkan maç daha sık çıkan maçtır, kesin çıkan değil.</div></div>
 <div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · motor sonuçları bilmeden tahmin etti</div>
 ${key==='alti'?`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda 6+ GOL</span><b>%6.7</b></div><div><span>İdeal'in günlük ilk 5'inde</span><b>%17.2</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%13.9</b></div><div><span>İlk 10'dan en az bir 6+ çıkan gün</span><b>%78</b></div></div><div class="mut" style="margin-top:4px">6+ listesi 1X2 + 2.5 Alt/Üst oranlarıyla İdeal gol motorundan (Bet365 Alt/Üst arşivi, 368 gün testi). Alt/Üst oranı olmayan maçlarda v68 V3 tahmini kullanılır.</div>`
 :`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>Radarın günlük ilk 5'inde</span><b>%${ts[1]}</b></div><div><span>Fark</span><b>${ts[2]}x daha sık</b></div></div>`}</div>`}
@@ -979,7 +982,7 @@ ${key==='alti'?`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlar
     h+=`<div class="card"><div class="rd-ttl">Günün ${RD_AD[key]} listesi · ilk ${S.length}</div>
 <table class="rd-g"><tr><th>#</th><th>Maç</th><th>İdeal</th>${pkey?'<th>Piyasa</th>':''}<th></th></tr>${S.map((x,k)=>{const[lo,hi]=wilsonA(x.id[q],x.id[3]);return`<tr><td>${k+1}</td><td>${mac(x)}</td><td><b>%${Math.round(x.id[q]*100)}</b><br><small class="mut">[${lo.toFixed(0)}-${hi.toFixed(0)}]</small></td>${pkey?`<td>${piy(x)}</td>`:''}<td>${son(x)}</td></tr>`}).join('')}</table>
 <div style="margin-top:8px">İlk 3'ün birlikte tutma olasılığı ≈ <b>%${Math.round(top3*100)}</b></div>
-<div class="mut" style="margin-top:4px">İdeal = benzer maçların ağırlıklı havuzu, [%95 güven aralığı]. ${key==='ms25'?'2.5 Üst piyasa olasılığına kalibre edildiği için ikisi yakın çıkar.':key==='kg'?'Piyasa = KG oranının marjsız olasılığı.':'3.5 Üst, 2.5 Ü/A piyasasından türetilir.'}</div></div>
+<div class="mut" style="margin-top:4px">Bir listede aynı ligden en fazla 2 maç. İdeal = benzer maçların ağırlıklı havuzu, [%95 güven aralığı]. ${key==='ms25'?'2.5 Üst piyasa olasılığına kalibre edildiği için ikisi yakın çıkar.':key==='kg'?'Piyasa = KG oranının marjsız olasılığı.':'3.5 Üst, 2.5 Ü/A piyasasından türetilir.'}</div></div>
 <div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · Bet365 Alt/Üst arşivi · motor sonuçları bilmeden seçti</div>
 <div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%${ts[1]}</b></div><div><span>Eski 1X2 radarının ilk 10'unda</span><b>%${ts[2]}</b></div><div><span>İlk 3'ün birlikte tutması</span><b>%${ts[3]}</b></div></div></div>`}
   return h}
