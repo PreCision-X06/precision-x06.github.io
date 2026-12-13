@@ -130,6 +130,7 @@ function anahtarSec(ctx) {
   const say = ctx.sayac;
   for (let k = 0; k < ctx.keys.length; k++) {
     const i = (ctx.durum.anahtar + k) % ctx.keys.length;
+    if ((ctx.durum.bekle || {})[i] > ctx.now) continue; // CortenScore günlük sınır: söylediği süre dolana kadar bekle
     if ((say[i] || 0) < ANAHTAR_LIMIT) { ctx.durum.anahtar = i; return i; }
   }
   return -1;
@@ -162,7 +163,7 @@ async function arac(ctx, ad, args) {
       const kod = (veri && veri.error) || 'HATA', mesaj = (veri && veri.message) || metin.slice(0, 200);
       if (kod === 'RATE_LIMITED') {
         const sn = (veri && veri.retryAfterSeconds) || 60;
-        if (sn > 600) { ctx.sayac[i] = ANAHTAR_LIMIT; ctx.not(`anahtar ${i + 1} g\u00fcnl\u00fck s\u0131n\u0131rda`); continue; }
+        if (sn > 600) { ctx.durum.bekle = ctx.durum.bekle || {}; ctx.durum.bekle[i] = ctx.now + sn * 1000; ctx.not(`anahtar ${i + 1} g\u00fcnl\u00fck s\u0131n\u0131rda, ${Math.round(sn / 60)} dk sonra yeniden`); continue; }
         if (sn <= 65 && (ctx.bekleme || 0) < +(ctx.env.BEKLEME_MAX || 240)) { ctx.bekleme = (ctx.bekleme || 0) + sn + 1; await new Promise(r => setTimeout(r, (sn + 1) * 1000)); deneme--; continue; }
         ctx.butce = 0; ctx.not(`dakikal\u0131k s\u0131n\u0131r, ${sn} sn`); throw new Butce();
       }
@@ -230,7 +231,9 @@ async function calis(env, simdi) {
   const durum = (await kvJson(env, 'durum')) || {};
   durum.oturum = durum.oturum || {}; durum.ligler = durum.ligler || {}; durum.log = durum.log || []; durum.anahtar = durum.anahtar || 0;
   const bugun = istTarih(now), dun = istTarih(now - 864e5);
-  if (!durum.sayac || durum.sayac.tarih !== bugun) durum.sayac = { tarih: bugun, k: {} };
+  // CortenScore kotası UTC gününe göre sıfırlanır: sayaç UTC tarihine bağlı (v2)
+  const gunUTC = new Date(now).toISOString().slice(0, 10);
+  if (!durum.sayac || durum.sayac.tarih !== gunUTC || durum.sayac.v !== 2) durum.sayac = { tarih: gunUTC, v: 2, k: {} };
   const ctx = {
     env, durum, now, keys: anahtarlar(env), sayac: durum.sayac.k, butce: +(env.BUTCE || BUTCE), kullanilan: 0, altIstek: 0, rpcId: 1,
     kirli: new Set(), takimlar: new Set((await kvJson(env, 'takimlar')) || []), takimDegisti: false,
@@ -411,7 +414,7 @@ const worker = {
         const aylar = (await kvJson(env, 'arsiv:aylar')) || [];
         return json({
           simdi: istTarih(now) + ' ' + istSaat(now), son_calisma: d.son || null,
-          anahtar_sayisi: anahtarlar(env).length, bugunku_cagri: d.sayac && d.sayac.tarih === istTarih(now) ? d.sayac.k : {},
+          anahtar_sayisi: anahtarlar(env).length, bugunku_cagri: d.sayac && d.sayac.tarih === new Date(now).toISOString().slice(0, 10) ? d.sayac.k : {}, bekleme: d.bekle || {},
           bugun: { mac: ms.length, acilisli: ms.filter(m => m.ac).length, kapanis_kilitli: ms.filter(m => m.kilit).length, biten: ms.filter(m => m.bitti).length, iptal: ms.filter(m => m.iptal).length },
           arsiv_aylari: aylar, kayit: d.log || [],
           ligler_alinan: Object.keys(d.ligler || {}).filter(k => d.ligler[k]).sort(),
