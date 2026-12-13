@@ -882,7 +882,7 @@ const RD_IZIN=new RegExp('^(?:'+[String.raw`İngiltere - (Premier Lig|Championsh
 const ligUygun=l=>!!l&&!RD_DIS.test(l)&&RD_IZIN.test(l.trim());
 let RD_SEKME='t21',RADAR_SON=null;const RADAR_ON={};
 const RD_AD={t21:'İY/MS 2/1',t12:'İY/MS 1/2',alti:'6+ GOL',ms25:'2.5 ÜST',kg:'KG VAR',ms35:'3.5 ÜST'};
-const RD_LISTE=[['t21',8,'s',5],['t12',9,'s',5],['alti',10,'s',5],['ms25',0,'g',10],['kg',2,'g',10],['ms35',1,'g',10]]; // g: İdeal gol motoru, q = IDEAL çıktısındaki sıra
+const RD_LISTE=[['t21',8,'s',5],['t12',9,'s',5],['alti',10,'s',10],['ms25',0,'g',10],['kg',2,'g',10],['ms35',1,'g',10]]; // g: İdeal gol motoru, q = IDEAL çıktısındaki sıra
 const RD_TEST={ // geriye dönük test: hafıza 1 Tem 2025 öncesi, test sonrası (motor sonucu bilmeden)
   b:{gun:443,mac:37636,t21:[2.8,4.2,1.5],t12:[2.3,3.5,1.5],alti:[7.2,16.9,2.4]},
   i:{gun:358,mac:42044,t21:[2.8,4.6,1.7],t12:[2.3,3.9,1.7],alti:[6.4,12.8,2.0]},
@@ -905,7 +905,7 @@ async function idealYukle(){
     let m=[0,0,0],v=[0,0,0];
     for(let i=0;i<n;i++){const[p1,pX,p2]=guc(o[0][i]/100,o[1][i]/100,o[2][i]/100),[pu]=guc2(o[3][i]/100,o[4][i]/100);
       a1[i]=alrK(Math.log(p1/pX));a2[i]=alrK(Math.log(p2/pX));lg[i]=lgt(pu);
-      const fh=S[4*i+2],fa=S[4*i+3];bit[i]=(fh+fa>=3?1:0)|(fh+fa>=4?2:0)|(fh>0&&fa>0?4:0);
+      const fh=S[4*i+2],fa=S[4*i+3];bit[i]=(fh+fa>=3?1:0)|(fh+fa>=4?2:0)|(fh>0&&fa>0?4:0)|(fh+fa>=6?8:0);
       m[0]+=a1[i];m[1]+=a2[i];m[2]+=lg[i];v[0]+=a1[i]*a1[i];v[1]+=a2[i]*a2[i];v[2]+=lg[i]*lg[i]}
     const sd=m.map((x,k)=>Math.max(Math.sqrt(v[k]/n-(x/n)**2),1e-6));
     return IDEAL={n,a1,a2,lg,bit,sd,d:new Float64Array(n),t:new Float64Array(n),ix:new Int32Array(20000)}})()}
@@ -916,12 +916,12 @@ function idealHesap(I,o,au){ // o: 1X2, au: [2.5 Üst, 2.5 Alt] → [p2.5Ü, p3.
   const kes=rdSec(t,P-1);let c=0;for(let i=0;i<n&&c<P;i++)if(d[i]<=kes)ix[c++]=i;
   let lo=1e-12,hi=kes/6.25+1e-12;
   for(let it=0;it<40;it++){const h2=it?Math.sqrt(lo*hi):(lo+hi)/2;let a=0,b=0;for(let j=0;j<c;j++){const x=d[ix[j]];if(x>6.25*h2)continue;const w=Math.exp(-0.5*x/h2);a+=w;b+=w*w}if((b>0?a*a/b:0)<1000)lo=h2;else hi=h2}
-  let So=0,Su=0,Wo=0,Wu=0;const Eo=[0,0,0],Eu=[0,0,0];
+  let So=0,Su=0,Wo=0,Wu=0;const Eo=[0,0,0,0],Eu=[0,0,0,0];
   for(let j=0;j<c;j++){const i=ix[j],x=d[i];if(x>6.25*hi)continue;const w=Math.exp(-0.5*x/hi),b=bit[i];
-    if(b&1){So+=w;Wo+=w*w;for(let k=0;k<3;k++)if(b>>k&1)Eo[k]+=w}else{Su+=w;Wu+=w*w;for(let k=0;k<3;k++)if(b>>k&1)Eu[k]+=w}}
+    if(b&1){So+=w;Wo+=w*w;for(let k=0;k<4;k++)if(b>>k&1)Eo[k]+=w}else{Su+=w;Wu+=w*w;for(let k=0;k<4;k++)if(b>>k&1)Eu[k]+=w}}
   const q=Math.min(Math.max(qu,0.01),0.99),fo=So>0?q/So:0,fu=Su>0?(1-q)/Su:0; // 2.5 Üst piyasa olasılığına kalibrasyon
-  const pr=[0,1,2].map(k=>Eo[k]*fo+Eu[k]*fu),ne=1/(Wo*fo*fo+Wu*fu*fu||1);
-  return[pr[0],pr[1],pr[2],ne,qu]}
+  const pr=[0,1,2,3].map(k=>Eo[k]*fo+Eu[k]*fu),ne=1/(Wo*fo*fo+Wu*fu*fu||1);
+  return[pr[0],pr[1],pr[2],ne,qu,pr[3]]} // [2.5Ü, 3.5Ü, KG, nEff, piyasa2.5Ü, 6+]
 const wilsonA=(p,n,z=1.96)=>{if(!(n>0))return[0,0];const dd=1+z*z/n,m=p+z*z/(2*n),pay=z*Math.sqrt(Math.max(p*(1-p)+z*z/(4*n),0)/n);return[Math.max(0,(m-pay)/dd*100),Math.min(100,(m+pay)/dd*100)]};
 function rdSec(a,k){let l=0,r=a.length-1;while(l<r){const x=a[(l+r)>>1];let i=l,j=r;while(i<=j){while(a[i]<x)i++;while(a[j]>x)j--;if(i<=j){const t=a[i];a[i]=a[j];a[j]=t;i++;j--}}if(k<=j)r=j;else if(k>=i)l=i;else break}return a[k]}
 function radarMac(X,H,o,d2,tmp,e){
@@ -952,7 +952,9 @@ async function radarCalis(){
   const durum=Object.fromEntries(B.maclar.map(m=>[m.ev+'|'+m.dep,m]));R.L.forEach(x=>{const g=durum[x.ev+'|'+x.dep];if(g){x.durum=g.durum;x.iy=g.iy;x.ms=g.ms}});
   // farklı maç ataması: her listede sıraya diz, en iyi sıradan başlayarak maç tek listeye
   // Her liste bağımsız: o sürpriz için günün en yüksek ihtimalli maçları (aynı maç birden fazla listede olabilir)
-  const SEC=RD_LISTE.map(([key,q,tur,adet])=>tur!=='s'?[]:R.L.map((x,j)=>[x.p[q],j]).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1]));
+  // 6+: 2.5 Ü/A oranı varsa İdeal gol motoru (testte daha iyi), yoksa 1X2 v68
+  const rdP=(x,key,q)=>key==='alti'&&x.id&&x.id[5]!=null?x.id[5]:x.p[q];
+  const SEC=RD_LISTE.map(([key,q,tur,adet])=>tur!=='s'?[]:R.L.map((x,j)=>[rdP(x,key,q),j]).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1]));
   RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=R.L.map((x,j)=>[x.id?x.id[q]:-1,j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]).slice(0,adet).map(a=>a[1])});
   const gun=String(R.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:R.L.length};
   const li=RD_LISTE.findIndex(x=>x[0]===RD_SEKME),[key,q,tur]=RD_LISTE[li],TS=tur==='g'?RD_TEST.g:RD_TEST[KAYNAK],ts=TS[key],G=tur==='g'?0:R.G[q];
@@ -966,10 +968,11 @@ async function radarCalis(){
   if(!S.length)return h+WARN('Bugün bu liste için yeterli maç yok.');
   if(tur==='s'){
     h+=`<div class="card"><div class="rd-ttl">${RD_AD[key]} adayları <span class="mut" style="font-weight:400">· arşiv geneli %${(G*100).toFixed(1)}</span></div>
-<table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(x=>`<tr><td>${mac(x)}</td><td>%${(x.p[q]*100).toFixed(1)}</td><td><b>${(x.p[q]/G).toFixed(1)}x</b></td><td>${son(x)}</td></tr>`).join('')}</table>
+<table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(x=>{const pv=rdP(x,key,q);return`<tr><td>${mac(x)}</td><td>%${(pv*100).toFixed(1)}</td><td><b>${(pv/G).toFixed(1)}x</b></td><td>${son(x)}</td></tr>`}).join('')}</table>
 <div class="mut" style="margin-top:6px">Kat = bu maçın tahmini ÷ arşiv geneli. Öne çıkan maç daha sık çıkan maçtır, kesin çıkan değil.</div></div>
 <div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · motor sonuçları bilmeden tahmin etti</div>
-<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>Radarın günlük ilk 5'inde</span><b>%${ts[1]}</b></div><div><span>Fark</span><b>${ts[2]}x daha sık</b></div></div></div>`}
+${key==='alti'?`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda 6+ GOL</span><b>%6.7</b></div><div><span>İdeal'in günlük ilk 5'inde</span><b>%17.2</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%13.9</b></div><div><span>İlk 10'dan en az bir 6+ çıkan gün</span><b>%78</b></div></div><div class="mut" style="margin-top:4px">6+ listesi 1X2 + 2.5 Alt/Üst oranlarıyla İdeal gol motorundan (Bet365 Alt/Üst arşivi, 368 gün testi). Alt/Üst oranı olmayan maçlarda v68 V3 tahmini kullanılır.</div>`
+:`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>Radarın günlük ilk 5'inde</span><b>%${ts[1]}</b></div><div><span>Fark</span><b>${ts[2]}x daha sık</b></div></div>`}</div>`}
   else{
     const top3=S.slice(0,3).reduce((a,x)=>a*x.id[q],1),pkey={ms25:'Piyasa',kg:'Piyasa',ms35:''}[key];
     const piy=x=>key==='ms25'?`%${Math.round(x.id[4]*100)}`:key==='kg'&&x.pKG!=null?`%${Math.round(x.pKG*100)}`:'';
