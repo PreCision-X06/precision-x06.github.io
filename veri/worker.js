@@ -188,26 +188,44 @@ async function oranCek(ctx, m) {
   }
 }
 
+// Ülke listesi 100 maçta kesilebiliyor (İtalya, İspanya, İngiltere... alt ligler yüzünden).
+// Kesilmeye karşı büyük ülkelerin ana ligleri ayrıca lig adıyla aranır (her tarama turunda bir kez).
+const EK_ARAMALAR = ['Serie A', 'Serie B', 'Coppa Italia', 'LaLiga', 'LaLiga2', 'Copa del Rey',
+  'Premier League', 'Championship', 'League One', 'League Two', 'FA Cup', 'EFL Cup',
+  'Bundesliga', '3. Liga', 'DFB Pokal', 'Ligue 1', 'Ligue 2', 'National', 'Coupe de France'];
+
+function listeIsle(ctx, g, r, q) {
+  const tarih = g.tarih;
+  for (const x of r.matches || []) {
+    if (x.date !== tarih) continue;
+    const lk = `${x.country} | ${x.league}`;
+    const k = kapsam(x, ctx.takimlar);
+    ctx.durum.ligler[lk] = k ? 1 : 0;
+    if (!k) continue;
+    if (k === 1 && !KITALAR.test(x.country)) { ctx.takimlar.add(x.homeTeam); ctx.takimlar.add(x.awayTeam); ctx.takimDegisti = true; }
+    const anahtar = x.homeTeam + '|' + x.awayTeam;
+    if (g.m[anahtar]) { const m0 = g.m[anahtar]; m0.id = x.match; if (x.status === 'finished' && ctx.now < m0.ko + 90 * 60e3 && !m0.supheli) { m0.supheli = 'erken bitti'; ctx.kirli.add(g.tarih); } continue; }
+    g.m[anahtar] = { id: x.match, d: x.date, s: x.time, ko: baslama(x.date, x.time), c: x.country, l: x.league,
+      h: x.homeTeam, a: x.awayTeam, q, hz: k === 2 ? 1 : 0, ac: null, gu: null, guZ: 0, kp: null, kilit: 0, iy: null, ms: null, st: x.status };
+    if (x.status === 'finished' && ctx.now < baslama(x.date, x.time) + 90 * 60e3) g.m[anahtar].supheli = 'erken bitti';
+  }
+}
+
 async function tara(ctx, g, alan) {
   const tarih = g.tarih;
   while ((g[alan] || 0) < ARAMALAR.length) {
     const q = ARAMALAR[g[alan] || 0];
     const r = await arac(ctx, 'list_matches', { date: tarih, days: 1, status: 'all', limit: 100, search: q });
     if (r.capped) ctx.not(`${tarih} "${q}" listesi 100'de kesildi`);
-    for (const x of r.matches || []) {
-      if (x.date !== tarih) continue;
-      const lk = `${x.country} | ${x.league}`;
-      const k = kapsam(x, ctx.takimlar);
-      ctx.durum.ligler[lk] = k ? 1 : 0;
-      if (!k) continue;
-      if (k === 1 && !KITALAR.test(x.country)) { ctx.takimlar.add(x.homeTeam); ctx.takimlar.add(x.awayTeam); ctx.takimDegisti = true; }
-      const anahtar = x.homeTeam + '|' + x.awayTeam;
-      if (g.m[anahtar]) { const m0 = g.m[anahtar]; m0.id = x.match; if (x.status === 'finished' && ctx.now < m0.ko + 90 * 60e3 && !m0.supheli) { m0.supheli = 'erken bitti'; ctx.kirli.add(g.tarih); } continue; }
-      g.m[anahtar] = { id: x.match, d: x.date, s: x.time, ko: baslama(x.date, x.time), c: x.country, l: x.league,
-        h: x.homeTeam, a: x.awayTeam, q, hz: k === 2 ? 1 : 0, ac: null, gu: null, guZ: 0, kp: null, kilit: 0, iy: null, ms: null, st: x.status };
-      if (x.status === 'finished' && ctx.now < baslama(x.date, x.time) + 90 * 60e3) g.m[anahtar].supheli = 'erken bitti';
-    }
+    listeIsle(ctx, g, r, q);
     g[alan] = (g[alan] || 0) + 1; ctx.kirli.add(g.tarih);
+  }
+  const ek = alan + 'E';
+  while ((g[ek] || 0) < EK_ARAMALAR.length) {
+    const q = EK_ARAMALAR[g[ek] || 0];
+    const r = await arac(ctx, 'list_matches', { date: tarih, days: 1, status: 'all', limit: 100, search: q });
+    listeIsle(ctx, g, r, q);
+    g[ek] = (g[ek] || 0) + 1; ctx.kirli.add(g.tarih);
   }
 }
 
