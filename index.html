@@ -787,7 +787,7 @@ async function oaCalis(){
   const X=await oaYukle();$('#info').textContent=X.n.toLocaleString('tr-TR')+' eşli maç (ilk + şimdiki oran)';
   let html=oaKart(m,o,k,OA_GORUS,kapanisYok);globalThis.SON=null;
   if(OA_GORUS==='p'){const r=oaHesapla(X,o,k);let p=v4Panel(X,k,'Oran Akışı · Panorama',null,r);
-    if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,X.genelHF,r.ne,'Panorama havuzundan');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
+    if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,X.genelHF,r.ne,'Panorama havuzundan').replace('<div class="card"','<div class="card tg-gizle"');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
     html+=p}
   else html+=oaMercekPanel(X,o,k);
   html+=defterKarti({kaynak:'b',mod:3,etiket:'Oran Akışı · '+(OA_GORUS==='p'?'Panorama':'Mercek'),oranlar:k,canli:null,mac:{tarih:m.tarih,saat:m.saat,ev:m.ev,dep:m.dep,lig:m.lig}});
@@ -1023,8 +1023,9 @@ async function tgYakala(out){
     const sinir=[...out.querySelectorAll(':scope > .card:not(#dkart), :scope > .kp-son')].map(el=>Math.round((el.getBoundingClientRect().top+scrollY-ust)*olc));
     const dk=out.querySelector('#dkart'),bit=dk?Math.round((dk.getBoundingClientRect().top+scrollY-ust)*olc):cv.height,MAX=2400,P=[];let bas=0;
     // parçaları eşit boya yakın kes (albümde küçük, kırpılmış parça kalmasın)
-    const adet=Math.max(1,Math.ceil(bit/MAX)),hedef=bit/adet;
-    while(bas<bit-10){let son=Math.min(bit,bas+MAX);if(son<bit){const aday=sinir.filter(y=>y>bas+300&&y<=bas+MAX);if(aday.length){const t=bas+hedef;son=aday.reduce((a,y)=>Math.abs(y-t)<Math.abs(a-t)?y:a)}}P.push([bas,son]);bas=son}
+    const TEK=3600; // bu boya kadar tek fotoğraf (Telegram hafif küçültür ama okunur), üstü eşit parçalara
+    const adet=bit<=TEK?1:Math.max(1,Math.ceil(bit/MAX)),hedef=bit/adet;
+    while(bas<bit-10){let son=adet===1?bit:Math.min(bit,bas+MAX);if(son<bit){const aday=sinir.filter(y=>y>bas+300&&y<=bas+MAX);if(aday.length){const t=bas+hedef;son=aday.reduce((a,y)=>Math.abs(y-t)<Math.abs(a-t)?y:a)}}P.push([bas,son]);bas=son}
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
 function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
