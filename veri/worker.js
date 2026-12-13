@@ -95,7 +95,8 @@ function oranlar(r) {
 class Butce extends Error {}
 class CsHata extends Error { constructor(kod, mesaj, ek) { super(kod + ': ' + mesaj); this.kod = kod; this.ek = ek || {}; } }
 
-function anahtarlar(env) { return [env.CS_KEY1, env.CS_KEY2, env.CS_KEY3].map(x => (x || '').trim()).filter(Boolean); }
+// Sıra: önce yeni anahtarlar (CS_KEY3, CS_KEY4), sonra eskiler. Reddedilen anahtar 15 dk beklemeye alınır.
+function anahtarlar(env) { return [env.CS_KEY3, env.CS_KEY4, env.CS_KEY1, env.CS_KEY2].map(x => (x || '').trim()).filter(Boolean); }
 
 async function rpc(env, key, body, sid, pv) {
   const h = { 'content-type': 'application/json', accept: 'application/json, text/event-stream', authorization: 'Bearer ' + key };
@@ -233,7 +234,8 @@ async function calis(env, simdi) {
   const bugun = istTarih(now), dun = istTarih(now - 864e5);
   // CortenScore kotası UTC gününe göre sıfırlanır: sayaç UTC tarihine bağlı (v2)
   const gunUTC = new Date(now).toISOString().slice(0, 10);
-  if (!durum.sayac || durum.sayac.tarih !== gunUTC || durum.sayac.v !== 2) durum.sayac = { tarih: gunUTC, v: 2, k: {} };
+  if (!durum.sayac || durum.sayac.v !== 3) { durum.bekle = {}; durum.oturum = {}; } // anahtar sırası değişti (v3): eski oturum/bekleme sıfırla
+  if (!durum.sayac || durum.sayac.tarih !== gunUTC || durum.sayac.v !== 3) durum.sayac = { tarih: gunUTC, v: 3, k: {} };
   const ctx = {
     env, durum, now, keys: anahtarlar(env), sayac: durum.sayac.k, butce: +(env.BUTCE || BUTCE), kullanilan: 0, altIstek: 0, rpcId: 1,
     kirli: new Set(), takimlar: new Set((await kvJson(env, 'takimlar')) || []), takimDegisti: false,

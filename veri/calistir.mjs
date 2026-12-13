@@ -13,7 +13,7 @@ fs.mkdirSync(kvDir, { recursive: true }); fs.mkdirSync(pubDir, { recursive: true
 const dosya = k => path.join(kvDir, k.replace(/[^A-Za-z0-9._-]/g, '_') + '.json');
 
 const env = {
-  CS_KEY1: process.env.CS_KEY1, CS_KEY2: process.env.CS_KEY2, CS_KEY3: process.env.CS_KEY3,
+  CS_KEY1: process.env.CS_KEY1, CS_KEY2: process.env.CS_KEY2, CS_KEY3: process.env.CS_KEY3, CS_KEY4: process.env.CS_KEY4,
   BUTCE: process.env.BUTCE || 300, BEKLEME_MAX: process.env.BEKLEME_MAX || 600,
   PX: {
     get: async k => { try { return fs.readFileSync(dosya(k), 'utf8'); } catch { return null; } },

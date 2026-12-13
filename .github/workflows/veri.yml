@@ -35,6 +35,8 @@ jobs:
         env:
           CS_KEY1: ${{ secrets.CS_KEY1 }}
           CS_KEY2: ${{ secrets.CS_KEY2 }}
+          CS_KEY3: ${{ secrets.CS_KEY3 }}
+          CS_KEY4: ${{ secrets.CS_KEY4 }}
         run: |
           cd veri-dal
           git config user.name "px-veri-bot"
