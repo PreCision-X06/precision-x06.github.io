@@ -11,6 +11,9 @@ const BUTCE = 40;                   // bir \u00e7al\u0131\u015fmada en fazla ara
 const ANAHTAR_LIMIT = 490;          // anahtar ba\u015f\u0131na g\u00fcnl\u00fck \u00e7a\u011fr\u0131 (panelde 500)
 const GUNCEL_DK = 20;               // ma\u00e7a bu kadar dakika kala g\u00fcncel (kapan\u0131\u015f aday\u0131) oran \u00e7ekilir
 const KILIT_DK = 3;                 // ba\u015flama saatinden bu kadar dakika sonra kapan\u0131\u015f kilitlenir
+const YENILE_DK = 30;               // kilitlenene kadar kapanış (güncel) oranı bu aralıkla yenilenir
+const YENILE_PENCERE_SAAT = 6;      // yenileme, başlamaya bu kadar saat kalan maçlar için yapılır
+const YENILE_TAVAN = 600;           // günlük toplam çağrı bu sayıya ulaşınca 30 dk yenilemesi durur (kilit/sonuç için pay kalır)
 const SONUC_DK = 115;               // ba\u015flama saatinden bu kadar dakika sonra skor aran\u0131r
 const SONUC_ARALIK_DK = 30;         // ayn\u0131 \u00fclke i\u00e7in skor arama aral\u0131\u011f\u0131
 const IY_BEKLE_SAAT = 6;            // \u0130Y skoru gelmezse bu kadar saat bekle
@@ -275,11 +278,17 @@ async function calis(env, simdi) {
       if (o) { m.ac = m.ac || o.ac; m.kp = o.kp; ekPazar(m, o, true); }
       m.kilit = 1; m.kZ = now;
     }
-    // 2) G\u00fcncel oran (ma\u00e7a GUNCEL_DK kala, bir kez)
-    for (const [g, m] of hepsi().filter(([, m]) => !m.kilit && !m.iptal && !m.guTam && m.ko > now && m.ko - now <= GUNCEL_DK * 60e3).sort((a, b) => a[1].ko - b[1].ko)) {
+    // 2) G\u00fcncel (kapan\u0131\u015f aday\u0131) oran: ma\u00e7a GUNCEL_DK kala bir kez + kilitlenene kadar YENILE_DK aral\u0131\u011f\u0131nda
+    const sonGun = m => !m.guTam && m.ko - now <= GUNCEL_DK * 60e3;
+    const yenile = m => m.ac && m.ko - now <= YENILE_PENCERE_SAAT * 3600e3 && now - (m.guZ || 0) >= (YENILE_DK - 1) * 60e3;
+    const gunToplam = () => Object.values(ctx.sayac).reduce((t, v) => t + (v || 0), 0);
+    for (const [g, m] of hepsi().filter(([, m]) => !m.kilit && !m.iptal && m.ko > now && (sonGun(m) || yenile(m))).sort((a, b) => a[1].ko - b[1].ko)) {
+      const son = sonGun(m);
+      if (!son && gunToplam() >= YENILE_TAVAN) continue;
       const o = await oranCek(ctx, m); ctx.kirli.add(g.tarih);
       if (o) { m.ac = m.ac || o.ac; m.gu = o.kp; m.guZ = now; ekPazar(m, o, false); }
-      m.guTam = 1;
+      else if (!son) m.guZ = now;
+      if (son) m.guTam = 1;
     }
     // 3) Tarama: 00:01'den itibaren g\u00fcn\u00fcn ma\u00e7lar\u0131, \u00f6\u011flen bir kez daha (sonradan eklenenler)
     const gb = gunler[bugun];
