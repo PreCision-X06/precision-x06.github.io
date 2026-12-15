@@ -74,7 +74,15 @@ function baslama(d, s) {
 }
 async function kvJson(env, k) { const v = await env.PX.get(k); return v ? JSON.parse(v) : null; }
 
+// Güne özel eklenen maçlar: kapsam dışı ligden olsa da o gün çekilir (t: İstanbul tarihi, q: arama metni)
+const OZEL = [
+  { t: '2026-12-15', q: 'Coppa Italia', h: /bologna/i, a: /palermo/i },
+  { t: '2026-12-15', q: 'EFL Cup', h: /manchester city|man\.? city/i, a: /bradford/i },
+];
+const ozelMi = m => OZEL.some(o => o.t === m.date && o.h.test(m.homeTeam || '') && o.a.test(m.awayTeam || ''));
+
 function kapsam(m, takimlar) {
+  if (ozelMi(m)) return 1;
   const c = m.country || '', l = m.league || '', h = m.homeTeam || '', a = m.awayTeam || '';
   const ulkeLigi = LIGLER.some(([ulke, re]) => c === ulke && re.test(l));
   if (DISLA.test(l) || DISLA.test(h) || DISLA.test(a)) return 0;
@@ -294,6 +302,14 @@ async function calis(env, simdi) {
     const gb = gunler[bugun];
     await tara(ctx, gb, 'tarama');
     if (ist(now).getUTCHours() >= IKINCI_TARAMA_SAAT) await tara(ctx, gb, 'tarama2');
+    // 3b) Güne özel maçlar: günün taraması bitmiş olsa da bir kez ayrıca aranır
+    gb.ozelQ = gb.ozelQ || [];
+    for (const q of [...new Set(OZEL.filter(o => o.t === bugun).map(o => o.q))]) {
+      if (gb.ozelQ.includes(q)) continue;
+      const r = await arac(ctx, 'list_matches', { date: bugun, days: 1, status: 'all', limit: 100, search: q });
+      listeIsle(ctx, gb, r, q);
+      gb.ozelQ.push(q); ctx.kirli.add(bugun);
+    }
     // 4) A\u00e7\u0131l\u0131\u015f oran\u0131 (her ma\u00e7 i\u00e7in bir kez)
     for (const [g, m] of hepsi().filter(([, m]) => !m.ac && !m.acDene && !m.kilit && !m.iptal).sort((a, b) => a[1].ko - b[1].ko)) {
       const o = await oranCek(ctx, m); ctx.kirli.add(g.tarih);
