@@ -78,8 +78,13 @@ async function kvJson(env, k) { const v = await env.PX.get(k); return v ? JSON.p
 const OZEL = [
   { t: '2026-12-15', q: 'Coppa Italia', h: /bologna/i, a: /palermo/i },
   { t: '2026-12-15', q: 'EFL Cup', h: /manchester city|man\.? city/i, a: /bradford/i },
+  // lig: verilirse o günkü o kupanın tüm maçları alınır
+  { t: '2026-12-16', q: 'Coppa Italia', lig: /coppa italia/i },
+  { t: '2026-12-16', q: 'EFL Cup', lig: /efl cup|carabao|league cup/i },
 ];
-const ozelMi = m => OZEL.some(o => o.t === m.date && o.h.test(m.homeTeam || '') && o.a.test(m.awayTeam || ''));
+const ozelMi = m => OZEL.some(o => o.t === m.date && (o.lig
+  ? o.lig.test(m.league || '') && !/women|u\d\d|primavera/i.test(m.league || '')
+  : o.h.test(m.homeTeam || '') && o.a.test(m.awayTeam || '')));
 
 function kapsam(m, takimlar) {
   if (ozelMi(m)) return 1;
