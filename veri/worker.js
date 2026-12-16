@@ -81,9 +81,10 @@ const OZEL = [
   // lig: verilirse o günkü o kupanın tüm maçları alınır
   { t: '2026-12-16', q: 'Coppa Italia', lig: /coppa italia/i },
   { t: '2026-12-16', q: 'EFL Cup', lig: /efl cup|carabao|league cup/i },
+  { t: '2026-12-16', q: 'Champions League Women', lig: /champions league women|women.*champions league/i, kadin: true },
 ];
 const ozelMi = m => OZEL.some(o => o.t === m.date && (o.lig
-  ? o.lig.test(m.league || '') && !/women|u\d\d|primavera/i.test(m.league || '')
+  ? o.lig.test(m.league || '') && (o.kadin || !/women|u\d\d|primavera/i.test(m.league || ''))
   : o.h.test(m.homeTeam || '') && o.a.test(m.awayTeam || '')));
 
 function kapsam(m, takimlar) {
