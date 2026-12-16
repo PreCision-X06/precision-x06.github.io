@@ -82,6 +82,11 @@ const OZEL = [
   { t: '2026-12-16', q: 'Coppa Italia', lig: /coppa italia/i },
   { t: '2026-12-16', q: 'EFL Cup', lig: /efl cup|carabao|league cup/i },
   { t: '2026-12-16', q: 'Champions League Women', lig: /champions league women|women.*champions league/i, kadin: true },
+  { t: '2026-12-16', q: "Women's Champions League", lig: /champions league women|women.*champions league|uwcl/i, kadin: true },
+  { t: '2026-12-16', q: 'UEFA Women', lig: /champions league women|women.*champions league|uwcl/i, kadin: true },
+  { t: '2026-12-16', q: 'Europe', lig: /champions league women|women.*champions league|uwcl/i, kadin: true },
+  { t: '2026-12-16', q: 'Barcelona', lig: /champions league women|women.*champions league|uwcl/i, kadin: true },
+  { t: '2026-12-16', q: 'Arsenal', lig: /champions league women|women.*champions league|uwcl/i, kadin: true },
 ];
 const ozelMi = m => OZEL.some(o => o.t === m.date && (o.lig
   ? o.lig.test(m.league || '') && (o.kadin || !/women|u\d\d|primavera/i.test(m.league || ''))
@@ -314,6 +319,7 @@ async function calis(env, simdi) {
       if (gb.ozelQ.includes(q)) continue;
       const r = await arac(ctx, 'list_matches', { date: bugun, days: 1, status: 'all', limit: 100, search: q });
       listeIsle(ctx, gb, r, q);
+      ctx.not(`Ozel arama "${q}": ${(r.matches || []).length} mac, uyan ${(r.matches || []).filter(ozelMi).length}`);
       gb.ozelQ.push(q); ctx.kirli.add(bugun);
     }
     // 4) A\u00e7\u0131l\u0131\u015f oran\u0131 (her ma\u00e7 i\u00e7in bir kez)
