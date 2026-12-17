@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import worker from './worker.js';
 import { iddaaCalis } from './iddaa.mjs';
+import { mackolikCalis } from './mackolik.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -28,6 +29,9 @@ const csKapali = String(process.env.CS_KAPALI || '') === '1';
 const sonuc = csKapali ? { kapali: 'CortenScore veri çekme kapalı (CS_KAPALI=1)' } : await worker._test.calis(env);
 console.log('çalışma:', JSON.stringify(sonuc));
 
+// CortenScore kapalıyken Bet365 maç listesi + skorlar Maçkolik'ten (oransız)
+if (csKapali) { try { console.log('maçkolik:', JSON.stringify(await mackolikCalis(kok))); } catch (e) { console.error('maçkolik hatası', e); } }
+
 // Siteye açık dosyalar
 const uc = async p => (await worker.fetch(new Request('https://yerel' + p), env, { waitUntil() {} })).text();
 const T = worker._test, simdi = Date.now();
@@ -42,5 +46,5 @@ try { console.log('iddaa:', JSON.stringify(await iddaaCalis(kok))); } catch (e) 
 
 // 40 günden eski gün dosyalarını temizle
 const sinir = T.istTarih(simdi - 40 * 864e5);
-for (const f of fs.readdirSync(kvDir)) { const m = f.match(/^(?:iddaa_)?gun_(\d{4}-\d{2}-\d{2})\.json$/); if (m && m[1] < sinir) fs.unlinkSync(path.join(kvDir, f)); }
+for (const f of fs.readdirSync(kvDir)) { const m = f.match(/^(?:iddaa_gun_|gun_|mk_skor_)(\d{4}-\d{2}-\d{2})\.json$/); if (m && m[1] < sinir) fs.unlinkSync(path.join(kvDir, f)); }
 if (sonuc && sonuc.hata) { console.error(sonuc.hata); process.exitCode = 1; }

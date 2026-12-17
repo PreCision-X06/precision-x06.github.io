@@ -1,0 +1,146 @@
+// Bet365 bülteni (geçici kaynak): Maçkolik canlı sonuçlar JSON'u
+// CortenScore kapalıyken Bet365 sekmelerine maçlar buradan gelir: lig kuralları aynı, ORAN YOK
+// (kullanıcı oranı AiScore'dan elle girer). Skorlar (İY + MS) da buradan gelir.
+// Ayrıca tüm maçların iddaa kodu -> skor eşlemesini yazar; iddaa.mjs skorları buradan birebir alır.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const URL_ = d => `https://www.mackolik.com/perform/p0/ajax/components/competition/livescores/json?sports[]=Soccer&matchDate=${d}`;
+const UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36';
+const TZ = 3 * 3600e3;
+const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
+const istSaat = ms => new Date(ms + TZ).toISOString().slice(11, 16);
+// Bu tarihten önceki gün dosyaları CortenScore verisidir, dokunulmaz
+export const BASLANGIC = '2026-12-17';
+
+// Ülke ligleri (Maçkolik Türkçe adları): [ülke, lig adı kalıbı]
+const LIGLER = [
+  ['İngiltere', /^(premier lig|championship|1\. lig|2\. lig)$/i],
+  ['İspanya', /^laliga( 2)?$/i],
+  ['İtalya', /^serie [ab]$/i],
+  ['Almanya', /^((2\. )?bundesliga|3\. lig)$/i],
+  ['Fransa', /^ligue [123]$/i],
+  ['Türkiye', /^(trendyol )?(süper lig|1\. lig)$/i],
+  ['Yunanistan', /^süper lig( 2)?$/i],
+  ['Avusturya', /^(bundesliga|2\. lig)$/i],
+  ['Hollanda', /^(eredivisie|eerste divisie)$/i],
+  ['İskoçya', /^(premiership|championship)$/i],
+  ['Suudi Arabistan', /^pro lig$/i],
+  ['Avustralya', /^a[- ]lig$/i],
+  ['Brezilya', /^(serie [ab]|brasileir)/i],
+  ['Arjantin', /^(premier lig|liga profesional|profesyonel lig)$/i],
+  ['ABD', /^mls$/i],
+  ['Polonya', /^(ekstraklasa|1\. lig)$/i],
+  ['Norveç', /^(eliteserien|1\. lig|obos)/i],
+  ['Finlandiya', /^veikkausliiga$/i],
+  ['Macaristan', /^(nb i|otp bank liga)$/i],
+  ['Japonya', /^j1 lig$/i],
+  ['Meksika', /^liga mx$/i],
+  ['Güney Kore', /^k-?lig( 1)?$/i],
+  ['İsviçre', /^süper lig$/i],
+  ['Belçika', /^pro lig$/i],
+  ['Portekiz', /^premier lig$/i],
+  ['Danimarka', /^süper lig$/i],
+  ['İsveç', /^(allsvenskan|superettan)$/i],
+];
+const KITALAR = /^(avrupa|asya|afrika|güney amerika|kuzey \/ orta amerika|dünya|okyanusya)$/i;
+const DISLA = /(kad[ıi]n|\(k\)|\bU-?\d{2}\b|genç|gençlik|amatör|rezerv|futsal|plaj|bahar şampiyonası|women)/i;
+const HAZIRLIK = /hazırlık/i, MILLI = /ülkeler|milli|dünya kupası|avrupa şampiyonası|eleme|uluslar/i;
+
+// Güne özel eklenen kupalar (kapsam dışı olsa da o gün alınır): { t: 'YYYY-MM-DD', ulke: /../, lig: /../ }
+const OZEL = [];
+
+function kapsam(ulke, lig, ev, dep, format, takimlar, tarih) {
+  if (OZEL.some(o => o.t === tarih && o.ulke.test(ulke) && o.lig.test(lig))) return 1;
+  if (DISLA.test(lig) || DISLA.test(ev) || DISLA.test(dep)) return 0;
+  if (HAZIRLIK.test(lig) && !MILLI.test(lig)) return (takimlar.has(ev) || takimlar.has(dep)) ? 2 : 0;
+  if (KITALAR.test(ulke)) return 1;
+  for (const [u, re] of LIGLER) if (ulke === u && re.test(lig) && !/cup/i.test(format)) return 1;
+  return 0;
+}
+
+// Maç durumu: bitti / iptal / oynanıyor / bekliyor
+function durumAl(x) {
+  const sub = String(x.substate || '').toLowerCase();
+  if (x.state === 'post') {
+    if (['fulltime', 'extratime', 'penalties', 'aftereextratime', 'afterextratime'].includes(sub) || x.statusBoxContent === 'MS' || x.statusBoxContent === 'UZ' || x.statusBoxContent === 'PEN') return 'bitti';
+    return 'iptal';
+  }
+  if (x.state === 'live') return 'oynaniyor';
+  if (/cancel|postpon|abandon|suspend/.test(sub)) return 'iptal';
+  return 'bekliyor';
+}
+
+export async function mackolikCalis(kok, now = Date.now()) {
+  const kv = path.join(kok, 'kv'), pub = path.join(kok, 'public');
+  const oku = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(kv, f), 'utf8')); } catch { return d; } };
+  const yaz = (f, v) => fs.writeFileSync(path.join(kv, f), JSON.stringify(v));
+  const durum = oku('mk_durum.json', { son: {}, log: [] });
+  durum.son = durum.son || {};
+  const takimlar = new Set(oku('mk_takimlar.json', []));
+  const bugun = istTarih(now), dun = istTarih(now - 864e5);
+
+  // Hangi günler indirilecek: bugün 10 dk'da bir (maç oynanıyorsa / 15 dk içinde başlıyorsa her turda),
+  // dün: biten olmayan maç kaldıkça 20 dk'da bir. 403/429 gelirse 2 saat yavaş mod (30 dk'da bir).
+  const yavas = now < (durum.yavasBitis || 0);
+  const gunler = [bugun, dun].filter(t => t >= BASLANGIC);
+  let indirilen = 0, hata = null, eklenen = 0;
+  for (const t of gunler) {
+    const g = oku(`gun_${t}.json`, null) || { tarih: t, m: {} };
+    const ms = Object.values(g.m);
+    const aktif = ms.some(m => !m.bitti && !m.iptal && m.ko - now <= 15 * 60e3 && now - m.ko < 3 * 3600e3);
+    const acik = !ms.length || ms.some(m => !m.bitti && !m.iptal);
+    const aralik = yavas ? 30 * 60e3 : t === bugun ? (aktif ? 4.5 * 60e3 : 9.5 * 60e3) : 19.5 * 60e3;
+    if (!acik && t !== bugun) continue;
+    if (now - (durum.son[t] || 0) < aralik) continue;
+    if (indirilen) await new Promise(r => setTimeout(r, 4000));
+    let j;
+    try {
+      const r = await fetch(URL_(t), { headers: { 'user-agent': UA, 'accept-language': 'tr-TR,tr;q=0.9', accept: 'application/json' } });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      j = (await r.json()).data;
+      if (!j || !j.matches) throw new Error('beklenmeyen yanıt');
+    } catch (e) {
+      hata = t + ': ' + String(e.message || e);
+      if (/HTTP 403|HTTP 429/.test(hata)) { durum.yavasBitis = now + 2 * 3600e3; hata += ' (yavaş mod 2 saat)'; }
+      break;
+    }
+    durum.son[t] = now; indirilen++;
+    const skorlar = {};
+    const yeniTakim = [];
+    for (const x of Object.values(j.matches)) {
+      const k = j.competitions[x.competitionId] || {}, ulke = (k.country || {}).name || '', lig = k.name || '';
+      const ev = (x.homeTeam || {}).name, dep = (x.awayTeam || {}).name, ko = +x.mstUtc;
+      if (!ev || !dep || !ko) continue;
+      const d = durumAl(x), sk = x.score || {};
+      const msS = sk.home !== '' && sk.home != null && sk.away !== '' && sk.away != null ? `${sk.home}-${sk.away}` : null;
+      const iyS = sk.ht && sk.ht.home != null ? `${sk.ht.home}-${sk.ht.away}` : null;
+      const supheli = d === 'bitti' && String(x.substate || '').toLowerCase() !== 'fulltime' ? 'uzatma/penaltı' : null;
+      if (x.iddaaCode) skorlar[x.iddaaCode] = { d, iy: iyS, ms: msS, supheli, ko };
+      if (istTarih(ko) !== t) continue; // gece yarısı kayan maçlar kendi gününe
+      const kp = kapsam(ulke, lig, ev, dep, k.competitionFormat || '', takimlar, t);
+      if (!kp) continue;
+      if (kp === 1 && !HAZIRLIK.test(lig) && !KITALAR.test(ulke)) yeniTakim.push(ev, dep);
+      const anahtar = ev + '|' + dep;
+      const m = g.m[anahtar] || (eklenen++, g.m[anahtar] = { id: x.id, kaynak: 'mackolik', d: t, s: istSaat(ko), ko, c: ulke, l: lig, h: ev, a: dep,
+        hz: kp === 2 ? 1 : 0, ac: null, gu: null, guZ: 0, kp: null, kilit: 0, iy: null, ms: null });
+      m.ko = ko; m.s = istSaat(ko); m.st = d; if (x.iddaaCode) m.iddaa = x.iddaaCode;
+      if (d === 'iptal') { m.iptal = 1; continue; } else delete m.iptal;
+      if (!m.kilit && now >= ko) { m.kilit = 1; m.kp = m.gu || null; m.kZ = m.guZ || null; }
+      if (d === 'oynaniyor') { if (iyS) m.iy = iyS; if (msS) m.ms = msS; }
+      if (d === 'bitti' && msS) { m.iy = iyS; m.ms = msS; m.bitti = 1; if (supheli) m.supheli = supheli; }
+    }
+    yaz(`gun_${t}.json`, g);
+    yaz(`mk_skor_${t}.json`, skorlar);
+    for (const x of yeniTakim) takimlar.add(x);
+  }
+  if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
+  yaz('mk_durum.json', durum);
+  yaz('mk_takimlar.json', [...takimlar].slice(-3000));
+  const gb = oku(`gun_${bugun}.json`, { m: {} });
+  fs.writeFileSync(path.join(pub, 'mackolik_durum.json'), JSON.stringify({
+    kaynak: 'Maçkolik (oransız, Bet365 oranı elle)', simdi: istTarih(now) + ' ' + istSaat(now), yavasMod: yavas ? 1 : 0,
+    bugun_mac: Object.values(gb.m).filter(m => !m.iptal).length, kayit: durum.log.slice(0, 15),
+  }));
+  return { indirilen, eklenen, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };
+}

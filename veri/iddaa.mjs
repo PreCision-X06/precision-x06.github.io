@@ -96,7 +96,19 @@ export async function iddaaCalis(kok, now = Date.now()) {
   // kapanış kilidi: başlama saati geçince son görülen oran
   for (const m of hepsi()) if (!m.kilit && now >= m.ko) { m.kilit = 1; m.kp = m.gu || null; m.kpAU = m.guAU || null; m.kpKG = m.guKG || null; m.kZ = m.guZ || null; }
 
-  // skorlar: CortenScore kayıtlarından eşleştir
+  // skorlar: önce Maçkolik (iddaa kodu ile birebir), sonra CortenScore kayıtlarından eşleştir
+  for (const g of Object.values(gunler)) {
+    const sk = oku(`mk_skor_${g.tarih}.json`, null), skD = oku(`mk_skor_${istTarih(Date.parse(g.tarih) - 864e5 + 12 * 3600e3)}.json`, null);
+    if (!sk && !skD) continue;
+    for (const m of Object.values(g.m)) {
+      if (m.bitti || !m.kilit) continue;
+      const k = (sk && sk[m.kod]) || (skD && skD[m.kod]); if (!k) continue;
+      m.es = 'Maçkolik #' + m.kod;
+      if (k.d === 'iptal') { m.supheli = 'iptal/ertelendi'; continue; }
+      if (k.d === 'bitti' && k.ms) { m.iy = k.iy; m.ms = k.ms; m.bitti = 1; if (k.supheli) m.supheli = k.supheli; }
+      else if (k.d === 'oynaniyor') { if (k.iy) m.iy = k.iy; }
+    }
+  }
   for (const g of Object.values(gunler)) {
     const b = oku(`gun_${g.tarih}.json`, null); if (!b) continue;
     const bm = Object.values(b.m);

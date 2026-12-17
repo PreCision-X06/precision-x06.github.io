@@ -4,19 +4,15 @@ jobs:
   k:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: veri, path: veri-dal }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
       - run: |
-          cat > k.mjs <<'JS'
-          const c = new Map();
-          for (let i = -12; i <= 1; i++) {
-            const d = new Date(Date.now() + i * 864e5).toISOString().slice(0, 10);
-            const r = await fetch('https://www.mackolik.com/perform/p0/ajax/components/competition/livescores/json?sports[]=Soccer&matchDate=' + d, { headers: { 'user-agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36' } });
-            if (!r.ok) { console.log(d, 'HTTP', r.status); continue; }
-            const j = (await r.json()).data;
-            for (const m of Object.values(j.matches)) { const k = j.competitions[m.competitionId]; if (!k) continue;
-              const key = k.country.name + ' | ' + k.name + ' | ' + k.competitionFormat; c.set(key, (c.get(key) || 0) + 1); }
-            console.log(d, Object.keys(j.matches).length);
-            await new Promise(r => setTimeout(r, 1500));
-          }
-          for (const [k, n] of [...c].sort()) console.log('LIG', n, k);
-          JS
-          node k.mjs
+          CS_KAPALI=1 node veri/calistir.mjs veri-dal
+          node -e '
+          const b=require("./veri-dal/public/bugun.json");console.log("BUGUN",b.tarih,b.maclar.length);
+          for(const m of b.maclar)console.log("M",m.saat,m.ulke,"|",m.lig,"|",m.ev,"-",m.dep,m.durum,m.iy||"",m.ms||"",m.hazirlik?"HZ":"");
+          const i=require("./veri-dal/public/iddaa_dun.json");console.log("IDDAA_DUN",i.maclar.length,i.maclar.filter(m=>m.ms).length);
+          console.log(require("fs").readFileSync("veri-dal/public/mackolik_durum.json","utf8"))'
