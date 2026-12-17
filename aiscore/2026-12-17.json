@@ -1,6 +1,6 @@
 {
  "kaynak": "aiscore",
- "guncelleme": "2026-12-17T10:26+03:00",
+ "guncelleme": "2026-12-17 14:50",
  "oranlar": {
   "Kızılyıldız|Trabzonspor": [
    2.45,
@@ -173,5 +173,16 @@
   "Mardin 1969 Spor|Sarıyer": "/match-mardin-1969-spor-sariyer/jr7owip9p8ybgq0",
   "Crewe|Salford City": "/match-crewe-alexandra-salford-city/o17pjiodrpeay7j"
  },
- "kapanis": {}
+ "kapanis": {
+  "Persib Bandung|Johor Darul": [
+   1.33,
+   4.75,
+   6.5
+  ],
+  "Preah Svay Rie|Lion City": [
+   2.7,
+   3.5,
+   2.2
+  ]
+ }
 }
