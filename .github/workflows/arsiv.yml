@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || 'betfair' }}
@@ -55,6 +56,7 @@ jobs:
           git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham && (cd ham && git checkout -q -B betfair-ham) || (git worktree add -q --orphan -b betfair-ham ham)
           python arsiv/betfair_gecmis.py ham ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
           (cd ham && git add -A && (git diff --cached --quiet || git commit -qm "betfair ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin betfair-ham) || echo "ham push yok"
+          if [ ! -f ham/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=betfair -R "${{ github.repository }}" || echo "zincir yok"; fi
           if ls ham/ham/*.json >/dev/null 2>&1; then
             cd arsiv && python buro_kur.py f ../buro_f.bin --ham ../ham/ham && cd ..
             git add buro_f.bin && (git diff --cached --quiet || (git commit -qm "arşiv: Betfair (şifreli)" && git pull -q --rebase && git push -q))

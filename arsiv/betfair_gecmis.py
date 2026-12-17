@@ -140,6 +140,7 @@ for tur in (range(0, 2), range(2, SEZON_SAYI)):  # önce son 2 sezon, sonra eski
                 sid = sezon_id(yol, b, k)
                 if sid: isle(yol, b, sid, b['sezon'][k][1])
                 else: print('sezon bulunamadı:', yol, b['sezon'][k][1], flush=True)
+if time.time() < BITIS: open(os.path.join(OUT, 'TAMAM'), 'w').write('tamam')  # her şey bitti
 durum['log'] = durum['log'][:30]; durum['son'] = f'{datetime.datetime.utcnow():%Y-%m-%d %H:%M} istek {istek[0]}'
 kaydet()
 print('istek', istek[0])
