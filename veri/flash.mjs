@@ -1,7 +1,7 @@
 // Bet365 oranları (otomatik kaynak): Flashscore'un herkese açık bülten + oran akışı
 // - Maçkolik bülteninden gelen her maçı Flashscore'daki maçla eşler (başlama saati + takım adı benzerliği)
 // - Açılış: Bet365 1X2 + 2.5 Alt/Üst + 3.5 Alt/Üst + KG Var/Yok (Flashscore'un "opening" değeri)
-// - Kapanış: maça ≤10 dk kala Bet365'in o anki oranları (maç başlayınca Maçkolik adımı kilitler)
+// - Kapanış: maça kadar 30 dk'da bir güncel oran, son 10 dk'da her durumda yeniden kontrol (maç başlayınca Maçkolik adımı kilitler)
 // - Flashscore'da Bet365 varsa oranlar oradaki gibi alınır; yoksa AiScore'dan elle girilen oranlar devreye girer (aiscore/<tarih>.json)
 // - Bwin (id 2, DE yanıtı) ve Betfair (id 429, GB yanıtı) aynı pazarlarla ayrıca toplanır: m.bw / m.bf = { ac, gu, kp, acAU, ... }
 // - Bet365'i olmayan / eşlenemeyen maçlar public/flash_durum.json'daki "elle" listesine düşer
@@ -18,7 +18,7 @@ const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', origin: 'h
 const TZ = 3 * 3600e3, DK = 60e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
 const istSaat = ms => new Date(ms + TZ).toISOString().slice(11, 16);
-const BET365 = 16, KAPANIS_DK = 10.5, ISTEK_MAX = 140;
+const BET365 = 16, KAPANIS_DK = 10.5, GUNCEL_DK = 30, ISTEK_MAX = 160;
 
 // ------------------------------------------------------------ bülten (feed) ayrıştırma
 export function feedAyristir(txt) {
@@ -145,7 +145,9 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
     }
 
     // 2) oranlar
-    for (const m of ms) {
+    // son 10 dk'daki maçlar önce (istek sınırına takılsalar bile kapanışları kaçmasın)
+    const sira = [...ms].sort((x, y) => ((x.ko - now <= KAPANIS_DK * DK && x.ko > now) ? 0 : 1) - ((y.ko - now <= KAPANIS_DK * DK && y.ko > now) ? 0 : 1) || x.ko - y.ko);
+    for (const m of sira) {
       if (!m.fs || m.bitti) continue;
       const kalan = m.ko - now;
       // maç başladıysa: kapanış gol oranlarını da kilitle (1X2'yi Maçkolik adımı kilitler)
@@ -157,7 +159,8 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       // Flashscore'da Bet365 açılışı varsa site oradaki gibi gösterir (önceden AiScore'dan girilmiş olsa da)
       if (m.fsAc && m.acFs && m.acKaynak !== 'flashscore') { m.ac = m.acFs; m.acKaynak = 'flashscore'; degisti = true; }
       if (kalan <= 0) continue;
-      const kapanisZamani = kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK;
+      // kapanış: maça kadar 30 dk'da bir güncellenir; son 10 dk'da her durumda yeniden kontrol edilir (değiştiyse yazılır)
+      const kapanisZamani = (kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK) || now - (m.fsGuZ || 0) >= GUNCEL_DK * DK;
       const ekEksik = EK_BURO.filter(b => !(m[b.k] && m[b.k].ac) && !(m[b.k + 'Yok'] >= 3));
       const acilisLazim = (!m.fsAc || ekEksik.length) && now - (m.fsDen || 0) > (yavas ? 120 : 60) * DK;
       if (!kapanisZamani && !acilisLazim) continue;
@@ -166,7 +169,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       const yan = {};
       try {
         yan.DE = j = await getir(ODDS(m.fs, 'DE'), true); o = oranCoz(j, m.fsH, m.fsA);
-        for (const b of EK_BURO) if (!yan[b.geo] && (kapanisZamani ? m[b.k] : ekEksik.includes(b))) yan[b.geo] = await getir(ODDS(m.fs, b.geo), true);
+        for (const b of EK_BURO) if (!yan[b.geo] && ((kapanisZamani && m[b.k]) || ekEksik.includes(b))) yan[b.geo] = await getir(ODDS(m.fs, b.geo), true);
       } catch (e) { if (/tur sınırı/.test(e.message)) { if (!o) break; } else { sorun(e); if (!o) break; } }
       m.fsDen = now; degisti = true;
       if (kapanisZamani) m.fsGuZ = now;
