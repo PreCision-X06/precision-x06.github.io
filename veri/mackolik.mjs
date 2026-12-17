@@ -78,12 +78,12 @@ export async function mackolikCalis(kok, now = Date.now()) {
   const durum = oku('mk_durum.json', { son: {}, log: [] });
   durum.son = durum.son || {};
   const takimlar = new Set(oku('mk_takimlar.json', []));
-  const bugun = istTarih(now), dun = istTarih(now - 864e5);
+  const bugun = istTarih(now), dun = istTarih(now - 864e5), yarin = istTarih(now + 864e5);
 
   // Hangi günler indirilecek: bugün 10 dk'da bir (maç oynanıyorsa / 15 dk içinde başlıyorsa her turda),
   // dün: biten olmayan maç kaldıkça 20 dk'da bir. 403/429 gelirse 2 saat yavaş mod (30 dk'da bir).
   const yavas = now < (durum.yavasBitis || 0);
-  const gunler = [bugun, dun];
+  const gunler = [bugun, dun, yarin];
   let indirilen = 0, hata = null, eklenen = 0;
   for (const t of gunler) {
     const sadeceSkor = t < BASLANGIC; // CortenScore günü: gün dosyasına dokunma, sadece iddaa skor eşlemesi
@@ -92,7 +92,7 @@ export async function mackolikCalis(kok, now = Date.now()) {
     if (sadeceSkor && Object.values(oku(`mk_skor_${t}.json`, {})).length && now - (durum.son[t] || 0) < 60 * 60e3) continue;
     const aktif = ms.some(m => !m.bitti && !m.iptal && m.ko - now <= 15 * 60e3 && now - m.ko < 3 * 3600e3);
     const acik = !ms.length || ms.some(m => !m.bitti && !m.iptal);
-    const aralik = yavas ? 30 * 60e3 : t === bugun ? (aktif ? 4.5 * 60e3 : 9.5 * 60e3) : 19.5 * 60e3;
+    const aralik = yavas ? 30 * 60e3 : t === bugun ? (aktif ? 4.5 * 60e3 : 9.5 * 60e3) : t === yarin ? 59.5 * 60e3 : 19.5 * 60e3;
     if (!acik && t !== bugun) continue;
     if (now - (durum.son[t] || 0) < aralik) continue;
     if (indirilen) await new Promise(r => setTimeout(r, 4000));
@@ -136,6 +136,18 @@ export async function mackolikCalis(kok, now = Date.now()) {
     yaz(`mk_skor_${t}.json`, skorlar);
     for (const x of yeniTakim) takimlar.add(x);
   }
+  // AiScore'dan okunan Bet365 açılış oranları: repo kökünde aiscore/<tarih>.json  { "Ev|Dep": [1, X, 2] }
+  let acilisEk = 0;
+  for (const t of [bugun, yarin]) {
+    let ek; try { ek = JSON.parse(fs.readFileSync(path.join('aiscore', t + '.json'), 'utf8')); } catch { continue; }
+    const g = oku(`gun_${t}.json`, null); if (!g) continue;
+    let degisti = false;
+    for (const [k, v] of Object.entries(ek.oranlar || ek)) {
+      const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
+      if (!m.ac) { m.ac = v.map(Number); m.acKaynak = 'aiscore'; degisti = true; acilisEk++; }
+    }
+    if (degisti) yaz(`gun_${t}.json`, g);
+  }
   if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
   yaz('mk_durum.json', durum);
   yaz('mk_takimlar.json', [...takimlar].slice(-3000));
@@ -144,5 +156,5 @@ export async function mackolikCalis(kok, now = Date.now()) {
     kaynak: 'Maçkolik (oransız, Bet365 oranı elle)', simdi: istTarih(now) + ' ' + istSaat(now), yavasMod: yavas ? 1 : 0,
     bugun_mac: Object.values(gb.m).filter(m => !m.iptal).length, kayit: durum.log.slice(0, 15),
   }));
-  return { indirilen, eklenen, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };
+  return { indirilen, eklenen, acilisEk, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };
 }

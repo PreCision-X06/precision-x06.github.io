@@ -611,7 +611,7 @@ function macDoldur(calistir){
   const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m){$('#macnot').textContent='';return}
   if(MODE===3){if(!m.acilis){if(!OA_EL){OA_EL=true;oaElGoster()}$('#oaIlk').value='';$('#oaSimdi').value='';$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ${ELLE_NOT} (ilk + şimdiki)`;$('#out').innerHTML='';$('#oaIlk').focus();return}$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran ${OA_EL?'aşağıya doldu, istersen değiştir':'otomatik'}`;if(OA_EL)oaElDoldur(m);if(calistir)run();return}
   let o,not;
-  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:(KAYNAK==='b'&&!m.acilis?ELLE_NOT.replace('açılış','kapanış'):'kapanış oranı henüz yok')}
+  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:(KAYNAK==='b'?ELLE_NOT.replace('açılış','kapanış'):'kapanış oranı henüz yok')}
   else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':'Bet365 açılış'):(KAYNAK==='b'?ELLE_NOT:'açılış oranı henüz yok')}
   if(MODE===2&&m.iy&&!$('#iy').value)$('#iy').value=m.iy;
   $('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat}${m.ms?' · İY '+m.iy+' MS '+m.ms:''} — ${not}`;
