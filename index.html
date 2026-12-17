@@ -586,12 +586,12 @@ async function arsivEkle(){
   try{const r=await fetch(VERI_URL+'/iddaa_arsiv.json?v='+Math.floor(Date.now()/36e5));const j=await r.json();if(Array.isArray(j)&&j.length){EKI=j;if(D3)D3=ekle(D3,EKI,11);if(D4)D4=ekle(D4,EKI,8)}}catch(e){}}
 let GUNLER={};
 const koMs=m=>{const[y,mo,d]=String(m.tarih).split('-').map(Number),[h,mi]=String(m.saat).split(':').map(Number);return Date.UTC(y,mo-1,d,h-3,mi)};
-function canliMi(m){if(m.durum==='bitti'||m.supheli||!m.acilis)return false;return Date.now()-koMs(m)<4*3600e3}
+function canliMi(m){if(m.durum==='bitti'||m.supheli||(!m.acilis&&KAYNAK==='i'))return false;return Date.now()-koMs(m)<4*3600e3}
 function listeyiCiz(){
   const sel=$('#mac');if(!sel)return;
   const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]};
   if(MODE===2)MACLAR=[...dun.maclar.map(m=>({...m,tarih:dun.tarih})),...bugun.maclar.map(m=>({...m,tarih:bugun.tarih}))].filter(canliMi);
-  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE!==3||m.acilis);
+  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE!==3||m.acilis||KAYNAK==='b');
   const gun=String(bugun.tarih||'').split('-').reverse().join('.');
   const kn=MODE===3?'🌊 Oran Akışı · Bet365':KAYNAK==='i'?'İddaa':'Bet365',bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
   sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?'(dün) ':''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
@@ -609,13 +609,14 @@ async function maclariYukle(){
 }
 function macDoldur(calistir){
   const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m){$('#macnot').textContent='';return}
-  if(MODE===3){$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran ${OA_EL?'aşağıya doldu, istersen değiştir':'otomatik'}`;if(OA_EL)oaElDoldur(m);if(calistir)run();return}
+  if(MODE===3){if(!m.acilis){if(!OA_EL){OA_EL=true;oaElGoster()}$('#oaIlk').value='';$('#oaSimdi').value='';$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ${ELLE_NOT} (ilk + şimdiki)`;$('#out').innerHTML='';$('#oaIlk').focus();return}$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran ${OA_EL?'aşağıya doldu, istersen değiştir':'otomatik'}`;if(OA_EL)oaElDoldur(m);if(calistir)run();return}
   let o,not;
-  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:'kapanış oranı henüz yok'}
-  else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':'Bet365 açılış'):'açılış oranı henüz yok'}
+  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:(KAYNAK==='b'&&!m.acilis?ELLE_NOT.replace('açılış','kapanış'):'kapanış oranı henüz yok')}
+  else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':'Bet365 açılış'):(KAYNAK==='b'?ELLE_NOT:'açılış oranı henüz yok')}
   if(MODE===2&&m.iy&&!$('#iy').value)$('#iy').value=m.iy;
   $('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat}${m.ms?' · İY '+m.iy+' MS '+m.ms:''} — ${not}`;
-  if(o){$('#q').value=fmt(o);if(calistir)run()}else{$('#q').value='';$('#out').innerHTML=''}}
+  if(o){$('#q').value=fmt(o);if(calistir)run()}else{$('#q').value='';$('#out').innerHTML='';$('#q').focus()}}
+const ELLE_NOT='✍️ Bet365 oranı şu an otomatik gelmiyor · AiScore\'dan Bet365 açılış oranını yaz (1 X 2)';
 $('#mac').addEventListener('change',e=>{SECKEY=e.target.value;$('#iy').value='';if(SECKEY)macDoldur(true);else{$('#macnot').textContent='';$('#q').value=''}});
 setInterval(maclariYukle,120000);
 
@@ -1002,6 +1003,7 @@ function radarMac(X,H,o,d2,tmp,e){
 async function radarCalis(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
   const B=(GUNLER[KAYNAK]||{}).bugun;if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
+  if(KAYNAK==='b'&&B.maclar.length&&!B.maclar.some(m=>m.acilis))return WARN('🛰️ Bet365 oranları şu an otomatik gelmiyor, maçlar oransız listeleniyor. Radar için üstten <b>İddaa</b> kaynağını seç.');
   const anahtar=KAYNAK+'|'+B.tarih;let R=RADAR_ON[anahtar];
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
     let X;if(KAYNAK==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}X=D4;INFOI='Yerel Oran Hafızası · iddaa açılış · '+D4.n.toLocaleString('tr-TR')+' maç';bilgi()}else X=D;

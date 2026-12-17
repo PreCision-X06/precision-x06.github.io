@@ -83,11 +83,13 @@ export async function mackolikCalis(kok, now = Date.now()) {
   // Hangi günler indirilecek: bugün 10 dk'da bir (maç oynanıyorsa / 15 dk içinde başlıyorsa her turda),
   // dün: biten olmayan maç kaldıkça 20 dk'da bir. 403/429 gelirse 2 saat yavaş mod (30 dk'da bir).
   const yavas = now < (durum.yavasBitis || 0);
-  const gunler = [bugun, dun].filter(t => t >= BASLANGIC);
+  const gunler = [bugun, dun];
   let indirilen = 0, hata = null, eklenen = 0;
   for (const t of gunler) {
-    const g = oku(`gun_${t}.json`, null) || { tarih: t, m: {} };
+    const sadeceSkor = t < BASLANGIC; // CortenScore günü: gün dosyasına dokunma, sadece iddaa skor eşlemesi
+    const g = sadeceSkor ? { tarih: t, m: {} } : (oku(`gun_${t}.json`, null) || { tarih: t, m: {} });
     const ms = Object.values(g.m);
+    if (sadeceSkor && Object.values(oku(`mk_skor_${t}.json`, {})).length && now - (durum.son[t] || 0) < 60 * 60e3) continue;
     const aktif = ms.some(m => !m.bitti && !m.iptal && m.ko - now <= 15 * 60e3 && now - m.ko < 3 * 3600e3);
     const acik = !ms.length || ms.some(m => !m.bitti && !m.iptal);
     const aralik = yavas ? 30 * 60e3 : t === bugun ? (aktif ? 4.5 * 60e3 : 9.5 * 60e3) : 19.5 * 60e3;
@@ -117,7 +119,7 @@ export async function mackolikCalis(kok, now = Date.now()) {
       const iyS = sk.ht && sk.ht.home != null ? `${sk.ht.home}-${sk.ht.away}` : null;
       const supheli = d === 'bitti' && String(x.substate || '').toLowerCase() !== 'fulltime' ? 'uzatma/penaltı' : null;
       if (x.iddaaCode) skorlar[x.iddaaCode] = { d, iy: iyS, ms: msS, supheli, ko };
-      if (istTarih(ko) !== t) continue; // gece yarısı kayan maçlar kendi gününe
+      if (sadeceSkor || istTarih(ko) !== t) continue; // gece yarısı kayan maçlar kendi gününe
       const kp = kapsam(ulke, lig, ev, dep, k.competitionFormat || '', takimlar, t);
       if (!kp) continue;
       if (kp === 1 && !HAZIRLIK.test(lig) && !KITALAR.test(ulke)) yeniTakim.push(ev, dep);
@@ -130,7 +132,7 @@ export async function mackolikCalis(kok, now = Date.now()) {
       if (d === 'oynaniyor') { if (iyS) m.iy = iyS; if (msS) m.ms = msS; }
       if (d === 'bitti' && msS) { m.iy = iyS; m.ms = msS; m.bitti = 1; if (supheli) m.supheli = supheli; }
     }
-    yaz(`gun_${t}.json`, g);
+    if (!sadeceSkor) yaz(`gun_${t}.json`, g);
     yaz(`mk_skor_${t}.json`, skorlar);
     for (const x of yeniTakim) takimlar.add(x);
   }
