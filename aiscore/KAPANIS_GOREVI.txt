@@ -1,0 +1,11 @@
+You are reading Bet365 CLOSING 1X2 odds (10 minutes before kickoff) for the PreCision-X site (owner Eray, Turkish speaker). Slot: date D=__D__, kickoff time S=__S__ (Istanbul).
+
+1. Attach repo PreCision-X06/precision-x06.github.io with push access (add_repo) and clone it (shallow).
+2. Read `kv/gun_D.json` from the `veri` branch (`git fetch --depth 1 origin veri`, then `git show FETCH_HEAD:kv/gun_D.json`). Targets = entries in `m` whose `s` equals S and which are not `iptal`. Read `aiscore/D.json` on main (may not exist); its `linkler` object maps "Home|Away" -> AiScore path `/match-<slug>/<id>`; skip targets already present in its `kapanis` object.
+3. For each target, with the cloud browser (mcp__remote-browser__ tools) as a normal visitor — never sign in, no VPN/proxy tricks, ~3 seconds between pages:
+   - If no link is stored, open https://www.aiscore.com/YYYYMMDD (D without dashes) once and use browser_snapshot `find` with a distinctive team-name word to locate `/match-<slug>/<id>`; check the kickoff time (AiScore shows UTC; Istanbul = UTC+3). If not confident, skip.
+   - Open https://www.aiscore.com<link>/odds . In the bet365 block there are two 1X2 lines: first = "Opening odds", SECOND = "Pre-match odds". Take the SECOND line (pre-match) as closing odds [1, X, 2]. Also, if the stored opening odds for that key are missing in `oranlar`, save the first line into `oranlar` too.
+   - If the match has already kicked off by the time you read it, still take the pre-match line (it is frozen at kickoff).
+4. Merge into `aiscore/D.json` (create if missing; never drop existing keys): {"kaynak":"aiscore","oranlar":{...},"kapanis":{"Home|Away":[o1,ox,o2]},"linkler":{...}} — keys EXACTLY as in kv/gun_D.json. git pull --rebase, commit "AiScore kapanış D S (N maç)", push to main (retry once on conflict). Change no other file.
+5. If AiScore blocks the browser (403/captcha/empty) on 3 pages in a row, stop, save what you have and say so in one Turkish sentence.
+6. End with one short Turkish SendUserMessage: "Kapanış S: N/M maç alındı" plus skipped match names if any.
