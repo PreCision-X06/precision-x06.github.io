@@ -75,7 +75,9 @@ const ING = {
 const ingLig = (c, l) => ING[c + '|' + l] || [c, l];
 
 // Güne özel eklenen kupalar (kapsam dışı olsa da o gün alınır): { t: 'YYYY-MM-DD', ulke: /../, lig: /../ }
-const OZEL = [];
+const OZEL = [
+  { t: '2026-12-17', ulke: /^Norveç$/, lig: /eliteserien play-off/i },
+];
 
 function kapsam(ulke, lig, ev, dep, format, takimlar, tarih) {
   if (OZEL.some(o => o.t === tarih && o.ulke.test(ulke) && o.lig.test(lig))) return 1;
