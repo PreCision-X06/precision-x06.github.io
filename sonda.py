@@ -1,30 +1,20 @@
-import json, re, os, requests
-os.makedirs('sonuc6', exist_ok=True)
-H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Referer': 'https://www.flashscore.com/'}
-F = dict(H); F['x-fsign'] = 'SW9D1eZo'
-out = {}
-t = requests.get('https://www.flashscore.com/football/england/premier-league-2024-2025/results/', headers=H, timeout=30).text
-ids = set(re.findall(r'AA÷([A-Za-z0-9]{8})', t))
-base = 'https://global.flashscore.ninja/2/x/feed/'
-cs = []
-for a in ['dYlOSQOD', 'xjLzNo5G', 'lAkHuyP3']:
-    for mid in ['184_', '']:
-        for p in ['1', '2', '0']:
-            cs.append(f'tr_1_198_{a}_{mid}{p}_3_en_1')
-for c in cs:
-    try:
-        rr = requests.get(base + c, headers=F, timeout=30); x = set(re.findall(r'AA÷([A-Za-z0-9]{8})', rr.text))
-        out[c] = [rr.status_code, len(rr.text), len(x), len(x - ids)]
-    except Exception as e: out[c] = repr(e)
-# js dosyalarinda feed kalibi ara
-js = re.findall(r'src="(https://static\.flashscore\.com/res/_fs/build/[^"]+\.js)"', t)
-out['js'] = js[:20]
-bul = {}
-for u in js[:25]:
-    try:
-        s = requests.get(u, headers=H, timeout=30).text
-        for m in re.finditer(r'"tr_"|\'tr_\'|`tr_|tr_\$\{|"tr"', s):
-            bul.setdefault(u.split('/')[-1], []).append(s[max(0, m.start()-300):m.start()+300])
-    except Exception as e: pass
-out['js_tr'] = {k: v[:3] for k, v in bul.items()}
-json.dump(out, open('sonuc6/ozet.json', 'w'), indent=1, ensure_ascii=False)
+# football-data.co.uk: 20 lig, 2012/13-2026/27 sezonları → korner arşivi (test için)
+import io, os, time, requests, pandas as pd
+os.makedirs('kor_veri', exist_ok=True)
+LIG = "E0 E1 E2 E3 EC SC0 SC1 D1 D2 I1 I2 SP1 SP2 F1 F2 N1 B1 P1 T1 G1".split()
+SEZ = [f"{y%100:02d}{(y+1)%100:02d}" for y in range(2012, 2027)]
+P = []
+for s in SEZ:
+    for l in LIG:
+        try:
+            r = requests.get(f"https://www.football-data.co.uk/mmz4281/{s}/{l}.csv", timeout=30)
+            if r.status_code != 200: print('yok', s, l, r.status_code); continue
+            d = pd.read_csv(io.StringIO(r.content.decode('latin-1')), on_bad_lines='skip'); d['Lig'] = l; d['Sezon'] = s; P.append(d)
+        except Exception as e: print('hata', s, l, e)
+        time.sleep(0.2)
+df = pd.concat(P, ignore_index=True)
+keep = [c for c in ['Lig','Sezon','Date','Time','HomeTeam','AwayTeam','FTHG','FTAG','HTHG','HTAG','HS','AS','HST','AST','HC','AC',
+        'B365H','B365D','B365A','AvgH','AvgD','AvgA','BbAvH','BbAvD','BbAvA','B365>2.5','B365<2.5','Avg>2.5','Avg<2.5','BbAv>2.5','BbAv<2.5',
+        'B365CH','B365CD','B365CA','B365C>2.5','B365C<2.5'] if c in df.columns]
+df[keep].to_csv('kor_veri/fd_korner.csv.gz', index=False)
+print(len(df), df.groupby('Lig').HC.count().to_dict())
