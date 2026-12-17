@@ -1,0 +1,8 @@
+Teşhis çalıştırması - 2026-12-17 07:11 UTC
+1. ToolSearch "remote-browser browser_navigate": eşleşme yok. ToolSearch "add_repo create_trigger": eşleşme yok (create_trigger zaten yüklü).
+   mcp__remote-browser__browser_navigate: YOK
+   mcp__claude-code-remote__add_repo: YOK
+   mcp__claude-code-remote__create_trigger: VAR
+2. add_repo: araç yok, çağrılamadı. Depo zaten çalışma dizininde klonlu (origin PreCision-X06/precision-x06.github.io); ayrıca klon gerekmedi.
+3. Tarayıcı aracı yok - aiscore sayfası açılamadı (başlık/bet365 satırı kontrol edilemedi).
+4. Bu dosya yazıldı; commit + push sonucu aşağıdaki gibi.
