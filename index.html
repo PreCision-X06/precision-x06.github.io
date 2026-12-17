@@ -1022,11 +1022,13 @@ async function radarCalis(){
   // farklı maç ataması: her listede sıraya diz, en iyi sıradan başlayarak maç tek listeye
   // Her liste bağımsız: o sürpriz için günün en yüksek ihtimalli maçları (aynı maç birden fazla listede olabilir)
   // 6+: 2.5 Ü/A oranı varsa İdeal gol motoru (testte daha iyi), yoksa 1X2 v68
+  // 2.5/3.5/KG: 2.5 Ü/A oranı varsa İdeal gol motoru, yoksa 1X2 v68 (x.p: 5=2.5Ü, 6=3.5Ü, 7=KG)
+  const RD_GQ={ms25:5,ms35:6,kg:7},rdG=(x,key,q)=>x.id?x.id[q]:(x.p?x.p[RD_GQ[key]]:-1);
   const rdP=(x,key,q)=>key==='alti'&&x.id&&x.id[5]!=null?x.id[5]:x.p[q];
   // Lig sınırı yok: en yüksek ihtimalli maçlar, ligine bakılmadan
   const ligSinir=(sira,adet)=>sira.slice(0,adet).map(a=>a[1]);
   const SEC=RD_LISTE.map(([key,q,tur,adet])=>tur!=='s'?[]:ligSinir(R.L.map((x,j)=>[rdP(x,key,q),j]).sort((a,b)=>b[0]-a[0]),adet));
-  RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=ligSinir(R.L.map((x,j)=>[x.id?x.id[q]:-1,j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]),adet)});
+  RD_LISTE.forEach(([key,q,tur,adet],li)=>{if(tur!=='g')return;SEC[li]=ligSinir(R.L.map((x,j)=>[rdG(x,key,q),j]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]),adet)});
   const gun=String(R.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:R.L.length};
   const li=RD_LISTE.findIndex(x=>x[0]===RD_SEKME),[key,q,tur]=RD_LISTE[li],TS=tur==='g'?RD_TEST.g:RD_TEST[KAYNAK],ts=TS[key],G=tur==='g'?0:R.G[q];
   const olay=(x)=>{const iy=skorAyir(x.iy),ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti')return null;const[a,b]=iy||[0,0],[c,d]=ms;
@@ -1045,11 +1047,11 @@ async function radarCalis(){
 ${key==='alti'?`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda 6+ GOL</span><b>%6.7</b></div><div><span>İdeal'in günlük ilk 5'inde</span><b>%17.2</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%13.9</b></div><div><span>İlk 10'dan en az bir 6+ çıkan gün</span><b>%78</b></div></div><div class="mut" style="margin-top:4px">6+ listesi 1X2 + 2.5 Alt/Üst oranlarıyla İdeal gol motorundan (Bet365 Alt/Üst arşivi, 368 gün testi). Alt/Üst oranı olmayan maçlarda v68 V3 tahmini kullanılır.</div>`
 :`<div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>Radarın günlük ilk 5'inde</span><b>%${ts[1]}</b></div><div><span>Fark</span><b>${ts[2]}x daha sık</b></div></div>`}</div>`}
   else{
-    const top3=S.slice(0,3).reduce((a,x)=>a*x.id[q],1),pkey={ms25:'Piyasa',kg:'Piyasa',ms35:''}[key];
-    const piy=x=>key==='ms25'?`%${Math.round(x.id[4]*100)}`:key==='kg'&&x.pKG!=null?`%${Math.round(x.pKG*100)}`:'';
+    const pg=x=>rdG(x,key,q),nV=S.filter(x=>!x.id).length,top3=S.slice(0,3).reduce((a,x)=>a*pg(x),1),pkey={ms25:'Piyasa',kg:'Piyasa',ms35:''}[key];
+    const piy=x=>!x.id?'':key==='ms25'?`%${Math.round(x.id[4]*100)}`:key==='kg'&&x.pKG!=null?`%${Math.round(x.pKG*100)}`:'';
     h+=`<div class="card"><div class="rd-ttl">Günün ${RD_AD[key]} listesi · ilk ${S.length}</div>
-<table class="rd-g"><tr><th>#</th><th>Maç</th><th>İdeal</th>${pkey?'<th>Piyasa</th>':''}<th></th></tr>${S.map((x,k)=>{const[lo,hi]=wilsonA(x.id[q],x.id[3]);return`<tr><td>${k+1}</td><td>${mac(x)}</td><td><b>%${Math.round(x.id[q]*100)}</b><br><small class="mut">[${lo.toFixed(0)}-${hi.toFixed(0)}]</small></td>${pkey?`<td>${piy(x)}</td>`:''}<td>${son(x)}</td></tr>`}).join('')}</table>
-<div style="margin-top:8px">İlk 3'ün birlikte tutma olasılığı ≈ <b>%${Math.round(top3*100)}</b></div>
+<table class="rd-g"><tr><th>#</th><th>Maç</th><th>Tahmin</th>${pkey?'<th>Piyasa</th>':''}<th></th></tr>${S.map((x,k)=>{const ci=x.id?(([lo,hi])=>`[${lo.toFixed(0)}-${hi.toFixed(0)}]`)(wilsonA(x.id[q],x.id[3])):'v68 1X2';return`<tr><td>${k+1}</td><td>${mac(x)}</td><td><b>%${Math.round(pg(x)*100)}</b><br><small class="mut">${ci}</small></td>${pkey?`<td>${piy(x)}</td>`:''}<td>${son(x)}</td></tr>`}).join('')}</table>
+${nV?`<div class="mut" style="margin-top:6px">${nV} maçta 2.5 Alt/Üst oranı olmadığı için tahmin 1X2 açılış oranlarından (v68 V3) yapıldı.</div>`:''}<div style="margin-top:8px">İlk 3'ün birlikte tutma olasılığı ≈ <b>%${Math.round(top3*100)}</b></div>
 <div class="mut" style="margin-top:4px">İdeal = benzer maçların ağırlıklı havuzu, [%95 güven aralığı]. ${key==='ms25'?'2.5 Üst piyasa olasılığına kalibre edildiği için ikisi yakın çıkar.':key==='kg'?'Piyasa = KG oranının marjsız olasılığı.':'3.5 Üst, 2.5 Ü/A piyasasından türetilir.'}</div></div>
 <div class="card"><div class="rd-ttl">📈 Geriye dönük test</div><div class="mut">${TS.gun} gün · ${TS.mac.toLocaleString('tr-TR')} maç · Bet365 Alt/Üst arşivi · motor sonuçları bilmeden seçti</div>
 <div class="g g1" style="margin-top:6px"><div><span>Tüm maçlarda ${RD_AD[key]}</span><b>%${ts[0]}</b></div><div><span>İdeal'in günlük ilk 10'unda</span><b>%${ts[1]}</b></div><div><span>Eski 1X2 radarının ilk 10'unda</span><b>%${ts[2]}</b></div><div><span>İlk 3'ün birlikte tutması</span><b>%${ts[3]}</b></div></div></div>`}
