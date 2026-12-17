@@ -401,6 +401,9 @@ async function calis(env, simdi) {
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, OPTIONS' };
 const json = (v, ek = {}) => new Response(typeof v === 'string' ? v : JSON.stringify(v), { headers: { 'content-type': 'application/json; charset=utf-8', ...CORS, ...ek } });
 
+const buroAlan = (m, b) => b ? { acilis: b.ac || null, kapanis: m.kilit ? (b.kp || null) : (b.gu || null),
+  acilisAltUst: b.acAU || null, kapanisAltUst: m.kilit ? (b.kpAU || null) : (b.guAU || null),
+  acilisKG: b.acKG || null, kapanisKG: m.kilit ? (b.kpKG || null) : (b.guKG || null) } : null;
 function gunListesi(g, now) {
   return Object.values(g.m).filter(m => !m.iptal).sort((a, b) => a.ko - b.ko || a.l.localeCompare(b.l)).map(m => ({
     saat: m.s, ulke: m.c, lig: m.l, ev: m.h, dep: m.a, hazirlik: m.hz || 0,
@@ -410,9 +413,7 @@ function gunListesi(g, now) {
     acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
     acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
     acilisKaynak: m.acKaynak || null,
-    bwin: m.bw ? { acilis: m.bw.ac || null, kapanis: m.kilit ? (m.bw.kp || null) : (m.bw.gu || null),
-      acilisAltUst: m.bw.acAU || null, kapanisAltUst: m.kilit ? (m.bw.kpAU || null) : (m.bw.guAU || null),
-      acilisKG: m.bw.acKG || null, kapanisKG: m.kilit ? (m.bw.kpKG || null) : (m.bw.guKG || null) } : null,
+    bwin: buroAlan(m, m.bw), betfair: buroAlan(m, m.bf),
     iy: m.iy, ms: m.ms, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null,
   }));
 }
