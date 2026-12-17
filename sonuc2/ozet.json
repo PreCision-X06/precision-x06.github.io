@@ -1,0 +1,1076 @@
+{
+ "flash_geo": {
+  "TR": {
+   "kod": 200,
+   "boy": 57433,
+   "ids": [
+    "417"
+   ],
+   "adlar": [
+    [
+     "417",
+     "1xBet"
+    ]
+   ]
+  },
+  "GB": {
+   "kod": 200,
+   "boy": 845678,
+   "ids": [
+    "1009",
+    "1281",
+    "14",
+    "15",
+    "16",
+    "21",
+    "26",
+    "263",
+    "28",
+    "429",
+    "60",
+    "625",
+    "71",
+    "74",
+    "76",
+    "807",
+    "841",
+    "895",
+    "979",
+    "981",
+    "983"
+   ],
+   "adlar": [
+    [
+     "1009",
+     "SpreadEX"
+    ],
+    [
+     "1281",
+     "BetMGM.uk"
+    ],
+    [
+     "14",
+     "10bet"
+    ],
+    [
+     "15",
+     "William Hill"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "21",
+     "Betfred"
+    ],
+    [
+     "26",
+     "Betway"
+    ],
+    [
+     "263",
+     "BetUK"
+    ],
+    [
+     "28",
+     "Ladbrokes"
+    ],
+    [
+     "429",
+     "Betfair"
+    ],
+    [
+     "60",
+     "Paddy Power"
+    ],
+    [
+     "625",
+     "Unibetuk"
+    ],
+    [
+     "71",
+     "Coral"
+    ],
+    [
+     "74",
+     "Skybet"
+    ],
+    [
+     "76",
+     "BetVictor"
+    ],
+    [
+     "841",
+     "Midnite"
+    ],
+    [
+     "895",
+     "7BetUK"
+    ],
+    [
+     "979",
+     "Betano.co.uk"
+    ],
+    [
+     "981",
+     "Talksportbet"
+    ],
+    [
+     "983",
+     "Parimatch.uk"
+    ]
+   ]
+  },
+  "DE": {
+   "kod": 200,
+   "boy": 256232,
+   "ids": [
+    "1",
+    "16",
+    "194",
+    "2",
+    "645",
+    "658",
+    "759",
+    "903"
+   ],
+   "adlar": [
+    [
+     "1",
+     "Interwetten"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "194",
+     "Oddset.de"
+    ],
+    [
+     "2",
+     "bwin"
+    ],
+    [
+     "658",
+     "Betano.de"
+    ],
+    [
+     "759",
+     "Neobet"
+    ],
+    [
+     "903",
+     "Winamax.de"
+    ]
+   ]
+  },
+  "IT": {
+   "kod": 200,
+   "boy": 351241,
+   "ids": [
+    "1273",
+    "159",
+    "188",
+    "199",
+    "322",
+    "335",
+    "372",
+    "419",
+    "467",
+    "53",
+    "773",
+    "823",
+    "897"
+   ],
+   "adlar": [
+    [
+     "1273",
+     "Marathonbet.it"
+    ],
+    [
+     "159",
+     "Sisal"
+    ],
+    [
+     "188",
+     "GoldBet"
+    ],
+    [
+     "199",
+     "SNAI"
+    ],
+    [
+     "322",
+     "Eurobet.it"
+    ],
+    [
+     "335",
+     "Lottomatica"
+    ],
+    [
+     "372",
+     "WilliamHill.it"
+    ],
+    [
+     "419",
+     "bet365.it"
+    ],
+    [
+     "467",
+     "Planetwin365"
+    ],
+    [
+     "53",
+     "bwin.it"
+    ],
+    [
+     "773",
+     "BetssonIT"
+    ],
+    [
+     "823",
+     "BetflagIT"
+    ],
+    [
+     "897",
+     "Netwin"
+    ]
+   ]
+  },
+  "ES": {
+   "kod": 200,
+   "boy": 434490,
+   "ids": [
+    "1",
+    "1087",
+    "1121",
+    "15",
+    "16",
+    "26",
+    "406",
+    "457",
+    "526",
+    "991"
+   ],
+   "adlar": [
+    [
+     "1",
+     "Interwetten"
+    ],
+    [
+     "1087",
+     "Codere"
+    ],
+    [
+     "1121",
+     "Retabet"
+    ],
+    [
+     "15",
+     "William Hill"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "26",
+     "Betway"
+    ],
+    [
+     "406",
+     "Sportium.es"
+    ],
+    [
+     "457",
+     "Luckia.es"
+    ],
+    [
+     "526",
+     "Speedybet.es"
+    ],
+    [
+     "991",
+     "Versus.es"
+    ]
+   ]
+  },
+  "CY": {
+   "kod": 200,
+   "boy": 188347,
+   "ids": [
+    "16",
+    "632",
+    "656"
+   ],
+   "adlar": [
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "632",
+     "Novibet"
+    ],
+    [
+     "656",
+     "Stoiximan.cy"
+    ]
+   ]
+  },
+  "IE": {
+   "kod": 200,
+   "boy": 370330,
+   "ids": [
+    "1005",
+    "1009",
+    "16",
+    "26",
+    "417",
+    "60",
+    "625",
+    "632",
+    "841"
+   ],
+   "adlar": [
+    [
+     "1005",
+     "1xBet.ie"
+    ],
+    [
+     "1009",
+     "SpreadEX"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "26",
+     "Betway"
+    ],
+    [
+     "60",
+     "Paddy Power"
+    ],
+    [
+     "625",
+     "Unibetuk"
+    ],
+    [
+     "632",
+     "Novibet"
+    ],
+    [
+     "841",
+     "Midnite"
+    ]
+   ]
+  },
+  "MT": {
+   "kod": 200,
+   "boy": 175681,
+   "ids": [
+    "15",
+    "16",
+    "2"
+   ],
+   "adlar": [
+    [
+     "15",
+     "William Hill"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "2",
+     "bwin"
+    ]
+   ]
+  },
+  "AT": {
+   "kod": 200,
+   "boy": 202724,
+   "ids": [
+    "16",
+    "2",
+    "3",
+    "825"
+   ],
+   "adlar": [
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "2",
+     "bwin"
+    ],
+    [
+     "3",
+     "bet-at-home"
+    ],
+    [
+     "825",
+     "Admiralat"
+    ]
+   ]
+  },
+  "GR": {
+   "kod": 200,
+   "boy": 306173,
+   "ids": [
+    "1",
+    "16",
+    "409",
+    "632",
+    "873",
+    "961"
+   ],
+   "adlar": [
+    [
+     "1",
+     "Interwetten"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "409",
+     "Stoiximan.gr"
+    ],
+    [
+     "632",
+     "Novibet"
+    ],
+    [
+     "873",
+     "Bwin.gr"
+    ],
+    [
+     "961",
+     "PameStoixima"
+    ]
+   ]
+  },
+  "DK": {
+   "kod": 200,
+   "boy": 303788,
+   "ids": [
+    "1301",
+    "16",
+    "490",
+    "5",
+    "535",
+    "620",
+    "653",
+    "879"
+   ],
+   "adlar": [
+    [
+     "1301",
+     "Stake.dk"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "490",
+     "Bwin.dk"
+    ],
+    [
+     "535",
+     "MrGreen"
+    ],
+    [
+     "620",
+     "Unibetdk"
+    ],
+    [
+     "653",
+     "Expektdk"
+    ],
+    [
+     "879",
+     "Betano.dk"
+    ]
+   ]
+  },
+  "SE": {
+   "kod": 200,
+   "boy": 403219,
+   "ids": [
+    "1085",
+    "1199",
+    "1209",
+    "16",
+    "468",
+    "535",
+    "624",
+    "652"
+   ],
+   "adlar": [
+    [
+     "1085",
+     "BetMGM.se"
+    ],
+    [
+     "1199",
+     "1x2"
+    ],
+    [
+     "1209",
+     "Dbet"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "468",
+     "Coolbet"
+    ],
+    [
+     "535",
+     "MrGreen"
+    ],
+    [
+     "624",
+     "Unibetse"
+    ],
+    [
+     "652",
+     "Expektse"
+    ]
+   ]
+  },
+  "AU": {
+   "kod": 200,
+   "boy": 109891,
+   "ids": [
+    "16",
+    "628"
+   ],
+   "adlar": [
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "628",
+     "Unibetau"
+    ]
+   ]
+  },
+  "CA": {
+   "kod": 200,
+   "boy": 307682,
+   "ids": [
+    "1015",
+    "1235",
+    "1315",
+    "16",
+    "19",
+    "417",
+    "76",
+    "899",
+    "997"
+   ],
+   "adlar": [
+    [
+     "1015",
+     "Roobet"
+    ],
+    [
+     "1235",
+     "Golissimo"
+    ],
+    [
+     "1315",
+     "Bet99.ca"
+    ],
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "19",
+     "Sports Interaction"
+    ],
+    [
+     "417",
+     "1xBet"
+    ],
+    [
+     "76",
+     "BetVictor"
+    ],
+    [
+     "997",
+     "Stake.com"
+    ]
+   ]
+  },
+  "MX": {
+   "kod": 200,
+   "boy": 334347,
+   "ids": [
+    "1041",
+    "1087",
+    "1113",
+    "26",
+    "417",
+    "631",
+    "632",
+    "945"
+   ],
+   "adlar": [
+    [
+     "1041",
+     "Sportium.mx"
+    ],
+    [
+     "1087",
+     "Codere"
+    ],
+    [
+     "1113",
+     "Winpot"
+    ],
+    [
+     "26",
+     "Betway"
+    ],
+    [
+     "417",
+     "1xBet"
+    ],
+    [
+     "631",
+     "Calientemx"
+    ],
+    [
+     "632",
+     "Novibet"
+    ],
+    [
+     "945",
+     "Betboom.mx"
+    ]
+   ]
+  },
+  "BR": {
+   "kod": 200,
+   "boy": 328,
+   "ids": [],
+   "adlar": []
+  },
+  "NG": {
+   "kod": 200,
+   "boy": 76764,
+   "ids": [
+    "417",
+    "509",
+    "849"
+   ],
+   "adlar": [
+    [
+     "417",
+     "1xBet"
+    ],
+    [
+     "509",
+     "Bet9ja"
+    ],
+    [
+     "849",
+     "Betking"
+    ]
+   ]
+  },
+  "IN": {
+   "kod": 200,
+   "boy": 57613,
+   "ids": [
+    "417"
+   ],
+   "adlar": [
+    [
+     "417",
+     "1xBet"
+    ]
+   ]
+  },
+  "BG": {
+   "kod": 200,
+   "boy": 149852,
+   "ids": [
+    "16",
+    "663",
+    "751"
+   ],
+   "adlar": [
+    [
+     "16",
+     "bet365"
+    ],
+    [
+     "663",
+     "Betano.bg"
+    ],
+    [
+     "751",
+     "Winbet"
+    ]
+   ]
+  },
+  "CZ": {
+   "kod": 200,
+   "boy": 188008,
+   "ids": [
+    "45",
+    "46",
+    "49",
+    "657"
+   ],
+   "adlar": [
+    [
+     "45",
+     "Chance.cz"
+    ],
+    [
+     "46",
+     "iFortuna.cz"
+    ],
+    [
+     "49",
+     "Tipsport.cz"
+    ],
+    [
+     "657",
+     "Betano.cz"
+    ]
+   ]
+  },
+  "PL": {
+   "kod": 200,
+   "boy": 241480,
+   "ids": [
+    "163",
+    "165",
+    "502",
+    "539",
+    "572",
+    "591",
+    "799"
+   ],
+   "adlar": [
+    [
+     "163",
+     "eFortuna.pl"
+    ],
+    [
+     "165",
+     "STS.pl"
+    ],
+    [
+     "502",
+     "LV BET"
+    ],
+    [
+     "539",
+     "Betclic.pl"
+    ],
+    [
+     "572",
+     "BETFAN"
+    ],
+    [
+     "591",
+     "Superbet.pl"
+    ]
+   ]
+  },
+  "NL": {
+   "kod": 200,
+   "boy": 189112,
+   "ids": [
+    "378",
+    "605",
+    "871"
+   ],
+   "adlar": [
+    [
+     "378",
+     "TonyBet"
+    ],
+    [
+     "605",
+     "bet365.nl"
+    ],
+    [
+     "871",
+     "Sevelev.nl"
+    ]
+   ]
+  },
+  "FR": {
+   "kod": 200,
+   "boy": 187604,
+   "ids": [
+    "1195",
+    "1243",
+    "129",
+    "141",
+    "160",
+    "264",
+    "398",
+    "905"
+   ],
+   "adlar": [
+    [
+     "1195",
+     "Pmu"
+    ],
+    [
+     "1243",
+     "Bet365.fr"
+    ],
+    [
+     "129",
+     "bwin.fr"
+    ],
+    [
+     "141",
+     "Betclic.fr"
+    ],
+    [
+     "160",
+     "Unibet.fr"
+    ],
+    [
+     "264",
+     "Winamax"
+    ],
+    [
+     "398",
+     "NetBet.fr"
+    ],
+    [
+     "905",
+     "Betsson.fr"
+    ]
+   ]
+  },
+  "US": {
+   "kod": 200,
+   "boy": 94883,
+   "ids": [
+    "549",
+    "851"
+   ],
+   "adlar": [
+    [
+     "1133",
+     "Fanduel"
+    ],
+    [
+     "549",
+     "bet365.us"
+    ],
+    [
+     "851",
+     "BetMGM.us"
+    ]
+   ]
+  },
+  "JP": {
+   "kod": 200,
+   "boy": 59845,
+   "ids": [
+    "1015",
+    "15",
+    "3",
+    "417",
+    "5"
+   ],
+   "adlar": [
+    [
+     "1015",
+     "Roobet"
+    ],
+    [
+     "417",
+     "1xBet"
+    ]
+   ]
+  },
+  "ZA": {
+   "kod": 200,
+   "boy": 321933,
+   "ids": [
+    "1167",
+    "1183",
+    "1219",
+    "1247",
+    "1251",
+    "38",
+    "589",
+    "781"
+   ],
+   "adlar": [
+    [
+     "1167",
+     "Betxchange"
+    ],
+    [
+     "1183",
+     "Worldsportsbetting"
+    ],
+    [
+     "1219",
+     "PantherBet"
+    ],
+    [
+     "1247",
+     "Virginbet"
+    ],
+    [
+     "1251",
+     "Sunbet"
+    ],
+    [
+     "38",
+     "Sportingbet"
+    ],
+    [
+     "589",
+     "Betway Africa"
+    ],
+    [
+     "781",
+     "Easybet"
+    ]
+   ]
+  },
+  "AR": {
+   "kod": 200,
+   "boy": 328,
+   "ids": [],
+   "adlar": []
+  },
+  "CO": {
+   "kod": 200,
+   "boy": 191129,
+   "ids": [
+    "1097",
+    "1197",
+    "523",
+    "598",
+    "839",
+    "843"
+   ],
+   "adlar": [
+    [
+     "1097",
+     "Betano.co"
+    ],
+    [
+     "1197",
+     "Stake.latam"
+    ],
+    [
+     "523",
+     "Wplay.co"
+    ],
+    [
+     "598",
+     "Bwin.co"
+    ],
+    [
+     "839",
+     "Betplay"
+    ],
+    [
+     "843",
+     "Luckia.co"
+    ]
+   ]
+  }
+ },
+ "flash_proj1": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj3": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj4": [
+  200,
+  57433,
+  [
+   "417"
+  ]
+ ],
+ "flash_proj5": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj6": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj10": [
+  200,
+  57433,
+  [
+   "417"
+  ]
+ ],
+ "flash_proj16": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj20": [
+  200,
+  327,
+  []
+ ],
+ "flash_proj46": [
+  200,
+  327,
+  []
+ ],
+ "https://www.betexplorer.com/match-odds-old/MLnaq09N/1/1x2/": [
+  404,
+  0,
+  null
+ ],
+ "https://www.betexplorer.com/match-odds/MLnaq09N/1/1x2/bestOdds/": [
+  200,
+  28349,
+  "</thead>\\n<tbody id=\"best-odds-0\">\\n<tr  data-bo=\"true\" data-bid=\"549\" data-bookie-id=\"1105 \" data-originid=\"29\">\\n<td class=\"h-text-left over-s-only h-text-pl10\"><a href=\"/bookmaker/1105/https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933\" onclick=\"dataLayer.push({'event-name': 'bet365.us', 'event': 'bookmaker-click', 'event-sport': 'football'});matchDetailsBookmakerClickAnalytics('MLnaq09N',549); return true;\" target=\"_blank\" class=\"in-bookmaker-logo-link in-bookmaker-logo-link--primary l549\" rel=\"nofollow\" data-bid=\"1105\"><input type=\"hidden\" class=\"bookmakersUrl\" value=\"/bookmaker/1105/https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933\" data-bid=\"1105\" data-opid=\"549\"/>bet365.us</a></td>\\n<td class=\"h-text-left under-s-only h-text-pl10\"><a href=\"/bookmaker/1105/https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933\" onclick=\"dataLayer.push({'event-name': 'bet365.us', 'event': 'bookmaker-click', 'event-sport': 'football'});matchDetailsBookmakerClickAnalytics('MLnaq09N',549); return true;\" target=\"_blank\" data-bid=\"1105\" rel=\"nofollow\"><span class=\"in-bookmaker-logo l549\" title=\"bet365.us\"></span></a></td>\\n<td class=\"h-text-left tablet-desktop-only\"></td>\\n<td data-bet-url=\"/bookmaker/1105/https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933\" data-bookmaker-id=\"549\" class=\"archiveOddsMovement__odds table-main__detail-odds table-main__detail-odds--first colored js-has-aodds archiveOddsMovement__odds_best\" data-odd=\"2.20\" data-created=\"17,12,2026,05,03\"\" data-pos=\"1\"\" data-bookie=\"bet365.us\"data-bookie-id='1105' data-oid=\"atjajxv464x0xtlgk3\" data-bid=\"549\"\" data-bt=\"1\"\" data-sc=\"2\"\" data-hcp=\"E-1-2-0-0-0\"><i class="
+ ],
+ "https://www.betexplorer.com/match-odds-old/MLnaq09N/1/ou/": [
+  404,
+  0,
+  null
+ ],
+ "https://www.betexplorer.com/match-odds-old/MLnaq09N/1/bts/": [
+  404,
+  0,
+  null
+ ]
+}
