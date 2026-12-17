@@ -813,7 +813,7 @@ async function oaCalis(){
     if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,X.genelHF,r.ne,'Panorama havuzundan').replace('<div class="card"','<div class="card tg-gizle"');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
     html+=p}
   else html+=oaMercekPanel(X,o,k);
-  html+=defterKarti({kaynak:'b',mod:3,etiket:'Oran Akışı · '+(OA_GORUS==='p'?'Panorama':'Mercek'),oranlar:k,canli:null,mac:m?{tarih:m.tarih,saat:m.saat,ev:m.ev,dep:m.dep,lig:m.lig}:null});
+  html+=defterKarti({kaynak:KAYNAK==='i'?'b':KAYNAK,mod:3,etiket:'Oran Akışı · '+(OA_GORUS==='p'?'Panorama':'Mercek'),oranlar:k,canli:null,mac:m?{tarih:m.tarih,saat:m.saat,ev:m.ev,dep:m.dep,lig:m.lig}:null});
   return html}
 document.querySelectorAll('.og').forEach(b=>b.addEventListener('click',()=>{
   OA_GORUS=b.dataset.g;document.querySelectorAll('.og').forEach(x=>x.classList.toggle('on',x===b));if(SECKEY)run()}));
