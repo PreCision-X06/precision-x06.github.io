@@ -1107,7 +1107,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgKonu').value=a.k||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?'📤 Günün Radarı\'nı gruba gönder (6 liste)':'📤 Telegram grubuna gönder (kağıt görünümü)'}
+function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=4)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?`📤 ${RD_AD[RD_SEKME]} listesini gruba gönder`:'📤 Telegram grubuna gönder (kağıt görünümü)'}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -1145,19 +1145,17 @@ async function tgGonder(){
   const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
   const out=$('#out'),kagitti=out.classList.contains('kagit');
   try{await tgYukleH2C();let bloblar=[];
-    if(MODE===4){const eskiR=RD_SEKME;try{for(const[key]of RD_LISTE){RD_SEKME=key;b.textContent=`Resim hazırlanıyor… ${RD_AD[key]}`;let h=await radarCalis();h=kagitSar(h,...kagitBaslik(null));out.innerHTML=h;bloblar.push(...await tgYakala(out))}}
-      finally{RD_SEKME=eskiR;let h=await radarCalis();try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}out.innerHTML=h}}
-    else bloblar=await tgYakala(out);
+    bloblar=await tgYakala(out); // Radar'da yalnız seçili liste gider
     bloblar=bloblar.slice(0,10);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
     const tgBas=MODE===3?'🌊 ORAN AKIŞI · Panorama':MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':''}`,kay=KAYNAK==='i'&&MODE!==3?'İddaa':KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK];
-    const yazi=MODE===4?`${tgBas} · ${kay}\n🔄 2/1 · 🔃 1/2 · 🔥 6+ · ⚽ 2.5 Üst · 🤝 KG Var · 💥 3.5 Üst\nHer maç tek listede · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
+    const RD_IK={t21:'🔄',t12:'🔃',alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥',ortak:'🎯'};
+    const yazi=MODE===4?`${tgBas} · ${RD_SEKME==='ortak'?'Bet365 ∩ Bwin ∩ Betfair':kay}\n${RD_IK[RD_SEKME]||''} ${RD_AD[RD_SEKME]}${RD_SEKME==='ortak'?'':' listesi · açılış oranlarıyla'}\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
-    else if(MODE!==4){ // analizler: parçalar alt alta ayrı fotoğraf (albümde yan yana kırpılmasın), yazı en sonda
+    else{ // analizler ve radar listesi: parçalar alt alta ayrı fotoğraf (albümde yan yana kırpılmasın), yazı en sonda
       for(let i=0;i<bloblar.length;i++){const f=tgKonuEkle(new FormData(),a);f.append('chat_id',a.c);f.append('photo',bloblar[i],`analiz${i+1}.jpg`);
         if(i===bloblar.length-1)f.append('caption',yazi);b.textContent=`Gönderiliyor… ${i+1}/${bloblar.length}`;await tgPost(a.t,'sendPhoto',f)}}
-    else{fd.append('media',JSON.stringify(bloblar.map((_,i)=>({type:'photo',media:'attach://p'+i,...(i?{}:{caption:yazi})}))));bloblar.forEach((x,i)=>fd.append('p'+i,x,`analiz${i+1}.jpg`));await tgPost(a.t,'sendMediaGroup',fd)}
     b.textContent='✅ Gruba gönderildi';setTimeout(()=>{b.textContent=eski},2500)}
   catch(e){b.textContent='⚠️ '+e.message;setTimeout(()=>{b.textContent=eski},4000)}
   finally{if(!kagitti)out.classList.remove('kagit');b.disabled=false}}
