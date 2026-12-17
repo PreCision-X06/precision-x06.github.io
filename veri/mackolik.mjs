@@ -173,14 +173,15 @@ export async function mackolikCalis(kok, now = Date.now()) {
     let degisti = false;
     for (const [k, v] of Object.entries(ek.oranlar || ek)) {
       const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
-      if (!m.ac) { m.ac = v.map(Number); m.acKaynak = 'aiscore'; degisti = true; acilisEk++; }
+      // elle girilen AiScore açılışı önceliklidir (Flashscore'dan gelen otomatik açılışın üstüne yazar)
+      if (!m.ac || (m.acKaynak !== 'aiscore' && String(m.ac) !== String(v.map(Number)))) { m.ac = v.map(Number); m.acKaynak = 'aiscore'; degisti = true; acilisEk++; }
     }
     // kapanış: maça 10 dk kala AiScore'dan okunan Bet365 maç öncesi oranı
     for (const [k, v] of Object.entries(ek.kapanis || {})) {
       const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
       const o = v.map(Number);
-      if (m.kilit) { if (!m.kp) { m.kp = o; m.kZ = m.kZ || now; m.gu = o; degisti = true; } }
-      else if (String(m.gu) !== String(o)) { m.gu = o; m.guZ = now; degisti = true; }
+      if (m.kilit) { if (!m.kp) { m.kp = o; m.kZ = m.kZ || now; m.gu = o; m.guKaynak = 'aiscore'; degisti = true; } }
+      else if (String(m.gu) !== String(o) || m.guKaynak !== 'aiscore') { m.gu = o; m.guZ = now; m.guKaynak = 'aiscore'; degisti = true; }
     }
     if (degisti) yaz(`gun_${t}.json`, g);
   }
@@ -193,7 +194,8 @@ export async function mackolikCalis(kok, now = Date.now()) {
     for (const m of Object.values(g.m)) {
       if (!m.bitti || m.arsiv) continue;
       m.arsiv = (m.ac && m.kp && m.iy && m.ms && !m.supheli) ? 1 : -1;
-      if (m.arsiv === 1) { const [c, l] = ingLig(m.c, m.l); yeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...m.ac, ...m.kp, iymsH(m.iy, m.ms), '', '', '', '', '', '', '', '']); }
+      if (m.arsiv === 1) { const [c, l] = ingLig(m.c, m.l); yeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...m.ac, ...m.kp, iymsH(m.iy, m.ms),
+        ...(m.acAU || ['', '']), ...(m.kpAU || ['', '']), ...(m.acKG || ['', '']), ...(m.kpKG || ['', ''])]); }
     }
     if (!yeni.length) { if (Object.values(g.m).some(m => m.arsiv === -1)) yaz(`gun_${t}.json`, g); continue; }
     const ay = 'arsiv_' + t.slice(0, 7) + '.json', ix = oku('arsiv_aylar.json', []), anah = 'arsiv:' + t.slice(0, 7);
@@ -208,7 +210,7 @@ export async function mackolikCalis(kok, now = Date.now()) {
   yaz('mk_takimlar.json', [...takimlar].slice(-3000));
   const gb = oku(`gun_${bugun}.json`, { m: {} });
   fs.writeFileSync(path.join(pub, 'mackolik_durum.json'), JSON.stringify({
-    kaynak: 'Maçkolik (oransız, Bet365 oranı elle)', simdi: istTarih(now) + ' ' + istSaat(now), yavasMod: yavas ? 1 : 0,
+    kaynak: 'Maçkolik bülten + Flashscore Bet365 oranları (AiScore elle yedek)', simdi: istTarih(now) + ' ' + istSaat(now), yavasMod: yavas ? 1 : 0,
     bugun_mac: Object.values(gb.m).filter(m => !m.iptal).length, kayit: durum.log.slice(0, 15),
   }));
   return { indirilen, eklenen, acilisEk, arsivEk, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };

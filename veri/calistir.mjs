@@ -7,6 +7,7 @@ import path from 'node:path';
 import worker from './worker.js';
 import { iddaaCalis } from './iddaa.mjs';
 import { mackolikCalis } from './mackolik.mjs';
+import { flashCalis } from './flash.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -31,6 +32,8 @@ console.log('çalışma:', JSON.stringify(sonuc));
 
 // CortenScore kapalıyken Bet365 maç listesi + skorlar Maçkolik'ten (oransız)
 if (csKapali) { try { console.log('maçkolik:', JSON.stringify(await mackolikCalis(kok))); } catch (e) { console.error('maçkolik hatası', e); } }
+// Bet365 açılış + kapanış (1X2, 2.5/3.5 Alt-Üst, KG) Flashscore'dan otomatik; AiScore elle girişi öncelikli
+if (csKapali) { try { console.log('flashscore:', JSON.stringify(await flashCalis(kok))); } catch (e) { console.error('flashscore hatası', e); } }
 
 // Siteye açık dosyalar
 const uc = async p => (await worker.fetch(new Request('https://yerel' + p), env, { waitUntil() {} })).text();
