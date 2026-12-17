@@ -31,12 +31,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: 5 dakikada bir CortenScore verisi
+      - name: 5 dakikada bir veri (CortenScore su an KAPALI, iddaa acik)
         env:
-          CS_KEY1: ${{ secrets.CS_KEY1 }}
-          CS_KEY2: ${{ secrets.CS_KEY2 }}
-          CS_KEY3: ${{ secrets.CS_KEY3 }}
-          CS_KEY4: ${{ secrets.CS_KEY4 }}
+          # CortenScore'u yeniden acmak icin: CS_KAPALI'yi '0' yap ve asagidaki satirlarin basindaki # isaretlerini kaldir
+          CS_KAPALI: '1'
+          # CS_KEY1: ${{ secrets.CS_KEY1 }}
+          # CS_KEY2: ${{ secrets.CS_KEY2 }}
+          # CS_KEY3: ${{ secrets.CS_KEY3 }}
+          # CS_KEY4: ${{ secrets.CS_KEY4 }}
         run: |
           cd veri-dal
           git config user.name "px-veri-bot"

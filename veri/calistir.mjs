@@ -22,7 +22,10 @@ const env = {
 };
 globalThis.caches = { default: { match: async () => null, put: async () => {} } };
 
-const sonuc = await worker._test.calis(env);
+// CS_KAPALI=1 ise CortenScore'a hiç istek atılmaz (anahtarlar 401 — 17.12.2026'da durduruldu).
+// Mevcut arşiv/gün dosyaları yine yayınlanır, iddaa (Maçkolik) çalışmaya devam eder.
+const csKapali = String(process.env.CS_KAPALI || '') === '1';
+const sonuc = csKapali ? { kapali: 'CortenScore veri çekme kapalı (CS_KAPALI=1)' } : await worker._test.calis(env);
 console.log('çalışma:', JSON.stringify(sonuc));
 
 // Siteye açık dosyalar
