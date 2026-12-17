@@ -1,0 +1,120 @@
+{
+ "kaynak": "aiscore",
+ "guncelleme": "2026-12-17T10:24+03:00",
+ "oranlar": {
+  "Kızılyıldız|Trabzonspor": [
+   2.45,
+   3.25,
+   2.63
+  ],
+  "Ajax|Getafe": [
+   1.67,
+   4.0,
+   4.33
+  ],
+  "Monaco|Lincoln Red": [
+   1.05,
+   11.0,
+   41.0
+  ],
+  "Atalanta|Mjallby": [
+   1.17,
+   6.5,
+   15.0
+  ],
+  "Banja Luka|Riga": [
+   2.05,
+   3.5,
+   3.25
+  ],
+  "Univ. Craiova|Kopenhag": [
+   2.25,
+   3.4,
+   2.9
+  ],
+  "CSKA Sofya|Thun": [
+   1.8,
+   3.7,
+   3.9
+  ],
+  "Twente|K. Almaty": [
+   1.17,
+   7.0,
+   12.0
+  ],
+  "Jablonec|Iberia": [
+   1.36,
+   4.8,
+   7.0
+  ],
+  "Inter Escaldes|Aarhus": [
+   8.0,
+   4.5,
+   1.36
+  ],
+  "KAA Gent|Brann": [
+   1.67,
+   4.0,
+   4.33
+  ],
+  "Kauno Zalgiris|Freiburg": [
+   10.0,
+   5.5,
+   1.25
+  ],
+  "Lugano|St. Truidense": [
+   2.0,
+   3.5,
+   3.25
+  ],
+  "Midtjylland|Hajduk Split": [
+   1.95,
+   3.5,
+   3.5
+  ],
+  "Nordsjaelland|Kuopion": [
+   1.18,
+   6.25,
+   13.0
+  ],
+  "Pafos|Hearts": [
+   1.91,
+   3.5,
+   3.5
+  ],
+  "Panathinaikos|Brighton": [
+   3.9,
+   3.6,
+   1.85
+  ],
+  "Braga|Egnatia": [
+   1.22,
+   6.25,
+   10.0
+  ]
+ },
+ "linkler": {
+  "Ajax|Getafe": "/match-afc-ajax-getafe/jr7owip5ej3cgq0",
+  "Monaco|Lincoln Red": "/match-as-monaco-lincoln-red-imps-fc/9gklzi1zgv4sm7x",
+  "Atalanta|Mjallby": "/match-atalanta-mjallby-aif/o17pjio25e9ty7j",
+  "Banja Luka|Riga": "/match-borac-banja-luka-riga-fc/xvkjoi8e6nna879",
+  "Kızılyıldız|Trabzonspor": "/match-crvena-zvezda-trabzonspor/xvkjoi8e6vni879",
+  "Univ. Craiova|Kopenhag": "/match-cs-universitatea-craiova-fc-copenhagen/ndkz6i3e5g3txq3",
+  "CSKA Sofya|Thun": "/match-cska-sofia-thun/9gklzi1zg6ztm7x",
+  "Twente|K. Almaty": "/match-fc-twente-enschede-fc-kairat-almaty/ndkz6i3e560ixq3",
+  "Jablonec|Iberia": "/match-fk-jablonec-fc-iberia-1999-tbilisi/527r3i4o8w2f47e",
+  "Inter Escaldes|Aarhus": "/match-inter-club-d'escaldes-aarhus-agf/o17pjio25ylfy7j",
+  "KAA Gent|Brann": "/match-kaa-gent-brann/edq09ilv6n3teqx",
+  "Kauno Zalgiris|Freiburg": "/match-kauno-zalgiris-sc-freiburg/xvkjoi8e6llh879",
+  "Lugano|St. Truidense": "/match-lugano-sint-truidense/g6763i51gr0fo7r",
+  "Midtjylland|Hajduk Split": "/match-midtjylland-hajduk-split/j374oi02pwvugqo",
+  "Nordsjaelland|Kuopion": "/match-nordsjaelland-kups/jr7owip5e1wugq0",
+  "Pafos|Hearts": "/match-pafos-fc-heart-of-midlothian-f-c-/ezk96i3v46mt1kn",
+  "Panathinaikos|Brighton": "/match-panathinaikos-brighton-hove-albion/zrkn6i4zjmluwql",
+  "Braga|Egnatia": "/match-sporting-braga-egnatia/j374oi02p51bgqo",
+  "Shan United|Port": "/match-shan-united-port-fc/ndqmli94oxoarkv",
+  "Persib Bandung|Johor Darul": "/match-persib-bandung-johor-darul-ta'zim-fc/jr7owip8e59tgq0",
+  "Preah Svay Rie|Lion City": "/match-preah-khan-reach-svay-rieng-fc-lion-city-sailors/9gklzi1egzxcm7x"
+ },
+ "kapanis": {}
+}
