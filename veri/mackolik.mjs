@@ -47,6 +47,33 @@ const KITALAR = /^(avrupa|asya|afrika|güney amerika|kuzey \/ orta amerika|düny
 const DISLA = /(kad[ıi]n|\(k\)|\bU-?\d{2}\b|genç|gençlik|amatör|rezerv|futsal|plaj|bahar şampiyonası|women)/i;
 const HAZIRLIK = /hazırlık/i, MILLI = /ülkeler|milli|dünya kupası|avrupa şampiyonası|eleme|uluslar/i;
 
+function iymsH(iy, ms) {
+  const s = x => { const [a, b] = String(x).split('-').map(Number); return a > b ? '1' : a < b ? '2' : 'X'; };
+  return iy && ms ? s(iy) + '/' + s(ms) : '';
+}
+// Arşivde lig adları CortenScore dönemindeki İngilizce adlarla aynı kalsın (lig filtresi bölünmesin)
+const ING = {
+  'İngiltere|Premier Lig': ['England', 'Premier League'], 'İngiltere|Championship': ['England', 'Championship'],
+  'İngiltere|1. Lig': ['England', 'League One'], 'İngiltere|2. Lig': ['England', 'League Two'],
+  'İspanya|LaLiga': ['Spain', 'LaLiga'], 'İspanya|LaLiga 2': ['Spain', 'LaLiga2'],
+  'İtalya|Serie A': ['Italy', 'Serie A'], 'İtalya|Serie B': ['Italy', 'Serie B'],
+  'Almanya|Bundesliga': ['Germany', 'Bundesliga'], 'Almanya|2. Bundesliga': ['Germany', '2. Bundesliga'], 'Almanya|3. Lig': ['Germany', '3. Liga'],
+  'Fransa|Ligue 1': ['France', 'Ligue 1'], 'Fransa|Ligue 2': ['France', 'Ligue 2'], 'Fransa|Ligue 3': ['France', 'National'],
+  'Türkiye|Trendyol Süper Lig': ['Turkey', 'Super Lig'], 'Türkiye|Trendyol 1. Lig': ['Turkey', '1. Lig'],
+  'Yunanistan|Süper Lig': ['Greece', 'Super League'], 'Yunanistan|Süper Lig 2': ['Greece', 'Super League 2'],
+  'Avusturya|Bundesliga': ['Austria', 'Bundesliga'], 'Avusturya|2. Lig': ['Austria', '2. Liga'],
+  'Hollanda|Eredivisie': ['Netherlands', 'Eredivisie'], 'Hollanda|Eerste Divisie': ['Netherlands', 'Eerste Divisie'],
+  'İskoçya|Premiership': ['Scotland', 'Premiership'], 'İskoçya|Championship': ['Scotland', 'Championship'],
+  'Suudi Arabistan|Pro Lig': ['Saudi Arabia', 'Saudi Professional League'], 'Avustralya|A Lig': ['Australia', 'A-League'],
+  'ABD|MLS': ['USA', 'MLS'], 'Polonya|Ekstraklasa': ['Poland', 'Ekstraklasa'], 'Polonya|1. Lig': ['Poland', '1. Liga'],
+  'Norveç|Eliteserien': ['Norway', 'Eliteserien'], 'Japonya|J1 Lig': ['Japan', 'J1 League'], 'Meksika|Liga MX': ['Mexico', 'Liga MX'],
+  'Macaristan|NB I': ['Hungary', 'NB I'], 'İsviçre|Süper Lig': ['Switzerland', 'Super League'], 'Belçika|Pro Lig': ['Belgium', 'Jupiler Pro League'],
+  'Portekiz|Premier Lig': ['Portugal', 'Liga Portugal'], 'Danimarka|Süper Lig': ['Denmark', 'Superliga'],
+  'İsveç|Allsvenskan': ['Sweden', 'Allsvenskan'], 'İsveç|Superettan': ['Sweden', 'Superettan'],
+  'Avrupa|Şampiyonlar Ligi': ['Europe', 'Champions League'], 'Avrupa|Avrupa Ligi': ['Europe', 'Europa League'], 'Avrupa|Konferans Ligi': ['Europe', 'Conference League'],
+};
+const ingLig = (c, l) => ING[c + '|' + l] || [c, l];
+
 // Güne özel eklenen kupalar (kapsam dışı olsa da o gün alınır): { t: 'YYYY-MM-DD', ulke: /../, lig: /../ }
 const OZEL = [];
 
@@ -146,7 +173,33 @@ export async function mackolikCalis(kok, now = Date.now()) {
       const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
       if (!m.ac) { m.ac = v.map(Number); m.acKaynak = 'aiscore'; degisti = true; acilisEk++; }
     }
+    // kapanış: maça 10 dk kala AiScore'dan okunan Bet365 maç öncesi oranı
+    for (const [k, v] of Object.entries(ek.kapanis || {})) {
+      const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
+      const o = v.map(Number);
+      if (m.kilit) { if (!m.kp) { m.kp = o; m.kZ = m.kZ || now; m.gu = o; degisti = true; } }
+      else if (String(m.gu) !== String(o)) { m.gu = o; m.guZ = now; degisti = true; }
+    }
     if (degisti) yaz(`gun_${t}.json`, g);
+  }
+  // Bet365 arşivi: açılış + kapanış + İY/MS olan biten maçlar (CortenScore arşiviyle aynı satır biçimi)
+  let arsivEk = 0;
+  for (const t of [dun, bugun]) {
+    if (t < BASLANGIC) continue;
+    const g = oku(`gun_${t}.json`, null); if (!g) continue;
+    const yeni = [];
+    for (const m of Object.values(g.m)) {
+      if (!m.bitti || m.arsiv) continue;
+      m.arsiv = (m.ac && m.kp && m.iy && m.ms && !m.supheli) ? 1 : -1;
+      if (m.arsiv === 1) { const [c, l] = ingLig(m.c, m.l); yeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...m.ac, ...m.kp, iymsH(m.iy, m.ms), '', '', '', '', '', '', '', '']); }
+    }
+    if (!yeni.length) { if (Object.values(g.m).some(m => m.arsiv === -1)) yaz(`gun_${t}.json`, g); continue; }
+    const ay = 'arsiv_' + t.slice(0, 7) + '.json', ix = oku('arsiv_aylar.json', []), anah = 'arsiv:' + t.slice(0, 7);
+    const yK = new Set(yeni.map(r => r[0] + r[4] + r[5]));
+    const eski = oku(ay, []).filter(r => !yK.has(r[0] + r[4] + r[5]));
+    yaz(ay, eski.concat(yeni)); arsivEk += yeni.length;
+    if (!ix.includes(anah)) { ix.push(anah); ix.sort(); yaz('arsiv_aylar.json', ix); }
+    yaz(`gun_${t}.json`, g);
   }
   if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
   yaz('mk_durum.json', durum);
@@ -156,5 +209,5 @@ export async function mackolikCalis(kok, now = Date.now()) {
     kaynak: 'Maçkolik (oransız, Bet365 oranı elle)', simdi: istTarih(now) + ' ' + istSaat(now), yavasMod: yavas ? 1 : 0,
     bugun_mac: Object.values(gb.m).filter(m => !m.iptal).length, kayit: durum.log.slice(0, 15),
   }));
-  return { indirilen, eklenen, acilisEk, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };
+  return { indirilen, eklenen, acilisEk, arsivEk, hata, bugun: Object.values(gb.m).filter(m => !m.iptal).length };
 }
