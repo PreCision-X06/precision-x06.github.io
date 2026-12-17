@@ -1,0 +1,140 @@
+{
+ "tr_1_198_dYlOSQOD_184_1_3_en_1": [
+  200,
+  52611,
+  101,
+  92
+ ],
+ "tr_1_198_dYlOSQOD_184_2_3_en_1": [
+  200,
+  52207,
+  100,
+  100
+ ],
+ "tr_1_198_dYlOSQOD_184_0_3_en_1": [
+  200,
+  55990,
+  109,
+  0
+ ],
+ "tr_1_198_dYlOSQOD_1_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_dYlOSQOD_2_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_dYlOSQOD_0_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_184_1_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_184_2_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_184_0_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_1_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_2_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_xjLzNo5G_0_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_184_1_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_184_2_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_184_0_3_en_1": [
+  200,
+  0,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_1_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_2_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "tr_1_198_lAkHuyP3_0_3_en_1": [
+  200,
+  1,
+  0,
+  0
+ ],
+ "js": [
+  "https://static.flashscore.com/res/_fs/build/runtime.BvRk9ki.js",
+  "https://static.flashscore.com/res/_fs/build/constants.cN8-Wrw.js",
+  "https://static.flashscore.com/res/_fs/build/loader.DvH3X8q.js",
+  "https://static.flashscore.com/res/_fs/build/myTeamsMenu.CMtAhyU.js",
+  "https://static.flashscore.com/res/_fs/build/framework.CyUpSW-.js",
+  "https://static.flashscore.com/res/_fs/build/core-js.CmjiQiT.js",
+  "https://static.flashscore.com/res/_fs/build/adBlockPlus.CAfyglk.js",
+  "https://static.flashscore.com/res/_fs/build/internalTools.DAgGGCn.js",
+  "https://static.flashscore.com/res/_fs/build/legalAgeConfirmation.B7dlGeL.js",
+  "https://static.flashscore.com/res/_fs/build/initBannerHandler.C_Fjvqy.js",
+  "https://static.flashscore.com/res/_fs/build/modules.BxeJq5Y.js",
+  "https://static.flashscore.com/res/_fs/build/tournamentPage.client.NCFmh3P.js",
+  "https://static.flashscore.com/res/_fs/build/myLeaguesMenu.eoEqWsQ.js",
+  "https://static.flashscore.com/res/_fs/build/mainPageScripts.DWFn6qa.js",
+  "https://static.flashscore.com/res/_fs/build/leftMenuCategory.D5sh7F2.js",
+  "https://static.flashscore.com/res/_fs/build/globalEvents.1wJp8Ok.js",
+  "https://static.flashscore.com/res/_fs/build/frontendLogger.B1HJc4p.js",
+  "https://static.flashscore.com/res/_fs/build/autotrack.aSzUQMc.js",
+  "https://static.flashscore.com/res/_fs/build/loginClient.DXm7cG1.js",
+  "https://static.flashscore.com/res/_fs/build/headerMenu.Bbolxq3.js"
+ ],
+ "js_tr": {
+  "core-js.CmjiQiT.js": [
+   "0)||\"\"}_${(this.feedConfig?this.feedConfig.dataPart:void 0)||\"\"}_%TIMEZONE_HOUR%_%LOCAL_LANGUAGE%_%PROJECT_TYPE_ID%`}}},oi=class{utilEnvironment;feedConfig;constructor(utilEnvironment,t){this.utilEnvironment=utilEnvironment,this.feedConfig=t}get(){return{context:\"tournament-fixtures_%SPORT_ID%\",url:`tr_%SPORT_ID%_%COUNTRY_ID%_%TOURNAMENT_ID%_${(this.feedConfig?this.feedConfig.seasonId:void 0)||\"\"}_${(this.feedConfig?this.feedConfig.dataPart:void 0)||\"\"}_%TIMEZONE_HOUR%_%LOCAL_LANGUAGE%_%PROJECT_TYPE_ID%`}}},li=class{utilEnvironment;feedConfig;constructor(utilEnvironment,t){this.utilEnvironment"
+  ],
+  "tournamentPage.client.NCFmh3P.js": [
+   "ntryId,this.tournamentEncodedId,this.timezone.getHour(),this.lang,this.projectTypeId].join(\"_\")}`}getTournamentShowMoreParams(e,t){return[this.sportId,this.countryId,this.tournamentEncodedId,t,e,this.timezone.getHour(),this.lang,this.projectTypeId].join(\"_\")}getTournamentsShowMoreResultsFeed=(e,t)=>`tr_${this.getTournamentShowMoreParams(e,t)}`;getTournamentsShowMoreFixturesFeed=(e,t)=>`tf_${this.getTournamentShowMoreParams(e,t)}`},Ve=e(q(),1),Xe=(0,Ve.createContext)(null),$e=()=>{const e=(0,Ve.useContext)(Xe);if(null===e)throw new Error(\"TournamentPageDI context was not initialized.\");return e"
+  ]
+ }
+}
