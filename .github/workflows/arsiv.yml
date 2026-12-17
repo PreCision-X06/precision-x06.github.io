@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       is:
-        description: 'anahtar | bwin | betfair | korner'
+        description: 'anahtar | bwin | betfair | korner | titan'
         default: betfair
       dk:
         description: 'Betfair çekme süresi (dk)'
@@ -69,3 +69,15 @@ jobs:
           (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
           python arsiv/korner_kur.py korner.json ham/ham
           git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase -X theirs && git push -q))
+
+      - name: Pinnacle / Crown geçmiş arşivi (Titan007)
+        if: env.IS == 'titan'
+        run: |
+          git fetch -q origin titan-ham && git worktree add -q th origin/titan-ham && (cd th && git checkout -q -B titan-ham) || (git worktree add -q --orphan -b titan-ham th)
+          python arsiv/titan_gecmis.py th ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
+          (cd th && git add -A && (git diff --cached --quiet || git commit -qm "titan ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin titan-ham) || echo "ham push yok"
+          if [ ! -f th/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=titan -R "${{ github.repository }}" || echo "zincir yok"; fi
+          (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "betfair ham yok"
+          if ls th/ham/*.json >/dev/null 2>&1 && ls ham/ham/*.json >/dev/null 2>&1; then
+            python arsiv/titan_kur.py th/ham ham/ham . && git add buro_p.bin buro_c.bin 2>/dev/null; (git diff --cached --quiet || (git commit -qm "arşiv: Pinnacle / Crown (şifreli)" && git pull -q --rebase -X theirs && git push -q))
+          fi
