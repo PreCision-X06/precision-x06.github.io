@@ -1,6 +1,6 @@
 {
  "kaynak": "aiscore",
- "guncelleme": "2026-12-17T10:24+03:00",
+ "guncelleme": "2026-12-17T10:26+03:00",
  "oranlar": {
   "Kızılyıldız|Trabzonspor": [
    2.45,
@@ -91,6 +91,56 @@
    1.22,
    6.25,
    10.0
+  ],
+  "Shan United|Port": [
+   6.25,
+   5.0,
+   1.33
+  ],
+  "Persib Bandung|Johor Darul": [
+   1.45,
+   5.0,
+   4.75
+  ],
+  "Preah Svay Rie|Lion City": [
+   1.91,
+   3.4,
+   3.4
+  ],
+  "Crewe|Salford City": [
+   3.3,
+   3.6,
+   1.95
+  ],
+  "Mardin 1969 Spor|Sarıyer": [
+   1.83,
+   3.3,
+   4.0
+  ],
+  "Al Riyadh|Al Ittihad": [
+   5.0,
+   4.1,
+   1.53
+  ],
+  "Al Hilal|Abha": [
+   1.07,
+   12.0,
+   19.0
+  ],
+  "Al-Shamal|Shabab Al Ahli": [
+   2.0,
+   3.25,
+   3.25
+  ],
+  "Kongsvinger|H. Kameratene": [
+   2.9,
+   3.7,
+   2.15
+  ],
+  "Wisla Plock|Lech Poznan": [
+   3.6,
+   3.8,
+   1.8
   ]
  },
  "linkler": {
@@ -114,7 +164,14 @@
   "Braga|Egnatia": "/match-sporting-braga-egnatia/j374oi02p51bgqo",
   "Shan United|Port": "/match-shan-united-port-fc/ndqmli94oxoarkv",
   "Persib Bandung|Johor Darul": "/match-persib-bandung-johor-darul-ta'zim-fc/jr7owip8e59tgq0",
-  "Preah Svay Rie|Lion City": "/match-preah-khan-reach-svay-rieng-fc-lion-city-sailors/9gklzi1egzxcm7x"
+  "Preah Svay Rie|Lion City": "/match-preah-khan-reach-svay-rieng-fc-lion-city-sailors/9gklzi1egzxcm7x",
+  "Kongsvinger|H. Kameratene": "/match-kongsvinger-ham-kam/o07dnin6wm0amkn",
+  "Wisla Plock|Lech Poznan": "/match-wisla-plock-lech-poznan/g6763i5ojrnco7r",
+  "Al-Shamal|Shabab Al Ahli": "/match-al-shamal-sports-club-shabab-al-ahli/o07dnin6wejbmkn",
+  "Al Riyadh|Al Ittihad": "/match-al-riyadh-al-ittihad/ezk96i32r36u1kn",
+  "Al Hilal|Abha": "/match-al-hilal-abha/j374oi0gy05tgqo",
+  "Mardin 1969 Spor|Sarıyer": "/match-mardin-1969-spor-sariyer/jr7owip9p8ybgq0",
+  "Crewe|Salford City": "/match-crewe-alexandra-salford-city/o17pjiodrpeay7j"
  },
  "kapanis": {}
 }
