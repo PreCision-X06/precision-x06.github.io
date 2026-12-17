@@ -1231,11 +1231,11 @@ async function kornerCalis(){
   let iyKart='';if(fg&&fg.e[4]!=null&&fg.d[4]!=null){const pay=(fg.e[4]+fg.e[5]+fg.d[4]+fg.d[5])/(fg.e[0]+fg.e[1]+fg.d[0]+fg.d[1]),mi=mt*pay,PI=nbDag(mi,K.model.fi);
     iyKart=`<div class="card"><div class="mut">⏱️ İLK YARI KORNER · beklenen ${mi.toFixed(1)}</div><div class="g g1" style="margin-top:6px">${[2.5,3.5,4.5,5.5].map(h=>`<div><span>İY ${h} Üst</span><b>${yz(korUst(PI,h))}</b></div>`).join('')}</div><div class="mut" style="margin-top:6px">İlk yarı payı iki takımın son maçlarındaki İY kornerlerinden (%${Math.round(pay*100)}); toplam modelden oranlanır, ayrı test edilmedi.</div></div>`}
   return`<div class="card"><div class="mut">🚩 KORNER ANALİZİ · ${esc(m.ev)} - ${esc(m.dep)}</div>
-<div class="mut" style="margin-top:4px">Açılış ${o.map(v=>v.toFixed(2)).join(' ')}${var25?` · 2.5 Ü/A ${au.map(v=>v.toFixed(2)).join(' ')}`:''} · ${esc(KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK])} bülteni</div>
+<div class="mut" style="margin-top:4px">Açılış ${o.map(v=>v.toFixed(2)).join(' ')}${var25?` · 2.5 Ü/A ${au.map(v=>v.toFixed(2)).join(' ')}`:''}<span class="tg-gizle"> · ${esc(KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK])} bülteni</span></div>
 <div class="g g1" style="margin-top:8px"><div><span>Beklenen TOPLAM korner</span><b>${mt.toFixed(1)} <small class="mut">en olası ${ar(ta,tb)} (${yz(tm)})</small></b></div>
 <div><span>Ev sahibi korner</span><b>${mh.toFixed(1)} <small class="mut">en olası ${ar(ha,hb)}</small></b></div>
 <div><span>Deplasman korner</span><b>${ma.toFixed(1)} <small class="mut">en olası ${ar(aa,ab)}</small></b></div>
-<div><span>Lig ortalaması</span><b>${lgm.toFixed(1)}</b></div></div><div class="mut" style="margin-top:6px">Takım verisi: ${kayn}</div></div>
+<div><span>Lig ortalaması</span><b>${lgm.toFixed(1)}</b></div></div><div class="mut tg-gizle" style="margin-top:6px">Takım verisi: ${kayn}</div></div>
 <div class="card"><div class="mut">🟢 TOPLAM KORNER ÜST / ALT · adil oran</div>
 <table><tr><th>Çizgi</th><th>Üst</th><th>Alt</th><th>Lig Üst</th><th></th><th>Adil Ü/A</th></tr>${HAT.map(h=>{const p=korUst(PT,h),b=korUst(PB,h);return`<tr${h===deng?' style="background:#c27a4b22"':''}><td>${h}</td><td><b>${yz(p)}</b></td><td>${yz(1-p)}</td><td class="mut">${yz(b)}</td><td>${ok(p,b)}</td><td><small>${(1/Math.max(p,0.01)).toFixed(2)} / ${(1/Math.max(1-p,0.01)).toFixed(2)}</small></td></tr>`}).join('')}</table>
 <div class="mut" style="margin-top:6px">Vurgulu satır: Üst/Alt dengesi %50'ye en yakın çizgi (${deng}). ▲/▼ = lig ortalamasına göre 3+ puan, ▲▲/▼▼ = 6+ puan sapma.</div></div>
@@ -1245,7 +1245,7 @@ ${iyKart}<div class="card"><div class="mut">📊 TOPLAM KORNER ARALIKLARI</div><
 <tr><td>Ev ${mh.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PH,h))}</td>`).join('')}</tr>
 <tr><td>Dep ${ma.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PA,h))}</td>`).join('')}</tr></table>
 <div class="mut" style="margin-top:6px">Takım korner eğilimi (son maçlar, attığı / yediği):</div><div class="g g1" style="margin-top:4px">${tk(m.ev,se)}${tk(m.dep,sd)}</div></div>
-<div class="card"><div class="mut">ℹ️ Model: takımların son maçlardaki korner eğilimi + açılış oranları (ev ve deplasman için ayrı Poisson, toplam için negatif binom). ${K.model.egitim.toLocaleString('tr-TR')} maçla eğitildi; geriye dönük testte lig ortalamasından %1.7, oranlara dayalı ikiz maç yönteminden %2 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir. Model verisi: football-data · son maç ${esc(K.son_mac)}.</div></div>`}
+<div class="card tg-gizle"><div class="mut">ℹ️ Model: takımların son maçlardaki korner eğilimi + açılış oranları (ev ve deplasman için ayrı Poisson, toplam için negatif binom). ${K.model.egitim.toLocaleString('tr-TR')} maçla eğitildi; geriye dönük testte lig ortalamasından %1.7, oranlara dayalı ikiz maç yönteminden %2 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir. Model verisi: football-data · son maç ${esc(K.son_mac)}.</div></div>`}
 
 /* ---------- 🏦 Büro arşivleri (Bwin, Betfair): her büro kendi arşiviyle analiz edilir ---------- */
 const BURO_DOSYA={w:'buro_w.bin',f:'buro_f.bin'},ARS={};let AKTIF='b';
