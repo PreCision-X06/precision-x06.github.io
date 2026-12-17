@@ -1,12 +1,14 @@
 import json, os, re, requests, time
 os.makedirs('crown', exist_ok=True)
-H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
-out = []
-for mid in [3124700, 3124500, 3124300, 3123000, 3120000, 3110000, 3100000]:
-    t0 = time.time()
+H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Referer': 'https://live.titan007.com/'}
+out = {}
+for ad, u in [('over_bf', 'https://bf.titan007.com/football/Over_20241215.htm'), ('over_live', 'https://live.titan007.com/football/Over_20241215.htm'),
+              ('oldindex', 'https://live.titan007.com/oldIndexall.aspx?d=2024-12-15'), ('ut_date', 'https://live.titan007.com/vbsxml/bfdata_ut.js?date=2024-12-15'),
+              ('bfdata_old', 'https://live.titan007.com/vbsxml/bfdata.js?date=2024-12-15'), ('index_date', 'https://live.titan007.com/index2in1.aspx?d=2024-12-15'),
+              ('result', 'https://live.titan007.com/vbsxml/result.js?date=2024-12-15'), ('old2', 'https://bf.titan007.com/football/hg/Over_20241215.htm')]:
     try:
-        r = requests.get(f'https://1x2d.titan007.com/{mid}.js', headers={**H, 'Referer': f'https://1x2.titan007.com/oddslist/{mid}.htm'}, timeout=30); r.encoding = 'utf-8'; t = r.text
-        g = re.search(r'game=Array\(([\s\S]*?)\);', t); n = len(re.findall(r'"([^"]*)"', g.group(1))) if g else -1
-        out.append([mid, r.status_code, len(t), n, round(time.time() - t0, 2), (re.search(r'var MatchTime="([^"]*)"', t) or [0, ''])[1], (re.search(r'var matchname="([^"]*)"', t) or [0, ''])[1], 'Pinnacle' in t, 'Crown' in t, t[:120]])
-    except Exception as e: out.append([mid, repr(e)])
-json.dump(out, open('crown/ozet3.json', 'w'), ensure_ascii=False, indent=1)
+        r = requests.get(u, headers=H, timeout=30); r.encoding = r.apparent_encoding or 'utf-8'; t = r.text
+        ids = re.findall(r'(?:ScheduleID|showgoallist\(|\b)(2[67]\d{5})\b', t)
+        out[ad] = [r.status_code, len(t), len(set(ids)), sorted(set(ids))[:5], t[:300]]
+    except Exception as e: out[ad] = repr(e)
+json.dump(out, open('crown/ozet4.json', 'w'), ensure_ascii=False, indent=1)
