@@ -11,7 +11,7 @@ os.makedirs(os.path.join(OUT, 'ham'), exist_ok=True)
 H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Referer': 'https://www.flashscore.com/'}
 F = dict(H); F['x-fsign'] = 'SW9D1eZo'
 S = requests.Session()
-SEZON_SAYI = 3  # her ligden son 3 sezon (ilk tur: son 2)
+SEZON_SAYI = 60  # sınır yok: Betfair oranı olan en eski sezona kadar (oranı olmayan sezonda o lig durur)
 
 LIGLER = '''england/premier-league england/championship england/league-one england/league-two
 spain/laliga spain/laliga2 italy/serie-a italy/serie-b germany/bundesliga germany/2-bundesliga germany/3-liga
@@ -20,7 +20,8 @@ austria/bundesliga austria/2-liga netherlands/eredivisie netherlands/eerste-divi
 saudi-arabia/saudi-professional-league australia/a-league brazil/serie-a-betano brazil/serie-b argentina/liga-profesional usa/mls
 poland/ekstraklasa poland/division-1 norway/eliteserien norway/obos-ligaen finland/veikkausliiga hungary/nb-i japan/j1-league
 mexico/liga-mx south-korea/k-league-1 switzerland/super-league belgium/jupiler-pro-league portugal/liga-portugal denmark/superliga
-sweden/allsvenskan sweden/superettan europe/champions-league europe/europa-league europe/conference-league'''.split()
+sweden/allsvenskan sweden/superettan europe/champions-league europe/europa-league europe/conference-league
+turkey/2-lig china/super-league asia/afc-champions-league south-america/copa-libertadores south-america/copa-sudamericana'''.split()
 
 dpath = os.path.join(OUT, 'durum.json')
 durum = json.load(open(dpath)) if os.path.exists(dpath) else {'lig': {}, 'bitti': {}, 'log': []}
@@ -43,18 +44,22 @@ def kaydet():
     json.dump(durum, open(dpath, 'w'), ensure_ascii=False)
 
 def lig_bilgi(yol):
-    if yol in durum['lig'] and durum['lig'][yol] and durum['lig'][yol].get('v') == 2: return durum['lig'][yol]
+    x = durum['lig'].get(yol)
+    if x and x.get('v') == 3: return None if x.get('yok') else x
     t = al(f'https://www.flashscore.com/football/{yol}/results/')
-    if not t: durum['lig'][yol] = None; return None
+    if not t: durum['lig'][yol] = {'v': 3, 'yok': 1}; return None
     c = re.search(r'country_id\s*=\s*(\d+)', t); tt = re.search(r'tournamentTemplateId:\s*"(\w+)"', t)
     sz = re.findall(r'\{"id":(\d+),"name":"([^"]+)","pathname"', t)
     zy = re.search(r'ZY÷([^¬]*)', t); za = re.search(r'ZA÷[^:¬]*:\s*([^¬]*)', t)
-    if not (c and tt and sz): durum['lig'][yol] = None; return None
+    if not (c and tt and sz): durum['lig'][yol] = {'v': 3, 'yok': 1}; return None
     def yil(n): m = re.findall(r'\d{4}', n); return int(m[-1]) if m else 0
     sz = sorted({(int(i), n.replace('\\/', '/')) for i, n in sz}, key=lambda x: -yil(x[1]))[:SEZON_SAYI]
     sz = [[None, n] for _, n in sz]  # gerçek seasonId sezon sayfasından alınır
     b = {'c': c.group(1), 't': tt.group(1), 'sezon': sz, 'ulke': zy.group(1) if zy else yol.split('/')[0], 'ad': za.group(1).strip() if za else yol.split('/')[1]}
-    b['v'] = 2; durum['lig'][yol] = b; kaydet(); return b
+    eski = (durum['lig'].get(yol) or {}).get('sezon') or []
+    ek = {n: i for i, n in eski if i}
+    for x in b['sezon']: x[0] = ek.get(x[1])
+    b['v'] = 3; durum['lig'][yol] = b; kaydet(); return b
 
 def sezon_id(yol, b, k):
     if b['sezon'][k][0]: return b['sezon'][k][0]
@@ -109,6 +114,20 @@ def oran(j, buro, jh, ja):
     o = {k: [float(x) for x in v] for k, v in o.items() if ok(v)}
     return o if 'ac' in o else None
 
+def kesif():
+    # Flashscore'daki bütün ülkeler ve ligler (bir kez)
+    if durum.get('kesif'): return durum['kesif']
+    t = al('https://www.flashscore.com/football/') or ''
+    ulkeler = sorted(set(re.findall(r'href="/football/([a-z0-9-]+)/"', t)))
+    L = []
+    for u in ulkeler:
+        if time.time() > BITIS: return []
+        tt = al(f'https://www.flashscore.com/football/{u}/') or ''
+        for l in sorted(set(re.findall(rf'href="/football/{u}/([a-z0-9-]+)/"', tt))):
+            if l not in ('results', 'fixtures', 'standings', 'archive', 'news', 'odds'): L.append(f'{u}/{l}')
+    durum['kesif'] = L; kaydet(); print('keşif:', len(ulkeler), 'ülke,', len(L), 'lig', flush=True)
+    return L
+
 def isle(yol, b, sid, sad):
     anahtar = f'{yol}|{sid}'
     if durum['bitti'].get(anahtar): return True
@@ -120,7 +139,11 @@ def isle(yol, b, sid, sad):
         if m['id'] in eski['satir'] or m['id'] in yok: continue
         j = al(f'https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId={m["id"]}&projectId=2&geoIpCode=GB&geoIpSubdivisionCode=GB1', H, True)
         bf = oran(j, 429, m['jh'], m['ja']) if j else None
-        if not bf: yok.add(m['id']); eski['yok'] = sorted(yok); continue
+        if not bf:
+            yok.add(m['id']); eski['yok'] = sorted(yok)
+            if len(yok) >= 15 and not eski['satir']:  # bu sezonda Betfair yok → ligin daha eski sezonlarına inme
+                durum.setdefault('olu', {})[yol] = sad; durum['bitti'][anahtar] = 0; json.dump(eski, open(dosya, 'w'), ensure_ascii=False); kaydet(); return True
+            continue
         d = datetime.datetime.utcfromtimestamp(m['ko'] + 3 * 3600)
         eski['satir'][m['id']] = {'t': d.strftime('%Y-%m-%d'), 's': d.strftime('%H:%M'), 'c': b['ulke'], 'l': b['ad'], 'h': m['h'], 'a': m['a'],
                                   'iy': m['iy'], 'ms': m['ms'], 'bf': bf, 'b365': oran(j, 16, m['jh'], m['ja'])}
@@ -130,16 +153,22 @@ def isle(yol, b, sid, sad):
     print(f'{yol} {sad}: {len(eski["satir"])} maç (+{len(eski["satir"]) - n0}), betfair yok {len(yok)}', flush=True)
     return True
 
-for tur in (range(0, 2), range(2, SEZON_SAYI)):  # önce son 2 sezon, sonra eskiler
-    for yol in LIGLER:
+TUM = LIGLER + [l for l in kesif() if l not in LIGLER]
+olu_sira = {}
+for k in range(SEZON_SAYI):  # önce bütün liglerin güncel sezonu, sonra bir önceki... (sınırsız)
+    var = False
+    for yol in TUM:
         if time.time() > BITIS: break
         b = lig_bilgi(yol)
-        if not b: print('lig bulunamadı:', yol, flush=True); continue
-        for k in tur:
-            if k < len(b['sezon']) and time.time() < BITIS:
-                sid = sezon_id(yol, b, k)
-                if sid: isle(yol, b, sid, b['sezon'][k][1])
-                else: print('sezon bulunamadı:', yol, b['sezon'][k][1], flush=True)
+        if not b or k >= len(b['sezon']): continue
+        olu = durum.get('olu', {}).get(yol)
+        adlar = [n for _, n in b['sezon']]
+        if olu in adlar and adlar.index(olu) < k: continue
+        var = True
+        sid = sezon_id(yol, b, k)
+        if sid: isle(yol, b, sid, b['sezon'][k][1])
+        else: print('sezon bulunamadı:', yol, b['sezon'][k][1], flush=True)
+    if not var or time.time() > BITIS: break
 if time.time() < BITIS: open(os.path.join(OUT, 'TAMAM'), 'w').write('tamam')  # her şey bitti
 durum['log'] = durum['log'][:30]; durum['son'] = f'{datetime.datetime.utcnow():%Y-%m-%d %H:%M} istek {istek[0]}'
 kaydet()

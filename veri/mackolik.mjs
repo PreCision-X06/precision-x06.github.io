@@ -79,7 +79,10 @@ const OZEL = [
   { t: '2026-12-17', ulke: /^Norveç$/, lig: /eliteserien play-off/i },
 ];
 
+// 2026-12-17: sınır kaldırıldı — Maçkolik'te listelenen BÜTÜN maçlar alınır (hazırlık maçları işaretli: 2)
+const SINIRSIZ = true;
 function kapsam(ulke, lig, ev, dep, format, takimlar, tarih) {
+  if (SINIRSIZ) return HAZIRLIK.test(lig) && !MILLI.test(lig) ? 2 : 1;
   if (OZEL.some(o => o.t === tarih && o.ulke.test(ulke) && o.lig.test(lig))) return 1;
   if (DISLA.test(lig) || DISLA.test(ev) || DISLA.test(dep)) return 0;
   if (HAZIRLIK.test(lig) && !MILLI.test(lig)) return (takimlar.has(ev) || takimlar.has(dep)) ? 2 : 0;

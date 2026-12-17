@@ -18,7 +18,7 @@ const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', origin: 'h
 const TZ = 3 * 3600e3, DK = 60e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
 const istSaat = ms => new Date(ms + TZ).toISOString().slice(11, 16);
-const BET365 = 16, KAPANIS_DK = 10.5, GUNCEL_DK = 30, ISTEK_MAX = 160;
+const BET365 = 16, KAPANIS_DK = 10.5, GUNCEL_DK = 30, GUNCEL_PENCERE = 6 * 60, ISTEK_MAX = 320;
 
 // ------------------------------------------------------------ bülten (feed) ayrıştırma
 export function feedAyristir(txt) {
@@ -163,7 +163,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       if (m.fsAc && m.acFs && m.acKaynak !== 'flashscore') { m.ac = m.acFs; m.acKaynak = 'flashscore'; degisti = true; }
       if (kalan <= 0) continue;
       // kapanış: maça kadar 30 dk'da bir güncellenir; son 10 dk'da her durumda yeniden kontrol edilir (değiştiyse yazılır)
-      const kapanisZamani = (kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK) || now - (m.fsGuZ || 0) >= GUNCEL_DK * DK;
+      const kapanisZamani = (kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK) || (kalan <= GUNCEL_PENCERE * DK && now - (m.fsGuZ || 0) >= GUNCEL_DK * DK); // maç sayısı çok: 30 dk'lık güncelleme son 6 saatte
       const ekEksik = EK_BURO.filter(b => !(m[b.k] && m[b.k].ac) && !(m[b.k + 'Yok'] >= 3));
       const acilisLazim = (!m.fsAc || ekEksik.length) && now - (m.fsDen || 0) > (yavas ? 120 : 60) * DK;
       if (!kapanisZamani && !acilisLazim) continue;
