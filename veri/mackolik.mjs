@@ -199,13 +199,13 @@ export async function mackolikCalis(kok, now = Date.now()) {
     for (const m of Object.values(g.m)) {
       if (!m.bitti || m.arsiv) continue;
       m.arsiv = (m.ac && m.kp && m.iy && m.ms && !m.supheli) ? 1 : -1;
-      for (const bk of ['bw', 'bf']) if (m[bk] && m[bk].ac && m[bk].kp && m.iy && m.ms && !m.supheli) { const [c, l] = ingLig(m.c, m.l); const b = m[bk];
+      for (const bk of ['bw', 'bf', 'pn', 'cr']) if (m[bk] && m[bk].ac && m[bk].kp && m.iy && m.ms && !m.supheli) { const [c, l] = ingLig(m.c, m.l); const b = m[bk];
         bwYeni.push([bk, m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...b.ac, ...b.kp, iymsH(m.iy, m.ms),
           ...(b.acAU || ['', '']), ...(b.kpAU || ['', '']), ...(b.acKG || ['', '']), ...(b.kpKG || ['', ''])]); }
       if (m.arsiv === 1) { const [c, l] = ingLig(m.c, m.l); yeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...m.ac, ...m.kp, iymsH(m.iy, m.ms),
         ...(m.acAU || ['', '']), ...(m.kpAU || ['', '']), ...(m.acKG || ['', '']), ...(m.kpKG || ['', ''])]); }
     }
-    for (const [bk, ad] of [['bw', 'bwin'], ['bf', 'betfair']]) { // Bwin / Betfair arşivi (Bet365 arşiviyle aynı satır biçimi): kv/<büro>_arsiv_<ay>.json
+    for (const [bk, ad] of [['bw', 'bwin'], ['bf', 'betfair'], ['pn', 'pinnacle'], ['cr', 'crown']]) { // Bwin / Betfair arşivi (Bet365 arşiviyle aynı satır biçimi): kv/<büro>_arsiv_<ay>.json
       const satir = bwYeni.filter(r => r[0] === bk).map(r => r.slice(1)); if (!satir.length) continue;
       const bf = ad + '_arsiv_' + t.slice(0, 7) + '.json', yK = new Set(satir.map(r => r[0] + r[4] + r[5]));
       yaz(bf, oku(bf, []).filter(r => !yK.has(r[0] + r[4] + r[5])).concat(satir));

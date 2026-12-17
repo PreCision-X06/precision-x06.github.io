@@ -8,6 +8,7 @@ import worker from './worker.js';
 import { iddaaCalis } from './iddaa.mjs';
 import { mackolikCalis } from './mackolik.mjs';
 import { flashCalis } from './flash.mjs';
+import { titanCalis } from './titan.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -34,6 +35,8 @@ console.log('çalışma:', JSON.stringify(sonuc));
 if (csKapali) { try { console.log('maçkolik:', JSON.stringify(await mackolikCalis(kok))); } catch (e) { console.error('maçkolik hatası', e); } }
 // Bet365 açılış + kapanış (1X2, 2.5/3.5 Alt-Üst, KG) Flashscore'dan otomatik; AiScore elle girişi öncelikli
 if (csKapali) { try { console.log('flashscore:', JSON.stringify(await flashCalis(kok))); } catch (e) { console.error('flashscore hatası', e); } }
+// Pinnacle + Crown (Titan007)
+if (csKapali) { try { console.log('titan:', JSON.stringify(await titanCalis(kok))); } catch (e) { console.error('titan hatası', e); } }
 
 // Siteye açık dosyalar
 const uc = async p => (await worker.fetch(new Request('https://yerel' + p), env, { waitUntil() {} })).text();
