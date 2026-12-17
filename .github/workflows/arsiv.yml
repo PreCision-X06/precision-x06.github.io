@@ -6,6 +6,9 @@ on:
       is:
         description: 'anahtar | bwin | betfair'
         default: betfair
+      dk:
+        description: 'Betfair çekme süresi (dk)'
+        default: '48'
   schedule:
     - cron: '23 * * * *'   # Betfair geçmiş arşivi: her saat ~50 dk çeker, kaldığı yerden devam
   push:
@@ -50,7 +53,7 @@ jobs:
         if: env.IS == 'betfair'
         run: |
           git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham && (cd ham && git checkout -q -B betfair-ham) || (git worktree add -q --orphan -b betfair-ham ham)
-          python arsiv/betfair_gecmis.py ham 48 || echo "çekme hatası"
+          python arsiv/betfair_gecmis.py ham ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
           (cd ham && git add -A && (git diff --cached --quiet || git commit -qm "betfair ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin betfair-ham) || echo "ham push yok"
           if ls ham/ham/*.json >/dev/null 2>&1; then
             cd arsiv && python buro_kur.py f ../buro_f.bin --ham ../ham/ham && cd ..

@@ -43,7 +43,7 @@ def kaydet():
     json.dump(durum, open(dpath, 'w'), ensure_ascii=False)
 
 def lig_bilgi(yol):
-    if yol in durum['lig']: return durum['lig'][yol]
+    if yol in durum['lig'] and durum['lig'][yol] and durum['lig'][yol].get('v') == 2: return durum['lig'][yol]
     t = al(f'https://www.flashscore.com/football/{yol}/results/')
     if not t: durum['lig'][yol] = None; return None
     c = re.search(r'country_id\s*=\s*(\d+)', t); tt = re.search(r'tournamentTemplateId:\s*"(\w+)"', t)
@@ -52,14 +52,26 @@ def lig_bilgi(yol):
     if not (c and tt and sz): durum['lig'][yol] = None; return None
     def yil(n): m = re.findall(r'\d{4}', n); return int(m[-1]) if m else 0
     sz = sorted({(int(i), n.replace('\\/', '/')) for i, n in sz}, key=lambda x: -yil(x[1]))[:SEZON_SAYI]
+    sz = [[None, n] for _, n in sz]  # gerçek seasonId sezon sayfasından alınır
     b = {'c': c.group(1), 't': tt.group(1), 'sezon': sz, 'ulke': zy.group(1) if zy else yol.split('/')[0], 'ad': za.group(1).strip() if za else yol.split('/')[1]}
-    durum['lig'][yol] = b; kaydet(); return b
+    b['v'] = 2; durum['lig'][yol] = b; kaydet(); return b
+
+def sezon_id(yol, b, k):
+    if b['sezon'][k][0]: return b['sezon'][k][0]
+    ek = '' if k == 0 else '-' + re.sub(r'\D+', '-', b['sezon'][k][1]).strip('-')
+    t = al(f'https://www.flashscore.com/football/{yol}{ek}/results/')
+    m = re.search(r'seasonId:\s*(\d+)', t or '')
+    if not m: return None
+    b['sezon'][k][0] = int(m.group(1)); kaydet(); return b['sezon'][k][0]
 
 def maclar(b, sid):
-    out, p = [], 0
+    out, p, gor = [], 0, set()
     while p < 40:
         t = al(f'https://global.flashscore.ninja/2/x/feed/tr_1_{b["c"]}_{b["t"]}_{sid}_{p}_3_en_1', F)
         if not t or 'AA÷' not in t: break
+        yeni = set(re.findall(r'AA÷(\w{8})', t)) - gor
+        if not yeni: break
+        gor |= yeni
         for blok in t.split('~'):
             if not blok.startswith('AA÷'): continue
             f = {}
@@ -125,7 +137,9 @@ for tur in (range(0, 2), range(2, SEZON_SAYI)):  # önce son 2 sezon, sonra eski
         if not b: print('lig bulunamadı:', yol, flush=True); continue
         for k in tur:
             if k < len(b['sezon']) and time.time() < BITIS:
-                sid, sad = b['sezon'][k]; isle(yol, b, sid, sad)
+                sid = sezon_id(yol, b, k)
+                if sid: isle(yol, b, sid, b['sezon'][k][1])
+                else: print('sezon bulunamadı:', yol, b['sezon'][k][1], flush=True)
 durum['log'] = durum['log'][:30]; durum['son'] = f'{datetime.datetime.utcnow():%Y-%m-%d %H:%M} istek {istek[0]}'
 kaydet()
 print('istek', istek[0])
