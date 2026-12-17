@@ -4,13 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       is:
-        description: 'anahtar | bwin | betfair'
+        description: 'anahtar | bwin | betfair | korner'
         default: betfair
       dk:
         description: 'Betfair çekme süresi (dk)'
         default: '48'
   schedule:
     - cron: '23 * * * *'   # Betfair geçmiş arşivi: her saat ~50 dk çeker, kaldığı yerden devam
+    - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez
   push:
     branches: [main]
     paths: ['arsiv/tasima/*.csv.enc']
@@ -20,7 +21,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || 'betfair' }}
+  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '41 4,16 * * *' && 'korner') || 'betfair' }}
   cancel-in-progress: false
 
 jobs:
@@ -29,12 +30,12 @@ jobs:
     timeout-minutes: 75
     env:
       PX_SIFRE: ${{ secrets.PX_SIFRE }}
-      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || 'betfair' }}
+      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '41 4,16 * * *' && 'korner') || 'betfair' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install -q cryptography requests
+      - run: pip install -q cryptography requests pandas numpy scikit-learn
       - name: git ayarı
         run: git config --global user.name "px-arsiv-bot" && git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -61,3 +62,10 @@ jobs:
             cd arsiv && python buro_kur.py f ../buro_f.bin --ham ../ham/ham && cd ..
             git add buro_f.bin && (git diff --cached --quiet || (git commit -qm "arşiv: Betfair (şifreli)" && git pull -q --rebase && git push -q))
           fi
+
+      - name: Korner modeli
+        if: env.IS == 'korner'
+        run: |
+          (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
+          python arsiv/korner_kur.py korner.json ham/ham
+          git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase && git push -q))
