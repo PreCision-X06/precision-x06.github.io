@@ -1,0 +1,594 @@
+{
+ "sofascore": {
+  "ok": true,
+  "liste_kod": 403,
+  "liste_kod_www": 403,
+  "govde": "{\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}",
+  "sure": 0.1
+ },
+ "footballdata": {
+  "ok": true,
+  "https://www.football-data.co.uk/fixtures.csv": 200,
+  "https://www.football-data.co.uk/fixtures.csv_satir": 9,
+  "https://www.football-data.co.uk/fixtures.csv_sutun": [
+   "Div",
+   "Date",
+   "Time",
+   "HomeTeam",
+   "AwayTeam",
+   "Referee",
+   "B365H",
+   "B365D",
+   "B365A",
+   "BFDH",
+   "BFDD",
+   "BFDA",
+   "BVH",
+   "BVD",
+   "BVA",
+   "BWH",
+   "BWD",
+   "BWA",
+   "PPH",
+   "PPD",
+   "PPA",
+   "SKBH",
+   "SKBD",
+   "SKBA",
+   "MaxH",
+   "MaxD",
+   "MaxA",
+   "AvgH",
+   "AvgD",
+   "AvgA",
+   "BFEH",
+   "BFED",
+   "BFEA",
+   "B365>2.5",
+   "B365<2.5",
+   "Max>2.5",
+   "Max<2.5",
+   "Avg>2.5",
+   "Avg<2.5",
+   "BFE>2.5",
+   "BFE<2.5",
+   "AHh",
+   "B365AHH",
+   "B365AHA",
+   "MaxAHH",
+   "MaxAHA",
+   "AvgAHH",
+   "AvgAHA",
+   "BFEAHH",
+   "BFEAHA",
+   "B365CH",
+   "B365CD",
+   "B365CA",
+   "BFDCH",
+   "BFDCD",
+   "BFDCA",
+   "BVCH",
+   "BVCD",
+   "BVCA",
+   "BWCH"
+  ],
+  "https://www.football-data.co.uk/fixtures.csv_tarihler": [
+   "15/12/2026",
+   "16/12/2026",
+   "17/12/2026"
+  ],
+  "https://www.football-data.co.uk/new_league_fixtures.csv": 200,
+  "https://www.football-data.co.uk/new_league_fixtures.csv_satir": 4,
+  "https://www.football-data.co.uk/new_league_fixtures.csv_sutun": [
+   "Country",
+   "League",
+   "Date",
+   "Time",
+   "Home",
+   "Away",
+   "PSH",
+   "PSD",
+   "PSA",
+   "MaxH",
+   "MaxD",
+   "MaxA",
+   "AvgH",
+   "AvgD",
+   "AvgA",
+   "BFEH",
+   "BFED",
+   "BFEA",
+   "B365H",
+   "B365D",
+   "B365A"
+  ],
+  "https://www.football-data.co.uk/new_league_fixtures.csv_tarihler": [
+   "16/12/2026",
+   "17/12/2026"
+  ],
+  "sure": 1.0
+ },
+ "flashscore": {
+  "ok": true,
+  "https://local-global.flashscore.ninja/2/x/feed/": [
+   200,
+   372225
+  ],
+  "ornek": [
+   [
+    "vetP5Xx0",
+    "Shan Utd",
+    "Port FC"
+   ],
+   [
+    "8x5jwGc2",
+    "Persib Bandung",
+    "Johor DT"
+   ],
+   [
+    "xCqzoSG8",
+    "Svay Rieng",
+    "Lion City"
+   ],
+   [
+    "pKmnTqUi",
+    "Shamal",
+    "Shabab Al Ahli Dubai"
+   ],
+   [
+    "KjeSNY4O",
+    "Sabah FC",
+    "Sumqayit"
+   ]
+  ],
+  "mac": 134,
+  "hedef": [
+   [
+    "MLnaq09N",
+    "Crvena zvezda",
+    "Trabzonspor"
+   ],
+   [
+    "h4o7BhBL",
+    "Wisla Plock",
+    "Lech Poznan"
+   ],
+   [
+    "6FTtXvN5",
+    "Mardin 1969",
+    "Sariyer"
+   ]
+  ],
+  "odds_MLnaq09N_TR": 200,
+  "odds_MLnaq09N_GB": 200,
+  "odds_h4o7BhBL_TR": 200,
+  "odds_h4o7BhBL_GB": 200,
+  "odds_6FTtXvN5_TR": 200,
+  "odds_6FTtXvN5_GB": 200,
+  "sure": 2.5
+ },
+ "betexplorer": {
+  "ok": true,
+  "liste": [
+   200,
+   494186
+  ],
+  "mac_link": 92,
+  "hedef": [
+   [
+    "/football/europe/conference-league/crvena-zvezda-trabzonspor/MLnaq09N/",
+    "MLnaq09N"
+   ],
+   [
+    "/football/europe/conference-league/crvena-zvezda-trabzonspor/MLnaq09N/",
+    "MLnaq09N"
+   ],
+   [
+    "/football/poland/ekstraklasa/wisla-plock-lech-poznan/h4o7BhBL/",
+    "h4o7BhBL"
+   ]
+  ],
+  "odds_MLnaq09N": 404,
+  "b365_MLnaq09N": null,
+  "sure": 1.6
+ },
+ "aiscore_tarayici": {
+  "ok": true,
+  "istekler": [
+   [
+    200,
+    "script",
+    "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js?onload=_c0f5cff724cb4129a5190eb2&render=explicit"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.aiscore.com/cdn-cgi/challenge-platform/h/g/fo/1206313211:1797495032:vw7U2-s3eTTz5HBQ2G9Vf017CJG-C_9jQ-xXd0pLDYY/a6b4a2d6981e57ee/CvCxhcYFnAqZxZIKLGOeKduu7m6gfPXu8KZQMOWPVU37C6OevoTEdkQxK83_b5flh5bT_qV7lCNWuqsKjDW9feARNDYU3jR9jxnEFUfHgZsed-Q_nfyfDsF9VblCHt4P"
+   ],
+   [
+    200,
+    "xhr",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4a2da3b2e9249/Cmz1GEAnQ0jZggUSM5SiLVdiVMsv7YWCZbjedIOtpOFDW3E15xsVswcTxY9Ly3MKhCL4AF7kqFScTOv45ASRiA0-hNVjTODDkU9au5v7gKqCGVB0p8ZMbDzf2lG8EnBUYg"
+   ],
+   [
+    401,
+    "fetch",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6b4a2da3b2e9249/1797496964842/40265bc9c5fa3ccf67992818f476ebcb2fc2adf6387ca15949d00ec68ee44a5c/Cse4B8mBxl93fqZGGjyPCH8CPW0OamRPun0M9EPRejvNmT9f1ISUbfed9-JprxoZmmlUmIztEHFkznFefDPTpD0w8SdYM7SrACnTHLtIpSx4wVeo9zzc3g7YvQozlS8-DAR_CTV"
+   ],
+   [
+    200,
+    "xhr",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4a2da3b2e9249/Cmz1GEAnQ0jZggUSM5SiLVdiVMsv7YWCZbjedIOtpOFDW3E15xsVswcTxY9Ly3MKhCL4AF7kqFScTOv45ASRiA0-hNVjTODDkU9au5v7gKqCGVB0p8ZMbDzf2lG8EnBUYg"
+   ],
+   [
+    200,
+    "script",
+    "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js?onload=_1a33c89071d91e4b0b0a1051&render=explicit"
+   ],
+   [
+    200,
+    "xhr",
+    "https://www.aiscore.com/cdn-cgi/challenge-platform/h/g/fo/1206313211:1797495032:vw7U2-s3eTTz5HBQ2G9Vf017CJG-C_9jQ-xXd0pLDYY/a6b4a309ae89cb80/Cvpf0GxSQgo6JE9DtQHYmh0fyEkyKdXgqWzM3KC5pYjzPURJfKtKfgWI_g6-7Yq89vP3agS3bEU9deQ9aEXLYwH8Rtox94cEirl14RZGWjw5IyCpnM6GKkgFgjpx3TqK"
+   ],
+   [
+    200,
+    "xhr",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4a30c9ea29249/Clt_LTOZMZ728K4dxP8QfAgTaPfk7CzLWmXAnYTbJ2J9pKsc4HALWHvlRUW2N1Bk98W3mCd0IrSDk9IsGTvyjXFETHYjQHtCbxHq6slmfuTcLu1CvWCJeYJ2H9KaDuYqTw"
+   ],
+   [
+    401,
+    "fetch",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6b4a30c9ea29249/1797496972563/e25cdde6b2caba4b9e9eed3646e3708c2dd6357d3590fa8c7fc85e078b816dc5/CoXBRnUcM-rdNYnjwi79odk9gvAwRLYeRT_pBGimqzlGGvorSvYriGoqgV30epwRVKQPvLKLsZRXuJx-0cvvOTjK_b--M6EVBncjRp9BvMtAYfb4_DGW9xSsXajmWXXLNbvcndO"
+   ],
+   [
+    200,
+    "xhr",
+    "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4a30c9ea29249/Clt_LTOZMZ728K4dxP8QfAgTaPfk7CzLWmXAnYTbJ2J9pKsc4HALWHvlRUW2N1Bk98W3mCd0IrSDk9IsGTvyjXFETHYjQHtCbxHq6slmfuTcLu1CvWCJeYJ2H9KaDuYqTw"
+   ]
+  ],
+  "sayfa0": [
+   403,
+   "Just a moment..."
+  ],
+  "sayfa1": [
+   403,
+   "Just a moment..."
+  ],
+  "sure": 17.3
+ },
+ "oddsportal_tarayici": {
+  "ok": true,
+  "istekler": [
+   [
+    204,
+    "fetch",
+    "https://www.oddsportal.com/ajax-esi/ab-proof-mint/?v=2"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/api/auth-token"
+   ],
+   [
+    200,
+    "xhr",
+    "https://cdn.cookielaw.org/consent/5fdb38ad-528a-4fb9-a576-b8c42e07565d/5fdb38ad-528a-4fb9-a576-b8c42e07565d.json"
+   ],
+   [
+    200,
+    "xhr",
+    "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/api/home-data"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-gift-bonus/?geo=US"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-getSportsMenuDataBySport/1/2/"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-bonus-offers-banner/?geo=US&logged=0"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-nextgames-popular-leagues/1/2/20261217/?bHash=X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X512X0X0X0X0X0X0X0X0X0X2048X0X0X0X0X0X0X0X0X8388608X2560X0X32&usePremium=1&hideFinished=0&_=1797496981988"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/vendorlist/iab2V2Data.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/consent/5fdb38ad-528a-4fb9-a576-b8c42e07565d/01a0d396-4f06-7e91-90b1-eb09bed67b20/en.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-my-coupon/"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-nextgames/1/2/2/20261217.dat?page=1&_=/1797496982102&hideFinished=0"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-bookmarksTournament/show/"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-nextgames-popular-leagues/1/2/20261217/?bHash=X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X512X0X0X0X0X0X0X0X0X0X2048X0X0X0X0X0X0X0X0X8388608X2560X0X32&usePremium=1&hideFinished=0&_=1797496982174"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202609.2.0/assets/v2/otPcTab.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202609.2.0/assets/otCookieSettingsButton.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202609.2.0/assets/otFlat.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202609.2.0/assets/otCommonStyles.css"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-nextgames/1/2/2/20261217.dat?page=1&_=/1797496982333&hideFinished=0"
+   ],
+   [
+    200,
+    "fetch",
+    "https://www.oddsportal.com/proxy/ajax-nextgames-odds/1/2/X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X0X512X0X0X0X0X0X0X0X0X0X2048X0X0X0X0X0X0X0X0X8388608X2560X0X32/20261217/1.dat?clickableOdds=1&_=/"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+   ],
+   [
+    204,
+    "fetch",
+    "https://www.google-analytics.com/g/collect?v=2&tid=G-5YY4JY41P1&gtm=45je6cf1v884757901za20gzb72785439zd72785439xf1&_p=1797496981592&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=10s5u&gdid=dYWJhMj&_eu=BAAAAEA&cid=2133465997.1797496983&frm=0&pscdl=denied&rcb=8&sr=1366x900&tt=flashscore_bot&uaa"
+   ],
+   [
+    200,
+    "fetch",
+    "https://sgtm.livesport.cz/data?v=2&event=ua_string"
+   ],
+   [
+    200,
+    "xhr",
+    "https://widgixeu-beacon.s3.amazonaws.com/beaconconfigs/OTAwMjE0NDEtNmFhZWJhNDA1OTEzYWY3ZTQ1NTJhZGE4NjNhNzQ3YjBlYzlmMDg0YjM3YjBhZTM0Njk%3D.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://content.livesportmedia.eu/api/v1/banners?zone-ids=3978%2C3979%2C3982%2C3983%2C3981%2C3980%2C3988%2C3984%2C5953&client-type=PC&programmatic=false&betting=false"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2F8f4300bc-cad9-45f2-aecb-56e6b2c9710a.png&w=368&h=342&q=85&f=webp&rt=contain&cId=19138909"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2F8d8cab30-d79b-45a1-8fc6-e70e810d20ed.png&w=687&h=260&q=85&f=webp&rt=contain&cId=19138909"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2Fc2bfd154-32a9-46ce-b83c-f4aa40133b91.png&w=99&h=63&q=85&f=webp&rt=contain&cId=19138909"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2Fd0497810-16f1-4ed2-a603-74e6d90e273f.png&w=97&h=31&q=85&f=webp&rt=contain&cId=19138909"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2Fe2843f99-917b-489c-a923-891d38e05db3.png&w=31&h=29&q=85&f=webp&rt=contain&cId=19138909"
+   ],
+   [
+    200,
+    "image",
+    "https://c.bannerflow.net/svg-io/api/image/optimize?u=https%3A%2F%2Fc.bannerflow.net%2Faccounts%2Fbet365%2F69cfb2feba1e960aeedd2ce8%2Fpublished%2F19138909%2F6aac448e6c202484cb909297%2Fa5bf99db-9bf4-42c5-abc2-b539221c5c56.svg"
+   ],
+   [
+    200,
+    "font",
+    "https://c.bannerflow.net/fs/api/v2/font?u=https%3A%2F%2Ffonts.bannerflow.net%2Ffontmanagerfonts%2F5e9ef2c2efe3ac18445687c6%2F3b864b57-7fad-4bfd-be4e-49e1396cfd47.woff&t=+%26%28%29%2B-.0123568%3FABCDEFGHIKLMNOPRSTUVWY&cid=19138909"
+   ]
+  ],
+  "sayfa0": [
+   200,
+   "Dec 2026 Football Matches: Odds and the Final Score"
+  ],
+  "sure": 9.8
+ },
+ "flashscore_tarayici": {
+  "ok": true,
+  "istekler": [
+   [
+    200,
+    "script",
+    "https://static.flashscore.com/res/_fs/build/api.C3suFwK.js"
+   ],
+   [
+    200,
+    "xhr",
+    "https://cdn.cookielaw.org/consent/23d76a88-8ebd-439c-a0dd-6da91b895891/23d76a88-8ebd-439c-a0dd-6da91b895891.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+   ],
+   [
+    200,
+    "xhr",
+    "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location"
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/mc_0"
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/f_"
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/cmc_0"
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/f_1_0_0_en_1"
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/r_1_1"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/vendorlist/iab2V2Data.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/consent/23d76a88-8ebd-439c-a0dd-6da91b895891/01a0caab-5aec-72ac-9bba-811070ad9cdb/en.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/ccm/collect?rcb=0&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.flashscore.com&scrsrc=www.googletagmanager.com&rnd=56163930.1797496992&navt=n&npa=1&ep.ads_data_redaction=1&_tu=CA&gtm=45He6cf1v71314122za200zd71314122xeaxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps="
+   ],
+   [
+    200,
+    "fetch",
+    "https://global.flashscore.ninja/2/x/feed/nl_1_59"
+   ],
+   [
+    200,
+    "fetch",
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcTab.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCookieSettingsButton.json"
+   ],
+   [
+    200,
+    "fetch",
+    "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg"
+   ],
+   [
+    200,
+    "fetch",
+    "https://content.livesportmedia.eu/api/v1/banners?zone-ids=1050%2C68%2C6399%2C6400%2C6401%2C9421%2C256%2C72%2C73%2C74&client-type=PC&programmatic=false"
+   ],
+   [
+    204,
+    "fetch",
+    "https://pagead2.googlesyndication.com/measurement/conversion?random=1797496991938&cv=11&tid=G-3NV6GD9ZTT&fst=1797496991938&fmt=8&en=session_start&gtm=45je6cf1v869098726z871314122za20gzb71314122zd71314122xecxf1&gcs=G100&gcd=13q3p3q3q5l1&dma_cps=-&dma=1&tcfd=10s5u&tag_exp=115938465~115938469~120213116"
+   ],
+   [
+    204,
+    "fetch",
+    "https://www.google-analytics.com/g/collect?v=2&tid=G-3NV6GD9ZTT&gtm=45je6cf1v869098726z871314122za20gzb71314122zd71314122xf1&_p=1797496990547&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=10s5u&gdid=dYWJhMj&_eu=EAAAAGAC&_prs=ok&cid=75639158.1797496992&frm=0&ir=1&pscdl=denied&rcb=7&sr=1366x900"
+   ],
+   [
+    204,
+    "fetch",
+    "https://pagead2.googlesyndication.com/pagead/conversion/999393459/?random=1797496992460&cv=11&fst=1797496992460&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cf1v897129192z871314122za20gzb71314122zd71314122xeaxf1&gcs=G100&gcd=13q3p3q3q5l1&dma_cps=-&dma=1&tcfd=10s5u&tag_exp=115938465~1159384"
+   ],
+   [
+    204,
+    "xhr",
+    "https://static.flashscore.com/cdn-cgi/rum?"
+   ],
+   [
+    200,
+    "fetch",
+    "https://content.livesportmedia.eu/api/v1/banners?zone-ids=9659%2C9653%2C9655%2C9643&client-type=PC&programmatic=false&backup=true"
+   ],
+   [
+    204,
+    "xhr",
+    "https://static.flashscore.com/cdn-cgi/rum?"
+   ],
+   [
+    204,
+    "xhr",
+    "https://static.flashscore.com/cdn-cgi/rum?"
+   ],
+   [
+    204,
+    "fetch",
+    "https://www.google-analytics.com/g/collect?v=2&tid=G-3NV6GD9ZTT&gtm=45je6cf1v869098726z871314122za20gzb71314122zd71314122xf1&_p=1797496990547&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=1&tcfd=10s5u&gdid=dYWJhMj&_eu=EAAAAGAC&cid=75639158.1797496992&frm=0&ir=1&pscdl=denied&rcb=7&sr=1366x900&uaa=x86"
+   ]
+  ],
+  "sayfa0": [
+   200,
+   "Football Live Scores, Latest Football Results | Flashscore.com"
+  ],
+  "sure": 9.7
+ },
+ "ip": {
+  "ok": true,
+  "ip": "{\"ip\":\"172.206.95.116\"}",
+  "sure": 0.2
+ }
+}

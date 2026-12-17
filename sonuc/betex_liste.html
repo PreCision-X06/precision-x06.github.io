@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+
+<script>
+// Remove no-js class and append js class if javascript is enabled
+document.documentElement.classList.remove("no-js");
+document.documentElement.classList.add("js");
+var desktopMode = localStorage.getItem("mode") || undefined;
+// Migration: delete old lang cookie (renamed to be_lang)
+document.cookie = 'lang=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+</script>
+
+<link rel="alternate" data-lang="en" hreflang="en" href="https://www.betexplorer.com/"/>
+<link rel="alternate" data-lang="it" hreflang="it-IT" href="https://www.betexplorer.com/it/"/>
+<link rel="alternate" data-lang="br" hreflang="pt-BR" href="https://www.betexplorer.com/br/"/>
+
+<script type="text/javascript">
+  const currentGeoLocation = 'us';
+  const currentLang = 'en';
+  const defaultLanguage = 'en';
+  const geoLangExist = false;
+</script>
+
+<link rel="preconnect" href="https://content.livesportmedia.eu">
+<link rel="preconnect" href="https://content.livesportmedia.eu" crossorigin>
+<link rel="preconnect" href="https://cci.betexplorer.com">
+<link rel="preconnect" href="https://cdn.cookielaw.org">
+<link rel="preconnect" href="https://cdn.cookielaw.org" crossorigin>
+<link rel="preload" href="/res/styles/img/betexplorer.svg?serial=2612150103" as="image" fetchpriority="high">
+	<link rel="canonical" href="https://www.betexplorer.com/">
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" id="viewportmeta" content="width=device-width, initial-scale=1.0">
+
+<script>
+	const viewPortMeta = document.getElementById("viewportmeta");
+	// edge case for opera mini extreme mode
+	if((navigator.userAgent.indexOf("Opera Mini/") > -1) &&
+		(navigator.userAgent.indexOf("Presto/") > -1)) {
+			viewPortMeta.setAttribute("content", "width=1020, initial-scale=1.0, user-scalable=1");
+	}
+
+	if(desktopMode === "desktop") {
+		viewPortMeta.setAttribute("content", "width=1020, initial-scale=auto");
+	}
+</script>
+
+	<meta http-equiv="expires" content="86400">
+	<meta name="robots" content="all,follow">
+	<meta name="keywords" content="bet, football, hockey, stats, statistics, odds comparison, sports betting, sports statistics, tables, results, fixtures, live scores, bet help, livescore, betting, basketball, handball, picks, tips">
+	<meta name="description" content="Betexplorer offers football / soccer stats, results, tables, odds &amp; live football data for 1000+ leagues. Stay on top of the game with BetExplorer.">
+	<title>Football Stats, Results, Tables &amp; H2H stats | BetExplorer</title>
+<meta name="google-site-verification" content="anJD1mJuHp6ohINolrhOa1sPRGwdj2eomUyrlApr3Tg" />
+	<script type="text/javascript">
+		_use_timezones = true;
+		_page_proxy = true;
+		_init_get_message = 0;
+		_default_sport_id = 1;
+		_default_sport_url = 'football';
+		_id_sport_hockey = 4;
+		_id_sport_soccer = 1;
+		_id_sport_tennis = 2;
+		_id_sport_volleyball = 12;
+		_id_sport_baseball = 6;
+		_active_sport_url = 'football';
+		_active_sport_id = 1;
+		_odds_format_eu = 1;
+		_odds_format_uk = 2;
+		_odds_format_us = 3;
+		_bet365_url = 'http://www.bet365.com/olp/open-account?affiliate=365_021894';
+		_localized_strings = {
+			'user': 'user',
+			'next': 'next',
+			'results': 'results',
+			'There are no matches for your leagues selection.%sClick %shere%s to add more leagues to your \'My leagues\' feature.': 'There are no matches for your leagues selection.<br>Click <a href=\"/user/settings/my-leagues/\">here</a> to add more leagues to your \'My leagues\' feature.',
+			'\'My bookmakers\' feature is only available to registered users. Please %slogin%s or %sregister%s new account.' : '\'My bookmakers\' feature is only available to registered users. Please login or register new account.',
+			'Added to My Leagues.': 'Added to My Leagues.',
+			'Removed from My Leagues.': 'Removed from My Leagues.',
+			'Error while saving data!': 'Error while saving data!',
+			'I agree': 'I agree',
+			'I don\'t agree': 'I don\'t agree',
+			'Do you really want to permanently delete your account?': 'Do you really want to permanently delete your account?',
+			'Re-send activation email': 'Re-send activation email',
+			'passwords must be the same': 'passwords must be the same',
+			'code is required':	'code is required',
+			'nickname is required': 'nickname is required',
+			'password is required': 'password is required',
+			'Delete user account': 'Delete user account',
+			'email is required': 'email is required',
+			'Are you sure you want to log out?': 'Are you sure you want to log out?',
+			'Click to add league to \'My Leagues\' ': 'Click to add league to \'My Leagues\'',
+			'Click to remove league from \'My Leagues\' ': 'Click to remove league from \'My Leagues\'',
+			'Show less matches': 'Show less matches',
+			'Show more matches': 'Show more matches',
+			'Less H2H matches': 'Less H2H matches',
+			'More H2H matches': 'More H2H matches',
+			'Closing odds': 'Closing odds',
+			'Archive odds': 'Archive odds',
+			'Current odds': 'Current odds',
+			'No current odds found.': 'No current odds found.',
+			'cancel': 'cancel',
+			'transfer to your profile': 'transfer to your profile',
+			'sel. will be deleted': 'sel. will be deleted',
+			'clear selection': 'clear selection',
+			'sel. will be transferred': 'sel. will be transferred',
+			'Can\'t transfer that selection to your profile. You can only have a maximum of three active selections. If you want to transfer this selection to your registered profile, you need to clear one of the saved selections.': 'Can\'t transfer that selection to your profile. You can only have a maximum of three active selections. If you want to transfer this selection to your registered profile, you need to clear one of the saved selections.',
+			'No matches found': 'No matches found',
+			'Name is required.': 'Name is required.',
+			'E-mail is a required item.': 'E-mail is a required item.',
+			'E-mail is not valid.': 'E-mail is not valid.',
+			'Text is required.': 'Text is required.',
+			'You must agree with the processing of personal data.': 'You must agree with the processing of personal data.',
+			'Invalid odds range. The first value should not be higher than the second.': 'Invalid odds range. The first value should not be higher than the second.',
+			'matches': 'matches',
+			'Show less': 'Show less',
+			'Show full table': 'Show full table',
+			'Select tournament type': 'Select tournament type',
+			'All countries': 'All countries',
+			'Click to remove league from \'My Leagues\'': 'Click to remove league from \'My Leagues\'',
+			'One or more matches are on schedule today.': 'One or more matches are on schedule today.',
+			'One or more matches are on schedule tomorrow.': 'One or more matches are on schedule tomorrow.',
+			'One or more matches are on schedule on the day after tomorrow.': 'One or more matches are on schedule on the day after tomorrow.',
+			'No upcoming events found': 'No upcoming events found',
+			'No matches found': 'No matches found',
+			'Show more Odds': 'Show more Odds',
+			'Unfortunately there aren\'t any active bookmakers offering odds for this match at the moment': 'Unfortunately there aren\'t any active bookmakers offering odds for this match at the moment.',
+			'Show inactive Odds': 'Show inactive Odds',
+			'\'My bookmakers\' feature is only available to registered users. Please login or register new account.': '\'My bookmakers\' feature is only available to registered users. Please login or register new account.',
+			'Bookmakers that are not selected in "My bookmakers" offer the best odds for this event.': '\'Bookmakers that are not selected in \"My bookmakers\" offer the best odds for this event.',
+			'\'My bookmakers\' feature is only available to registered users. Please %slogin%s or %sregister%s new account.': '\'My bookmakers\' feature is only available to registered users. Please <br>login<a href=\"#login\"> or </a>register<br> new account.',
+			'\'My bookmakers\' feature is only available to registered users. Please login or register new account.': '\'My bookmakers\' feature is only available to registered users. Please login or register new account.',
+			'No odds from selected bookmakers are available. Click to see all available odds.': 'No odds from selected bookmakers are available. Click to see all available odds.',
+			'Stats': 'Stats',
+			'No matches found': 'No matches found',
+			'FRO': 'FRO',
+			'FIN': 'FIN',
+			'minute': 'minute',
+			'Bet on this match now LIVE!': 'Bet on this match now LIVE!',
+			'Show full table': 'Show full table',
+			'<b>No bets selected</b> yet. To add a bet click the odds while browsing through BetExplorer!': '<b>No bets selected</b> yet. To add a bet click the odds while browsing through BetExplorer!',
+			'My Selections': 'My Selections',
+			'Added to My Selection': 'Added to My Selection',
+			'Remove from My Selections': 'Remove from My Selections',
+			'Add to My Selections': 'Add to My Selections',
+			'Show all Odds': 'Show all Odds',
+			'Hide all Odds': 'Hide all Odds',
+			'January': 'January',
+			'February': 'February',
+			'March': 'March',
+			'April': 'April',
+			'May': 'May',
+			'June': 'June',
+			'July': 'July',
+			'August': 'August',
+			'September': 'September',
+			'October': 'October',
+			'November': 'November',
+			'December': 'December',
+			'Opening odds': 'Opening odds',
+			'draw': 'draw',
+			'draws': 'draws',
+			'win': 'win',
+			'wins': 'wins',
+			'Show more': 'Show more',
+		};
+		_languages = {
+'0': 'en',
+'1': 'it',
+'2': 'br',
+		};
+		dataLayer = [];
+	</script>
+<link rel="stylesheet" type="text/css" media="screen" href="/res/styles/css/betexplorer.css?serial=2612150103">	<link rel="stylesheet" type="text/css" href="/gres/styles/css/bookmakerlogosbonusoffers.css?serial=2612150103US" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/gres/styles/css/advert.css?serial=2612150103" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/gres/styles/css/stats-be.css.php?serial=2612150103" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/gres/styles/css/tooltip.css?serial=2612150103" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/gres/styles/css/bookmakerlogos.css?serial=2612150103US" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/gres/styles/css/bookmakerlogos75x25.css?serial=2612150103US" media="screen" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="theme-color" content="#ffffff">	
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "BetExplorer.com",
+    "url": "https://www.betexplorer.com/",
+    "logo": "https://www.betexplorer.com/res/styles/img/betexplorer.svg?serial=2612150103"
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BetExplorer.com",
+    "url": "https://www.betexplorer.com/",
+    "publisher": {
+        "@type": "Organization",
+        "name": "BetExplorer.com",
+        "url": "https://www.betexplorer.com/"
+    }
+}
+</script>
+
+
+	<!-- Google Tag Manager -->
+	<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-M5QNL7"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-M5QNL7');</script>
+	<!-- End Google Tag Manager -->
+
+</head>
+<body id="0">
+
+<div id="ageOverlay" class="age__overlay" role="dialog" aria-modal="true" aria-labelledby="ageTitle" data-age-wall-enabled="0">
+		<div id="ageModal" class="age__modal" tabindex="-1">
+		<div class="age__modal-logo-wrap">
+			<a href="/" class="header__logo">
+				<i class="icon icon__logo"></i>
+				<span class="header__logo__text">Betexplorer</span>
+			</a>
+		</div>
+		<h1 id="ageTitle">Verificação de idade obrigatória</h1>
+		<div class="age__footer">
+			Você deve ter pelo menos 18 anos para acessar este site. Por favor, confirme sua idade para continuar.
+		</div>
+		<div class="age__buttons" role="group" aria-label="Opções de idade">
+			<button id="ageYes" class="age__btn age__btn--yes">
+				Sim, confirmo que tenho 18 anos ou mais
+			</button>
+			<button id="ageNo" class="age__btn age__btn--no">
+				Não, tenho menos de 18 anos
+			</button>
+		</div>
+		<div class="age__footer">18+ | Jogue com responsabilidade | Ministério da Fazenda adverte: Aposta não é investimento | Aplicam-se T&C</div>
+
+	</div>
+	</div>
+
+<div id="overHeader" class="banner-zones__topZoneMobile">
+<div onclick="bannerClickAnalytics('top_tablet', event)" class="js-banner  h-display-none" id="top_tablet" style="height: 0px;"><div class="adsenvelope adstextpad banx-top_tablet" id="lsadvert-zid-2709" style="width:728px;"><div style="height:90px"><div class="adscontent" id="lsadvert-top_tablet"><iframe id="lsadvert-zid-2709-iframe" name="banx-top_tablet" frameborder="0" scrolling="no" style="allowTransparency: true; visibility: hidden; width:728px; height:90px"></iframe></div><div class="adsgraphhori"><div class="adsghori ath-en"></div></div></div></div></div>
+</div>
+
+<!-- OneTrust Cookies Consent Notice start for betexplorer.com --> 
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-document-language="true" type="text/javascript" charset="UTF-8" data-domain-script="ad137748-97a8-4870-b68c-c4c0b3299544" ></script>
+<script type="text/javascript">
+	function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end for betexplorer.com -->
+<div id="stickyBannerFooter" class="banner-zones__stickyBottom">
+<div onclick="bannerClickAnalytics('top_mobile', event)" class="js-banner  h-display-none" id="top_mobile" style="height: 0px;"><div class="adsenvelope adstextpad banx-top_mobile" id="lsadvert-zid-2710" style="width:320px;"><div style="height:50px"><div class="adscontent" id="lsadvert-top_mobile"><iframe id="lsadvert-zid-2710-iframe" name="banx-top_mobile" frameborder="0" scrolling="no" style="allowTransparency: true; visibility: hidden; width:320px; height:50px"></iframe></div><div class="adsgraphhori"><div class="adsghori ath-br"></div></div></div></div></div>
+</div>
+		<a href="#0" id="scroll-to-top" style="display: none;"></a> 
+		<!-- header -->
+		<header class="header" id="js-header">
+		<!-- header-top -->
+	   <div class="header__top">
+				<div class="container">
+					<a href="/" class="header__logo">
+						<i class="icon icon__logo"></i>
+						<span class="header__logo__text">Betexplorer</span>
+					</a>
+
+										<ul class="mobile-menu" id="js-mobile-menu">
+						<li class="mobile-menu__item">
+							<a href="#search" class="mobile-menu__item__in" aria-label="search">
+								<i class="icon icon__search2"></i>
+							</a>
+						</li>
+												<li class="mobile-menu__item">
+							<a href="#selections" class="mobile-menu__item__in" aria-label="My Selections">
+								<svg class="mobile-menu__svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"> 
+									<rect x="4" y="3" width="16" height="18" rx="2.5" ry="2.5" fill="none" stroke="currentColor" stroke-width="2"></rect> 
+									<rect x="8" y="2" width="8" height="3" rx="1" ry="1" fill="none" stroke="currentColor" stroke-width="2"></rect> 
+									<circle cx="8" cy="10" r="1" fill="currentColor"></circle> 
+									<circle cx="8" cy="14" r="1" fill="currentColor"></circle>
+									<circle cx="8" cy="18" r="1" fill="currentColor"></circle>
+									<line x1="11" y1="10" x2="17" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+									<line x1="11" y1="14" x2="17" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+									<line x1="11" y1="18" x2="17" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+								</svg>
+								<span class="mobile-menu__badge" id="js-mobile-selections-badge" hidden></span>
+							</a>
+						</li>
+												<li class="mobile-menu__item mobile-menu__item--hamburger">
+							<button type="button" class="mobile-menu__hamburger" id="js-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="js-hamburger-panel">
+								<span class="mobile-menu__hamburger__bar"></span>
+								<span class="mobile-menu__hamburger__bar"></span>
+								<span class="mobile-menu__hamburger__bar"></span>
+							</button>
+						</li>
+					</ul>
+										<div class="hamburger-menu" id="js-hamburger-panel" hidden>
+						<div class="hamburger-menu__section hamburger-menu__section--account">
+															<div class="hamburger-menu__account" id="js-hamburger-user" style="display: none;">
+									<div class="hamburger-menu__user">
+										<span class="hamburger-menu__user__name"></span>
+									</div>
+									<a class="hamburger-menu__link" href="/user/settings/">
+										<i class="icon icon__settings"></i>Settings									</a>
+									<button type="button" class="hamburger-menu__link" id="js-hamburger-logout">
+										<i class="icon icon__log-out"></i>Logout									</button>
+								</div>
+																						<div class="hamburger-menu__account" id="js-hamburger-guest" style="display: none;">
+									<a class="hamburger-menu__link hamburger-menu__link--login js-window-trigger" href="#login">Login</a>
+									<a class="hamburger-menu__link hamburger-menu__link--register js-window-trigger" href="#registration">Register</a>
+								</div>
+													</div>
+
+						<div class="hamburger-menu__section hamburger-menu__section--language">
+							<div class="hamburger-menu__section__title">Language</div>
+							<div class="language">
+								<ul class="language__list">
+																			<li><button onclick="changeLanguageClickAnalytics('', 'English')" class="current">English</button></li>
+																			<li><button onclick="changeLanguageClickAnalytics('it', 'Italian')">Italian</button></li>
+																			<li><button onclick="changeLanguageClickAnalytics('br', 'Portuguese (Brazil)')">Portuguese (Brazil)</button></li>
+																	</ul>
+							</div>
+						</div>
+					</div>
+                
+					<div class="header__top__right">
+						<div class="search">
+							<div class="search__in">
+								<input type="text" class="search__input js-search-input" placeholder=search autocomplete="off">
+								<div class="search__button">
+									<i class="icon icon__search"></i>
+								</div>
+								<div class="search__results">
+									<div class="wrap-header">
+										<span class="search__results__close js-search-results-close"><i class="icon icon__close-small"></i></span>
+										<ul class="wrap-header__list">
+											<li class="wrap-header__list__item semilong">
+												<select onchange="do_search(this);">
+													<option value="0" selected>all sports</option>
+<option value="1">Football</option>
+<option value="3">Basketball</option>
+<option value="4">Hockey</option>
+<option value="2">Tennis</option>
+<option value="6">Baseball</option>
+<option value="12">Volleyball</option>
+<option value="7">Handball</option>
+												</select>
+											</li>
+									</ul>
+									</div>
+									<div class="search__results__in"></div>
+								</div>
+							</div>
+						</div>
+
+						<div class="language" id="js-language">
+							<span class="language__current">EN</span>
+<ul class="language__list">
+<li><button onclick="changeLanguageClickAnalytics('', 'English')"  class="current">English</button></li>
+<li><button onclick="changeLanguageClickAnalytics('it', 'Italian')" >Italian</button></li>
+<li><button onclick="changeLanguageClickAnalytics('br', 'Portuguese (Brazil)')" >Portuguese (Brazil)</button></li>
+</ul>
+						</div>
+
+						<div class="user" id="js-user" style="display: none;"><span class="user__name"></span><ul class="user__list"><li><a href="/user/settings/"><i class="icon icon__settings"></i>Settings</a></li><li><button type="button" id="js-window-action-logout"><i class="icon icon__log-out"></i>Logout</button></li></ul></div><ul class="clientmenu" style="display: none;"><li class="clientmenu__item"><a href="#login" class="clientmenu__item__in js-window-trigger">Login</a></li><li class="clientmenu__item clientmenu__item--registration"><a href="#registration" class="clientmenu__item__in js-window-trigger">Register</a></li></ul>						
+					</div>
+
+					<nav class="header__navigation">
+						<ul class="menu">
+							<li class="menu__item"><a href="/" class="menu__item__in menu__item__in--current" onclick="sportMenuClickAnalytics(event, 'Football')"><i class="icon icon__soccer"></i>Football</a>
+</li>
+<li class="menu__item"><a href="/basketball/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Basketball')"><i class="icon icon__basketball"></i>Basketball</a>
+</li>
+<li class="menu__item"><a href="/hockey/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Hockey')"><i class="icon icon__hockey"></i>Hockey</a>
+</li>
+<li class="menu__item"><a href="/tennis/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Tennis')"><i class="icon icon__tennis"></i>Tennis</a>
+</li>
+<li class="menu__item"><a href="/baseball/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Baseball')"><i class="icon icon__baseball"></i>Baseball</a>
+</li>
+<li class="menu__item"><a href="/volleyball/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Volleyball')"><i class="icon icon__volleyball"></i>Volleyball</a>
+</li>
+<li class="menu__item"><a href="/handball/" class="menu__item__in" onclick="sportMenuClickAnalytics(event, 'Handball')"><i class="icon icon__handball"></i>Handball</a>
+</li>
+<li class="menu__item"><a href="https://www.betexplorer.com/reviews/" target="_blank" class="menu__item__in h-display-none" id="gl_link" onclick="sportMenuClickAnalytics(event, 'Betting')"><i class="betting-icon"></i>Betting</a></li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+			<!-- header-bottom -->
+			<div class="header__bottom">
+				<div class="container">
+					<ul class="submenu" id="js-submenu">
+						<li class="submenu__item submenu__test"><a href="/football/" class="submenu__item__in submenu__item__in--current js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Summary')">Summary</a></li><li class="submenu__item submenu__test"><a href="/" class="submenu__item__in submenu__item__in--current js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Matches')">Matches</a></li><li class="submenu__item submenu__test"><a href="/football/odds-filter/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Match Filter')">Match Filter</a></li><li class="submenu__item submenu__test"><a href="/football/streaks/wins/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Streaks')">Streaks</a></li><li class="submenu__item submenu__test"><a href="/football/popular-bets/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Popular Bets')">Popular Bets</a></li><li class="submenu__item submenu__test"><a href="/football/results/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Results')">Results</a></li><li class="submenu__item submenu__test"><a href="/football/dropping-odds/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'Dropping Odds')">Dropping Odds</a></li><li class="submenu__item submenu__test"><a href="/my/" class="submenu__item__in js-sportlink" onclick="subMenuHeaderClickAnalytics(event, 'My Selections')">My Selections</a></li>					</ul>
+				</div>
+			</div>
+		</header>
+		
+				
+		<!-- page -->
+		<div class="wrap-page wrap-page--forcebg">
+		
+      <link rel="preload" as="image" href="/res/images/backgrounds/1.jpg" fetchpriority="high" />
+			<!-- page-content -->
+			<div class="wrap-page__in ">
+			<div id="bonus_offers" class="bonusOffers__sticky has-legal">
+  <div class="bonusOffers__flex bonusOffers__w bonusOffers__gap4">
+        <div class="bonusOffers__flexColumn bonusOffers__content" style="overflow: hidden;">
+      <div class="bonusOffers__flex bonusOffers__mobile bonusOffers__gap10 bonusOffers__alignItems">
+        <div class="bonusOffers__flexLogo">
+          <a href="https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(549)" class="bonusOffers__link" style="display: block; text-decoration: none; color: inherit;">
+            <div class="bonusOffers__bookieLogo">
+              <div class="hidden lazyLoadCountryFlags in-bookmaker-logo-bonus-offers in-bookmaker-logo-bonus-offers-link b549"></div>
+              <div class="in-bookmaker-logo-75x25 in-bookmaker-logo-75x25-link m549"></div>
+            </div>
+          </a>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton" style="display: block;">
+              <svg width="12" height="12" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <a href="https://www.bet365.com/hub/aff/open-account?affiliate=365_03996933" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(549)" class="bonusOffers__link bonusOffers__link--main" style="text-decoration: none; color: inherit; flex: 1;">
+          <div class="bonusOffers__text">
+            <div class="bonusOffers__text__offer">
+              Bet $10 Get $200 Win or Lose            </div>
+            <div class="bonusOffers__flex bonusOffers__alignItems bonusOffers__gap10 bonusOffers__mt">
+              <div class="bonusOffers__button">
+                <div class="bonusOffers__button__div">
+                  <div class="bonusOffers__button__a">
+                    Get!                  </div>
+                </div>
+              </div>
+              <div class="bonusOffers__text__bookieName hide-on-mobile">
+                bet365.us              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+              <div class="bonusOffers__legalContainer">
+          <div id="bonusOffersLegalText" class="bonusOffers__legalText bonusOffers__truncate">
+            Whatever the moment. It's Never Ordinary at bet365. That's why if you sign up now you will receive $200 in Bonus Bets Win or Lose when you bet $5! Minimum $10 deposit required. Minimum odds -500 or greater. Bonus Bets wager excluded from returns. New customers only. T&CS, time limits and exclusions apply.          </div>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton">
+              <svg width="10" height="10" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+          </div>
+        <div class="bonusOffers__flexColumn bonusOffers__content" style="overflow: hidden;">
+      <div class="bonusOffers__flex bonusOffers__mobile bonusOffers__gap10 bonusOffers__alignItems">
+        <div class="bonusOffers__flexLogo">
+          <a href="https://mediaserver.betmgmpartners.com/renderBanner.do?zoneId=1730680" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(851)" class="bonusOffers__link" style="display: block; text-decoration: none; color: inherit;">
+            <div class="bonusOffers__bookieLogo">
+              <div class="hidden lazyLoadCountryFlags in-bookmaker-logo-bonus-offers in-bookmaker-logo-bonus-offers-link b851"></div>
+              <div class="in-bookmaker-logo-75x25 in-bookmaker-logo-75x25-link m851"></div>
+            </div>
+          </a>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton" style="display: block;">
+              <svg width="12" height="12" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <a href="https://mediaserver.betmgmpartners.com/renderBanner.do?zoneId=1730680" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(851)" class="bonusOffers__link bonusOffers__link--main" style="text-decoration: none; color: inherit; flex: 1;">
+          <div class="bonusOffers__text">
+            <div class="bonusOffers__text__offer">
+              Get Up To $250 Back in Bonus Bets            </div>
+            <div class="bonusOffers__flex bonusOffers__alignItems bonusOffers__gap10 bonusOffers__mt">
+              <div class="bonusOffers__button">
+                <div class="bonusOffers__button__div">
+                  <div class="bonusOffers__button__a">
+                    Get!                  </div>
+                </div>
+              </div>
+              <div class="bonusOffers__text__bookieName hide-on-mobile">
+                BetMGM.us              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+              <div class="bonusOffers__legalContainer">
+          <div id="bonusOffersLegalText" class="bonusOffers__legalText bonusOffers__truncate">
+            Gambling problem? Call 1-800-GAMBLER or 1-800-MY-RESET (Available in the US)
+877-8-HOPENY or text HOPENY (467369) (NY)
+1-800-327-5050 (MA), 1-800-BETS-OFF (IA), 1-800-981-0023 (PR)
+21+ only. Please Gamble Responsibly. See BetMGM.com for Terms. First Bet Offer for new customers only (if applicable). Subject to eligibility requirements. Bonus bets are non-withdrawable. In partnership with Kansas Crossing Casino and Hotel. Promotional offers not available in Mississippi, New York, Ontario, or Puerto Rico.          </div>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton">
+              <svg width="10" height="10" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+          </div>
+        <div class="bonusOffers__flexColumn bonusOffers__content" style="overflow: hidden;">
+      <div class="bonusOffers__flex bonusOffers__mobile bonusOffers__gap10 bonusOffers__alignItems">
+        <div class="bonusOffers__flexLogo">
+          <a href="https://coinsaffs.com/dfd2ace5b" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(797)" class="bonusOffers__link" style="display: block; text-decoration: none; color: inherit;">
+            <div class="bonusOffers__bookieLogo">
+              <div class="hidden lazyLoadCountryFlags in-bookmaker-logo-bonus-offers in-bookmaker-logo-bonus-offers-link b797"></div>
+              <div class="in-bookmaker-logo-75x25 in-bookmaker-logo-75x25-link m797"></div>
+            </div>
+          </a>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton" style="display: block;">
+              <svg width="12" height="12" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <a href="https://coinsaffs.com/dfd2ace5b" target="_blank" onclick="bonusOffersBookmakerClickAnalytics(797)" class="bonusOffers__link bonusOffers__link--main" style="text-decoration: none; color: inherit; flex: 1;">
+          <div class="bonusOffers__text">
+            <div class="bonusOffers__text__offer">
+              $1000 First Deposit Bonus            </div>
+            <div class="bonusOffers__flex bonusOffers__alignItems bonusOffers__gap10 bonusOffers__mt">
+              <div class="bonusOffers__button">
+                <div class="bonusOffers__button__div">
+                  <div class="bonusOffers__button__a">
+                    Get!                  </div>
+                </div>
+              </div>
+              <div class="bonusOffers__text__bookieName hide-on-mobile">
+                Coins.game              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+              <div class="bonusOffers__legalContainer">
+          <div id="bonusOffersLegalText" class="bonusOffers__legalText bonusOffers__truncate">
+            If you make a deposit but don't select the bonus, you can still activate it later. However, the next stage will not open until the current bonus is used. The bonus is available to new users for the first 8 days after registration only. Full T&Cs at coins.game          </div>
+          <div class="showMoreText">
+            <a href="javascript:void(0);" class="wrap-section__header__link h2h legalText showLessButton">
+              <svg width="10" height="10" viewBox="0 0 512 512" style="transition: transform 0.3s;">
+                <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" fill="#5B737F" style="transform: translate(2.63px, 4.13px);"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+          </div>
+      </div>
+  </div>
+			    <div class="container ">
+				
+										<div class="columns">
+						<!-- left column -->
+						<div id="home-page-left-column" class=" columns__item columns__item--68 columns__item--tab-100">
+														
+<section class="wrap-section">
+<header class="wrap-section__header">
+<span class="wrap-section__header__title">Today's Football Matches</span>
+</header>
+<div id="nr-preloader" class="wrap-section__preloader wrap-section__preloader--home"></div><input type="hidden" value="1" id="isHomePage"/><div id="nr-all" style="position: relative;">
+<input type="hidden" id="settingsOddsDisplayed" value="1"/>
+<div class="box-overflow">
+<div class="box-overflow__in">
+<div class="headerColumn list-tabs list-tabs__spaceBetween">
+<div class="list-tabs__item borderMobile">
+<ul class="list-tabs__item__ul" id="parent-list" style="cursor: pointer;">
+<li class="tabsLiMobile list-tabs__item" id="allMatches" value="0"><a href="/" id="allMatchesCurrent" class="listTabsItemInMobile list-tabs__item__newIn current active-tab">All matches</a></li>
+<li class="tabsLiMobile list-tabs__item__counterLi " value="1" id="fOption" ><a href="/" id="fCurrent" class="listTabsItemInMobile list-tabs__item__newIn">Live<div class="list-tabs__item__counterBox counterBoxDesktop counterBoxMobile"><span class="list-tabs__item__counter">0</span></div></a></li>
+<li value="2" id="sOption" class="tabsLiMobile"><a href="/" id="sCurrent" class="listTabsItemInMobile list-tabs__item__newIn">Upcoming</a></li></div>
+</ul>
+<div class="BreakpointCalendarDesktop list-tabs__item__navRightSide justifyStart">
+<div class="list-tams-item__responsiveBetCal">
+<div class=" list-tabs__item__navRightSide justifyStart">
+<div class="orderCalendarBettypes list-tabs__item__bettype dropdown" id="NewBettype">
+<div class="list-tabs__item__bettingType list-tabs__item__borderRadiusAll dropdown-toggle"><span class="list-tabs__item__bettingTypeSpan betTypeHeader"></span><img width="6" height="3" src="/res/styles/img/redesign/bettypeArrow.png" alt="Show/Hide Betting Types"/></div>
+<ul class="list-tabs__item__bettingTypeList bettypes-dropdown" id="bettype_menu"> 
+<li class="list-tabs__item__bettypeLI list-tabs__item__bettingTypeSpan" title="1X2" data-bet-type="1x2">1X2</li><li class="list-tabs__item__bettypeLI list-tabs__item__bettingTypeSpan" title="Over/Under" data-bet-type="ou">Over/Under</li><li class="list-tabs__item__bettypeLI list-tabs__item__bettingTypeSpan" title="Double Chance" data-bet-type="dc">Double Chance</li></ul>
+</div>
+<div class="list-tabs__item__calendar" id="lcmenu">
+<a href="/?year=2026&amp;month=12&amp;day=16" class="list-tabs__item__calendarArrowLeft" ><img width="5" height="8" src="/res/styles/img/redesign/arrowLeft.png" alt="calendar arrow previous day"/></a>
+<a href="#calendar" class="js-window-trigger list-tabs__item__calendarDays" >Today<div style="display:flex;"><img width="14" height="15" src="/res/styles/img/redesign/calendarIcon.png" alt="calendar icon"/></div></a>
+<a href="/?year=2026&amp;month=12&amp;day=18" class="list-tabs__item__calendarArrowRight" ><img width="5" height="8" src="/res/styles/img/redesign/arrowRight.png" alt="calendar arrow next day"/></a>
+</div></div>
+</div></div></div>
+</div>
+<input type="hidden" value="" id="bt"/>
+<div id="nr-ko-all" class="mt-15">
+<div class="table-main__bettingTypeHeader bettingTypeHeaderMobile"></div>
+<ul class="leagues-list topleague" style="margin-bottom: 5px;" data-key="6-105807" data-country="europe">
+<li class="table-main__tournamentNavLi js-tournament" data-ttid="12916">
+<div class="table-main__tournamentDivLeft">
+<a href="javascript:void(0);" class="myleague table-main__FavouriteStarGray"
+							data-ttid="12916"
+							data-league-name="Conference League"
+							data-sport-name="Football"
+							data-country-name="Europe"
+							title="Click to add league to 'My Leagues'">&nbsp;</a><a href="/football/europe/conference-league/" class="leaguesName500 leaguesName400 leaguesName350" title="Europe Conference League" onclick="linkHandler(event);"><img data-src="https://cci.betexplorer.com/6.svg" alt="Europe Conference League " class="table-main__countryFlags lazyLoadCountryFlags">
+<p class="table-main__truncate table-main__leaguesNames leaguesNames">Europe: Conference League
+</p></a>
+</div>
+<div class="arrowUp table-main__arrowUpContainer" onclick="toggleList(this);" data-tid="12916"> <img width="8" height="5" src="/res/styles/img/redesign/arrowUp.png" alt="Show/Hide all matches of this league!"/>
+</div>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="ziu7dUQj">
+<ul class="table-main__matchInfo" data-live="ziu7dUQj" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/ajax-getafe/ziu7dUQj/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Ajax</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/jmwgKlUc-bZZPiwAI.png" alt="Amsterdamsche Football Club Ajax" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/f967ADnh-YmCZKGcR.png" alt="Getafe Club de Futbol" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Getafe</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8pxv464x0xtlgf5"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=ziu7dUQj&outcomeid=atj8pxv464x0xtlgf5&otheroutcomes=atj8pxv498x0x0,atj8pxv464x0xtlgf7', 1.42, 'en');" title="Add to My Selections" data-odd="1.42" data-odd-max="1.44"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8pxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=ziu7dUQj&outcomeid=atj8pxv498x0x0&otheroutcomes=atj8pxv464x0xtlgf5,atj8pxv464x0xtlgf7', 4.77, 'en');" title="Add to My Selections" data-odd="4.77" data-odd-max="5.00"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8pxv464x0xtlgf7"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=ziu7dUQj&outcomeid=atj8pxv464x0xtlgf7&otheroutcomes=atj8pxv464x0xtlgf5,atj8pxv498x0x0', 6.07, 'en');" title="Add to My Selections" data-odd="6.07" data-odd-max="6.20"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="8zxn4LSa">
+<ul class="table-main__matchInfo" data-live="8zxn4LSa" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/atalanta-mjallby/8zxn4LSa/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Atalanta</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/fFblTVUE-QNpGH8me.png" alt="Atalanta Bergamasca Calcio" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/pde5bWQc-nBrEseHA.png" alt="Mjallby AIF" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Mjallby</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8bxv464x0xtlge9"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=8zxn4LSa&outcomeid=atj8bxv464x0xtlge9&otheroutcomes=atj8bxv498x0x0,atj8bxv464x0xtlgeb', 1.17, 'en');" title="Add to My Selections" data-odd="1.17" data-odd-max="1.17"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8bxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=8zxn4LSa&outcomeid=atj8bxv498x0x0&otheroutcomes=atj8bxv464x0xtlge9,atj8bxv464x0xtlgeb', 7.30, 'en');" title="Add to My Selections" data-odd="7.30" data-odd-max="7.50"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8bxv464x0xtlgeb"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=8zxn4LSa&outcomeid=atj8bxv464x0xtlgeb&otheroutcomes=atj8bxv464x0xtlge9,atj8bxv498x0x0', 13.00, 'en');" title="Add to My Selections" data-odd="13.00" data-odd-max="15.00"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="nep0eLK8">
+<ul class="table-main__matchInfo" data-live="nep0eLK8" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/borac-banja-luka-riga-fc/nep0eLK8/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Borac Banja Luka</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/2RO20BSc-pYGu6ZOp.png" alt="FK Borac Banja Luka" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/63z42ciQ-EmoyoZps.png" alt="Riga FC" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Riga FC</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjd7xv464x0xtlgr3"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=nep0eLK8&outcomeid=atjd7xv464x0xtlgr3&otheroutcomes=atjd7xv498x0x0,atjd7xv464x0xtlgr5', 1.89, 'en');" title="Add to My Selections" data-odd="1.89" data-odd-max="1.91"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjd7xv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=nep0eLK8&outcomeid=atjd7xv498x0x0&otheroutcomes=atjd7xv464x0xtlgr3,atjd7xv464x0xtlgr5', 3.72, 'en');" title="Add to My Selections" data-odd="3.72" data-odd-max="3.80"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjd7xv464x0xtlgr5"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=nep0eLK8&outcomeid=atjd7xv464x0xtlgr5&otheroutcomes=atjd7xv464x0xtlgr3,atjd7xv498x0x0', 3.50, 'en');" title="Add to My Selections" data-odd="3.50" data-odd-max="3.60"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="YNjT3CYG">
+<ul class="table-main__matchInfo" data-live="YNjT3CYG" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/braga-kf-egnatia/YNjT3CYG/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Braga</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/lxPWesm9-fipSZxaQ.png" alt="Sporting Clube de Braga" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/A9ylqUSc-byNKiB8E.png" alt="Klubi i Futbollit Egnatia Rrogozhine" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Egnatia</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8lxv464x0xtlget"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=YNjT3CYG&outcomeid=atj8lxv464x0xtlget&otheroutcomes=atj8lxv498x0x0,atj8lxv464x0xtlgev', 1.20, 'en');" title="Add to My Selections" data-odd="1.20" data-odd-max="1.21"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8lxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=YNjT3CYG&outcomeid=atj8lxv498x0x0&otheroutcomes=atj8lxv464x0xtlget,atj8lxv464x0xtlgev', 6.45, 'en');" title="Add to My Selections" data-odd="6.45" data-odd-max="6.60"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj8lxv464x0xtlgev"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=YNjT3CYG&outcomeid=atj8lxv464x0xtlgev&otheroutcomes=atj8lxv464x0xtlget,atj8lxv498x0x0', 11.33, 'en');" title="Add to My Selections" data-odd="11.33" data-odd-max="12.00"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="MLnaq09N">
+<ul class="table-main__matchInfo" data-live="MLnaq09N" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/crvena-zvezda-trabzonspor/MLnaq09N/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Crvena zvezda</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/E5M4Jf73-8jAgApt4.png" alt="FK Crvena zvezda" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/0GsGNz5n-6otfaYAk.png" alt="Trabzonspor" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Trabzonspor</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjajxv464x0xtlgk3"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MLnaq09N&outcomeid=atjajxv464x0xtlgk3&otheroutcomes=atjajxv498x0x0,atjajxv464x0xtlgk5', 2.16, 'en');" title="Add to My Selections" data-odd="2.16" data-odd-max="2.20"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjajxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MLnaq09N&outcomeid=atjajxv498x0x0&otheroutcomes=atjajxv464x0xtlgk3,atjajxv464x0xtlgk5', 3.60, 'en');" title="Add to My Selections" data-odd="3.60" data-odd-max="3.70"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjajxv464x0xtlgk5"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MLnaq09N&outcomeid=atjajxv464x0xtlgk5&otheroutcomes=atjajxv464x0xtlgk3,atjajxv498x0x0', 3.00, 'en');" title="Add to My Selections" data-odd="3.00" data-odd-max="3.10"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="Y598Z9N8">
+<ul class="table-main__matchInfo" data-live="Y598Z9N8" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/cska-sofia-thun/Y598Z9N8/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">CSKA Sofia</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/K800ERQt-hzxcfK0L.png" alt="CSKA Sofia" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/nH7ecHQt-xbUiUE46.png" alt="Fussballclub Thun 1898" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Thun</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj79xv464x0xtlg7v"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=Y598Z9N8&outcomeid=atj79xv464x0xtlg7v&otheroutcomes=atj79xv498x0x0,atj79xv464x0xtlg81', 1.64, 'en');" title="Add to My Selections" data-odd="1.64" data-odd-max="1.65"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj79xv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=Y598Z9N8&outcomeid=atj79xv498x0x0&otheroutcomes=atj79xv464x0xtlg7v,atj79xv464x0xtlg81', 4.07, 'en');" title="Add to My Selections" data-odd="4.07" data-odd-max="4.20"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj79xv464x0xtlg81"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=Y598Z9N8&outcomeid=atj79xv464x0xtlg81&otheroutcomes=atj79xv464x0xtlg7v,atj79xv498x0x0', 4.53, 'en');" title="Add to My Selections" data-odd="4.53" data-odd-max="4.75"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="jwxWcaOG">
+<ul class="table-main__matchInfo" data-live="jwxWcaOG" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/gent-brann/jwxWcaOG/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Gent</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/jHEBw9m9-ETUaLGDL.png" alt="Koninklijke Atletiek Associatie Gent" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/hWa93393-ANQtd77I.png" alt="SK Brann" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Brann</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjarxv464x0xtlgkj"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=jwxWcaOG&outcomeid=atjarxv464x0xtlgkj&otheroutcomes=atjarxv498x0x0,atjarxv464x0xtlgkl', 1.73, 'en');" title="Add to My Selections" data-odd="1.73" data-odd-max="1.75"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjarxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=jwxWcaOG&outcomeid=atjarxv498x0x0&otheroutcomes=atjarxv464x0xtlgkj,atjarxv464x0xtlgkl', 3.93, 'en');" title="Add to My Selections" data-odd="3.93" data-odd-max="4.00"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjarxv464x0xtlgkl"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=jwxWcaOG&outcomeid=atjarxv464x0xtlgkl&otheroutcomes=atjarxv464x0xtlgkj,atjarxv498x0x0', 4.03, 'en');" title="Add to My Selections" data-odd="4.03" data-odd-max="4.10"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="MVcuCFPp">
+<ul class="table-main__matchInfo" data-live="MVcuCFPp" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/inter-escaldes-aarhus/MVcuCFPp/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Inter Escaldes</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/6e7mFNph-8nCMN5pD.png" alt="Inter Club Escaldes" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/lAcOoxlh-fgTHqrqh.png" alt="Aarhus Gymnastikforening" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Aarhus</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj6txv464x0xtlg3n"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MVcuCFPp&outcomeid=atj6txv464x0xtlg3n&otheroutcomes=atj6txv498x0x0,atj6txv464x0xtlg3p', 5.85, 'en');" title="Add to My Selections" data-odd="5.85" data-odd-max="6.25"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj6txv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MVcuCFPp&outcomeid=atj6txv498x0x0&otheroutcomes=atj6txv464x0xtlg3n,atj6txv464x0xtlg3p', 4.48, 'en');" title="Add to My Selections" data-odd="4.48" data-odd-max="4.60"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj6txv464x0xtlg3p"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=MVcuCFPp&outcomeid=atj6txv464x0xtlg3p&otheroutcomes=atj6txv464x0xtlg3n,atj6txv498x0x0', 1.46, 'en');" title="Add to My Selections" data-odd="1.46" data-odd-max="1.47"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="vFIJ52vo">
+<ul class="table-main__matchInfo" data-live="vFIJ52vo" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/jablonec-iberia-1999/vFIJ52vo/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Jablonec</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/Qg7c7GSc-xW3kzVJm.png" alt="FK Jablonec" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/ETmWPNVE-hK31pCkr.png" alt="FC Iberia 1999" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Iberia 1999</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjedxv464x0xtlgtf"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=vFIJ52vo&outcomeid=atjedxv464x0xtlgtf&otheroutcomes=atjedxv498x0x0,atjedxv464x0xtlgth', 1.39, 'en');" title="Add to My Selections" data-odd="1.39" data-odd-max="1.40"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjedxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=vFIJ52vo&outcomeid=atjedxv498x0x0&otheroutcomes=atjedxv464x0xtlgtf,atjedxv464x0xtlgth', 4.65, 'en');" title="Add to My Selections" data-odd="4.65" data-odd-max="4.75"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjedxv464x0xtlgth"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=vFIJ52vo&outcomeid=atjedxv464x0xtlgth&otheroutcomes=atjedxv464x0xtlgtf,atjedxv498x0x0', 6.70, 'en');" title="Add to My Selections" data-odd="6.70" data-odd-max="7.00"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="h2WmTS1S">
+<ul class="table-main__matchInfo" data-live="h2WmTS1S" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/fk-kauno-zalgiris-freiburg/h2WmTS1S/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Kauno Zalgiris</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/I7VeDN5n-hjhLeNs8.png" alt="FK Kauno Zalgiris" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/E1kwqpQt-86lnAaq9.png" alt="Freiburger Fussball-Club" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Freiburg</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj99xv464x0xtlgg5"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=h2WmTS1S&outcomeid=atj99xv464x0xtlgg5&otheroutcomes=atj99xv498x0x0,atj99xv464x0xtlgg7', 12.50, 'en');" title="Add to My Selections" data-odd="12.50" data-odd-max="13.00"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj99xv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=h2WmTS1S&outcomeid=atj99xv498x0x0&otheroutcomes=atj99xv464x0xtlgg5,atj99xv464x0xtlgg7', 6.23, 'en');" title="Add to My Selections" data-odd="6.23" data-odd-max="6.50"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj99xv464x0xtlgg7"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=h2WmTS1S&outcomeid=atj99xv464x0xtlgg7&otheroutcomes=atj99xv464x0xtlgg5,atj99xv498x0x0', 1.21, 'en');" title="Add to My Selections" data-odd="1.21" data-odd-max="1.22"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="OQ8iS1ZO">
+<ul class="table-main__matchInfo" data-live="OQ8iS1ZO" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/lugano-st-truiden/OQ8iS1ZO/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Lugano</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/GEEmTqUE-CA35gjSs.png" alt="Football Club Lugano" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/pWvrw9UE-OCiVKiPK.png" alt="Koninklijke Sint-Truidense Voetbalvereniging" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">St. Truiden</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjc7xv464x0xtlgp3"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=OQ8iS1ZO&outcomeid=atjc7xv464x0xtlgp3&otheroutcomes=atjc7xv498x0x0,atjc7xv464x0xtlgp5', 2.11, 'en');" title="Add to My Selections" data-odd="2.11" data-odd-max="2.13"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjc7xv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=OQ8iS1ZO&outcomeid=atjc7xv498x0x0&otheroutcomes=atjc7xv464x0xtlgp3,atjc7xv464x0xtlgp5', 3.65, 'en');" title="Add to My Selections" data-odd="3.65" data-odd-max="3.70"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjc7xv464x0xtlgp5"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=OQ8iS1ZO&outcomeid=atjc7xv464x0xtlgp5&otheroutcomes=atjc7xv464x0xtlgp3,atjc7xv498x0x0', 2.98, 'en');" title="Add to My Selections" data-odd="2.98" data-odd-max="3.10"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="6VuqmrAb">
+<ul class="table-main__matchInfo" data-live="6VuqmrAb" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/midtjylland-hajduk-split/6VuqmrAb/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Midtjylland</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/ObMFBITE-SMam5gj4.png" alt="Football Club Midtjylland" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/OfB3H8nh-Mc6FcsjL.png" alt="Hrvatski nogometni klub Hajduk Split" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Hajduk Split</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjafxv464x0xtlgjr"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=6VuqmrAb&outcomeid=atjafxv464x0xtlgjr&otheroutcomes=atjafxv498x0x0,atjafxv464x0xtlgjt', 1.52, 'en');" title="Add to My Selections" data-odd="1.52" data-odd-max="1.53"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjafxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=6VuqmrAb&outcomeid=atjafxv498x0x0&otheroutcomes=atjafxv464x0xtlgjr,atjafxv464x0xtlgjt', 4.20, 'en');" title="Add to My Selections" data-odd="4.20" data-odd-max="4.30"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atjafxv464x0xtlgjt"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=6VuqmrAb&outcomeid=atjafxv464x0xtlgjt&otheroutcomes=atjafxv464x0xtlgjr,atjafxv498x0x0', 5.53, 'en');" title="Add to My Selections" data-odd="5.53" data-odd-max="5.75"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="dbLRLpf2">
+<ul class="table-main__matchInfo" data-live="dbLRLpf2" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/monaco-lincoln-red-imps/dbLRLpf2/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Monaco</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/bu3yZi5n-0SFGJsPk.png" alt="AS Monaco FC" loading="lazy"/></div>
+<div class="mainResult table-main__Bold mobileHidden" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div></div>
+<div>-</div>
+<div></div>
+</div>
+<div class="participantsHomeAwayMobileWidth table-main__participantAway">
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/IN3nN393-86hNCjlr.png" alt="Lincoln Red Imps" loading="lazy"/><p class="particiantWidthMobile table-main__truncate ">Lincoln Red Imps</p></div>
+</a>
+</div>
+</li>
+<li class="table-main__oddsLi mobileGap">
+<div class="mainResult table-main__Bold table-main__oddColumn desktopHidden oddsMobileSize" style="justify-content: center; width: 35px;"  data-live-cell="score">
+<div class="table-main__finishedResults"></div>
+<div class="table-main__finishedResults"></div>
+</div>
+<div class="table-main__oddsLi mobileGap oddsColumn">
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj9dxv464x0xtlggd"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=dbLRLpf2&outcomeid=atj9dxv464x0xtlggd&otheroutcomes=atj9dxv498x0x0,atj9dxv464x0xtlggf', 1.04, 'en');" title="Add to My Selections" data-odd="1.04" data-odd-max="1.05"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj9dxv498x0x0"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=dbLRLpf2&outcomeid=atj9dxv498x0x0&otheroutcomes=atj9dxv464x0xtlggd,atj9dxv464x0xtlggf', 13.50, 'en');" title="Add to My Selections" data-odd="13.50" data-odd-max="15.50"></button></div>
+<div class="table-main__odds table-main__odd oddMobile " data-oid="atj9dxv464x0xtlggf"><button onclick="my_selections_click('default', 'football', 'action=3&matchid=dbLRLpf2&outcomeid=atj9dxv464x0xtlggf&otheroutcomes=atj9dxv464x0xtlggd,atj9dxv498x0x0', 35.67, 'en');" title="Add to My Selections" data-odd="35.67" data-odd-max="41.00"></button></div>
+</div>
+</li>
+</ul>
+</li>
+<li class="showHide table-main__tournamentLiContent tournamentLiContentMobile" data-fro="0" data-tid="12916" data-ts="1797537600" data-event-id="4bJcrEPM">
+<ul class="table-main__matchInfo" data-live="4bJcrEPM" data-dt="17,12,2026,21,00" data-def="1" data-dt-now="17,12,2026,9,15">
+<li class="table-main__matchDateStatus matchDateStatus">
+<span class="table-main__matchHour matchDateStatus" data-live-cell="time">21:00
+</span>
+</li>
+<li class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" style="width: 100%;">
+<div style="display: flex; width: 100%; justify-content: center;">
+<a href="/football/europe/conference-league/nordsjaelland-kups/4bJcrEPM/" data-live-cell="matchlink" class="table-main__participants participantsMobile participantsHomeAwayMobileWidth" >
+<div class="participantsHomeAwayMobileWidth table-main__participantHome participantHomeOrder"><p class="particiantWidthMobile table-main__truncate ">Nordsjaelland</p>
+<img class="table-main__participantLogo lazyLoadCountryFlags" data-src="/res/images/team-logo/nZbUZ6TE-QqCnhlpU.png" alt="Football
