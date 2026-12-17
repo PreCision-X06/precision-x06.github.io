@@ -43,13 +43,13 @@ jobs:
         if: env.IS == 'anahtar'
         run: |
           cd arsiv && python tasima.py anahtar && cd ..
-          git add arsiv/tasima/acik.pem arsiv/tasima/ozel.enc && git commit -qm "arşiv: taşıma anahtarı" && git pull -q --rebase && git push -q
+          git add arsiv/tasima/acik.pem arsiv/tasima/ozel.enc && git commit -qm "arşiv: taşıma anahtarı" && git pull -q --rebase -X theirs && git push -q
 
       - name: Bwin arşivi
         if: env.IS == 'bwin'
         run: |
           cd arsiv && python tasima.py ac /tmp/csv && python buro_kur.py w ../buro_w.bin --csv /tmp/csv/bwin_acilis.csv /tmp/csv/bwin_kapanis.csv && cd ..
-          git rm -q arsiv/tasima/*.csv.enc && git add buro_w.bin && git commit -qm "arşiv: Bwin (şifreli)" && git pull -q --rebase && git push -q
+          git rm -q arsiv/tasima/*.csv.enc && git add buro_w.bin && git commit -qm "arşiv: Bwin (şifreli)" && git pull -q --rebase -X theirs && git push -q
 
       - name: Betfair geçmiş arşivi
         if: env.IS == 'betfair'
@@ -60,7 +60,7 @@ jobs:
           if [ ! -f ham/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=betfair -R "${{ github.repository }}" || echo "zincir yok"; fi
           if ls ham/ham/*.json >/dev/null 2>&1; then
             cd arsiv && python buro_kur.py f ../buro_f.bin --ham ../ham/ham && cd ..
-            git add buro_f.bin && (git diff --cached --quiet || (git commit -qm "arşiv: Betfair (şifreli)" && git pull -q --rebase && git push -q))
+            git add buro_f.bin && (git diff --cached --quiet || (git commit -qm "arşiv: Betfair (şifreli)" && git pull -q --rebase -X theirs && git push -q))
           fi
 
       - name: Korner modeli
@@ -68,4 +68,4 @@ jobs:
         run: |
           (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
           python arsiv/korner_kur.py korner.json ham/ham
-          git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase && git push -q))
+          git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase -X theirs && git push -q))
