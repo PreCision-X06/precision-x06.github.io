@@ -1,0 +1,16 @@
+PreCision-X · AiScore Bet365 AÇILIŞ turu (canlı sohbette, bulut tarayıcıyla yapılır)
+
+1. Repo: PreCision-X06/precision-x06.github.io (push erişimi). D = bugünün İstanbul tarihi.
+2. Maç listesi: `git fetch --depth 1 origin veri` sonra `git show FETCH_HEAD:kv/gun_D.json`.
+   `m` nesnesi "Ev|Deplasman" (Maçkolik Türkçe adları) anahtarlı; alanlar: ko (UTC ms), s (İstanbul saati), c, l, ac, iptal.
+   Hedef: iptal olmayan, başlamamış, ac'si olmayan ve aiscore/D.json "oranlar"ında olmayan maçlar.
+3. Bulut tarayıcıyla, normal ziyaretçi gibi (giriş yok, VPN/proxy yok, sayfalar arası ~3 sn):
+   a. https://www.aiscore.com/YYYYMMDD sayfasını bir kez aç; browser_snapshot `find` ile takım adını ara, `/match-<slug>/<id>` bağlantısını bul.
+      AiScore İngilizce ad kullanır, saatler UTC (İstanbul = UTC+3). Emin değilsen maçı atla.
+   b. https://www.aiscore.com<bağlantı>/odds aç. bet365 bloğunda iki 1X2 satırı var: 1. satır = Opening odds (AÇILIŞ), 2. satır = Pre-match.
+      Açılış turunda sadece 1. satırı al.
+4. aiscore/D.json'a birleştir (var olan anahtarları silme):
+   {"kaynak":"aiscore","guncelleme":"...","oranlar":{"Ev|Dep":[1,X,2]},"linkler":{"Ev|Dep":"/match-.../id"},"kapanis":{...}}
+   Anahtarlar kv/gun_D.json'daki ile BİREBİR aynı olmalı. Commit + push (main). Başka dosyaya dokunma.
+5. Sistem 5 dk içinde oranları sitedeki Bet365 maçlarına işler.
+Kapanış için: aynı yöntem, belirtilen saatteki maçların 2. satırı (Pre-match) "kapanis" altına yazılır (bkz. KAPANIS_GOREVI.txt).
