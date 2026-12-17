@@ -1188,6 +1188,7 @@ $('#iy').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
 /* ---------- 🚩 Korner: takım korner eğilimi + açılış oranları → ev/dep Poisson, toplam negatif binom ----------
    Model ve takım verisi korner.json'da (GitHub her gün football-data'dan günceller). Geriye dönük test: lig ortalamasından %1.7 daha isabetli. */
 let KOR=null,KOR_SON=null;const KOR_LIG={E0:'İngiltere Premier Lig',E1:'Championship',E2:'League One',E3:'League Two',SC0:'İskoçya Premiership',SC1:'İskoçya Championship',D1:'Bundesliga',D2:'2. Bundesliga',I1:'Serie A',I2:'Serie B',SP1:'LaLiga',SP2:'LaLiga 2',F1:'Ligue 1',F2:'Ligue 2',N1:'Eredivisie',B1:'Belçika Pro Lig',P1:'Portekiz Liga',T1:'Süper Lig',G1:'Yunanistan Süper Lig'};
+let KORG=null,KORG_Z=0;async function korGunYukle(){if(KORG&&Date.now()-KORG_Z<3e5)return KORG;try{const r=await fetch(VERI_URL+'/korner_gun.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(r.ok){KORG=await r.json();KORG_Z=Date.now()}}catch(_){}return KORG||{mac:{}}}
 async function korYukle(){if(KOR)return KOR;const r=await fetch('korner.json?v='+Math.floor(Date.now()/36e5));if(!r.ok)throw new Error('Korner verisi alınamadı ('+r.status+')');return KOR=await r.json()}
 const korNorm=t=>String(t||'').toLocaleLowerCase('tr-TR').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(fc|afc|sc|cf|ac|as|sk|fk|club|cd|ud|sd|calcio|1\.)\b/g,'').replace(/[^a-z0-9]/g,'');
 function korTakim(K,fs,mk){
@@ -1204,16 +1205,20 @@ function korAralik(P,hedef=0.5){let en=null;for(let a=0;a<P.length;a++){let m=0;
 async function kornerCalis(){
   KOR_SON=null;
   const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m)return WARN('🚩 Bültenden bir maç seç.');
-  const K=await korYukle();
-  const[fsE,fsD]=String(m.fs||'').split(' - '),te=korTakim(K,fsE,m.ev),td=korTakim(K,fsD,m.dep);
-  if(!te||!td)return WARN(`🚩 <b>${esc(m.ev)} - ${esc(m.dep)}</b>: ${!te&&!td?'iki takım da':!te?esc(m.ev):esc(m.dep)} korner arşivinde yok. Korner analizi şimdilik football-data'nın 19 ligindeki takımlar için yapılıyor (İngiltere 4 lig, İskoçya, Almanya, İtalya, İspanya, Fransa 2'şer lig, Hollanda, Belçika, Portekiz, Türkiye ve Yunanistan 1. ligleri; bu takımların Avrupa kupası maçları dahil).`);
+  const K=await korYukle(),KG=await korGunYukle(),fg=KG.mac[m.ev+'|'+m.dep];
+  const[fsE,fsD]=String(m.fs||'').split(' - ');let te=korTakim(K,fsE,m.ev),td=korTakim(K,fsD,m.dep),kayn='football-data';
+  // Flashscore: bültendeki her takımın son 20 maçının korner istatistiği (tüm ligler ve kupalar)
+  if(fg){const lg=(t,f)=>t?K.lig[t[1][0]]:null,l1=lg(te),l2=lg(td),prox=(fg.e[3]+fg.d[3])/2;
+    te=[m.ev,[te?te[1][0]:'',fg.e[0],fg.e[1],fg.e[2]]];td=[m.dep,[td?td[1][0]:'',fg.d[0],fg.d[1],fg.d[2]]];
+    te.lgm=td.lgm=(l1&&l2)?(l1+l2)/2:l1&&!l2?(l1+prox)/2:l2&&!l1?(l2+prox)/2:prox;kayn='Flashscore son maçlar'}
+  if(!te||!td)return WARN(`🚩 <b>${esc(m.ev)} - ${esc(m.dep)}</b>: ${!te&&!td?'iki takım da':!te?esc(m.ev):esc(m.dep)} için korner verisi henüz hazır değil. Bültendeki her takımın son 20 maçının kornerleri Flashscore'dan sırayla toplanıyor; birkaç dakika sonra tekrar dene.`);
   const G=(KAYNAK!=='i'&&GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun?GUNLER[KAYNAK]:GUNLER.b)||{};
   const bul=g=>(g&&g.bugun&&g.bugun.maclar||[]).concat(g&&g.dun&&g.dun.maclar||[]).find(x=>x.ev===m.ev&&x.dep===m.dep);
   let mo=null;for(const g of[G,GUNLER.b,GUNLER.w,GUNLER.f]){const x=bul(g);if(x&&x.acilis&&x.acilis.every(v=>+v>1)){mo=x;break}}
   if(!mo)return WARN('🚩 Bu maçın açılış oranı yok; korner modeli takım eğilimiyle birlikte 1X2 açılış oranını da kullanır.');
   const o=mo.acilis.map(Number),iv=o.map(x=>1/x),sm=iv[0]+iv[1]+iv[2],[ph,pd,pa]=iv.map(x=>x/sm);
   let lo=0,var25=0;const au=(mo.acilisAltUst||[]).map(Number);if(au.length===2&&au.every(v=>v>1)){const u=1/au[0]/(1/au[0]+1/au[1]);lo=Math.log(u/(1-u));var25=1}
-  const[ae,se]=te,[ad,sd]=td,lgm=(K.lig[se[0]]+K.lig[sd[0]])/2,cl=x=>Math.log(Math.max(0.5,x));
+  const[ae,se]=te,[ad,sd]=td,lgm=te.lgm||(K.lig[se[0]]+K.lig[sd[0]])/2,cl=x=>Math.log(Math.max(0.5,x));
   const x=[cl(se[1]),cl(se[2]),cl(sd[1]),cl(sd[2]),Math.log(ph/pa),pd,Math.log(lgm),lo,var25];
   const lin=b=>Math.exp(b[0]+x.reduce((t,v,i)=>t+b[i+1]*v,0)),mh=lin(K.model.ev),ma=lin(K.model.dep),mt=mh+ma;
   const PT=nbDag(mt,K.model.fi),PH=nbDag(mh,K.model.fiEv),PA=nbDag(ma,K.model.fiDep),PB=nbDag(lgm,K.model.fi);
@@ -1222,23 +1227,25 @@ async function kornerCalis(){
   const HAT=[7.5,8.5,9.5,10.5,11.5,12.5,13.5],deng=HAT.reduce((b,h)=>Math.abs(korUst(PT,h)-0.5)<Math.abs(korUst(PT,b)-0.5)?h:b,HAT[0]);
   const ok=(p,b)=>{const f=p-b;return f>=0.06?'<span style="color:#4ade80">▲▲</span>':f>=0.03?'<span style="color:#4ade80">▲</span>':f<=-0.06?'<span style="color:#f87171">▼▼</span>':f<=-0.03?'<span style="color:#f87171">▼</span>':'<span class="mut">·</span>'};
   const bant=[[0,7,'0-7'],[8,9,'8-9'],[10,11,'10-11'],[12,13,'12-13'],[14,30,'14+']].map(([a,b,l])=>{let s=0,t=0;for(let k=a;k<=b;k++){s+=PT[k];t+=PB[k]}return`<div><span>${l}</span><b>${yz(s)} <small class="mut">(lig ${yz(t)})</small></b></div>`}).join('');
-  const lg=l=>KOR_LIG[l]||l,tk=(ad,s)=>`<div><span>${esc(ad)} <small class="mut">· ${esc(lg(s[0]))}</small></span><b>${s[1].toFixed(1)} / ${s[2].toFixed(1)}</b></div>`;
+  const lg=l=>KOR_LIG[l]||l||'',tk=(ad,s)=>`<div><span>${esc(ad)} <small class="mut">${s[0]?'· '+esc(lg(s[0])):''}${fg?' · son '+s[3]+' maç':''}</small></span><b>${s[1].toFixed(1)} / ${s[2].toFixed(1)}</b></div>`;
+  let iyKart='';if(fg&&fg.e[4]!=null&&fg.d[4]!=null){const pay=(fg.e[4]+fg.e[5]+fg.d[4]+fg.d[5])/(fg.e[0]+fg.e[1]+fg.d[0]+fg.d[1]),mi=mt*pay,PI=nbDag(mi,K.model.fi);
+    iyKart=`<div class="card"><div class="mut">⏱️ İLK YARI KORNER · beklenen ${mi.toFixed(1)}</div><div class="g g1" style="margin-top:6px">${[2.5,3.5,4.5,5.5].map(h=>`<div><span>İY ${h} Üst</span><b>${yz(korUst(PI,h))}</b></div>`).join('')}</div><div class="mut" style="margin-top:6px">İlk yarı payı iki takımın son maçlarındaki İY kornerlerinden (%${Math.round(pay*100)}); toplam modelden oranlanır, ayrı test edilmedi.</div></div>`}
   return`<div class="card"><div class="mut">🚩 KORNER ANALİZİ · ${esc(m.ev)} - ${esc(m.dep)}</div>
 <div class="mut" style="margin-top:4px">Açılış ${o.map(v=>v.toFixed(2)).join(' ')}${var25?` · 2.5 Ü/A ${au.map(v=>v.toFixed(2)).join(' ')}`:''} · ${esc(KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK])} bülteni</div>
 <div class="g g1" style="margin-top:8px"><div><span>Beklenen TOPLAM korner</span><b>${mt.toFixed(1)} <small class="mut">en olası ${ar(ta,tb)} (${yz(tm)})</small></b></div>
 <div><span>Ev sahibi korner</span><b>${mh.toFixed(1)} <small class="mut">en olası ${ar(ha,hb)}</small></b></div>
 <div><span>Deplasman korner</span><b>${ma.toFixed(1)} <small class="mut">en olası ${ar(aa,ab)}</small></b></div>
-<div><span>Lig ortalaması</span><b>${lgm.toFixed(1)}</b></div></div></div>
+<div><span>Lig ortalaması</span><b>${lgm.toFixed(1)}</b></div></div><div class="mut" style="margin-top:6px">Takım verisi: ${kayn}</div></div>
 <div class="card"><div class="mut">🟢 TOPLAM KORNER ÜST / ALT · adil oran</div>
 <table><tr><th>Çizgi</th><th>Üst</th><th>Alt</th><th>Lig Üst</th><th></th><th>Adil Ü/A</th></tr>${HAT.map(h=>{const p=korUst(PT,h),b=korUst(PB,h);return`<tr${h===deng?' style="background:#c27a4b22"':''}><td>${h}</td><td><b>${yz(p)}</b></td><td>${yz(1-p)}</td><td class="mut">${yz(b)}</td><td>${ok(p,b)}</td><td><small>${(1/Math.max(p,0.01)).toFixed(2)} / ${(1/Math.max(1-p,0.01)).toFixed(2)}</small></td></tr>`}).join('')}</table>
 <div class="mut" style="margin-top:6px">Vurgulu satır: Üst/Alt dengesi %50'ye en yakın çizgi (${deng}). ▲/▼ = lig ortalamasına göre 3+ puan, ▲▲/▼▼ = 6+ puan sapma.</div></div>
-<div class="card"><div class="mut">📊 TOPLAM KORNER ARALIKLARI</div><div class="g g1" style="margin-top:6px">${bant}</div></div>
+${iyKart}<div class="card"><div class="mut">📊 TOPLAM KORNER ARALIKLARI</div><div class="g g1" style="margin-top:6px">${bant}</div></div>
 <div class="card"><div class="mut">🚩 TAKIM KORNERLERİ · Üst olasılığı</div>
 <table><tr><th></th>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<th>${h}</th>`).join('')}</tr>
 <tr><td>Ev ${mh.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PH,h))}</td>`).join('')}</tr>
 <tr><td>Dep ${ma.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PA,h))}</td>`).join('')}</tr></table>
 <div class="mut" style="margin-top:6px">Takım korner eğilimi (son maçlar, attığı / yediği):</div><div class="g g1" style="margin-top:4px">${tk(m.ev,se)}${tk(m.dep,sd)}</div></div>
-<div class="card"><div class="mut">ℹ️ Model: takımların son maçlardaki korner eğilimi + açılış oranları (ev ve deplasman için ayrı Poisson, toplam için negatif binom). ${K.model.egitim.toLocaleString('tr-TR')} maçla eğitildi; geriye dönük testte lig ortalamasından %1.7, oranlara dayalı ikiz maç yönteminden %2 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir. Veri: football-data · son maç ${esc(K.son_mac)}.</div></div>`}
+<div class="card"><div class="mut">ℹ️ Model: takımların son maçlardaki korner eğilimi + açılış oranları (ev ve deplasman için ayrı Poisson, toplam için negatif binom). ${K.model.egitim.toLocaleString('tr-TR')} maçla eğitildi; geriye dönük testte lig ortalamasından %1.7, oranlara dayalı ikiz maç yönteminden %2 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir. Model verisi: football-data · son maç ${esc(K.son_mac)}.</div></div>`}
 
 /* ---------- 🏦 Büro arşivleri (Bwin, Betfair): her büro kendi arşiviyle analiz edilir ---------- */
 const BURO_DOSYA={w:'buro_w.bin',f:'buro_f.bin'},ARS={};let AKTIF='b';

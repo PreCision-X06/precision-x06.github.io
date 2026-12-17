@@ -29,7 +29,7 @@ export function feedAyristir(txt) {
     const f = {};
     for (const p of blok.split('¬')) { const i = p.indexOf('÷'); if (i > 0 && !(p.slice(0, i) in f)) f[p.slice(0, i)] = p.slice(i + 1); }
     if (!f.AA || !f.AD || !f.AE || !f.AF) continue;
-    out.push({ id: f.AA, ko: +f.AD * 1000, ev: f.AE, dep: f.AF, jh: f.JA || null, ja: f.JB || null, lig });
+    out.push({ id: f.AA, ko: +f.AD * 1000, ev: f.AE, dep: f.AF, jh: f.JA || null, ja: f.JB || null, th: f.PX || null, ta: f.PY || null, wu: f.WU || null, wv: f.WV || null, lig });
   }
   return out;
 }
@@ -132,16 +132,19 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
     const feed = oku(`fs_feed_${t}.json`, { z: 0, e: [] });
     const esiz = ms.filter(m => !m.fs && !m.bitti && m.ko > now - 2 * 3600e3);
     const yas = now - feed.z, yakin = esiz.some(m => m.ko - now < 3 * 3600e3);
-    if (!hata && esiz.length && (yas > 30 * DK || (yakin && yas > 10 * DK)) && !(yavas && yas < 60 * DK)) {
+    const fsEksik = ms.some(m => m.fs && !m.fsT && !m.bitti) && (feed.e.length && !('th' in feed.e[0]));
+    if (!hata && (esiz.length || fsEksik) && (fsEksik || yas > 30 * DK || (yakin && yas > 10 * DK)) && !(yavas && yas < 60 * DK)) {
       try { feed.e = feedAyristir(await getir(FEED(gun), false)); feed.z = now; yaz(`fs_feed_${t}.json`, feed); }
       catch (e) { sorun(e); }
     }
     const kullanilan = new Set(ms.map(m => m.fs).filter(Boolean));
     const byId = new Map(feed.e.map(e => [e.id, e]));
+    for (const m of ms) if (m.fs && !m.fsT && byId.get(m.fs)) { const x = byId.get(m.fs); m.fsT = [x.th || null, x.wu || null, x.ta || null, x.wv || null]; degisti = true; }
     for (const m of esiz) {
       const k = m.h + '|' + m.a;
       const e = elleEs[k] ? (byId.get(elleEs[k]) || { id: elleEs[k] }) : esle(m, feed.e, kullanilan);
-      if (e) { m.fs = e.id; m.fsH = e.jh || null; m.fsA = e.ja || null; m.fsAd = (e.ev || '') + ' - ' + (e.dep || ''); kullanilan.add(e.id); degisti = true; }
+      if (e) { m.fs = e.id; m.fsH = e.jh || null; m.fsA = e.ja || null; m.fsAd = (e.ev || '') + ' - ' + (e.dep || ''); m.fsT = [e.th || null, e.wu || null, e.ta || null, e.wv || null]; kullanilan.add(e.id); degisti = true; }
+      else if (m.fs && !m.fsT && byId.get(m.fs)) { const x = byId.get(m.fs); m.fsT = [x.th || null, x.wu || null, x.ta || null, x.wv || null]; degisti = true; }
     }
 
     // 2) oranlar
@@ -204,6 +207,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       if (!m.ac) ozet.elle.push(t + ' ' + ad);
     }
   }
+  try { ozet.korner = await kornerTopla(kv, pub, now, getir, [bugun, yarin], oku, yaz); } catch (e) { if (!/tur sınırı/.test(String(e.message))) ozet.korner = String(e.message || e); }
   if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
   yaz('fs_durum.json', durum);
   fs.writeFileSync(path.join(pub, 'flash_durum.json'), JSON.stringify({
@@ -211,5 +215,74 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
     yavasMod: yavas ? 1 : 0, istek, eslenen: ozet.eslenen,
     elle_yapilacak: ozet.elle, eslenemeyen: ozet.eslenemeyen, kayit: durum.log.slice(0, 15),
   }));
-  return { istek, acilis: ozet.acilis, bwin: ozet.bw || 0, betfair: ozet.bf || 0, kapanis: ozet.kapanis, eslenen: ozet.eslenen, elle: ozet.elle.length, hata };
+  return { istek, korner: ozet.korner, acilis: ozet.acilis, bwin: ozet.bw || 0, betfair: ozet.bf || 0, kapanis: ozet.kapanis, eslenen: ozet.eslenen, elle: ozet.elle.length, hata };
+}
+
+// ------------------------------------------------------------ 🚩 Korner: bültendeki takımların son maç kornerleri (Flashscore maç istatistikleri)
+// kv/kor_takim.json { takımId: { ad, z, mac: [id] } }   kv/kor_mac.json { maçId: [ko, evId, depId, evK, depK, evK1, depK1] | [ko, evId, depId] (istatistik yok) }
+// public/korner_gun.json { "Ev|Dep": { e: [attığı, yediği, n, maçToplamOrt, İYattığı, İYyediği], d: [...] } }  (üstel ağırlık, yarı ömür ~10 maç)
+const KOR_MAX = 45, KOR_SON = 20, KOR_AL = 0.07;
+export function statKorner(txt) {
+  const sek = {}; let ad = '';
+  for (const b of String(txt).split('~')) {
+    if (b.startsWith('SE÷')) { ad = b.slice(3).split('¬')[0]; continue; }
+    const m = b.match(/SG÷Corner kicks¬SH÷(\d+)¬SI÷(\d+)/);
+    if (m && !sek[ad]) sek[ad] = [+m[1], +m[2]];
+  }
+  return sek.Match ? [...sek.Match, ...(sek['1st Half'] || [null, null])] : null;
+}
+async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
+  const T = oku('kor_takim.json', {}), M = oku('kor_mac.json', {});
+  let say = 0;
+  const al = async (u, json) => { if (say >= KOR_MAX) throw new Error('tur sınırı'); say++; return getir(u, json); };
+  const maclar = [];
+  for (const t of gunler) { const g = oku(`gun_${t}.json`, null); if (g) for (const m of Object.values(g.m)) if (m.fsT && m.fsT[0] && m.fsT[2] && !m.iptal) maclar.push(m); }
+  const takimlar = new Map();
+  for (const m of maclar) { takimlar.set(m.fsT[0], m.fsT[1]); takimlar.set(m.fsT[2], m.fsT[3]); }
+  let hata = null;
+  try {
+    // 1) takımın son maç listesi (günde bir)
+    for (const [id, wu] of takimlar) {
+      const x = T[id] || (T[id] = { ad: wu, z: 0, mac: [] });
+      if (now - x.z < 20 * 3600e3 || !wu) continue;
+      const txt = await al(`https://www.flashscore.com/team/${wu}/${id}/results/`, false);
+      const L = [];
+      for (const blok of String(txt).split('~')) {
+        if (!blok.startsWith('AA÷')) continue;
+        const f = {}; for (const p of blok.split('¬')) { const i = p.indexOf('÷'); if (i > 0 && !(p.slice(0, i) in f)) f[p.slice(0, i)] = p.slice(i + 1); }
+        if (f.AC !== '3' || !f.PX || !f.PY) continue;
+        L.push([+f.AD * 1000, f.AA, f.PX, f.PY]);
+      }
+      L.sort((a, b) => b[0] - a[0]);
+      x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now;
+      for (const [ko, mid, h, a] of L.slice(0, KOR_SON)) if (!M[mid]) M[mid] = [ko, h, a, 'bekle'];
+    }
+    // 2) eksik maç istatistikleri (yeniden eskiye)
+    const eksik = Object.entries(M).filter(([, v]) => v[3] === 'bekle').sort((a, b) => b[1][0] - a[1][0]);
+    for (const [mid, v] of eksik) {
+      const k = statKorner(await al(`https://global.flashscore.ninja/2/x/feed/df_st_1_${mid}`, false));
+      M[mid] = k ? [v[0], v[1], v[2], ...k] : [v[0], v[1], v[2]];
+    }
+  } catch (e) { if (!/tur sınırı/.test(String(e.message))) hata = String(e.message || e); }
+  // 3) eğilimler
+  const egilim = id => {
+    const x = T[id]; if (!x) return null;
+    const R = x.mac.map(mid => M[mid]).filter(v => v && v.length >= 5 && v[3] !== 'bekle').sort((a, b) => a[0] - b[0]);
+    if (R.length < 5) return null;
+    let fo = null, ag = null, f1 = null, a1 = null, top = 0;
+    for (const v of R) {
+      const ev = v[1] === id, k = ev ? v[3] : v[4], y = ev ? v[4] : v[3], k1 = ev ? v[5] : v[6], y1 = ev ? v[6] : v[5];
+      fo = fo === null ? k : fo + KOR_AL * (k - fo); ag = ag === null ? y : ag + KOR_AL * (y - ag); top += v[3] + v[4];
+      if (k1 != null) { f1 = f1 === null ? k1 : f1 + KOR_AL * (k1 - f1); a1 = a1 === null ? y1 : a1 + KOR_AL * (y1 - a1); }
+    }
+    const r2 = z => z === null ? null : Math.round(z * 100) / 100;
+    return [r2(fo), r2(ag), R.length, r2(top / R.length), r2(f1), r2(a1)];
+  };
+  const cikti = {};
+  for (const m of maclar) { const e = egilim(m.fsT[0]), d = egilim(m.fsT[2]); if (e && d) cikti[m.h + '|' + m.a] = { e, d }; }
+  // eski maç kayıtlarını buda (60 gün)
+  for (const [k, v] of Object.entries(M)) if (now - v[0] > 400 * 864e5) delete M[k];
+  yaz('kor_takim.json', T); yaz('kor_mac.json', M);
+  fs.writeFileSync(path.join(pub, 'korner_gun.json'), JSON.stringify({ z: now, mac: cikti }));
+  return { istek: say, mac: Object.keys(cikti).length, bekleyen: Object.values(M).filter(v => v[3] === 'bekle').length, hata };
 }
