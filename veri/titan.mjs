@@ -24,14 +24,16 @@ export function listeAyristir(txt) {
   return out;
 }
 
-// bf.titan007.com günlük sayfaları (Next_ = gelecek maçlar, Over_ = bitenler): satırda sId ve '18日23:15' (Pekin saati)
+// bf.titan007.com günlük sayfaları (Next_ = gelecek maçlar '12-18 12:30', Over_ = bitenler '18日23:15'; Pekin saati)
 export function gunSayfasi(txt, yil, ay, gun0) {
   const out = [];
   for (const m of String(txt).matchAll(/sId='(\d+)'[^>]*>([\s\S]*?)<\/tr>/g)) {
-    const z = m[2].match(/<td>(\d{1,2})日(\d{2}):(\d{2})<\/td>/); if (!z) continue;
-    let a = ay, y = yil; const g = +z[1];
-    if (g < gun0 - 15) { a++; if (a > 12) { a = 1; y++; } }
-    out.push({ id: m[1], ko: Date.UTC(y, a - 1, g, +z[2] - 8, +z[3]) });
+    let a = ay, y = yil, g, h, dk;
+    const z1 = m[2].match(/<td>(\d{1,2})-(\d{1,2}) (\d{2}):(\d{2})<\/td>/), z2 = m[2].match(/<td>(\d{1,2})日(\d{2}):(\d{2})<\/td>/);
+    if (z1) { a = +z1[1]; g = +z1[2]; h = +z1[3]; dk = +z1[4]; if (a < ay - 6) y++; }
+    else if (z2) { g = +z2[1]; h = +z2[2]; dk = +z2[3]; if (g < gun0 - 15) { a++; if (a > 12) { a = 1; y++; } } }
+    else continue;
+    out.push({ id: m[1], ko: Date.UTC(y, a - 1, g, h - 8, dk) });
   }
   return out;
 }
