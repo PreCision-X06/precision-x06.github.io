@@ -7,7 +7,7 @@ import path from 'node:path';
 import { benzer } from './flash.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-const DK = 60e3, TZ = 3 * 3600e3, ISTEK_MAX = 150;
+const DK = 60e3, TZ = 3 * 3600e3, ISTEK_MAX = 300;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
 const BURO = [['pn', 'Pinnacle'], ['cr', 'Crown']];
 
