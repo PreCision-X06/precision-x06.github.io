@@ -72,8 +72,8 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
   const ozet = { eslenen: 0, pn: 0, cr: 0, kapanis: 0 };
   try {
     // 1) Titan maç listesi (30 dk'da bir)
-    if (now - durum.z > (yavas ? 90 : 30) * DK || !durum.v2) {
-      durum.v2 = 1;
+    if (now - durum.z > (yavas ? 90 : 30) * DK || durum.v2 !== 3) {
+      durum.v2 = 3;
       const L = new Map();
       try { for (const x of listeAyristir(await getir(`https://live.titan007.com/vbsxml/bfdata_ut.js?r=007${now}`, 'https://live.titan007.com/'))) L.set(x.id, x); } catch (e) { if (/tur sınırı/.test(e.message)) throw e; }
       // ertesi günlerin fikstürü (Pekin günü): bugün + 2 gün
