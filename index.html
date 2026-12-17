@@ -595,7 +595,7 @@ function listeyiCiz(){
   const sel=$('#mac');if(!sel)return;
   const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]};
   if(MODE===2)MACLAR=[...dun.maclar.map(m=>({...m,tarih:dun.tarih})),...bugun.maclar.map(m=>({...m,tarih:bugun.tarih}))].filter(canliMi);
-  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE!==3||m.acilis||KAYNAK!=='i');
+  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE===5||KAYNAK==='i'?(MODE!==3||m.acilis):!!m.acilis);
   const gun=String(bugun.tarih||'').split('-').reverse().join('.');
   const kn=MODE===3?'🌊 Oran Akışı · '+KAYNAK_AD[KAYNAK]:KAYNAK_AD[KAYNAK],bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
   sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?'(dün) ':''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');

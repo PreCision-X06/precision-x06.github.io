@@ -405,7 +405,7 @@ const buroAlan = (m, b) => b ? { acilis: b.ac || null, kapanis: m.kilit ? (b.kp 
   acilisAltUst: b.acAU || null, kapanisAltUst: m.kilit ? (b.kpAU || null) : (b.guAU || null),
   acilisKG: b.acKG || null, kapanisKG: m.kilit ? (b.kpKG || null) : (b.guKG || null) } : null;
 function gunListesi(g, now) {
-  return Object.values(g.m).filter(m => !m.iptal).sort((a, b) => a.ko - b.ko || a.l.localeCompare(b.l)).map(m => ({
+  return Object.values(g.m).filter(m => !m.iptal && (g.tarih < '2026-12-17' || m.ac || (m.bw && m.bw.ac) || (m.bf && m.bf.ac))).sort((a, b) => a.ko - b.ko || a.l.localeCompare(b.l)).map(m => ({
     saat: m.s, ulke: m.c, lig: m.l, ev: m.h, dep: m.a, hazirlik: m.hz || 0, fs: m.fsAd || null,
     durum: m.bitti ? 'bitti' : now >= m.ko ? 'basladi' : 'bekliyor',
     acilis: m.ac, kapanis: m.kilit ? m.kp : m.gu, kapanisKilitli: m.kilit ? 1 : 0,

@@ -204,7 +204,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       if (m.bitti) continue;
       const ad = `${m.s} ${m.h} - ${m.a}`;
       if (m.fs) ozet.eslenen++; else ozet.eslenemeyen.push(ad);
-      if (!m.ac) ozet.elle.push(t + ' ' + ad);
+      if (!m.ac && ((m.bw && m.bw.ac) || (m.bf && m.bf.ac))) ozet.elle.push(t + ' ' + ad); // Bet365'i olmayıp başka büroda oranı olan maçlar
     }
   }
   try { ozet.korner = await kornerTopla(kv, pub, now, getir, [bugun, yarin], oku, yaz); } catch (e) { if (!/tur sınırı/.test(String(e.message))) ozet.korner = String(e.message || e); }
@@ -236,7 +236,7 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
   let say = 0;
   const al = async (u, json) => { if (say >= KOR_MAX) throw new Error('tur sınırı'); say++; return getir(u, json); };
   const maclar = [];
-  for (const t of gunler) { const g = oku(`gun_${t}.json`, null); if (g) for (const m of Object.values(g.m)) if (m.fsT && m.fsT[0] && m.fsT[2] && !m.iptal) maclar.push(m); }
+  for (const t of gunler) { const g = oku(`gun_${t}.json`, null); if (g) for (const m of Object.values(g.m)) if (m.fsT && m.fsT[0] && m.fsT[2] && !m.iptal && (m.ac || (m.bw && m.bw.ac) || (m.bf && m.bf.ac))) maclar.push(m); }
   maclar.sort((a, b) => (a.bitti ? 1 : 0) - (b.bitti ? 1 : 0) || a.ko - b.ko); // yakında oynanacak maçların takımları önce
   const takimlar = new Map();
   for (const m of maclar) { takimlar.set(m.fsT[0], m.fsT[1]); takimlar.set(m.fsT[2], m.fsT[3]); }
