@@ -10,7 +10,6 @@ on:
         description: 'Betfair çekme süresi (dk)'
         default: '48'
   schedule:
-    - cron: '23 * * * *'   # Betfair geçmiş arşivi: her saat ~50 dk çeker, kaldığı yerden devam
     - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez
   push:
     branches: [main]
@@ -21,7 +20,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '41 4,16 * * *' && 'korner') || 'betfair' }}
+  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
   cancel-in-progress: false
 
 jobs:
@@ -30,7 +29,7 @@ jobs:
     timeout-minutes: 75
     env:
       PX_SIFRE: ${{ secrets.PX_SIFRE }}
-      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '41 4,16 * * *' && 'korner') || 'betfair' }}
+      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
