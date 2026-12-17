@@ -221,7 +221,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
 // ------------------------------------------------------------ 🚩 Korner: bültendeki takımların son maç kornerleri (Flashscore maç istatistikleri)
 // kv/kor_takim.json { takımId: { ad, z, mac: [id] } }   kv/kor_mac.json { maçId: [ko, evId, depId, evK, depK, evK1, depK1] | [ko, evId, depId] (istatistik yok) }
 // public/korner_gun.json { "Ev|Dep": { e: [attığı, yediği, n, maçToplamOrt, İYattığı, İYyediği], d: [...] } }  (üstel ağırlık, yarı ömür ~10 maç)
-const KOR_MAX = 45, KOR_SON = 20, KOR_AL = 0.07;
+const KOR_MAX = 110, KOR_SON = 20, KOR_AL = 0.07;
 export function statKorner(txt) {
   const sek = {}; let ad = '';
   for (const b of String(txt).split('~')) {
@@ -237,6 +237,7 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
   const al = async (u, json) => { if (say >= KOR_MAX) throw new Error('tur sınırı'); say++; return getir(u, json); };
   const maclar = [];
   for (const t of gunler) { const g = oku(`gun_${t}.json`, null); if (g) for (const m of Object.values(g.m)) if (m.fsT && m.fsT[0] && m.fsT[2] && !m.iptal) maclar.push(m); }
+  maclar.sort((a, b) => (a.bitti ? 1 : 0) - (b.bitti ? 1 : 0) || a.ko - b.ko); // yakında oynanacak maçların takımları önce
   const takimlar = new Map();
   for (const m of maclar) { takimlar.set(m.fsT[0], m.fsT[1]); takimlar.set(m.fsT[2], m.fsT[3]); }
   let hata = null;
@@ -245,6 +246,7 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
     for (const [id, wu] of takimlar) {
       const x = T[id] || (T[id] = { ad: wu, z: 0, mac: [] });
       if (now - x.z < 20 * 3600e3 || !wu) continue;
+      if (say >= KOR_MAX / 2) break; // turun yarısı listelere, kalanı istatistiklere
       const txt = await al(`https://www.flashscore.com/team/${wu}/${id}/results/`, false);
       const L = [];
       for (const blok of String(txt).split('~')) {
@@ -257,9 +259,9 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
       x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now;
       for (const [ko, mid, h, a] of L.slice(0, KOR_SON)) if (!M[mid]) M[mid] = [ko, h, a, 'bekle'];
     }
-    // 2) eksik maç istatistikleri (yeniden eskiye)
-    const eksik = Object.entries(M).filter(([, v]) => v[3] === 'bekle').sort((a, b) => b[1][0] - a[1][0]);
-    for (const [mid, v] of eksik) {
+    // 2) eksik maç istatistikleri: takım takım (yakın maçın takımı önce)
+    for (const [id] of takimlar) for (const mid of (T[id] || {}).mac || []) {
+      const v = M[mid]; if (!v || v[3] !== 'bekle') continue;
       const k = statKorner(await al(`https://global.flashscore.ninja/2/x/feed/df_st_1_${mid}`, false));
       M[mid] = k ? [v[0], v[1], v[2], ...k] : [v[0], v[1], v[2]];
     }
