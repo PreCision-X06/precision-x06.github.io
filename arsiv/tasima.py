@@ -6,7 +6,7 @@ import sys, os, lzma, struct
 from cryptography.hazmat.primitives.asymmetric import rsa, padding
 from cryptography.hazmat.primitives import serialization, hashes
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-K = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tasima')
+K = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tasima'); os.makedirs(K, exist_ok=True)
 OAEP = padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None)
 cmd = sys.argv[1]
 if cmd == 'anahtar':
