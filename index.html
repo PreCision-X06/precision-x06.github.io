@@ -583,7 +583,7 @@ function ekle(X,rows,k){
 async function arsivEkle(){
   if(!VERI_URL.startsWith('http'))return;
   try{const r=await fetch(VERI_URL+'/arsiv.json?v='+Math.floor(Date.now()/36e5));const j=await r.json();if(!Array.isArray(j)||!j.length)return;EK=j;
-    D=ekle(D,EK,8);if(D2)D2=ekle(D2,EK,11);
+    if(AKTIF==='b'){D=ekle(D,EK,8);if(D2)D2=ekle(D2,EK,11)}else if(ARS.b){ARS.b.EK=j;ARS.b.D=ekle(ARS.b.D,j,8);if(ARS.b.D2)ARS.b.D2=ekle(ARS.b.D2,j,11)}
     INFO0=D.n.toLocaleString('tr-TR')+' maç hazır';bilgi();
   }catch(e){}
   try{const r=await fetch(VERI_URL+'/iddaa_arsiv.json?v='+Math.floor(Date.now()/36e5));const j=await r.json();if(Array.isArray(j)&&j.length){EKI=j;if(D3)D3=ekle(D3,EKI,11);if(D4)D4=ekle(D4,EKI,8)}}catch(e){}}
@@ -629,9 +629,10 @@ document.querySelectorAll('.tab').forEach((b,i)=>b.addEventListener('click',()=>
   if(i===3&&KAYNAK==='i'){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
-  KAYNAK=b.dataset.k;document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x===b));
+  KAYNAK=b.dataset.k;document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x===b));if(KAYNAK!=='i')arsivSec(KAYNAK);
   SECKEY='';$('#macnot').textContent='';$('#q').value='';$('#iy').value='';$('#out').innerHTML='';bilgi();listeyiCiz();if(MODE===4){run();return}$('#q').focus()}));
 async function run(){
+  if(KAYNAK!=='i'&&AKTIF!==KAYNAK&&!(await arsivSec(KAYNAK))){$('#out').innerHTML=WARN('🏦 '+esc(KAYNAK_AD[KAYNAK])+' arşivi şu an açılamadı: '+esc((ARS[KAYNAK]||{}).hata||'')+'. Bu büro yalnız kendi arşiviyle analiz edilir; arşiv hazırlanınca tekrar dene.');return}
   if(MODE===4){$('#go').disabled=true;$('#go').textContent='Bülten taranıyor…';let h;try{h=await radarCalis()}catch(err){h=WARN('Hata: '+err.message)}
     $('#go').disabled=false;$('#go').textContent='🛰️ Radarı yenile';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
   if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
@@ -685,6 +686,8 @@ async function oaYukle(){
     for(const r of EK||[]){const o=[+r[8],+r[9],+r[10]],k=[+r[11],+r[12],+r[13]],iy=String(r[6]).split('-').map(Number),ms=String(r[7]).split('-').map(Number);
       if(o.concat(k).some(x=>!(x>1))||iy.length!==2||ms.length!==2||[...iy,...ms].some(x=>!(x>=0&&x<100)))continue;
       const[y,mo,d]=String(r[0]).split('-').map(Number);satir.push([o,k,iy[0],iy[1],ms[0],ms[1],Math.round(Date.UTC(y,mo-1,d)/864e5),String(r[4])])}
+    OA=oaKur(satir);return OA})().finally(()=>{OA_YUK=null})}
+function oaKur(satir){
     const n=satir.length,S=new Int8Array(4*n),dt=new Uint16Array(n),team=new Array(n),OO=[0,1,2].map(()=>new Float32Array(n)),KK=[0,1,2].map(()=>new Float32Array(n));
     const a1=new Float64Array(n),a2=new Float64Array(n),d1=new Float64Array(n),d2=new Float64Array(n),R=[0,1,2].map(()=>new Float32Array(n)),z=new Float64Array(n),gecerli=new Uint8Array(n);
     let tmax=0;satir.forEach(s=>{if(s[6]>tmax)tmax=s[6]});
@@ -697,7 +700,7 @@ async function oaYukle(){
       if(gecerli[i]){ng++;olayDoldur(S,i,e);for(let q=0;q<OLN;q++)G[q]+=e[q]}});
     for(let q=0;q<OLN;q++)G[q]/=ng||1;
     const GH=new Float64Array(9);for(let i=0;i<n;i++)if(gecerli[i])GH[hfNo(S,i)]++;for(let j=0;j<9;j++)GH[j]/=ng||1;
-    OA={n,S,dt,team,OO,KK,R,a1,a2,d1,d2,z,gecerli,genel:G,genelHF:Array.from(GH)};OA.v4={iyGenel:{}};return OA})().finally(()=>{OA_YUK=null})}
+    const X={n,S,dt,team,OO,KK,R,a1,a2,d1,d2,z,gecerli,genel:G,genelHF:Array.from(GH)};X.v4={iyGenel:{}};return X}
 
 const HF_AD=['1/1','1/X','1/2','X/1','X/X','X/2','2/1','2/X','2/2'];
 const hfNo=(S,i)=>{const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3];return(a>b?0:a===b?1:2)*3+(c>d?0:c===d?1:2)};
@@ -972,14 +975,16 @@ async function idealYukle(){
     const u=await coz(new Uint8Array(await r.arrayBuffer()));
     const ham=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
     const n=new Uint32Array(ham.buffer,0,1)[0],O=k=>new Uint16Array(ham.buffer,4+k*n*2,n),S=new Int8Array(ham.buffer,4+10*n,4*n);
-    const o=[O(0),O(1),O(2),O(3),O(4)],a1=new Float32Array(n),a2=new Float32Array(n),lg=new Float32Array(n),bit=new Uint8Array(n);
+    return IDEAL=idealKur(n,[O(0),O(1),O(2),O(3),O(4)],S)})()}
+function idealKur(n,o,S){
+    const a1=new Float32Array(n),a2=new Float32Array(n),lg=new Float32Array(n),bit=new Uint8Array(n);
     let m=[0,0,0],v=[0,0,0];
     for(let i=0;i<n;i++){const[p1,pX,p2]=guc(o[0][i]/100,o[1][i]/100,o[2][i]/100),[pu]=guc2(o[3][i]/100,o[4][i]/100);
       a1[i]=alrK(Math.log(p1/pX));a2[i]=alrK(Math.log(p2/pX));lg[i]=lgt(pu);
       const fh=S[4*i+2],fa=S[4*i+3];bit[i]=(fh+fa>=3?1:0)|(fh+fa>=4?2:0)|(fh>0&&fa>0?4:0)|(fh+fa>=6?8:0);
       m[0]+=a1[i];m[1]+=a2[i];m[2]+=lg[i];v[0]+=a1[i]*a1[i];v[1]+=a2[i]*a2[i];v[2]+=lg[i]*lg[i]}
     const sd=m.map((x,k)=>Math.max(Math.sqrt(v[k]/n-(x/n)**2),1e-6));
-    return IDEAL={n,a1,a2,lg,bit,sd,d:new Float64Array(n),t:new Float64Array(n),ix:new Int32Array(20000)}})()}
+    return{n,a1,a2,lg,bit,sd,d:new Float64Array(n),t:new Float64Array(n),ix:new Int32Array(20000)}}
 function idealHesap(I,o,au){ // o: 1X2, au: [2.5 Üst, 2.5 Alt] → [p2.5Ü, p3.5Ü, pKG, nEff, piyasa2.5Ü]
   const[p1,pX,p2]=guc(o[0],o[1],o[2]),[qu]=guc2(au[0],au[1]),x1=alrK(Math.log(p1/pX)),x2=alrK(Math.log(p2/pX)),xl=lgt(qu);
   const{n,a1,a2,lg,bit,sd,d,t,ix}=I,P=ix.length;
@@ -1014,7 +1019,7 @@ async function radarCalis(){
     const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
     for(let j=0;j<ML.length;j++){const m=ML[j],r=radarMac(X,H,m.acilis.map(Number),d2,tmp,e);L.push({...m,...r});
       if(j%8===7){$('#go').textContent=`Bülten taranıyor… ${j+1}/${ML.length}`;await new Promise(z=>setTimeout(z,0))}}
-    try{const I=await idealYukle();for(let j=0;j<L.length;j++){const x=L[j],au=(x.acilisAltUst||[]).map(Number);
+    try{const I=(KAYNAK==='w'||KAYNAK==='f')?IDEAL:await idealYukle();if(!I)throw new Error(KAYNAK_AD[KAYNAK]+' Alt/Üst arşivi yok');for(let j=0;j<L.length;j++){const x=L[j],au=(x.acilisAltUst||[]).map(Number);
         if(au.length===2&&au.every(v=>v>1))x.id=idealHesap(I,x.acilis.map(Number),au);
         if(x.acilisKG&&x.acilisKG.every(v=>+v>1))x.pKG=guc2(+x.acilisKG[0],+x.acilisKG[1])[0];
         if(j%10===9){$('#go').textContent=`İdeal gol motoru… ${j+1}/${L.length}`;await new Promise(z=>setTimeout(z,0))}}}
@@ -1146,6 +1151,30 @@ $('#oaElBtn').addEventListener('click',()=>{OA_EL=!OA_EL;try{localStorage.setIte
 ['#oaIlk','#oaSimdi'].forEach(s=>$(s).addEventListener('keydown',e=>{if(e.key==='Enter')run()}));
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',oaElGoster));oaElGoster();
 $('#iy').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
+/* ---------- 🏦 Büro arşivleri (Bwin, Betfair): her büro kendi arşiviyle analiz edilir ---------- */
+const BURO_DOSYA={w:'buro_w.bin',f:'buro_f.bin'},ARS={};let AKTIF='b';
+function dbKur(ix,A,S0,dt0,tm0,TEAM,lg0,LIGAD,k0){const n=ix.length,O=[0,1,2].map(()=>new Float32Array(n)),P=[0,1,2].map(()=>new Float32Array(n)),S=new Int8Array(4*n),W=new Float32Array(n),dt=new Uint16Array(n),team=new Array(n),ligDizi=new Array(n);
+  let tmin=1e9,tmax=0;for(const i of ix){const t=dt0[i];if(t){if(t<tmin)tmin=t;if(t>tmax)tmax=t}}const span=Math.max(1,tmax-tmin);
+  ix.forEach((i,j)=>{const a=A[k0][i]/100,b=A[k0+1][i]/100,c=A[k0+2][i]/100;O[0][j]=a;O[1][j]=b;O[2][j]=c;const x=1/a,y=1/b,z=1/c,m=x+y+z;P[0][j]=x/m;P[1][j]=y/m;P[2][j]=z/m;
+    for(let q=0;q<4;q++)S[4*j+q]=S0[4*i+q];dt[j]=dt0[i];W[j]=dt0[i]?0.5+(dt0[i]-tmin)/span:1;team[j]=TEAM[tm0[i]];ligDizi[j]=LIGAD[lg0[i]]||''});
+  return{n,O,P,S,team,W,dt,useT:true,ligDizi}}
+async function buroYukle(k){
+  const r=await fetch(BURO_DOSYA[k]+'?v='+Math.floor(Date.now()/36e5));if(!r.ok)throw new Error(KAYNAK_AD[k]+' arşivi henüz hazır değil');
+  const u=await coz(new Uint8Array(await r.arrayBuffer()));
+  const ham=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer()),buf=ham.buffer;
+  const h=new Uint32Array(buf,0,6),n=h[1],fl=h[2],ka=fl&1?17:9,A=[];for(let q=0;q<ka;q++)A.push(new Uint16Array(buf,24+q*2*n,n));
+  const S0=new Int8Array(buf,24+ka*2*n,4*n),td=new TextDecoder(),t0=24+ka*2*n+4*n,TEAM=td.decode(ham.subarray(t0,t0+h[3])).split('\n'),LIGAD=td.decode(ham.subarray(t0+h[3],t0+h[3]+h[4])).split('\n');
+  const dt0=A[6],tm0=A[7],lg0=A[8],ia=[],ik=[],ib=[],iu=[];
+  for(let i=0;i<n;i++){const o=A[0][i]>100&&A[1][i]>100&&A[2][i]>100,c=A[3][i]>100&&A[4][i]>100&&A[5][i]>100;if(o)ia.push(i);if(c)ik.push(i);if(o&&c)ib.push(i);if(o&&fl&1&&A[9][i]>100&&A[10][i]>100)iu.push(i)}
+  const D_=dbKur(ia,A,S0,dt0,tm0,TEAM,lg0,LIGAD,0),D2_=dbKur(ik,A,S0,dt0,tm0,TEAM,lg0,LIGAD,3);
+  const OA_=oaKur(ib.map(i=>[[A[0][i]/100,A[1][i]/100,A[2][i]/100],[A[3][i]/100,A[4][i]/100,A[5][i]/100],S0[4*i],S0[4*i+1],S0[4*i+2],S0[4*i+3],dt0[i],TEAM[tm0[i]]]));
+  let ID=null;if(iu.length){const m=iu.length,o=[0,1,2,9,10].map(q=>Uint16Array.from(iu,i=>A[q][i])),S=new Int8Array(4*m);iu.forEach((i,j)=>{for(let q=0;q<4;q++)S[4*j+q]=S0[4*i+q]});ID=idealKur(m,o,S)}
+  return{D:D_,D2:D2_,OA:OA_,IDEAL:ID,LIG:{idx:new Uint16Array(0),ad:[]},EK:[]}}
+async function arsivSec(k){
+  if(k==='i'||k===AKTIF)return true;
+  if(!ARS[k]||ARS[k].hata){$('#info').textContent=KAYNAK_AD[k]+' arşivi açılıyor…';try{ARS[k]=await buroYukle(k)}catch(e){ARS[k]={hata:e.message};bilgi();return false}}
+  ARS[AKTIF]={D,D2,OA,IDEAL,LIG,EK};({D,D2,OA,IDEAL,LIG,EK}=ARS[k]);AKTIF=k;
+  INFO0=(k==='b'?'':KAYNAK_AD[k]+' arşivi · ')+D.n.toLocaleString('tr-TR')+' maç hazır';bilgi();if(typeof ligGorunum==='function')ligGorunum();return true}
 async function baslat(){
   try{D=await loadDB(DB,DN,N);ligGorunum();$('#go').disabled=false;$('#go').textContent='Sorgula';$('#info').textContent=INFO0=D.n.toLocaleString('tr-TR')+' maç hazır';bilgi();$('#q').focus();maclariYukle();arsivEkle()}
   catch(e){$('#go').textContent='Yüklenemedi';$('#info').textContent='Tarayıcın desteklemiyor olabilir: '+e.message}

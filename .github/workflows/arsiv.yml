@@ -1,0 +1,58 @@
+name: Buro arsivleri (Bwin, Betfair)
+
+on:
+  workflow_dispatch:
+    inputs:
+      is:
+        description: 'anahtar | bwin | betfair'
+        default: betfair
+  schedule:
+    - cron: '23 * * * *'   # Betfair geçmiş arşivi: her saat ~50 dk çeker, kaldığı yerden devam
+  push:
+    branches: [main]
+    paths: ['arsiv/tasima/*.csv.enc']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || 'betfair' }}
+  cancel-in-progress: false
+
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      PX_SIFRE: ${{ secrets.PX_SIFRE }}
+      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || 'betfair' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q cryptography requests
+      - name: git ayarı
+        run: git config --global user.name "px-arsiv-bot" && git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Taşıma anahtarı
+        if: env.IS == 'anahtar'
+        run: |
+          cd arsiv && python tasima.py anahtar && cd ..
+          git add arsiv/tasima/acik.pem arsiv/tasima/ozel.enc && git commit -qm "arşiv: taşıma anahtarı" && git pull -q --rebase && git push -q
+
+      - name: Bwin arşivi
+        if: env.IS == 'bwin'
+        run: |
+          cd arsiv && python tasima.py ac /tmp/csv && python buro_kur.py w ../buro_w.bin --csv /tmp/csv/bwin_acilis.csv /tmp/csv/bwin_kapanis.csv && cd ..
+          git rm -q arsiv/tasima/*.csv.enc && git add buro_w.bin && git commit -qm "arşiv: Bwin (şifreli)" && git pull -q --rebase && git push -q
+
+      - name: Betfair geçmiş arşivi
+        if: env.IS == 'betfair'
+        run: |
+          git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham && (cd ham && git checkout -q -B betfair-ham) || (git worktree add -q --orphan -b betfair-ham ham)
+          python arsiv/betfair_gecmis.py ham 48 || echo "çekme hatası"
+          (cd ham && git add -A && (git diff --cached --quiet || git commit -qm "betfair ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin betfair-ham) || echo "ham push yok"
+          if ls ham/ham/*.json >/dev/null 2>&1; then
+            cd arsiv && python buro_kur.py f ../buro_f.bin --ham ../ham/ham && cd ..
+            git add buro_f.bin && (git diff --cached --quiet || (git commit -qm "arşiv: Betfair (şifreli)" && git pull -q --rebase && git push -q))
+          fi
