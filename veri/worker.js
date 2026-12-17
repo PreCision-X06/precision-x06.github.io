@@ -409,6 +409,10 @@ function gunListesi(g, now) {
     kapanisSaat: m.kilit ? istSaat(m.kZ || m.ko) : m.guZ ? istSaat(m.guZ) : null,
     acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
     acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
+    acilisKaynak: m.acKaynak || null,
+    bwin: m.bw ? { acilis: m.bw.ac || null, kapanis: m.kilit ? (m.bw.kp || null) : (m.bw.gu || null),
+      acilisAltUst: m.bw.acAU || null, kapanisAltUst: m.kilit ? (m.bw.kpAU || null) : (m.bw.guAU || null),
+      acilisKG: m.bw.acKG || null, kapanisKG: m.kilit ? (m.bw.kpKG || null) : (m.bw.guKG || null) } : null,
     iy: m.iy, ms: m.ms, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null,
   }));
 }

@@ -173,13 +173,15 @@ export async function mackolikCalis(kok, now = Date.now()) {
     let degisti = false;
     for (const [k, v] of Object.entries(ek.oranlar || ek)) {
       const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
-      // elle girilen AiScore açılışı önceliklidir (Flashscore'dan gelen otomatik açılışın üstüne yazar)
+      // AiScore yalnızca yedek: Flashscore'da Bet365 açılışı varsa ona dokunulmaz
+      if (m.fsAc) continue;
       if (!m.ac || (m.acKaynak !== 'aiscore' && String(m.ac) !== String(v.map(Number)))) { m.ac = v.map(Number); m.acKaynak = 'aiscore'; degisti = true; acilisEk++; }
     }
     // kapanış: maça 10 dk kala AiScore'dan okunan Bet365 maç öncesi oranı
     for (const [k, v] of Object.entries(ek.kapanis || {})) {
       const m = g.m[k]; if (!m || !Array.isArray(v) || v.length !== 3 || !v.every(x => +x > 1)) continue;
       const o = v.map(Number);
+      if (m.guKaynak === 'flashscore') continue; // Flashscore kapanışı varsa AiScore yedeği gerekmez
       if (m.kilit) { if (!m.kp) { m.kp = o; m.kZ = m.kZ || now; m.gu = o; m.guKaynak = 'aiscore'; degisti = true; } }
       else if (String(m.gu) !== String(o) || m.guKaynak !== 'aiscore') { m.gu = o; m.guZ = now; m.guKaynak = 'aiscore'; degisti = true; }
     }
@@ -190,12 +192,19 @@ export async function mackolikCalis(kok, now = Date.now()) {
   for (const t of [dun, bugun]) {
     if (t < BASLANGIC) continue;
     const g = oku(`gun_${t}.json`, null); if (!g) continue;
-    const yeni = [];
+    const yeni = [], bwYeni = [];
     for (const m of Object.values(g.m)) {
       if (!m.bitti || m.arsiv) continue;
       m.arsiv = (m.ac && m.kp && m.iy && m.ms && !m.supheli) ? 1 : -1;
+      if (m.bw && m.bw.ac && m.bw.kp && m.iy && m.ms && !m.supheli) { const [c, l] = ingLig(m.c, m.l); const b = m.bw;
+        bwYeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...b.ac, ...b.kp, iymsH(m.iy, m.ms),
+          ...(b.acAU || ['', '']), ...(b.kpAU || ['', '']), ...(b.acKG || ['', '']), ...(b.kpKG || ['', ''])]); }
       if (m.arsiv === 1) { const [c, l] = ingLig(m.c, m.l); yeni.push([m.d, m.s, c, l, m.h, m.a, m.iy, m.ms, ...m.ac, ...m.kp, iymsH(m.iy, m.ms),
         ...(m.acAU || ['', '']), ...(m.kpAU || ['', '']), ...(m.acKG || ['', '']), ...(m.kpKG || ['', ''])]); }
+    }
+    if (bwYeni.length) { // Bwin arşivi (Bet365 arşiviyle aynı satır biçimi): kv/bwin_arsiv_<ay>.json
+      const bf = 'bwin_arsiv_' + t.slice(0, 7) + '.json', yK = new Set(bwYeni.map(r => r[0] + r[4] + r[5]));
+      yaz(bf, oku(bf, []).filter(r => !yK.has(r[0] + r[4] + r[5])).concat(bwYeni));
     }
     if (!yeni.length) { if (Object.values(g.m).some(m => m.arsiv === -1)) yaz(`gun_${t}.json`, g); continue; }
     const ay = 'arsiv_' + t.slice(0, 7) + '.json', ix = oku('arsiv_aylar.json', []), anah = 'arsiv:' + t.slice(0, 7);

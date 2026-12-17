@@ -2,7 +2,8 @@
 // - Maçkolik bülteninden gelen her maçı Flashscore'daki maçla eşler (başlama saati + takım adı benzerliği)
 // - Açılış: Bet365 1X2 + 2.5 Alt/Üst + 3.5 Alt/Üst + KG Var/Yok (Flashscore'un "opening" değeri)
 // - Kapanış: maça ≤10 dk kala Bet365'in o anki oranları (maç başlayınca Maçkolik adımı kilitler)
-// - AiScore'dan elle girilen oranlar her zaman önceliklidir (aiscore/<tarih>.json)
+// - Flashscore'da Bet365 varsa oranlar oradaki gibi alınır; yoksa AiScore'dan elle girilen oranlar devreye girer (aiscore/<tarih>.json)
+// - Bwin (Flashscore id 2) aynı yanıttan, aynı pazarlarla ayrıca toplanır: m.bw = { ac, gu, kp, acAU, ... }
 // - Bet365'i olmayan / eşlenemeyen maçlar public/flash_durum.json'daki "elle" listesine düşer
 // Elle eşleme gerekirse: repo kökünde flash/esler.json  { "Ev|Dep": "FlashscoreMacId" }
 import fs from 'node:fs';
@@ -15,7 +16,7 @@ const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', origin: 'h
 const TZ = 3 * 3600e3, DK = 60e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
 const istSaat = ms => new Date(ms + TZ).toISOString().slice(11, 16);
-const BET365 = 16, KAPANIS_DK = 10.5, ISTEK_MAX = 80;
+const BET365 = 16, BWIN = 2, KAPANIS_DK = 10.5, ISTEK_MAX = 80;
 
 // ------------------------------------------------------------ bülten (feed) ayrıştırma
 export function feedAyristir(txt) {
@@ -66,11 +67,11 @@ export function esle(m, adaylar, kullanilan) {
 }
 
 // ------------------------------------------------------------ Bet365 oranları
-export function oranCoz(j, jh, ja) {
+export function oranCoz(j, jh, ja, buro = BET365) {
   const d = j && j.data && j.data.findOddsByEventId;
   const o = { var: false };
   for (const b of (d && d.odds) || []) {
-    if (b.bookmakerId !== BET365 || b.bettingScope !== 'FULL_TIME') continue;
+    if (b.bookmakerId !== buro || b.bettingScope !== 'FULL_TIME') continue;
     o.var = true;
     const sec = (f, alan) => { const x = b.odds.find(f); return x ? +x[alan] : NaN; };
     const iki = (f1, f2) => ['opening', 'value'].map(a => [sec(f1, a), sec(f2, a)]);
@@ -119,7 +120,7 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
   };
   let elleEs = {}; try { elleEs = JSON.parse(fs.readFileSync(path.join('flash', 'esler.json'), 'utf8')); } catch {}
 
-  const ozet = { eslenen: 0, acilis: 0, kapanis: 0, elle: [], eslenemeyen: [] };
+  const ozet = { bwin: 0, eslenen: 0, acilis: 0, kapanis: 0, elle: [], eslenemeyen: [] };
   for (const [t, gun] of [[bugun, 0], [yarin, 1]]) {
     const g = oku(`gun_${t}.json`, null); if (!g || !g.m) continue;
     const ms = Object.values(g.m).filter(m => !m.iptal);
@@ -148,22 +149,31 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
       // maç başladıysa: kapanış gol oranlarını da kilitle (1X2'yi Maçkolik adımı kilitler)
       if (m.kilit) {
         if (!m.kpAU && m.guAU && m.guKaynak === 'flashscore') { m.kpAU = m.guAU; m.kpKG = m.guKG || null; m.kpAU35 = m.guAU35 || null; degisti = true; }
+        if (m.bw && !m.bw.kp && m.bw.gu) { for (const k of ['', 'AU', 'AU35', 'KG']) m.bw['kp' + k] = m.bw['gu' + k] || null; m.bw.kZ = m.ko; degisti = true; }
         continue;
       }
+      // Flashscore'da Bet365 açılışı varsa site oradaki gibi gösterir (önceden AiScore'dan girilmiş olsa da)
+      if (m.fsAc && m.acFs && m.acKaynak !== 'flashscore') { m.ac = m.acFs; m.acKaynak = 'flashscore'; degisti = true; }
       if (kalan <= 0) continue;
-      const kapanisZamani = kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK && m.guKaynak !== 'aiscore';
-      const acilisLazim = !m.fsAc && now - (m.fsDen || 0) > (yavas ? 120 : 60) * DK;
+      const kapanisZamani = kalan <= KAPANIS_DK * DK && now - (m.fsGuZ || 0) > 4 * DK;
+      const acilisLazim = (!m.fsAc || !(m.bw && m.bw.ac)) && now - (m.fsDen || 0) > (yavas ? 120 : 60) * DK;
       if (!kapanisZamani && !acilisLazim) continue;
       if (hata) break;
-      let o;
-      try { o = oranCoz(await getir(ODDS(m.fs), true), m.fsH, m.fsA); }
+      let o, w, j;
+      try { j = await getir(ODDS(m.fs), true); o = oranCoz(j, m.fsH, m.fsA); w = oranCoz(j, m.fsH, m.fsA, BWIN); }
       catch (e) { if (/tur sınırı/.test(e.message)) break; sorun(e); break; }
       m.fsDen = now; degisti = true;
-      if (!o.var) continue; // Bet365 bu maçta (henüz) yok
+      // Bwin
+      if (w.var) {
+        const bw = m.bw || (m.bw = {});
+        if (w.ac && !bw.ac) { bw.ac = w.ac; for (const k of ['AU', 'AU35', 'KG']) if (w['ac' + k]) bw['ac' + k] = w['ac' + k]; ozet.bwin++; }
+        if (kapanisZamani && w.gu) { for (const k of ['', 'AU', 'AU35', 'KG']) bw['gu' + k] = w['gu' + k] || bw['gu' + k] || null; bw.guZ = now; }
+        if (kapanisZamani) m.fsGuZ = now;
+      }
+      if (!o.var) continue; // Bet365 bu maçta (henüz) yok → AiScore yedeği
       if (o.ac && !m.fsAc) {
-        m.fsAc = 1; m.acFs = o.ac;
-        if (!m.ac) { m.ac = o.ac; m.acKaynak = 'flashscore'; }
-        for (const k of ['acAU', 'acAU35', 'acKG']) if (!m[k] && o[k]) m[k] = o[k];
+        m.fsAc = 1; m.acFs = o.ac; m.ac = o.ac; m.acKaynak = 'flashscore';
+        for (const k of ['acAU', 'acAU35', 'acKG']) if (o[k]) m[k] = o[k];
         ozet.acilis++;
       }
       if (kapanisZamani && o.gu) {
@@ -185,9 +195,9 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
   if (hata) { durum.log.unshift(istTarih(now) + ' ' + istSaat(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
   yaz('fs_durum.json', durum);
   fs.writeFileSync(path.join(pub, 'flash_durum.json'), JSON.stringify({
-    kaynak: 'Flashscore (Bet365 açılış + kapanış, 1X2 + 2.5/3.5 Alt-Üst + KG)', simdi: istTarih(now) + ' ' + istSaat(now),
+    kaynak: 'Flashscore (Bet365 + Bwin açılış + kapanış, 1X2 + 2.5/3.5 Alt-Üst + KG); Bet365 yoksa AiScore elle', simdi: istTarih(now) + ' ' + istSaat(now),
     yavasMod: yavas ? 1 : 0, istek, eslenen: ozet.eslenen,
     elle_yapilacak: ozet.elle, eslenemeyen: ozet.eslenemeyen, kayit: durum.log.slice(0, 15),
   }));
-  return { istek, acilis: ozet.acilis, kapanis: ozet.kapanis, eslenen: ozet.eslenen, elle: ozet.elle.length, hata };
+  return { istek, acilis: ozet.acilis, bwin: ozet.bwin, kapanis: ozet.kapanis, eslenen: ozet.eslenen, elle: ozet.elle.length, hata };
 }
