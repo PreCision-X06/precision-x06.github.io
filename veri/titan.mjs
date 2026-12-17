@@ -24,6 +24,18 @@ export function listeAyristir(txt) {
   return out;
 }
 
+// bf.titan007.com günlük sayfaları (Next_ = gelecek maçlar, Over_ = bitenler): satırda sId ve '18日23:15' (Pekin saati)
+export function gunSayfasi(txt, yil, ay, gun0) {
+  const out = [];
+  for (const m of String(txt).matchAll(/sId='(\d+)'[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const z = m[2].match(/<td>(\d{1,2})日(\d{2}):(\d{2})<\/td>/); if (!z) continue;
+    let a = ay, y = yil; const g = +z[1];
+    if (g < gun0 - 15) { a++; if (a > 12) { a = 1; y++; } }
+    out.push({ id: m[1], ko: Date.UTC(y, a - 1, g, +z[2] - 8, +z[3]) });
+  }
+  return out;
+}
+
 export function oranAyristir(txt) {
   const t = String(txt), o = {};
   const g = (t.match(/game=Array\(([\s\S]*?)\);/) || [])[1] || '';
@@ -58,9 +70,18 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
   const ozet = { eslenen: 0, pn: 0, cr: 0, kapanis: 0 };
   try {
     // 1) Titan maç listesi (30 dk'da bir)
-    if (now - durum.z > (yavas ? 90 : 30) * DK) {
-      durum.liste = listeAyristir(await getir(`https://live.titan007.com/vbsxml/bfdata_ut.js?r=007${now}`, 'https://live.titan007.com/'));
-      durum.z = now;
+    if (now - durum.z > (yavas ? 90 : 30) * DK || !durum.v2) {
+      durum.v2 = 1;
+      const L = new Map();
+      try { for (const x of listeAyristir(await getir(`https://live.titan007.com/vbsxml/bfdata_ut.js?r=007${now}`, 'https://live.titan007.com/'))) L.set(x.id, x); } catch (e) { if (/tur sınırı/.test(e.message)) throw e; }
+      // ertesi günlerin fikstürü (Pekin günü): bugün + 2 gün
+      for (let k = 0; k <= 2; k++) {
+        const d = new Date(now + 8 * 3600e3 + k * 864e5), y = d.getUTCFullYear(), a = d.getUTCMonth() + 1, g = d.getUTCDate();
+        const ad = `${y}${String(a).padStart(2, '0')}${String(g).padStart(2, '0')}`;
+        try { for (const x of gunSayfasi(await getir(`https://bf.titan007.com/football/Next_${ad}.htm`, 'https://live.titan007.com/'), y, a, g)) if (!L.has(x.id)) L.set(x.id, x); }
+        catch (e) { if (/tur sınırı/.test(e.message)) throw e; }
+      }
+      if (L.size) { durum.liste = [...L.values()].filter(x => x.ko > now - 3 * 3600e3); durum.z = now; }
     }
     const kullanilan = new Set();
     for (const t of [istTarih(now), istTarih(now + 864e5)]) {
@@ -75,6 +96,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
         if (m.kilit) { for (const [k] of BURO) if (m[k] && m[k].gu && !m[k].kp) { m[k].kp = m[k].gu; m[k].kZ = m.ko; degisti = true; } continue; }
         if (m.ko <= now) continue;
         // 2) eşleme: aynı başlama saati (±15 dk) + İngilizce ad benzerliği (Flashscore adları)
+        if (!m.tt && m.ttYokZ !== durum.z) m.ttYok = 0; // liste yenilenince yeniden dene
         if (!m.tt && !(m.ttYok >= 3)) {
           const [fe, fd] = String(m.fsAd || '').split(' - '), ev = fe || m.h, dep = fd || m.a;
           const aday = durum.liste.filter(x => Math.abs(x.ko - m.ko) <= 15 * DK && !kullanilan.has(x.id));
@@ -87,7 +109,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
             if (!iyi || puan > iyi[1]) { ikinci = iyi ? iyi[1] : 0; iyi = [x.id, puan]; } else if (puan > ikinci) ikinci = puan;
           }
           if (iyi && iyi[1] >= 0.9 && iyi[1] - ikinci >= 0.25) { m.tt = iyi[0]; kullanilan.add(iyi[0]); degisti = true; }
-          else { m.ttYok = (m.ttYok || 0) + 1; degisti = true; continue; }
+          else { m.ttYok = (m.ttYok || 0) + 1; m.ttYokZ = durum.z; degisti = true; continue; }
         }
         if (!m.tt) continue;
         // 3) oranlar
