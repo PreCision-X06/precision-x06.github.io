@@ -49,6 +49,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
     if (istek) await new Promise(r => setTimeout(r, 350));
     istek++;
     const r = await al(u, { headers: { 'user-agent': UA, referer: ref } });
+    if (r.status === 404) return ''; // bu maçın oran dosyası yok
     if (!r.ok) { const e = new Error('HTTP ' + r.status); e.kod = r.status; throw e; }
     return r.text();
   };
@@ -69,7 +70,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
       let degisti = false;
       // son 10 dk'daki maçlar önce
       ms.sort((x, y) => ((x.ko - now <= 10.5 * DK && x.ko > now) ? 0 : 1) - ((y.ko - now <= 10.5 * DK && y.ko > now) ? 0 : 1) || x.ko - y.ko);
-      for (const m of ms) {
+      try { for (const m of ms) {
         // kilit: maç başladıysa son oran kapanış
         if (m.kilit) { for (const [k] of BURO) if (m[k] && m[k].gu && !m[k].kp) { m[k].kp = m[k].gu; m[k].kZ = m.ko; degisti = true; } continue; }
         if (m.ko <= now) continue;
@@ -103,7 +104,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
           if (kapanis && x.gu) { if (String(b.gu) !== String(x.gu)) b.guZ = now; b.gu = x.gu; ozet.kapanis++; }
         }
       }
-      if (degisti) yaz(`gun_${t}.json`, g);
+      } finally { if (degisti) yaz(`gun_${t}.json`, g); }
       ozet.eslenen += ms.filter(m => m.tt).length;
     }
   } catch (e) { if (!/tur sınırı/.test(String(e.message))) sorun(e); }
