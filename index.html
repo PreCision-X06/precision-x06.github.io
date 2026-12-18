@@ -878,11 +878,41 @@ function chronoHesapla(o,kapanis){const p=cxShin(o),[lh,la]=cxLambda(p),{PH,PF,H
   const kal={t21:lr('21'),alti:kapanis?(()=>{const c=CHRONO.lrK6;let z=c.b;for(let i=0;i<X.length;i++)z+=c.w[i]*X[i];return 1/(1+Math.exp(-z))})():lr('6')};
   const skor=(P)=>{const L=[];for(let i=0;i<K;i++)for(let j=0;j<K;j++)L.push([`${i}-${j}`,P[i*K+j]]);return L.sort((a,b)=>b[1]-a[1])};
   return{p,lh,la,m,kal,HF,ms:skor(PF),iy:skor(PH)}}
+
+// Chrono-X ikizleri: arşivdeki her maç Chrono-X uzayına (ev gol beklentisi, dep gol beklentisi, beraberlik olasılığı) çevrilir;
+// en yakın 20 maç (aynı maç tek kez) listelenir. Arşiv başına bir kez hesaplanır.
+let CX_KOVA=null;
+function cxKova(){if(CX_KOVA)return CX_KOVA;const{G,n,P1,P2}=cxTablo(),B=200,best=new Float64Array(B*B).fill(1e9),lh=new Float32Array(B*B),la=new Float32Array(B*B),dolu=new Uint8Array(B*B);
+  for(let i=0;i<n*n;i++){const x=P1[i],y=P2[i];if(!(x>=0&&y>=0&&x<1&&y<1))continue;const a=Math.floor(x*B),b=Math.floor(y*B),k=a*B+b,d=(x*B-a-0.5)**2+(y*B-b-0.5)**2;
+    if(d<best[k]){best[k]=d;lh[k]=G[Math.floor(i/n)];la[k]=G[i%n];dolu[k]=1}}
+  for(let tur=0;tur<60;tur++){let bos=0;const d2=dolu.slice();for(let a=0;a<B;a++)for(let b=0;b<B;b++){const k=a*B+b;if(dolu[k])continue;bos++;
+      for(const[u,v]of[[1,0],[-1,0],[0,1],[0,-1]]){const a2=a+u,b2=b+v;if(a2<0||b2<0||a2>=B||b2>=B)continue;const k2=a2*B+b2;if(dolu[k2]){lh[k]=lh[k2];la[k]=la[k2];d2[k]=1;break}}}
+    dolu.set(d2);if(!bos)break}
+  return CX_KOVA={B,lh,la}}
+const cxShinHizli=(a,b,c)=>{const q1=1/a,qx=1/b,q2=1/c,Bs=q1+qx+q2;let lo=0,hi=0.5,p1,px,p2;
+  for(let i=0;i<30;i++){const z=(lo+hi)/2,f=v=>(Math.sqrt(z*z+4*(1-z)*v*v/Bs)-z)/(2*(1-z));p1=f(q1);px=f(qx);p2=f(q2);if(p1+px+p2<1)hi=z;else lo=z}
+  const t=p1+px+p2;return[p1/t,px/t,p2/t]};
+function cxNokta(p){const{B,lh,la}=cxKova(),k=Math.min(B-1,Math.floor(p[0]*B))*B+Math.min(B-1,Math.floor(p[2]*B)),lg=x=>Math.log(x/(1-x));return[Math.log(lh[k]),Math.log(la[k]),lg(Math.min(Math.max(p[1],1e-4),1-1e-4))]}
+function cxArsiv(X){if(X._cx&&X._cx.n===X.n)return X._cx;const n=X.n,A=new Float32Array(n),Bv=new Float32Array(n),C=new Float32Array(n),ok=new Uint8Array(n);
+  for(let i=0;i<n;i++){const a=X.O[0][i],b=X.O[1][i],c=X.O[2][i];if(!(a>1.01&&b>1.01&&c>1.01))continue;const v=cxNokta(cxShinHizli(a,b,c));A[i]=v[0];Bv[i]=v[1];C[i]=v[2];ok[i]=1}
+  return X._cx={n,A,B:Bv,C,ok}}
+function cxIkiz(X,o,k=20){const Z=cxArsiv(X),q=cxNokta(cxShinHizli(o[0],o[1],o[2])),n=X.n,d=new Float64Array(n);let m=0;const tmp=new Float64Array(n);
+  for(let i=0;i<n;i++){if(!Z.ok[i]){d[i]=1e9;continue}const v=(Z.A[i]-q[0])**2+(Z.B[i]-q[1])**2+(Z.C[i]-q[2])**2;d[i]=v;tmp[m++]=v}
+  if(!m)return[];const ust=Math.min(m,k*20),sinir=rdSec(tmp.subarray(0,m),ust-1);const ad=[];for(let i=0;i<n;i++)if(d[i]<=sinir)ad.push(i);
+  ad.sort((a,b)=>d[a]-d[b]||(X.dt?X.dt[b]-X.dt[a]:0)||b-a);return tekil(X,ad,k)}
+function cxIkizKart(X,o){const L=cxIkiz(X,o),S=X.S,iyL=[],msL=[];let rows='';
+  for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6,yil=hf==='1/X'||hf==='2/X';
+    iyL.push(a+'-'+b);msL.push(c+'-'+d);rows+=`<tr class="${ates?'hot':''}"><td>${esc(X.team?X.team[i]:'').slice(0,18)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yil?' ***':''}</td></tr>`}
+  const nl=L.length,say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
+  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
+  return{iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),html:nl?`<div class="card"><div class="mut">İKİZ MAÇLAR · Chrono-X (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${rows}</table></div>
+<div class="card"><div class="g">${col('İY skor olasılığı',skorK(iyL))}${col('MS skor olasılığı',skorK(msL))}</div>
+<div class="mut" style="margin-top:6px">İkizler Chrono-X uzayında seçildi: ev ve deplasman gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç. Skor olasılığı bu listeden.</div></div>`:''}}
 function chronoPanel(X,o,etiket,kapanis){
   const r=chronoHesapla(o,kapanis),{m,kal}=r,B={...CHRONO.base,...(kapanis?{'6':CHRONO.baseK6}:{})};
   const oran={...m,t21:kal.t21,alti:kal.alti};
   // 20 ikiz maç + listeden İY/MS skor olasılığı: V3 havuzundan (aynı maç tek kez)
-  let ikiz='',v4s=null;try{const p4=v4Panel(X,o,etiket,null);v4s=globalThis.SON;const i=p4.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');if(i>=0)ikiz=p4.slice(i).replace('Üst panel ve radar havuzdan; skor olasılığı listedeki','İkiz maçlar ve bu skor olasılığı, arşivde oranları en benzer')}catch(e){console.warn(e)}
+  let ikiz='',v4s=null;try{const k=cxIkizKart(X,o);ikiz=k.html;if(k.html)v4s=k}catch(e){console.warn(e)}
   globalThis.SON={oran,genel:{t21:B['21'],t12:B['12'],alti:B['6']},ne:0,probs:r.p,katlar:{},iyTop:v4s?v4s.iyTop:r.iy.slice(0,3).map(x=>x[0]),msTop:v4s?v4s.msTop:r.ms.slice(0,3).map(x=>x[0]),canli:null};
   const sat=(ad,k)=>`<div><span>${ad}</span><b>%${(oran[k]*100).toFixed(0)}</b></div>`;
   let radar='';
