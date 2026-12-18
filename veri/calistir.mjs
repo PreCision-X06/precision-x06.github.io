@@ -50,6 +50,11 @@ for (const tur of ['acilis', 'kapanis', 'tam']) fs.writeFileSync(path.join(pubDi
 // İddaa (Maçkolik)
 try { console.log('iddaa:', JSON.stringify(await iddaaCalis(kok))); } catch (e) { console.error('iddaa hatası', e); }
 
+// Maça 12 dk'dan az kalan (kilitlenmemiş) maç varsa döngü 1 dk'da bir döner (son 10 dk kontrolü hızlı yayınlansın)
+try { const b = JSON.parse(fs.readFileSync(path.join(pubDir, 'bugun.json'), 'utf8')); const g = JSON.parse(fs.readFileSync(path.join(kvDir, 'gun_' + T.istTarih(simdi) + '.json'), 'utf8'));
+  const yakin = Object.values(g.m || {}).some(m => !m.iptal && !m.kilit && m.ko > simdi && m.ko - simdi <= 12 * 60e3);
+  if (yakin) fs.writeFileSync('/tmp/px_yakin', '1'); else fs.rmSync('/tmp/px_yakin', { force: true }); } catch { fs.rmSync('/tmp/px_yakin', { force: true }); }
+
 // 40 günden eski gün dosyalarını temizle
 const sinir = T.istTarih(simdi - 40 * 864e5);
 for (const f of fs.readdirSync(kvDir)) { const m = f.match(/^(?:iddaa_gun_|gun_|mk_skor_)(\d{4}-\d{2}-\d{2})\.json$/); if (m && m[1] < sinir) fs.unlinkSync(path.join(kvDir, f)); }

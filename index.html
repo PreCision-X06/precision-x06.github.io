@@ -570,7 +570,7 @@ const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365
 for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir (19 lig).';
 NOTLAR.w=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Bwin'));NOTLAR.f=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Betfair'));NOTLAR.p=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Pinnacle'));NOTLAR.c=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Crown'));
 // Bwin: aynı bülten (bugun.json), oranlar maç.bwin alanından; analiz Bet365 arşiviyle yapılır
-const bwGun=(g,alan='bwin')=>g&&{...g,maclar:(g.maclar||[]).map(m=>{const w=m[alan]||{};return{...m,acilis:w.acilis||null,kapanis:w.kapanis||null,acilisAltUst:w.acilisAltUst||null,kapanisAltUst:w.kapanisAltUst||null,acilisKG:w.acilisKG||null,kapanisKG:w.kapanisKG||null,acilisKaynak:'flashscore'}})};
+const bwGun=(g,alan='bwin')=>g&&{...g,maclar:(g.maclar||[]).map(m=>{const w=m[alan]||{};return{...m,acilis:w.acilis||null,kapanis:w.kapanis||null,kapanisSaat:w.kapanisSaat||null,kontrolSaat:w.kontrolSaat||null,acilisAltUst:w.acilisAltUst||null,kapanisAltUst:w.kapanisAltUst||null,acilisKG:w.acilisKG||null,kapanisKG:w.kapanisKG||null,acilisKaynak:'flashscore'}})};
 let INFOI='';
 function bilgi(){$('#info').textContent=KAYNAK==='i'?(INFOI||'Yerel Oran Hafızası · iddaa · 380.668 maç'):INFO0;$('#not').textContent=NOTLAR[KAYNAK][MODE]}
 const TAG=['Açılış','Kapanış','Canlı'];
@@ -615,9 +615,14 @@ function listeyiCiz(){
   $('#secim').classList.toggle('hide',MODE===4);
   if($('#macAra')&&$('#macAra').value)araCiz();
 }
+let VERI_SHA=null,VERI_SHA_Z=0;
+async function veriTaban(){ // raw.githubusercontent dal adresi ~5 dk önbellekli; son commit adresi her zaman taze
+  if(Date.now()-VERI_SHA_Z>55e3){VERI_SHA_Z=Date.now();try{const r=await fetch('https://api.github.com/repos/PreCision-X06/precision-x06.github.io/commits/veri',{headers:{accept:'application/vnd.github.sha'},cache:'no-store'});const t=(await r.text()).trim();VERI_SHA=r.ok&&/^[0-9a-f]{40}$/.test(t)?t:null}catch(_){VERI_SHA=null}}
+  return VERI_SHA?VERI_URL.replace('/veri/public','/'+VERI_SHA+'/public'):VERI_URL}
 async function maclariYukle(){
   if(!VERI_URL.startsWith('http'))return;
-  const al=async a=>{try{const r=await fetch(VERI_URL+a+'.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});return await r.json()}catch(_){return null}};
+  const taban=await veriTaban();
+  const al=async a=>{try{const r=await fetch(taban+a+'.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});return await r.json()}catch(_){return null}};
   const[b,d,ib,id]=await Promise.all([al('/bugun'),al('/dun'),al('/iddaa_bugun'),al('/iddaa_dun')]);
   GUNLER.b=GUNLER.b||{};GUNLER.w=GUNLER.w||{};GUNLER.i=GUNLER.i||{};GUNLER.f=GUNLER.f||{};GUNLER.p=GUNLER.p||{};GUNLER.c=GUNLER.c||{};if(b){GUNLER.b.bugun=b;GUNLER.w.bugun=bwGun(b);GUNLER.f.bugun=bwGun(b,'betfair');GUNLER.p.bugun=bwGun(b,'pinnacle');GUNLER.c.bugun=bwGun(b,'crown')}if(d){GUNLER.b.dun=d;GUNLER.w.dun=bwGun(d);GUNLER.f.dun=bwGun(d,'betfair');GUNLER.p.dun=bwGun(d,'pinnacle');GUNLER.c.dun=bwGun(d,'crown')}if(ib)GUNLER.i.bugun=ib;if(id)GUNLER.i.dun=id;
   listeyiCiz();
@@ -628,7 +633,7 @@ function macDoldur(calistir){
   if(MODE===5){$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat}`;if(calistir)run();return}
   if(MODE===3){if(!m.acilis){if(!OA_EL){OA_EL=true;oaElGoster()}$('#oaIlk').value='';$('#oaSimdi').value='';$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ${ELLE_NOT} (ilk + şimdiki)`;$('#out').innerHTML='';$('#oaIlk').focus();return}$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran ${OA_EL?'aşağıya doldu, istersen değiştir':'otomatik'}`;if(OA_EL)oaElDoldur(m);if(calistir)run();return}
   let o,not;
-  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran · ${m.kapanisSaat} (maç başlayınca kapanış olur)`:(KAYNAK!=='i'?elleNot().replace('açılış','kapanış'):'kapanış oranı henüz yok')}
+  if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran${m.kapanisSaat?' · son değişim '+m.kapanisSaat:''}${m.kontrolSaat?' · son kontrol '+m.kontrolSaat:''} (maç başlayınca kapanış olur)`:(KAYNAK!=='i'?elleNot().replace('açılış','kapanış'):'kapanış oranı henüz yok')}
   else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':KAYNAK_AD[KAYNAK]+' açılış'):(KAYNAK!=='i'?elleNot():'açılış oranı henüz yok')}
   if(MODE===2&&m.iy&&!$('#iy').value)$('#iy').value=m.iy;
   $('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat}${m.ms?' · İY '+m.iy+' MS '+m.ms:''} — ${not}`;

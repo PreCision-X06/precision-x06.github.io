@@ -401,7 +401,8 @@ async function calis(env, simdi) {
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, OPTIONS' };
 const json = (v, ek = {}) => new Response(typeof v === 'string' ? v : JSON.stringify(v), { headers: { 'content-type': 'application/json; charset=utf-8', ...CORS, ...ek } });
 
-const buroAlan = (m, b) => b ? { acilis: b.ac || null, kapanis: m.kilit ? (b.kp || null) : (b.gu || null),
+const buroAlan = (m, b, kz) => b ? { acilis: b.ac || null, kapanis: m.kilit ? (b.kp || null) : (b.gu || null),
+  kapanisSaat: m.kilit ? istSaat(b.kZ || m.ko) : b.guZ ? istSaat(b.guZ) : null, kontrolSaat: !m.kilit && kz ? istSaat(kz) : null,
   acilisAltUst: b.acAU || null, kapanisAltUst: m.kilit ? (b.kpAU || null) : (b.guAU || null),
   acilisKG: b.acKG || null, kapanisKG: m.kilit ? (b.kpKG || null) : (b.guKG || null) } : null;
 function gunListesi(g, now) {
@@ -409,11 +410,11 @@ function gunListesi(g, now) {
     saat: m.s, ulke: m.c, lig: m.l, ev: m.h, dep: m.a, hazirlik: m.hz || 0, fs: m.fsAd || null,
     durum: m.bitti ? 'bitti' : now >= m.ko ? 'basladi' : 'bekliyor',
     acilis: m.ac, kapanis: m.kilit ? m.kp : m.gu, kapanisKilitli: m.kilit ? 1 : 0,
-    kapanisSaat: m.kilit ? istSaat(m.kZ || m.ko) : m.guZ ? istSaat(m.guZ) : null,
+    kapanisSaat: m.kilit ? istSaat(m.kZ || m.ko) : m.guZ ? istSaat(m.guZ) : null, kontrolSaat: !m.kilit && m.fsGuZ ? istSaat(m.fsGuZ) : null,
     acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
     acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
     acilisKaynak: m.acKaynak || null,
-    bwin: buroAlan(m, m.bw), betfair: buroAlan(m, m.bf), pinnacle: buroAlan(m, m.pn), crown: buroAlan(m, m.cr),
+    bwin: buroAlan(m, m.bw, m.fsGuZ), betfair: buroAlan(m, m.bf, m.fsGuZ), pinnacle: buroAlan(m, m.pn, m.ttGuZ), crown: buroAlan(m, m.cr, m.ttGuZ),
     iy: m.iy, ms: m.ms, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null,
   }));
 }

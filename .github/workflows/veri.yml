@@ -57,7 +57,8 @@ jobs:
                 git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push basarisiz"
               fi
             )
-            KALAN=$((300 - (SECONDS - BAS)))
+            ARA=300; [ -f /tmp/px_yakin ] && ARA=60
+            KALAN=$((ARA - (SECONDS - BAS)))
             if [ $KALAN -gt 0 ]; then sleep $KALAN; fi
           done
       - name: Kendini yeniden baslat
