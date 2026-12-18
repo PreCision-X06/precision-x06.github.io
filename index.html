@@ -639,7 +639,7 @@ setInterval(maclariYukle,120000);
 
 document.querySelectorAll('.tab').forEach((b,i)=>b.addEventListener('click',()=>{
   MODE=i;document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i));
-  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4||i===5);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.add('hide');$('#acGorus').classList.toggle('hide',i!==0);$('#kaynakSec').classList.toggle('hide',i===5);document.querySelector('.kb[data-k="i"]').classList.toggle('hide',i===3);
+  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4||i===5);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.add('hide');$('#acGorus').classList.toggle('hide',i>1);if(typeof agCiz==='function')agCiz();$('#kaynakSec').classList.toggle('hide',i===5);document.querySelector('.kb[data-k="i"]').classList.toggle('hide',i===3);
   if((i===3||i===5)&&KAYNAK==='i'){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
@@ -672,7 +672,7 @@ async function run(){
     let lr=null;if(ligAktif()){lr=await ligHazirla(X);if(!lr.hata){X=lr.X;ad+=' · 🏟️ '+lr.lk}}
     globalThis.SON=null;
     if(lr&&lr.hata)html=WARN(lr.hata);
-    else{html=(lr?lr.kart:'')+((MODE===0&&AC_GORUS==='c')?chronoPanel(X,t,ad):(MODE===0&&AC_GORUS==='b')?v2Panel(X,t,ad):v4Panel(X,t,MODE===0?ad+' · v68 V3':ad,canli));
+    else{html=(lr?lr.kart:'')+(((MODE===0&&AC_GORUS==='c')||(MODE===1&&KP_GORUS==='c'))?chronoPanel(X,t,ad,MODE===1):(MODE===0&&AC_GORUS==='b')?v2Panel(X,t,ad):v4Panel(X,t,MODE===0?ad+' · v68 V3':ad,canli));
     const sm=MACLAR.find(x=>mkey(x)===SECKEY);
     if(globalThis.SON)html+=defterKarti({kaynak:KAYNAK,mod:MODE,etiket:ad,oranlar:t,canli,mac:sm?{tarih:sm.tarih,saat:sm.saat,ev:sm.ev,dep:sm.dep,lig:sm.lig}:null})}
     html=kagitSar(html,...kagitBaslik(t));
@@ -838,7 +838,7 @@ document.querySelectorAll('.og').forEach(b=>b.addEventListener('click',()=>{
 
 /* ---------- ⏱️ Chrono-X: Shin marj silme + skora/dakikaya bağlı gol süreci (Dixon-Robinson) + kalibrasyon denklemi ----------
    Bet365 arşivinden (açılış) eğitildi. Test (6.041 maç, 5 büro): 2/1 ilk %5 isabeti ort. %6.0, 6+ ort. %19, MS skor %12. 1/2 zayıf sinyal. */
-const CHRONO={"th":[1.085404,0.899691,-0.080059,-0.033086,0.173776,0.175671,0.023396,0.221737,0.068223,0.037198,0.11032,0.086757,0.100536,0.048476,0.199426,0.151596,0.042466],"lr":{"12":{"w":[0.39456,0.078785,0.070964,0.211238,0.193864,-0.175385,0.06872,0.033571,0.112204,-0.018025,0.124407,-0.103639,-0.237808],"b":-0.071505},"21":{"w":[0.096324,0.371994,0.111078,0.188313,0.21089,0.060156,-0.152792,0.026671,0.091708,-0.007941,-0.218569,-0.097141,0.105445],"b":-0.068361},"6":{"w":[0.046028,0.038065,0.595717,0.057362,0.162286,0.229031,0.278803,0.419718,0.097818,0.030767,-0.198982,-0.071964,-0.219074],"b":0.269889}},"base":{"12":0.02106,"21":0.02515,"6":0.06223}};
+const CHRONO={"th":[1.085404,0.899691,-0.080059,-0.033086,0.173776,0.175671,0.023396,0.221737,0.068223,0.037198,0.11032,0.086757,0.100536,0.048476,0.199426,0.151596,0.042466],"lr":{"12":{"w":[0.39456,0.078785,0.070964,0.211238,0.193864,-0.175385,0.06872,0.033571,0.112204,-0.018025,0.124407,-0.103639,-0.237808],"b":-0.071505},"21":{"w":[0.096324,0.371994,0.111078,0.188313,0.21089,0.060156,-0.152792,0.026671,0.091708,-0.007941,-0.218569,-0.097141,0.105445],"b":-0.068361},"6":{"w":[0.046028,0.038065,0.595717,0.057362,0.162286,0.229031,0.278803,0.419718,0.097818,0.030767,-0.198982,-0.071964,-0.219074],"b":0.269889}},"base":{"12":0.02106,"21":0.02515,"6":0.06223},"lrK6":{"w":[0.019911,0.073915,0.678953,0.008715,0.001589,0.393295,0.330874,0.393508,0.093164,0.1225,-0.2969,-0.131203,-0.415975],"b":0.240868},"baseK6":0.07313};
 const CX={K:10,NS:18};
 function cxShin(o){const q=o.map(x=>1/x),B=q[0]+q[1]+q[2];let lo=0,hi=0.5,p;
   const pf=z=>q.map(v=>(Math.sqrt(z*z+4*(1-z)*v*v/B)-z)/(2*(1-z)));
@@ -863,18 +863,18 @@ function cxZincir(lh,la){const th=CHRONO.th,K=CX.K,NS=CX.NS,[s,kp,g1,g2,j2]=th,m
   for(let c=0;c<3;c++){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const cc=i>j?0:i===j?1:2;if(cc===c)B[i*K+j]=PH[i*K+j]}
     const F=kos(B,NS/2,NS);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];PF[i*K+j]+=v;HF[c*3+(i>j?0:i===j?1:2)]+=v}}
   return{PH,PF,HF}}
-function chronoHesapla(o){const p=cxShin(o),[lh,la]=cxLambda(p),{PH,PF,HF}=cxZincir(lh,la),K=CX.K;
+function chronoHesapla(o,kapanis){const p=cxShin(o),[lh,la]=cxLambda(p),{PH,PF,HF}=cxZincir(lh,la),K=CX.K;
   const top=(P,ko)=>{let s=0;for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(ko(i,j))s+=P[i*K+j];return s};
   const m={ms1:HF[0]+HF[3]+HF[6],msx:HF[1]+HF[4]+HF[7],ms2:HF[2]+HF[5]+HF[8],kg:top(PF,(i,j)=>i>0&&j>0),iy05:top(PH,(i,j)=>i+j>=1),iy15:top(PH,(i,j)=>i+j>=2),
     ms25:top(PF,(i,j)=>i+j>=3),ms35:top(PF,(i,j)=>i+j>=4),alti:top(PF,(i,j)=>i+j>=6),t21:HF[6],t12:HF[2],t1x:HF[1],t2x:HF[7]};
   const lg=x=>{x=Math.min(Math.max(x,1e-6),1-1e-6);return Math.log(x/(1-x))},mar=1/o[0]+1/o[1]+1/o[2]-1;
   const X=[lg(m.t12),lg(m.t21),lg(m.alti),lg(m.t1x),lg(m.t2x),Math.log(lh),Math.log(la),Math.log(lh/la)**2,lg(p[1]),mar,Math.log(o[0]),Math.log(o[1]),Math.log(o[2])];
   const lr=k=>{const c=CHRONO.lr[k];let z=c.b;for(let i=0;i<X.length;i++)z+=c.w[i]*X[i];return 1/(1+Math.exp(-z))};
-  const kal={t21:lr('21'),alti:lr('6')};
+  const kal={t21:lr('21'),alti:kapanis?(()=>{const c=CHRONO.lrK6;let z=c.b;for(let i=0;i<X.length;i++)z+=c.w[i]*X[i];return 1/(1+Math.exp(-z))})():lr('6')};
   const skor=(P)=>{const L=[];for(let i=0;i<K;i++)for(let j=0;j<K;j++)L.push([`${i}-${j}`,P[i*K+j]]);return L.sort((a,b)=>b[1]-a[1])};
   return{p,lh,la,m,kal,HF,ms:skor(PF),iy:skor(PH)}}
-function chronoPanel(X,o,etiket){
-  const r=chronoHesapla(o),{m,kal}=r,B=CHRONO.base;
+function chronoPanel(X,o,etiket,kapanis){
+  const r=chronoHesapla(o,kapanis),{m,kal}=r,B={...CHRONO.base,...(kapanis?{'6':CHRONO.baseK6}:{})};
   const oran={...m,t21:kal.t21,alti:kal.alti};
   // 20 ikiz maç + listeden İY/MS skor olasılığı: V3 havuzundan (aynı maç tek kez)
   let ikiz='',v4s=null;try{const p4=v4Panel(X,o,etiket,null);v4s=globalThis.SON;const i=p4.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');if(i>=0)ikiz=p4.slice(i).replace('Üst panel ve radar havuzdan; skor olasılığı listedeki','İkiz maçlar ve bu skor olasılığı, arşivde oranları en benzer')}catch(e){console.warn(e)}
@@ -891,13 +891,13 @@ function chronoPanel(X,o,etiket){
 <div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
 <div class="mut" style="margin-top:6px">Maç 5'er dakikalık dilimlerle simüle edilir; gol hızı skora, dakikaya ve takım gücüne göre değişir.</div></div>
 <div class="card"><div class="mut">🎯 SÜRPRİZ RADARI · Chrono-X</div><table><tr><th>Olay</th><th>Tahmin</th><th>Genel</th><th>Kat</th></tr>${radar}</table>
-<div class="mut" style="margin-top:6px">2/1 ve 6+ kalibrasyon denkleminden. Geriye dönük testte ilk %5'te 2/1 ≈ %6, 6+ ≈ %19 isabet.</div></div>
+<div class="mut" style="margin-top:6px">2/1 ve 6+ kalibrasyon denkleminden. Geriye dönük testte ilk %5'te ${kapanis?'(kapanış oranlarıyla) 2/1 ≈ %5.5, 6+ ≈ %24':'2/1 ≈ %6, 6+ ≈ %19'} isabet.</div></div>
 ${iymsKart(r.HF,v2GenelHF(X),0,'Chrono-X')}
 ${ikiz}
 <div class="card"><div class="mut">⏱️ CHRONO-X SKOR OLASILIĞI (simülasyondan)</div>${skT}</div>`}
 
 /* ---------- 🎯 Reversal v2 · Bant filtresi (v68 REVERSAL PRO v2, Python'dan birebir) ---------- */
-let AC_GORUS='h';
+let AC_GORUS='h',KP_GORUS='c';
 const V2={MIN_ORNEKLEM:8,HEDEF_K:15,MAKS_GENISLETME:3};
 function v2Filtre(o1,ox,o2){ // dinamik_filtre_hesapla
   const fav=Math.min(o1,o2),evFav=o1<o2;
@@ -998,8 +998,9 @@ $('#ligMenu').addEventListener('change',e=>{LIG_EL=e.target.value;LIG_EL_KEY=SEC
 document.querySelectorAll('.tab,.kb').forEach(b=>b.addEventListener('click',ligGorunum));
 $('#mac').addEventListener('change',()=>{LIG_EL='';menuDoldur(D)});
 ligGorunum();
+const agCiz=()=>{const g=MODE===1?KP_GORUS:AC_GORUS;document.querySelectorAll('.ag').forEach(x=>{x.classList.toggle('on',x.dataset.g===g);if(x.dataset.g==='b')x.classList.toggle('hide',MODE===1)})};
 document.querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>{
-  AC_GORUS=b.dataset.g;document.querySelectorAll('.ag').forEach(x=>x.classList.toggle('on',x===b));
+  if(MODE===1)KP_GORUS=b.dataset.g;else AC_GORUS=b.dataset.g;agCiz();
   if($('#q').value.trim())run()}));
 
 
@@ -1021,7 +1022,7 @@ function kagitBaslik(t){
     return[`ORAN AKIŞI · ${OA_GORUS==='p'?'PANORAMA':'MERCEK'}`,mac||KAYNAK_AD[KAYNAK],
       `          1      X      2\nİlk   : ${o.map(o2).join('  ')}\nŞimdi : ${k.map(o2).join('  ')}`]}
   const kay=KAYNAK_AD[KAYNAK],sek=SEKME_AD[MODE],
-    bas=MODE===0&&AC_GORUS==='c'?'CHRONO-X (SHIN + DİNAMİK GOL SÜRECİ)':MODE===0&&AC_GORUS==='b'?'v68 REVERSAL PRO v2 (OLASILIK UZAYI + GA)':MODE===0?'v68 REVERSAL PRO · V3':`v68 REVERSAL PRO · ${sek.toLocaleUpperCase('tr-TR')}`;
+    bas=MODE===0&&AC_GORUS==='c'?'CHRONO-X (SHIN + DİNAMİK GOL SÜRECİ)':MODE===1&&KP_GORUS==='c'?'CHRONO-X · KAPANIŞ':MODE===0&&AC_GORUS==='b'?'v68 REVERSAL PRO v2 (OLASILIK UZAYI + GA)':MODE===0?'v68 REVERSAL PRO · V3':`v68 REVERSAL PRO · ${sek.toLocaleUpperCase('tr-TR')}`;
   let met=`1 Oranı  : ${o2(t[0])}\nX Oranı  : ${o2(t[1])}\n2 Oranı  : ${o2(t[2])}`;
   if(MODE===2&&$('#iy').value.trim())met+=`\nİY Skoru : ${$('#iy').value.trim()}`;
   return[bas,[kay+' · '+sek,mac].filter(Boolean).join(' · '),met]}
@@ -1248,7 +1249,7 @@ async function tgGonder(){
     bloblar=await tgYakala(out); // Radar'da yalnız seçili liste gider
     bloblar=bloblar.slice(0,10);
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
-    const tgBas=MODE===5?'🚩 KORNER ANALİZİ':MODE===3?'🌊 ORAN AKIŞI · Panorama':MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?'🔵 KAPANIŞ ANALİZİ':`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':AC_GORUS==='c'?' · Chrono-X':''}`,kay=KAYNAK==='i'&&MODE!==3?'İddaa':KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK];
+    const tgBas=MODE===5?'🚩 KORNER ANALİZİ':MODE===3?'🌊 ORAN AKIŞI · Panorama':MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?`🔵 KAPANIŞ ANALİZİ${KP_GORUS==='c'?' · Chrono-X':''}`:`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · v68 V2':AC_GORUS==='c'?' · Chrono-X':''}`,kay=KAYNAK==='i'&&MODE!==3?'İddaa':KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK];
     const RD_IK={t21:'🔄',t12:'🔃',alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥',ortak:'🎯',chrono:'⏱️'};
     const yazi=MODE===4?`${tgBas} · ${RD_SEKME==='ortak'?'Ortak kesişim':kay}\n${RD_IK[RD_SEKME]||''} ${RD_AD[RD_SEKME]}${RD_SEKME==='ortak'?'':' listesi · açılış oranlarıyla'}\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
