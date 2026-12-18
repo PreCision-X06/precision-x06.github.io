@@ -896,18 +896,27 @@ function cxNokta(p){const{B,lh,la}=cxKova(),k=Math.min(B-1,Math.floor(p[0]*B))*B
 function cxArsiv(X){if(X._cx&&X._cx.n===X.n)return X._cx;const n=X.n,A=new Float32Array(n),Bv=new Float32Array(n),C=new Float32Array(n),ok=new Uint8Array(n);
   for(let i=0;i<n;i++){const a=X.O[0][i],b=X.O[1][i],c=X.O[2][i];if(!(a>1.01&&b>1.01&&c>1.01))continue;const v=cxNokta(cxShinHizli(a,b,c));A[i]=v[0];Bv[i]=v[1];C[i]=v[2];ok[i]=1}
   return X._cx={n,A,B:Bv,C,ok}}
-function cxIkiz(X,o,k=20){const Z=cxArsiv(X),q=cxNokta(cxShinHizli(o[0],o[1],o[2])),n=X.n,d=new Float64Array(n);let m=0;const tmp=new Float64Array(n);
-  for(let i=0;i<n;i++){if(!Z.ok[i]){d[i]=1e9;continue}const v=(Z.A[i]-q[0])**2+(Z.B[i]-q[1])**2+(Z.C[i]-q[2])**2;d[i]=v;tmp[m++]=v}
-  if(!m)return[];const ust=Math.min(m,k*20),sinir=rdSec(tmp.subarray(0,m),ust-1);const ad=[];for(let i=0;i<n;i++)if(d[i]<=sinir)ad.push(i);
-  ad.sort((a,b)=>d[a]-d[b]||(X.dt?X.dt[b]-X.dt[a]:0)||b-a);return tekil(X,ad,k)}
-function cxIkizKart(X,o){const L=cxIkiz(X,o),S=X.S,iyL=[],msL=[];let rows='';
+function cxIkiz(X,o){ // V2 + Chrono-X tek çatıda: V2'nin dinamik oran bandı (gerekirse x1.5 genişler) → bant içinde Chrono-X uzayında
+  // (ev/dep gol beklentisi + beraberlik olasılığı) mesafe ÷ V2 zaman ağırlığı → en yakın 15/20 maç (V2 kuralı), eşitlikte yeni maç önce
+  const n=X.n,Z=cxArsiv(X),[o1,ox,o2]=o,[fh0,fd0,fa0]=v2Filtre(o1,ox,o2);
+  if(!X.O2||X.O2[0].length!==n)X.O2=X.O.map(A=>Float64Array.from(A,v=>Math.round(v*100)/100));const O=X.O2;
+  let c=1,g=0,idx=[];
+  while(g<=V2.MAKS_GENISLETME){const fh=fh0*c,fd=fd0*c,fa=fa0*c;idx=[];
+    for(let i=0;i<n;i++){if(!Z.ok[i])continue;const a=O[0][i],b=O[1][i],d=O[2][i];if(a>=o1-fh&&a<=o1+fh&&b>=ox-fd&&b<=ox+fd&&d>=o2-fa&&d<=o2+fa)idx.push(i)}
+    if(idx.length>=V2.MIN_ORNEKLEM||g===V2.MAKS_GENISLETME)break;c*=1.5;g++}
+  if(!idx.length)return{L:[],havuz:0,carpan:c};
+  const q=cxNokta(cxShinHizli(o1,ox,o2)),M=idx.map(i=>[((Z.A[i]-q[0])**2+(Z.B[i]-q[1])**2+(Z.C[i]-q[2])**2)/(X.W[i]||1),i]);
+  M.sort((a,b)=>a[0]-b[0]||(X.dt?X.dt[b[1]]-X.dt[a[1]]:0)||b[1]-a[1]);
+  const h=M.length;let k=h<V2.HEDEF_K?h:V2.HEDEF_K;if(h>=V2.HEDEF_K*3)k=Math.min(h,20);
+  return{L:tekil(X,M.map(x=>x[1]),k),havuz:h,carpan:c}}
+function cxIkizKart(X,o){const IK=cxIkiz(X,o),L=IK.L,S=X.S,iyL=[],msL=[];let rows='';
   for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6,yil=hf==='1/X'||hf==='2/X';
     iyL.push(a+'-'+b);msL.push(c+'-'+d);rows+=`<tr class="${ates?'hot':''}"><td>${esc(X.team?X.team[i]:'').slice(0,18)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yil?' ***':''}</td></tr>`}
   const nl=L.length,say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
-  return{iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),html:nl?`<div class="card"><div class="mut">İKİZ MAÇLAR · Chrono-X (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${rows}</table></div>
+  return{iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),html:nl?`<div class="card"><div class="mut">İKİZ MAÇLAR · V2 + Chrono-X (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${rows}</table></div>
 <div class="card"><div class="g">${col('İY skor olasılığı',skorK(iyL))}${col('MS skor olasılığı',skorK(msL))}</div>
-<div class="mut" style="margin-top:6px">İkizler Chrono-X uzayında seçildi: ev ve deplasman gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç. Skor olasılığı bu listeden.</div></div>`:''}}
+<div class="mut" style="margin-top:6px">V2 + Chrono-X: V2 oran bandındaki ${IK.havuz.toLocaleString('tr-TR')} maç${IK.carpan>1?` (bant x${IK.carpan.toFixed(1)} genişletildi)`:''} içinden, gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç (yakın tarih öncelikli). Skor olasılığı bu listeden.</div></div>`:''}}
 function chronoPanel(X,o,etiket,kapanis){
   const r=chronoHesapla(o,kapanis),{m,kal}=r,B={...CHRONO.base,...(kapanis?{'6':CHRONO.baseK6}:{})};
   const oran={...m,t21:kal.t21,alti:kal.alti};
