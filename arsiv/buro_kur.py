@@ -50,8 +50,18 @@ def ham_oku(klasor):
                                      'ac': b.get('ac'), 'kp': b.get('kp'), 'acAU': b.get('acAU'), 'kpAU': b.get('kpAU'), 'acKG': b.get('acKG'), 'kpKG': b.get('kpKG')})
     return out
 
+def tekillestir(satirlar):
+    # Aynı maç (tarih + ev + deplasman) birden çok kaynak dosyada olabilir: en dolu satır kalır
+    dolu = lambda r: sum(1 for k in ('ac', 'kp', 'acAU', 'kpAU', 'acKG', 'kpKG') if r.get(k))
+    tek = {}
+    for r in satirlar:
+        k = (r['t'], str(r['h']).strip().lower(), str(r['a']).strip().lower())
+        if k not in tek or dolu(r) > dolu(tek[k]): tek[k] = r
+    return list(tek.values())
+
 def kur(satirlar, gol):
     R = []
+    satirlar = tekillestir(satirlar)
     for r in satirlar:
         iy, ms = skor(r['iy']), skor(r['ms'])
         ac = [f(x) for x in (r.get('ac') or [0, 0, 0])]; kp = [f(x) for x in (r.get('kp') or [0, 0, 0])]
