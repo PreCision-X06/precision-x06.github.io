@@ -1212,6 +1212,8 @@ const AL_ANAHTAR='px_alarm',AL_PAZAR=[['ms1','MS 1',m=>m.kapanis&&m.kapanis[0]],
   ['u25','2.5 Üst',m=>m.kapanisAltUst&&m.kapanisAltUst[0]],['a25','2.5 Alt',m=>m.kapanisAltUst&&m.kapanisAltUst[1]],
   ['iu05','İY 0.5 Üst',m=>m.guncelIY05&&m.guncelIY05[0]],['ia05','İY 0.5 Alt',m=>m.guncelIY05&&m.guncelIY05[1]],
   ['iu15','İY 1.5 Üst',m=>m.guncelIY15&&m.guncelIY15[0]],['ia15','İY 1.5 Alt',m=>m.guncelIY15&&m.guncelIY15[1]],
+  ['ieu05','İY Ev 0.5 Üst',m=>m.guncelIYEv05&&m.guncelIYEv05[0]],['iea05','İY Ev 0.5 Alt',m=>m.guncelIYEv05&&m.guncelIYEv05[1]],
+  ['idu05','İY Dep 0.5 Üst',m=>m.guncelIYDep05&&m.guncelIYDep05[0]],['ida05','İY Dep 0.5 Alt',m=>m.guncelIYDep05&&m.guncelIYDep05[1]],
   ['kgv','KG Var',m=>m.kapanisKG&&m.kapanisKG[0]],['kgy','KG Yok',m=>m.kapanisKG&&m.kapanisKG[1]]];
 const AL_PZ=Object.fromEntries(AL_PAZAR.map(p=>[p[0],p]));
 let AL_BULTEN=null,AL_Z=0,AL_SES=null,AL_TIK=null,AL_KILIT=null;

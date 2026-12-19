@@ -59,11 +59,11 @@ export function nesineAyikla(j) {
   for (const e of j?.sg?.EA || []) {
     if (e.TYPE !== 1 || !e.MA || !e.MA.length || !e.HN || !e.AN || !e.ESD) continue;
     const pz = (id, sov) => { const m = e.MA.find(x => x.MTID === id && (sov == null || x.SOV === sov)); if (!m) return null; const o = n => num((m.OCA.find(x => x.N === n) || {}).O); return o; };
-    const ms = pz(1), au = pz(12, 2.5), kg = pz(38), i05 = pz(209, 0.5), i15 = pz(14, 1.5); // 209 = İY 0.5 A/Ü, 14 = İY 1.5 A/Ü (N1 Alt, N2 Üst) — oran modeliyle doğrulandı
+    const ms = pz(1), au = pz(12, 2.5), kg = pz(38), i05 = pz(209, 0.5), i15 = pz(14, 1.5), ie05 = pz(455, 0.5), id05 = pz(457, 0.5); // 209 = İY 0.5 A/Ü, 14 = İY 1.5 A/Ü (N1 Alt, N2 Üst) — oran modeliyle doğrulandı
     const v = (f, ns) => { if (!f) return null; const a = ns.map(f); return a.every(Boolean) ? a : null; };
     const ln = nesineLig(lig.get(String(e.LC)));
     out.push({ kod: String(e.C), ko: e.ESD, ev: temiz(e.HN), dep: temiz(e.AN), lig: ln, kisa: ln,
-      ms: v(ms, [1, 2, 3]), au: v(au, [2, 1]), kg: v(kg, [1, 2]), iy05: v(i05, [2, 1]), iy15: v(i15, [2, 1]) }); // au/iy = [Üst, Alt], kg = [Var, Yok]
+      ms: v(ms, [1, 2, 3]), au: v(au, [2, 1]), kg: v(kg, [1, 2]), iy05: v(i05, [2, 1]), iy15: v(i15, [2, 1]), iyEv05: v(ie05, [2, 1]), iyDep05: v(id05, [2, 1]) }); // 455/457 = İY ev/dep 0.5 A/Ü (modelle doğrulandı) // au/iy = [Üst, Alt], kg = [Var, Yok]
   }
   return out;
 }
@@ -128,7 +128,7 @@ export async function iddaaCalis(kok, now = Date.now()) {
         if (x.ms) { m.ac = m.ac || x.ms; m.gu = x.ms; m.guZ = now; }
         if (x.au) { m.acAU = m.acAU || x.au; m.guAU = x.au; }
         if (x.kg) { m.acKG = m.acKG || x.kg; m.guKG = x.kg; }
-        if (durum.kaynak === 'Nesine') { m.guI05 = x.iy05 || null; m.guI15 = x.iy15 || null; } // oran alarmı için güncel İY alt/üst
+        if (durum.kaynak === 'Nesine') { m.guI05 = x.iy05 || null; m.guI15 = x.iy15 || null; m.guIE05 = x.iyEv05 || null; m.guID05 = x.iyDep05 || null; } // oran alarmı için güncel İY alt/üst
       }
       durum.son = now; indirildi = true;
     } catch (e) { hata = String(e.message || e); if (/Maçkolik HTTP (403|429)/.test(hata)) { durum.yavasBitis = now + 3 * 3600e3; hata += ' (yavaş mod 3 saat)'; } }
@@ -182,7 +182,8 @@ export async function iddaaCalis(kok, now = Date.now()) {
     kapanisSaat: (m.kilit ? m.kZ : m.guZ) ? istSaat(m.kilit ? m.kZ : m.guZ) : null,
     acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
     acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
-    guncelIY05: m.kilit ? null : (m.guI05 || null), guncelIY15: m.kilit ? null : (m.guI15 || null), ko: m.ko,
+    guncelIY05: m.kilit ? null : (m.guI05 || null), guncelIY15: m.kilit ? null : (m.guI15 || null),
+    guncelIYEv05: m.kilit ? null : (m.guIE05 || null), guncelIYDep05: m.kilit ? null : (m.guID05 || null), ko: m.ko,
     iy: m.iy || null, ms: m.ms || null, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null, eslesme: m.es || null,
   })) });
   fs.writeFileSync(path.join(pub, 'iddaa_bugun.json'), JSON.stringify(liste(gunler[bugun])));
