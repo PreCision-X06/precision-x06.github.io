@@ -10,7 +10,7 @@ on:
         description: 'Betfair çekme süresi (dk)'
         default: '48'
   schedule:
-    - cron: '41 4,16 * * 1-4' # Korner modeli + takım korner verisi (football-data), günde 2 kez (Pzt–Prş)
+    - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez (her gün; gün kısıtı yok)
     - cron: '5 21 * * 0' # Pazartesi 00:05 (İstanbul): hafta sonu duran arşiv zincirlerini yeniden başlat
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
       PX_SIFRE: ${{ secrets.PX_SIFRE }}
       IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * 0' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
     steps:
-      # Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) çekilir/güncellenir; Cuma–Pazar hiçbir arşiv işi çalışmaz
+      # Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) çekilir/güncellenir; Cuma–Pazar durur (Korner hariç, o her gün çalışır)
       - name: Gün kontrolü
         run: |
           G=$(TZ=Europe/Istanbul date +%u)
@@ -73,7 +73,7 @@ jobs:
           fi
 
       - name: Korner modeli
-        if: env.IZIN == '1' && env.IS == 'korner'
+        if: env.IS == 'korner'
         run: |
           (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
           python arsiv/korner_kur.py korner.json ham/ham
