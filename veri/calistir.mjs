@@ -44,6 +44,7 @@ const uc = async p => (await worker.fetch(new Request('https://yerel' + p), env,
 const T = worker._test, simdi = Date.now();
 fs.writeFileSync(path.join(pubDir, 'bugun.json'), await uc('/bugun'));
 fs.writeFileSync(path.join(pubDir, 'dun.json'), await uc('/bugun?tarih=' + T.istTarih(simdi - 864e5)));
+fs.writeFileSync(path.join(pubDir, 'yarin.json'), await uc('/bugun?tarih=' + T.istTarih(simdi + 864e5))); // site 23:00'ten sonra yarının bültenini gösterir
 // Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) yayınlanır; Cuma–Pazar sitedeki arşiv sabit kalır
 // (gün içinde analiz sonuçları değişmesin). Biten maçlar kayıtta birikir, Pazartesi topluca yayınlanır.
 const arsivIzin = [1, 2, 3, 4].includes(new Date(simdi + 3 * 3600e3).getUTCDay());

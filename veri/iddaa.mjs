@@ -188,6 +188,7 @@ export async function iddaaCalis(kok, now = Date.now()) {
   })) });
   fs.writeFileSync(path.join(pub, 'iddaa_bugun.json'), JSON.stringify(liste(gunler[bugun])));
   fs.writeFileSync(path.join(pub, 'iddaa_dun.json'), JSON.stringify(liste(gunler[dun])));
+  { const yt = istTarih(now + 864e5), gy = gunler[yt] || oku(`iddaa_gun_${yt}.json`, null); if (gy) fs.writeFileSync(path.join(pub, 'iddaa_yarin.json'), JSON.stringify(liste(gy))); }
   // Arşiv yalnız Pazartesi–Perşembe (İstanbul) yayınlanır; Cuma–Pazar sitedeki iddaa arşivi sabit kalır
   const arsivIzin = [1, 2, 3, 4].includes(new Date(now + 3 * 3600e3).getUTCDay());
   if (!arsivIzin && fs.existsSync(path.join(pub, 'iddaa_arsiv.json'))) return { indirildi, hata, mac: Object.keys(gunler[bugun].m).length, arsiv: arsiv.length };

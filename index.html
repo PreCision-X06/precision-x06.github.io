@@ -625,14 +625,17 @@ async function arsivEkle(){
 let GUNLER={};
 const koMs=m=>{const[y,mo,d]=String(m.tarih).split('-').map(Number),[h,mi]=String(m.saat).split(':').map(Number);return Date.UTC(y,mo-1,d,h-3,mi)};
 function canliMi(m){if(m.durum==='bitti'||m.supheli||(!m.acilis&&KAYNAK==='i'))return false;return Date.now()-koMs(m)<4*3600e3}
+// 23:00'ten sonra yarının bülteni de yüklenir: maç listesinde (yarın) etiketiyle, Radar/Seçki ise yarına geçer
+const yarinSaati=()=>new Date(Date.now()+3*3600e3).getUTCHours()>=23;
+function radarGunu(){const G=GUNLER[KAYNAK]||{};return yarinSaati()&&G.yarin&&G.yarin.maclar&&G.yarin.maclar.some(m=>m.acilis)?G.yarin:G.bugun}
 function listeyiCiz(){
   const sel=$('#mac');if(!sel)return;
-  const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]};
+  const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]},yarin=(yarinSaati()&&[0,1,3,5].includes(MODE)&&G.yarin)||{maclar:[]};
   if(MODE===2)MACLAR=[...dun.maclar.map(m=>({...m,tarih:dun.tarih})),...bugun.maclar.map(m=>({...m,tarih:bugun.tarih}))].filter(canliMi);
-  else MACLAR=bugun.maclar.map(m=>({...m,tarih:bugun.tarih})).filter(m=>MODE===5||KAYNAK==='i'?(MODE!==3||m.acilis):!!m.acilis);
+  else MACLAR=[...bugun.maclar.map(m=>({...m,tarih:bugun.tarih})),...yarin.maclar.map(m=>({...m,tarih:yarin.tarih}))].filter(m=>MODE===5||KAYNAK==='i'?(MODE!==3||m.acilis):!!m.acilis);
   const gun=String(bugun.tarih||'').split('-').reverse().join('.');
   const kn=MODE===3?'🌊 Oran Akışı · '+KAYNAK_AD[KAYNAK]:KAYNAK_AD[KAYNAK],bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
-  sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?'(dün) ':''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
+  sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?(m.tarih===yarin.tarih?'(yarın) ':'(dün) '):''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
   if(SECKEY&&MACLAR.some(m=>mkey(m)===SECKEY)){sel.value=SECKEY;macDoldur(false)}else if(SECKEY){SECKEY='';$('#macnot').textContent=''}
   $('#secim').classList.toggle('hide',MODE===4);
   if($('#macAra')&&$('#macAra').value)araCiz();
@@ -645,8 +648,9 @@ async function maclariYukle(){
   if(!VERI_URL.startsWith('http'))return;
   const taban=await veriTaban();
   const al=async a=>{try{const r=await fetch(taban+a+'.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});return await r.json()}catch(_){return null}};
-  const[b,d,ib,id]=await Promise.all([al('/bugun'),al('/dun'),al('/iddaa_bugun'),al('/iddaa_dun')]);
+  const gece=yarinSaati(),[b,d,ib,id,y,iy]=await Promise.all([al('/bugun'),al('/dun'),al('/iddaa_bugun'),al('/iddaa_dun'),gece?al('/yarin'):null,gece?al('/iddaa_yarin'):null]);
   GUNLER.b=GUNLER.b||{};GUNLER.w=GUNLER.w||{};GUNLER.i=GUNLER.i||{};GUNLER.f=GUNLER.f||{};GUNLER.p=GUNLER.p||{};GUNLER.c=GUNLER.c||{};if(b){GUNLER.b.bugun=b;GUNLER.w.bugun=bwGun(b);GUNLER.f.bugun=bwGun(b,'betfair');GUNLER.p.bugun=bwGun(b,'pinnacle');GUNLER.c.bugun=bwGun(b,'crown')}if(d){GUNLER.b.dun=d;GUNLER.w.dun=bwGun(d);GUNLER.f.dun=bwGun(d,'betfair');GUNLER.p.dun=bwGun(d,'pinnacle');GUNLER.c.dun=bwGun(d,'crown')}if(ib)GUNLER.i.bugun=ib;if(id)GUNLER.i.dun=id;
+  for(const k of['b','w','f','p','c','i'])GUNLER[k].yarin=null;if(y&&y.maclar){GUNLER.b.yarin=y;GUNLER.w.yarin=bwGun(y);GUNLER.f.yarin=bwGun(y,'betfair');GUNLER.p.yarin=bwGun(y,'pinnacle');GUNLER.c.yarin=bwGun(y,'crown')}if(iy&&iy.maclar)GUNLER.i.yarin=iy;
   listeyiCiz();
   if(MODE===4&&$('#out .rd-ttl')&&!$('#go').disabled)run(); // radar açıksa sonuçlar (✓/✗) kendiliğinden yenilensin
 }
@@ -1157,7 +1161,7 @@ function radarMac(X,H,o,d2,tmp,e){
   for(let q=0;q<OLN;q++)T[q]/=sw;return{p:T,bn,b6}}
 async function radarHazirla(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
-  const B=(GUNLER[KAYNAK]||{}).bugun;if(!B||!B.maclar)return{hata:WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.')};
+  const B=radarGunu();if(!B||!B.maclar)return{hata:WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.')};
   if(KAYNAK!=='i'&&B.maclar.length&&!B.maclar.some(m=>m.acilis))return{hata:WARN('🛰️ '+KAYNAK_AD[KAYNAK]+' oranları şu an otomatik gelmiyor, maçlar oransız listeleniyor. Radar için üstten <b>İddaa</b> kaynağını seç.')};
   const anahtar=KAYNAK+'|'+B.tarih;let R=RADAR_ON[anahtar];
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
@@ -1288,7 +1292,7 @@ async function seckiKarne(){if(SECKI_KARNE&&Date.now()-SECKI_KZ<30*60e3)return S
 function seckiKat(o,kap){const r=chronoHesapla(o.map(Number),kap),B=CHRONO.base,b6=kap?CHRONO.baseK6:B['6'];return{r,kat:{alti:r.kal.alti/b6,t21:r.kal.t21/B['21'],t12:r.m.t12/B['12']},p:{alti:r.kal.alti,t21:r.kal.t21,t12:r.m.t12}}}
 async function radarSecki(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
-  const B=(GUNLER[KAYNAK]||{}).bugun;if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
+  const B=radarGunu();if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
   const gor=new Set(),L=[],simdi=Date.now();
   for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;if(HAZIRLIK_RE.test(m.lig||''))continue;
     const a=m.ev+'|'+m.dep;if(gor.has(a))continue;gor.add(a);const s=seckiKat(m.acilis,false);L.push({...m,s})}
@@ -1313,7 +1317,7 @@ ${S.length?`<table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th>Kapanış</th
 /* ---------- ⏱️ Chrono-X radarı: günün bülteni Chrono-X modelinden geçer (arşiv gerekmez) ---------- */
 async function radarChrono(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
-  const B=(GUNLER[KAYNAK]||{}).bugun;if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
+  const B=radarGunu();if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
   const gor=new Set(),L=[];
   for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;
     const a=m.ev+'|'+m.dep;if(gor.has(a))continue;gor.add(a);L.push({...m,cx:chronoHesapla(m.acilis.map(Number))})}
