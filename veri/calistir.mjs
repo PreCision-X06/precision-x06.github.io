@@ -9,6 +9,7 @@ import { iddaaCalis } from './iddaa.mjs';
 import { mackolikCalis } from './mackolik.mjs';
 import { flashCalis } from './flash.mjs';
 import { titanCalis } from './titan.mjs';
+import { seckiCalis } from './secki.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -54,6 +55,7 @@ fs.writeFileSync(path.join(pubDir, 'durum.json'), await uc('/durum'));
 
 // İddaa (Maçkolik)
 try { console.log('iddaa:', JSON.stringify(await iddaaCalis(kok))); } catch (e) { console.error('iddaa hatası', e); }
+try { console.log('seçki karnesi:', JSON.stringify(await seckiCalis(kok))); } catch (e) { console.error('seçki hatası', e); }
 
 // Maça 12 dk'dan az kalan (kilitlenmemiş) maç varsa döngü 1 dk'da bir döner (son 10 dk kontrolü hızlı yayınlansın)
 try { const b = JSON.parse(fs.readFileSync(path.join(pubDir, 'bugun.json'), 'utf8')); const g = JSON.parse(fs.readFileSync(path.join(kvDir, 'gun_' + T.istTarih(simdi) + '.json'), 'utf8'));

@@ -1,0 +1,74 @@
+// 💎 Seçki karnesi: geçmiş günlerde Seçki'ye giren maçlar ve sonuçları (sitedeki Chrono-X koduyla, aynı eşiklerle).
+// Biten her gün bir kez hesaplanır (kv/secki_gun_<tarih>.json), son 30 gün public/secki_karne.json'da toplanır.
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Sitedeki Chrono-X kodunu index.html'den al: model ve eşikler tek kaynakta kalsın
+function chronoYukle() {
+  const s = fs.readFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'index.html'), 'utf8');
+  const i = s.indexOf('const CHRONO='), j = s.indexOf('/* ---------- 🎯 Reversal v2', i);
+  const k = s.indexOf('const SECKI_ESIK='), l = s.indexOf(';', k);
+  const a = s.indexOf('const RD_DIS'), b = s.indexOf('\n', s.indexOf('const ligUygun', a));
+  const h = s.indexOf('const HARIC_TARIH='), h2 = s.indexOf(';', h);
+  if (i < 0 || j < 0 || k < 0 || a < 0 || h < 0) throw new Error('Chrono-X / lig kodu index.html içinde bulunamadı');
+  return new Function(s.slice(i, j) + '\n' + s.slice(k, l + 1) + '\n' + s.slice(a, b) + '\n' + s.slice(h, h2 + 1) + '\nreturn {chronoHesapla, CHRONO, SECKI_ESIK, ligUygun, HAZIRLIK_RE};')();
+}
+
+const BURO = { b: null, w: 'bw', f: 'bf', p: 'pn', c: 'cr' };
+const skor = x => { const m = String(x || '').match(/^(\d+)\s*-\s*(\d+)$/); return m ? [+m[1], +m[2]] : null; };
+
+export function seckiDegerlendir(C, ac, kp) {
+  const out = {};
+  for (const faz of ['sabah', 'kapanis']) {
+    const o = faz === 'sabah' ? ac : kp; if (!o || !o.every(v => +v > 1.01)) continue;
+    const r = C.chronoHesapla(o.map(Number), faz === 'kapanis'), B = C.CHRONO.base, b6 = faz === 'kapanis' ? C.CHRONO.baseK6 : B['6'], E = C.SECKI_ESIK[faz];
+    out[faz] = { t21: r.kal.t21 / B['21'] >= E.t21, alti: r.kal.alti / b6 >= E.alti, t12: r.m.t12 / B['12'] >= E.t12 };
+  }
+  return out;
+}
+
+export async function seckiCalis(kok) {
+  const kv = path.join(kok, 'kv'), pub = path.join(kok, 'public');
+  const bugun = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10);
+  let C; try { C = chronoYukle(); } catch (e) { return { hata: e.message }; }
+  const gunler = fs.readdirSync(kv).map(f => (f.match(/^gun_(\d{4}-\d{2}-\d{2})\.json$/) || [])[1]).filter(d => d && d < bugun).sort().slice(-30);
+  let yeni = 0;
+  for (const d of gunler) {
+    const hedef = path.join(kv, `secki_gun_${d}.json`); if (fs.existsSync(hedef)) continue;
+    const sonuc = {};
+    const ekle = (k, ac, kp, iy, ms) => {
+      const a = skor(iy), b = skor(ms); if (!a || !b) return;
+      const y = { t21: a[0] < a[1] && b[0] > b[1], t12: a[0] > a[1] && b[0] < b[1], alti: b[0] + b[1] >= 6 };
+      const s = seckiDegerlendir(C, ac, kp), R = sonuc[k] || (sonuc[k] = {});
+      for (const ol of ['t21', 't12', 'alti']) {
+        const z = R[ol] || (R[ol] = { sabah: [0, 0], onayli: [0, 0], tum: [0, 0] });
+        z.tum[0]++; if (y[ol]) z.tum[1]++;
+        if (s.sabah && s.sabah[ol]) { z.sabah[0]++; if (y[ol]) z.sabah[1]++; if (s.kapanis && s.kapanis[ol]) { z.onayli[0]++; if (y[ol]) z.onayli[1]++; } }
+      }
+    };
+    try {
+      const g = JSON.parse(fs.readFileSync(path.join(kv, `gun_${d}.json`), 'utf8')).m || {};
+      for (const m of Object.values(g)) {
+        if (m.st !== 'bitti' || m.iptal || C.HAZIRLIK_RE.test((m.c || '') + ' ' + (m.l || ''))) continue;
+        for (const [k, alan] of Object.entries(BURO)) { const x = alan ? m[alan] : m; if (x && x.ac) ekle(k, x.ac, x.kp, m.iy, m.ms); }
+      }
+    } catch {}
+    try {
+      const g = JSON.parse(fs.readFileSync(path.join(kv, `iddaa_gun_${d}.json`), 'utf8')).m || {};
+      for (const m of Object.values(g)) if (m.bitti && m.ac && C.ligUygun(m.lig || '') && !C.HAZIRLIK_RE.test(m.lig || '')) ekle('i', m.ac, m.kp, m.iy, m.ms); // sitedeki iddaa Radar lig kuralı
+    } catch {}
+    fs.writeFileSync(hedef, JSON.stringify(sonuc)); yeni++;
+  }
+  // son 30 günün toplamı
+  const karne = { guncel: new Date().toISOString(), gunler: [], kaynak: {} };
+  for (const d of gunler) {
+    const f = path.join(kv, `secki_gun_${d}.json`); if (!fs.existsSync(f)) continue; karne.gunler.push(d);
+    const s = JSON.parse(fs.readFileSync(f, 'utf8'));
+    for (const [k, R] of Object.entries(s)) for (const [ol, z] of Object.entries(R)) {
+      const T = ((karne.kaynak[k] ||= {})[ol] ||= { sabah: [0, 0], onayli: [0, 0], tum: [0, 0] });
+      for (const a of ['sabah', 'onayli', 'tum']) { T[a][0] += z[a][0]; T[a][1] += z[a][1]; }
+    }
+  }
+  fs.writeFileSync(path.join(pub, 'secki_karne.json'), JSON.stringify(karne));
+  return { yeni, gun: karne.gunler.length };
+}
