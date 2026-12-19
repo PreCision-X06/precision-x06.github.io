@@ -11,7 +11,7 @@ on:
         default: '48'
   schedule:
     - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez (her gün; gün kısıtı yok)
-    - cron: '5 21 * * 0' # Pazartesi 00:05 (İstanbul): hafta sonu duran arşiv zincirlerini yeniden başlat
+    - cron: '5 21 * * *' # Her gün 00:05 (İstanbul): 07:00'de duran arşiv zincirlerini yeniden başlat
   push:
     branches: [main]
     paths: ['arsiv/tasima/*.csv.enc']
@@ -21,7 +21,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * 0' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
+  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * *' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
   cancel-in-progress: false
 
 jobs:
@@ -30,13 +30,15 @@ jobs:
     timeout-minutes: 75
     env:
       PX_SIFRE: ${{ secrets.PX_SIFRE }}
-      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * 0' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
+      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * *' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
     steps:
-      # Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) çekilir/güncellenir; Cuma–Pazar durur (Korner hariç, o her gün çalışır)
-      - name: Gün kontrolü
+      # Arşiv her gün yalnız 00:00 – 07:00 (İstanbul) çekilir/güncellenir; 07:00'den gece yarısına kadar sabit kalır
+      # (gün içinde analiz sonuçları değişmesin). Korner hariç, o her zaman çalışır. İş 06:45'e kadar bitecek şekilde kısaltılır.
+      - name: Saat kontrolü
         run: |
-          G=$(TZ=Europe/Istanbul date +%u)
-          if [ "$G" -ge 1 ] && [ "$G" -le 4 ]; then echo "IZIN=1" >> $GITHUB_ENV; else echo "IZIN=0" >> $GITHUB_ENV; echo "Cuma–Pazar: arşiv işleri durduruldu (gün=$G)"; fi
+          DK_SIMDI=$((10#$(TZ=Europe/Istanbul date +%H) * 60 + 10#$(TZ=Europe/Istanbul date +%M)))
+          KALAN=$((6 * 60 + 45 - DK_SIMDI)); IST=${{ github.event.inputs.dk || '48' }}
+          if [ "$KALAN" -ge 10 ]; then echo "IZIN=1" >> $GITHUB_ENV; echo "DK=$(( IST < KALAN ? IST : KALAN ))" >> $GITHUB_ENV; else echo "IZIN=0" >> $GITHUB_ENV; echo "DK=0" >> $GITHUB_ENV; echo "07:00–24:00 arası: arşiv işleri durduruldu"; fi
       - name: Hafta başı zincir başlatma
         if: env.IZIN == '1' && env.IS == 'baslat'
         run: |
@@ -64,7 +66,7 @@ jobs:
         if: env.IZIN == '1' && env.IS == 'betfair'
         run: |
           git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham && (cd ham && git checkout -q -B betfair-ham) || (git worktree add -q --orphan -b betfair-ham ham)
-          python arsiv/betfair_gecmis.py ham ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
+          python arsiv/betfair_gecmis.py ham $DK || echo "çekme hatası"
           (cd ham && git add -A && (git diff --cached --quiet || git commit -qm "betfair ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin betfair-ham) || echo "ham push yok"
           if [ ! -f ham/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=betfair -R "${{ github.repository }}" || echo "zincir yok"; fi
           if ls ham/ham/*.json >/dev/null 2>&1; then
@@ -83,7 +85,7 @@ jobs:
         if: env.IZIN == '1' && env.IS == 'titan'
         run: |
           git fetch -q origin titan-ham && git worktree add -q th origin/titan-ham && (cd th && git checkout -q -B titan-ham) || (git worktree add -q --orphan -b titan-ham th)
-          python arsiv/titan_gecmis.py th ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
+          python arsiv/titan_gecmis.py th $DK || echo "çekme hatası"
           (cd th && git add -A && (git diff --cached --quiet || git commit -qm "titan ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin titan-ham) || echo "ham push yok"
           if [ ! -f th/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=titan -R "${{ github.repository }}" || echo "zincir yok"; fi
           if ls th/ham/*.json >/dev/null 2>&1; then

@@ -45,9 +45,9 @@ const T = worker._test, simdi = Date.now();
 fs.writeFileSync(path.join(pubDir, 'bugun.json'), await uc('/bugun'));
 fs.writeFileSync(path.join(pubDir, 'dun.json'), await uc('/bugun?tarih=' + T.istTarih(simdi - 864e5)));
 fs.writeFileSync(path.join(pubDir, 'yarin.json'), await uc('/bugun?tarih=' + T.istTarih(simdi + 864e5))); // site 23:00'ten sonra yarının bültenini gösterir
-// Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) yayınlanır; Cuma–Pazar sitedeki arşiv sabit kalır
-// (gün içinde analiz sonuçları değişmesin). Biten maçlar kayıtta birikir, Pazartesi topluca yayınlanır.
-const arsivIzin = [1, 2, 3, 4].includes(new Date(simdi + 3 * 3600e3).getUTCDay());
+// Arşiv her gün yalnız 00:00 – 07:00 (İstanbul) yayınlanır: önceki günün maçları gece eklenir, 07:00'den sonra
+// sitedeki arşiv gün boyu sabit kalır (sabah ve akşam analizi aynı sonucu versin).
+const arsivIzin = new Date(simdi + 3 * 3600e3).getUTCHours() < 7;
 if (arsivIzin || !fs.existsSync(path.join(pubDir, 'arsiv.json'))) {
   fs.writeFileSync(path.join(pubDir, 'arsiv.json'), await uc('/arsiv'));
   for (const tur of ['acilis', 'kapanis', 'tam']) fs.writeFileSync(path.join(pubDir, `arsiv_${tur}.csv`), await uc('/arsiv.csv?tur=' + tur));
