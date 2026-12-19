@@ -59,7 +59,7 @@ export function nesineAyikla(j) {
   for (const e of j?.sg?.EA || []) {
     if (e.TYPE !== 1 || !e.MA || !e.MA.length || !e.HN || !e.AN || !e.ESD) continue;
     const pz = (id, sov) => { const m = e.MA.find(x => x.MTID === id && (sov == null || x.SOV === sov)); if (!m) return null; const o = n => num((m.OCA.find(x => x.N === n) || {}).O); return o; };
-    const ms = pz(1), au = pz(12, 2.5), kg = pz(38), i05 = pz(256, 0.5), i15 = pz(14, 1.5); // 256 = İY 0.5 A/Ü, 14 = İY 1.5 A/Ü (N1 Alt, N2 Üst)
+    const ms = pz(1), au = pz(12, 2.5), kg = pz(38), i05 = pz(209, 0.5), i15 = pz(14, 1.5); // 209 = İY 0.5 A/Ü, 14 = İY 1.5 A/Ü (N1 Alt, N2 Üst) — oran modeliyle doğrulandı
     const v = (f, ns) => { if (!f) return null; const a = ns.map(f); return a.every(Boolean) ? a : null; };
     const ln = nesineLig(lig.get(String(e.LC)));
     out.push({ kod: String(e.C), ko: e.ESD, ev: temiz(e.HN), dep: temiz(e.AN), lig: ln, kisa: ln,
