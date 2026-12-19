@@ -10,7 +10,8 @@ on:
         description: 'Betfair çekme süresi (dk)'
         default: '48'
   schedule:
-    - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez
+    - cron: '41 4,16 * * 1-4' # Korner modeli + takım korner verisi (football-data), günde 2 kez (Pzt–Prş)
+    - cron: '5 21 * * 0' # Pazartesi 00:05 (İstanbul): hafta sonu duran arşiv zincirlerini yeniden başlat
   push:
     branches: [main]
     paths: ['arsiv/tasima/*.csv.enc']
@@ -20,7 +21,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
+  group: arsiv-${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * 0' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
   cancel-in-progress: false
 
 jobs:
@@ -29,8 +30,17 @@ jobs:
     timeout-minutes: 75
     env:
       PX_SIFRE: ${{ secrets.PX_SIFRE }}
-      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
+      IS: ${{ github.event.inputs.is || (github.event_name == 'push' && 'bwin') || (github.event.schedule == '5 21 * * 0' && 'baslat') || (github.event_name == 'schedule' && 'korner') || 'betfair' }}
     steps:
+      # Arşiv yalnız Pazartesi 00:00 – Perşembe 23:59 (İstanbul) çekilir/güncellenir; Cuma–Pazar hiçbir arşiv işi çalışmaz
+      - name: Gün kontrolü
+        run: |
+          G=$(TZ=Europe/Istanbul date +%u)
+          if [ "$G" -ge 1 ] && [ "$G" -le 4 ]; then echo "IZIN=1" >> $GITHUB_ENV; else echo "IZIN=0" >> $GITHUB_ENV; echo "Cuma–Pazar: arşiv işleri durduruldu (gün=$G)"; fi
+      - name: Hafta başı zincir başlatma
+        if: env.IZIN == '1' && env.IS == 'baslat'
+        run: |
+          for x in betfair titan; do GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=$x -R "${{ github.repository }}" || echo "$x başlatılamadı"; done
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
@@ -39,19 +49,19 @@ jobs:
         run: git config --global user.name "px-arsiv-bot" && git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Taşıma anahtarı
-        if: env.IS == 'anahtar'
+        if: env.IZIN == '1' && env.IS == 'anahtar'
         run: |
           cd arsiv && python tasima.py anahtar && cd ..
           git add arsiv/tasima/acik.pem arsiv/tasima/ozel.enc && git commit -qm "arşiv: taşıma anahtarı" && git pull -q --rebase -X theirs && git push -q
 
       - name: Bwin arşivi
-        if: env.IS == 'bwin'
+        if: env.IZIN == '1' && env.IS == 'bwin'
         run: |
           cd arsiv && python tasima.py ac /tmp/csv && python buro_kur.py w ../buro_w.bin --csv /tmp/csv/bwin_acilis.csv /tmp/csv/bwin_kapanis.csv && cd ..
           git rm -q arsiv/tasima/*.csv.enc && git add buro_w.bin && git commit -qm "arşiv: Bwin (şifreli)" && git pull -q --rebase -X theirs && git push -q
 
       - name: Betfair geçmiş arşivi
-        if: env.IS == 'betfair'
+        if: env.IZIN == '1' && env.IS == 'betfair'
         run: |
           git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham && (cd ham && git checkout -q -B betfair-ham) || (git worktree add -q --orphan -b betfair-ham ham)
           python arsiv/betfair_gecmis.py ham ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
@@ -63,14 +73,14 @@ jobs:
           fi
 
       - name: Korner modeli
-        if: env.IS == 'korner'
+        if: env.IZIN == '1' && env.IS == 'korner'
         run: |
           (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
           python arsiv/korner_kur.py korner.json ham/ham
           git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase -X theirs && git push -q))
 
       - name: Pinnacle / Crown geçmiş arşivi (Titan007)
-        if: env.IS == 'titan'
+        if: env.IZIN == '1' && env.IS == 'titan'
         run: |
           git fetch -q origin titan-ham && git worktree add -q th origin/titan-ham && (cd th && git checkout -q -B titan-ham) || (git worktree add -q --orphan -b titan-ham th)
           python arsiv/titan_gecmis.py th ${{ github.event.inputs.dk || '48' }} || echo "çekme hatası"
