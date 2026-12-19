@@ -1078,7 +1078,7 @@ document.querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>{
 /* ---------- 📄 Görünüm seçimi (Ekran / Kağıt) — bu cihazda hatırlanır ---------- */
 let GORUNUM='e';try{GORUNUM=localStorage.getItem('px_gorunum')==='k'?'k':'e'}catch(_){}
 function gorunumUygula(){$('#out').classList.toggle('kagit',GORUNUM==='k');document.querySelectorAll('.gv').forEach(x=>x.classList.toggle('on',x.dataset.v===GORUNUM))}
-document.querySelectorAll('.gv').forEach(b=>b.addEventListener('click',()=>{GORUNUM=b.dataset.v;try{localStorage.setItem('px_gorunum',GORUNUM)}catch(_){}gorunumUygula()}));
+document.querySelectorAll('.gv').forEach(b=>b.addEventListener('click',()=>{if(!b.dataset.v)return;GORUNUM=b.dataset.v;try{localStorage.setItem('px_gorunum',GORUNUM)}catch(_){}gorunumUygula();if(typeof tgDugme==='function')tgDugme()}));
 gorunumUygula();
 const o2=x=>(+x).toFixed(2);
 function kagitSar(html,baslik,alt,oranMetni){
@@ -1373,7 +1373,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgKonu').value=a.k||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=5)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?`📤 ${RD_AD[RD_SEKME]} listesini gruba gönder`:MODE===5?'📤 Korner analizini gruba gönder':'📤 Telegram grubuna gönder (kağıt görünümü)'}
+function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=5)&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?`📤 ${RD_AD[RD_SEKME]} listesini gruba gönder`:MODE===5?'📤 Korner analizini gruba gönder':`📤 Telegram grubuna gönder (${GORUNUM==='k'?'kağıt':'ekran'} görünümü)`}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -1391,9 +1391,10 @@ $('#tgTest').addEventListener('click',async()=>{const t=$('#tgToken').value.trim
 function tgYukleH2C(){return window.html2canvas?Promise.resolve():new Promise((ok,no)=>{const kaynak=['https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'];let i=0;
   const dene=()=>{if(i>=kaynak.length)return no(new Error('Resim aracı yüklenemedi'));const sc=document.createElement('script');sc.src=kaynak[i++];sc.onload=()=>ok();sc.onerror=dene;document.head.appendChild(sc)};dene()})}
 async function tgYakala(out){
-  out.classList.add('kagit','tg-yakala');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));try{
-    const olc=2,ust=out.getBoundingClientRect().top+scrollY;
-    const cv=await html2canvas(out,{scale:olc,backgroundColor:'#fdfcf8',ignoreElements:el=>el.id==='dkart',windowWidth:document.documentElement.clientWidth});
+  // Telegram'a ekranda seçili görünüm gider (Ekran ya da Kağıt)
+  const kagit=GORUNUM==='k';if(kagit)out.classList.add('kagit');out.classList.add('tg-yakala');await new Promise(r=>requestAnimationFrame(()=>setTimeout(r,60)));try{
+    const olc=2,ust=out.getBoundingClientRect().top+scrollY,zemin=kagit?'#fdfcf8':(getComputedStyle(document.body).backgroundColor||'#0e0f11');
+    const cv=await html2canvas(out,{scale:olc,backgroundColor:zemin,ignoreElements:el=>el.id==='dkart',windowWidth:document.documentElement.clientWidth});
     // kart sınırlarından böl: her parça en fazla ~2400px (Telegram tam netlik)
     const sinir=[...out.querySelectorAll(':scope > .card:not(#dkart), :scope > .kp-son')].map(el=>Math.round((el.getBoundingClientRect().top+scrollY-ust)*olc));
     const dk=out.querySelector('#dkart'),bit=dk?Math.round((dk.getBoundingClientRect().top+scrollY-ust)*olc):cv.height,MAX=2400,P=[];let bas=0;
@@ -1401,7 +1402,7 @@ async function tgYakala(out){
     const TEK=3600; // bu boya kadar tek fotoğraf (Telegram hafif küçültür ama okunur), üstü eşit parçalara
     const adet=bit<=TEK?1:Math.max(1,Math.ceil(bit/MAX)),hedef=bit/adet;
     while(bas<bit-10){let son=adet===1?bit:Math.min(bit,bas+MAX);if(son<bit){const aday=sinir.filter(y=>y>bas+300&&y<=bas+MAX);if(aday.length){const t=bas+hedef;son=aday.reduce((a,y)=>Math.abs(y-t)<Math.abs(a-t)?y:a)}}P.push([bas,son]);bas=son}
-    return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle='#fdfcf8';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
+    return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle=zemin;x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
 function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
   const L=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>{const t=(x.closest('label')||x).textContent.replace(/\s+/g,' ').trim();return'✅ '+t.replace(/ %(\d+)$/,' (%$1)')});
@@ -1424,7 +1425,7 @@ async function tgGonder(){
         if(i===bloblar.length-1)f.append('caption',yazi);b.textContent=`Gönderiliyor… ${i+1}/${bloblar.length}`;await tgPost(a.t,'sendPhoto',f)}}
     b.textContent='✅ Gruba gönderildi';setTimeout(()=>{b.textContent=eski},2500)}
   catch(e){b.textContent='⚠️ '+e.message;setTimeout(()=>{b.textContent=eski},4000)}
-  finally{if(!kagitti)out.classList.remove('kagit');b.disabled=false}}
+  finally{out.classList.toggle('kagit',GORUNUM==='k');b.disabled=false}}
 $('#tgGonder').addEventListener('click',tgGonder);
 if(location.hash==='#yonetici')tgPanelAc();addEventListener('hashchange',()=>{if(location.hash==='#yonetici')tgPanelAc()});
 
