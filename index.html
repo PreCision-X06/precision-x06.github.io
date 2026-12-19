@@ -925,9 +925,9 @@ function chronoPanel(X,o,etiket,kapanis){
   globalThis.SON={oran,genel:{t21:B['21'],t12:B['12'],alti:B['6']},ne:0,probs:r.p,katlar:{},iyTop:v4s?v4s.iyTop:r.iy.slice(0,3).map(x=>x[0]),msTop:v4s?v4s.msTop:r.ms.slice(0,3).map(x=>x[0]),canli:null};
   const sat=(ad,k)=>`<div><span>${ad}</span><b>%${(oran[k]*100).toFixed(0)}</b></div>`;
   let radar='';
-  for(const[k,ad,g,not]of[['alti','6+ GOL',B['6'],''],['t21','İY/MS 2/1',B['21'],''],['t12','İY/MS 1/2',B['12'],' <small class="mut">(zayıf sinyal)</small>']]){
+  for(const[k,ad,g,not]of[['alti','6+ GOL',B['6'],''],['t21','İY/MS 2/1',B['21'],''],['t12','İY/MS 1/2',B['12'],'']]){
     const t=oran[k],kat=t/g;globalThis.SON.katlar[k]=kat;
-    const is=k==='t12'?'':kat>=2?' 🔥 GÜÇLÜ':kat>=1.5?' ⬆ YÜKSEK':'';
+    const is=kat>=2?' 🔥 GÜÇLÜ':kat>=1.5?' ⬆ YÜKSEK':'';
     radar+=`<tr><td>${ad}${not}</td><td>%${(t*100).toFixed(1)}</td><td>%${(g*100).toFixed(1)}</td><td>${kat.toFixed(1)}x${is}</td></tr>`}
   const skT=`<table><tr><th>İY skor (model)</th><th></th><th>MS skor (model)</th><th></th></tr>${[0,1,2,3,4].map(j=>`<tr><td>${r.iy[j][0]}</td><td>%${(r.iy[j][1]*100).toFixed(0)}</td><td>${r.ms[j][0]}</td><td>%${(r.ms[j][1]*100).toFixed(0)}</td></tr>`).join('')}</table>`;
   return`<div class="card"><div class="mut">⏱️ Chrono-X · ${esc(etiket)}</div>
@@ -1207,7 +1207,7 @@ async function radarChrono(){
   const mac=x=>`<b>${esc(x.ev)} - ${esc(x.dep)}</b><br><small class="mut">${esc(x.saat)} · ${esc(x.lig)} · ${x.acilis.map(v=>(+v).toFixed(2)).join(' ')}</small>`;
   let h=`<div class="card rd-bas"><div class="mut">⏱️ GÜNÜN RADARI · CHRONO-X · ${KAYNAK_AD[KAYNAK]} açılış · ${gun} · ${L.length} maç tarandı</div>
 <div class="mut" style="margin-top:4px">Her maç Chrono-X ile simüle edilir (Shin + skora/dakikaya bağlı gol süreci + kalibrasyon). Aynı maç bir listede yalnız bir kez yer alır.</div></div>`;
-  for(const[key,ad,g,al,not]of[['t21','İY/MS 2/1',Bz['21'],x=>x.cx.kal.t21,'Testte ilk %5 isabeti ≈ %6 (genel %2.7).'],['alti','6+ GOL',Bz['6'],x=>x.cx.kal.alti,'Testte ilk %5 isabeti ≈ %19 (genel %8.2).'],['t12','İY/MS 1/2',Bz['12'],x=>x.cx.m.t12,'Zayıf sinyal: testte genelden belirgin farkı yok, dikkatli kullan.']]){
+  for(const[key,ad,g,al,not]of[['t21','İY/MS 2/1',Bz['21'],x=>x.cx.kal.t21,'Testte ilk %5 isabeti ≈ %6 (genel %2.7).'],['alti','6+ GOL',Bz['6'],x=>x.cx.kal.alti,'Testte ilk %5 isabeti ≈ %19 (genel %8.2).'],['t12','İY/MS 1/2',Bz['12'],x=>x.cx.m.t12,'']]){
     const S=L.map(x=>[al(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,10);
     h+=`<div class="card"><div class="rd-ttl">${{t21:'🔄',alti:'🔥',t12:'🔃'}[key]} ${ad} · ilk ${S.length} <span class="mut" style="font-weight:400">· arşiv geneli %${(g*100).toFixed(1)}</span></div>
 <table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(([p,x])=>`<tr><td>${mac(x)}</td><td>%${(p*100).toFixed(1)}</td><td><b>${(p/g).toFixed(1)}x</b></td><td>${son(x,key)}</td></tr>`).join('')}</table>
