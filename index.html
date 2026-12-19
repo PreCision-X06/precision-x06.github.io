@@ -151,8 +151,8 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 <div class="card" style="max-width:520px;width:100%"><div class="rd-ttl">🔔 İddaa oran alarmı</div>
 <select id="alMac" style="margin-bottom:8px"></select>
 <select id="alPazar" style="margin-bottom:8px"></select>
-<div id="alSimdi" class="mut" style="margin-bottom:8px"></div>
-<input id="alHedef" type="text" inputmode="decimal" placeholder="Hedef oran (ör. 1.90)" autocomplete="off" style="margin-bottom:8px">
+<div id="alSimdi" class="mut" style="margin-bottom:6px"></div>
+<div id="alHedefler" style="margin-bottom:8px"></div>
 <div class="kaynak" style="margin-bottom:8px"><button class="gv" id="alKur" style="color:var(--acc2)!important">🔔 Alarm kur</button><button class="gv" id="alKapat">✕ Kapat</button></div>
 <label class="mut" style="display:block;margin-bottom:8px"><input type="checkbox" id="alEkran" checked style="width:auto;margin-right:6px">Alarm varken ekran açık kalsın (önerilir)</label>
 <div id="alListe"></div>
@@ -1216,6 +1216,9 @@ const AL_ANAHTAR='px_alarm',AL_PAZAR=[['ms1','MS 1',m=>m.kapanis&&m.kapanis[0]],
   ['idu05','İY Dep 0.5 Üst',m=>m.guncelIYDep05&&m.guncelIYDep05[0]],['ida05','İY Dep 0.5 Alt',m=>m.guncelIYDep05&&m.guncelIYDep05[1]],
   ['kgv','KG Var',m=>m.kapanisKG&&m.kapanisKG[0]],['kgy','KG Yok',m=>m.kapanisKG&&m.kapanisKG[1]]];
 const AL_PZ=Object.fromEntries(AL_PAZAR.map(p=>[p[0],p]));
+// Piyasa grupları: bir grubun oranlarına aynı anda (hepsi ya da istediğin tek biri) hedef girilebilir
+const AL_GRUP=[['ms','1 / X / 2',['ms1','msx','ms2']],['25','2.5 Alt / Üst',['a25','u25']],['i05','İY 0.5 Alt / Üst',['ia05','iu05']],['i15','İY 1.5 Alt / Üst',['ia15','iu15']],
+  ['ie05','İY Ev 0.5 Alt / Üst',['iea05','ieu05']],['id05','İY Dep 0.5 Alt / Üst',['ida05','idu05']],['kg','KG Var / Yok',['kgv','kgy']]];
 let AL_BULTEN=null,AL_Z=0,AL_SES=null,AL_TIK=null,AL_KILIT=null;
 const alOku=()=>{try{return JSON.parse(localStorage.getItem(AL_ANAHTAR)||'[]')}catch(_){return[]}};
 const alYaz=L=>{try{localStorage.setItem(AL_ANAHTAR,JSON.stringify(L))}catch(_){}alSayac()};
@@ -1223,14 +1226,16 @@ function alSayac(){const n=alOku().filter(a=>!a.bitti).length;$('#alarmBtn').tex
 async function alBulten(zorla){if(!zorla&&AL_BULTEN&&Date.now()-AL_Z<55e3)return AL_BULTEN;try{const t=await veriTaban();const r=await fetch(t+'/iddaa_bugun.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});const j=await r.json();if(j&&j.maclar){AL_BULTEN=j;AL_Z=Date.now()}}catch(_){}return AL_BULTEN}
 const alOran=(m,pz)=>{const v=AL_PZ[pz]&&AL_PZ[pz][2](m);return v?+v:null};
 const alKo=m=>m.ko||(AL_BULTEN&&m.saat?Date.parse(`${AL_BULTEN.tarih}T${m.saat}:00+03:00`):null);
-function alSimdi(){const B=AL_BULTEN,m=B&&B.maclar.find(x=>x.kod===$('#alMac').value),v=m&&alOran(m,$('#alPazar').value);$('#alSimdi').textContent=m?(v?`Şu anki oran: ${v.toFixed(2)}`+(m.kapanisSaat?` · güncelleme ${m.kapanisSaat}`:''):'Bu maçta bu oran şu an yok'):''}
+function alSimdi(){const B=AL_BULTEN,m=B&&B.maclar.find(x=>x.kod===$('#alMac').value),G=AL_GRUP.find(g=>g[0]===$('#alPazar').value);
+  $('#alSimdi').textContent=m?'Hedef oranı istediğin kutulara yaz (bir, birkaç ya da hepsi)'+(m.kapanisSaat?` · oranlar ${m.kapanisSaat}`:''):'';
+  $('#alHedefler').innerHTML=m&&G?G[2].map(k=>{const v=alOran(m,k);return`<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px"><span style="flex:1"><b>${esc(AL_PZ[k][1])}</b><br><small class="mut">şu an ${v?v.toFixed(2):'yok'}</small></span><input data-alpz="${k}" type="text" inputmode="decimal" placeholder="${v?'hedef':'oran yok'}" ${v?'':'disabled'} autocomplete="off" style="flex:0 0 42%;margin:0"></div>`}).join(''):''}
 function alListeCiz(){const L=alOku(),B=AL_BULTEN;$('#alListe').innerHTML=L.length?'<div class="mut" style="margin-bottom:4px">Alarmların</div>'+L.map((a,i)=>{const m=B&&B.maclar.find(x=>x.kod===a.kod),v=m&&alOran(m,a.pz);
   return`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #8884"><span>${a.bitti?(a.bitti==='geldi'?'✅':'⌛'):'🔔'} <b>${esc(a.saat)} ${esc(a.ev)} - ${esc(a.dep)}</b><br><small class="mut">${esc(AL_PZ[a.pz][1])} · hedef ${a.hedef.toFixed(2)} ${a.yon==='yukari'?'↑':'↓'}${v?' · şu an '+v.toFixed(2):''}${a.bitti==='sure'?' · süresi doldu':a.bitti==='geldi'?' · geldi':''}</small></span><button class="gv" data-alsil="${i}" style="flex:none">🗑</button></div>`}).join(''):'<div class="mut">Henüz alarm yok.</div>';
   $('#alListe').querySelectorAll('[data-alsil]').forEach(b=>b.addEventListener('click',()=>{const L=alOku();L.splice(+b.dataset.alsil,1);alYaz(L);alListeCiz();alEkranKilidi()}))}
 async function alPanelAc(){$('#alPanel').classList.remove('hide');$('#alMac').innerHTML='<option>Bülten yükleniyor…</option>';const B=await alBulten(true);
   const simdi=Date.now(),M=(B&&B.maclar||[]).filter(m=>m.durum==='bekliyor'&&(!alKo(m)||alKo(m)-simdi>5*60e3));
   $('#alMac').innerHTML=M.length?M.map(m=>`<option value="${esc(m.kod)}">${esc(m.saat)} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}</option>`).join(''):'<option value="">Alarm kurulabilecek maç yok</option>';
-  $('#alPazar').innerHTML=AL_PAZAR.map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('');alSimdi();alListeCiz()}
+  $('#alPazar').innerHTML=AL_GRUP.map(g=>`<option value="${g[0]}">${g[1]}</option>`).join('');alSimdi();alListeCiz()}
 function alSesBaslat(){try{AL_SES=AL_SES||new (window.AudioContext||window.webkitAudioContext)();if(AL_SES.state==='suspended')AL_SES.resume()}catch(_){}}
 function alCal(yazi){$('#alCalYazi').innerHTML=yazi;$('#alCal').classList.remove('hide');alSesBaslat();
   const bip=()=>{try{const o=AL_SES.createOscillator(),g=AL_SES.createGain();o.type='square';o.frequency.value=880;g.gain.value=0.25;o.connect(g);g.connect(AL_SES.destination);o.start();o.stop(AL_SES.currentTime+0.35)}catch(_){}try{navigator.vibrate&&navigator.vibrate([400,200,400])}catch(_){}};
@@ -1247,11 +1252,16 @@ async function alKontrol(){const L=alOku();if(!L.some(a=>!a.bitti))return;const 
 $('#alarmBtn').addEventListener('click',alPanelAc);$('#alKapat').addEventListener('click',()=>$('#alPanel').classList.add('hide'));
 $('#alMac').addEventListener('change',alSimdi);$('#alPazar').addEventListener('change',alSimdi);$('#alEkran').addEventListener('change',alEkranKilidi);
 $('#alDurdur').addEventListener('click',()=>{clearInterval(AL_TIK);$('#alCal').classList.add('hide');try{navigator.vibrate&&navigator.vibrate(0)}catch(_){}alListeCiz()});
-$('#alKur').addEventListener('click',async()=>{alSesBaslat();const B=AL_BULTEN,m=B&&B.maclar.find(x=>x.kod===$('#alMac').value),pz=$('#alPazar').value,h=parseFloat(String($('#alHedef').value).replace(',','.'));
-  if(!m)return alert('Önce bir maç seç.');if(!(h>1))return alert('Geçerli bir hedef oran yaz (ör. 1.90).');
+$('#alKur').addEventListener('click',async()=>{alSesBaslat();const B=AL_BULTEN,m=B&&B.maclar.find(x=>x.kod===$('#alMac').value);
+  if(!m)return alert('Önce bir maç seç.');
   if(alKo(m)&&alKo(m)-Date.now()<5*60e3)return alert('Maçın başlamasına 5 dakikadan az kaldı, alarm kurulamaz.');
-  const v=alOran(m,pz);if(!v)return alert('Bu maçta bu oran şu an yok.');if(Math.abs(v-h)<1e-9)return alert('Oran zaten '+v.toFixed(2)+'.');
-  const L=alOku();L.push({kod:m.kod,ev:m.ev,dep:m.dep,saat:m.saat,ko:alKo(m),pz,hedef:h,yon:h>v?'yukari':'asagi',kur:v,z:Date.now()});alYaz(L);$('#alHedef').value='';alListeCiz();alEkranKilidi();
+  const kut=[...$('#alHedefler').querySelectorAll('input[data-alpz]')].filter(i=>String(i.value).trim()),yeni=[],sorun=[];
+  if(!kut.length)return alert('En az bir kutuya hedef oran yaz (ör. 1.90).');
+  for(const i of kut){const pz=i.dataset.alpz,h=parseFloat(String(i.value).replace(',','.')),v=alOran(m,pz),ad=AL_PZ[pz][1];
+    if(!(h>1)){sorun.push(ad+': geçersiz oran');continue}if(!v){sorun.push(ad+': oran şu an yok');continue}if(Math.abs(v-h)<1e-9){sorun.push(ad+': oran zaten '+v.toFixed(2));continue}
+    yeni.push({kod:m.kod,ev:m.ev,dep:m.dep,saat:m.saat,ko:alKo(m),pz,hedef:h,yon:h>v?'yukari':'asagi',kur:v,z:Date.now()})}
+  if(sorun.length)alert(sorun.join('\n')+(yeni.length?'\n\nDiğerleri kuruldu.':''));if(!yeni.length)return;
+  const L=alOku();L.push(...yeni);alYaz(L);kut.forEach(i=>i.value='');alListeCiz();alEkranKilidi();
   try{if(window.Notification&&Notification.permission==='default')Notification.requestPermission()}catch(_){}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){alEkranKilidi();alKontrol()}});
 setInterval(alKontrol,60e3);alSayac();setTimeout(alKontrol,3000);
