@@ -374,7 +374,16 @@ function guc(o1,ox,o2){ // POWER: sum((1/o)^c)=1, Newton
 function olayDoldur(S,i,e){const hh=S[4*i],ha=S[4*i+1],fh=S[4*i+2],fa=S[4*i+3],iy=Math.sign(hh-ha),ms=Math.sign(fh-fa),y2=fh+fa-hh-ha;
   e[0]=fh>fa;e[1]=fh===fa;e[2]=fh<fa;e[3]=hh+ha>=1;e[4]=hh+ha>=2;e[5]=fh+fa>=3;e[6]=fh+fa>=4;e[7]=fh>0&&fa>0;
   e[8]=iy<0&&ms>0;e[9]=iy>0&&ms<0;e[10]=fh+fa>=6;e[11]=y2>=1;e[12]=y2>=2;e[13]=iy>0&&ms===0;e[14]=iy<0&&ms===0}
+// 19.12.2026: filtrelemede 2015 öncesi maçlar ve hazırlık/friendly maçları kullanılmaz (V3 havuzu, Radar, Chrono-X ikizleri)
+const HARIC_TARIH=16436,HAZIRLIK_RE=/haz[ıi]rl[ıi]k|friendl|özel maç|ozel mac/i;
+const b365Ac=X=>typeof N!=='undefined'&&X.n>=N&&KAYNAK==='b'&&X===D&&!!LIG;
+function haricMaske(X){const ligVar=Array.isArray(X.ligDizi)||b365Ac(X);
+  if(X._haric&&(X._haric.ligli||!ligVar))return X._haric.m;
+  const n=X.n,m=new Uint8Array(n),L=Array.isArray(X.ligDizi)?X.ligDizi:b365Ac(X)?ligDizi(X):null;let say=0;
+  for(let i=0;i<n;i++){const t=X.dt?X.dt[i]:0;if((t&&t<HARIC_TARIH)||(L&&L[i]&&HAZIRLIK_RE.test(L[i]))){m[i]=1;say++}}
+  X._haric={m,ligli:!!L,say};if(X.v4&&!X.v4.ligli&&L)X.v4=null;if(X._cx&&!X._cx.ligli&&L)X._cx=null;return m}
 function v4Hazirla(X){
+  const HX=haricMaske(X);
   if(X.v4)return X.v4;const n=X.n,S=X.S,a1=new Float64Array(n),a2=new Float64Array(n),z=new Float64Array(n),gecerli=new Uint8Array(n);
   let tmax=0;const yaslar=[];for(let i=0;i<n;i++)if(X.dt[i]>tmax)tmax=X.dt[i];
   for(let i=0;i<n;i++)if(X.dt[i])yaslar.push((tmax-X.dt[i])/365.25);
@@ -382,13 +391,13 @@ function v4Hazirla(X){
   const e=new Uint8Array(OLN),G=new Float64Array(OLN);let sh=0,sf=0,ng=0;
   for(let i=0;i<n;i++){
     const o1=Math.round(X.O[0][i]*100)/100,ox=Math.round(X.O[1][i]*100)/100,o2=Math.round(X.O[2][i]*100)/100;
-    if(!(o1>1&&ox>1&&o2>1))continue;
+    if(!(o1>1&&ox>1&&o2>1)||HX[i])continue;
     const p=guc(o1,ox,o2);a1[i]=Math.log(p[0]/p[1]);a2[i]=Math.log(p[2]/p[1]);
     const yas=X.dt[i]?(tmax-X.dt[i])/365.25:med;z[i]=Math.pow(0.5,yas/V4.YARI_OMUR_YIL);
     gecerli[i]=1;ng++;olayDoldur(S,i,e);for(let k=0;k<OLN;k++)G[k]+=e[k];
     sh+=S[4*i]+S[4*i+1];sf+=S[4*i+2]+S[4*i+3]}
   for(let k=0;k<OLN;k++)G[k]/=ng||1;
-  return X.v4={a1,a2,z,gecerli,genel:G,ht_oran:sf>0?sh/sf:0.44,iyGenel:{}}}
+  return X.v4={a1,a2,z,gecerli,genel:G,ht_oran:sf>0?sh/sf:0.44,iyGenel:{},ligli:X._haric.ligli}}
 // ---- Dixon-Coles
 const LGAM=Array.from({length:13},(_,j)=>{let s=0;for(let k=2;k<=j;k++)s+=Math.log(k);return s});
 function skorMatrisi(lh,la,rho=V4.DC_RHO){const N=V4.SKOR_N,M=new Float64Array(N*N);let s=0;
@@ -685,6 +694,7 @@ async function run(){
       X=D3;ad=MODE===1?'İddaa kapanış':'İddaa açılış';INFOI='Yerel Oran Hafızası · iddaa kapanış · '+D3.n.toLocaleString('tr-TR')+' maç';bilgi();
     }else if(MODE===1){if(!D2){D2=await loadDB(DB2,DN2,N2);if(EK.length)D2=ekle(D2,EK,11)}X=D2;ad=KAYNAK_AD[KAYNAK]+' kapanış'}
     else{X=D;ad=KAYNAK_AD[KAYNAK]+' açılış'}
+    if(KAYNAK==='b'&&X===D)try{await ligYukle()}catch(_){}
     let canli=null;
     if(MODE===2){const raw=$('#iy').value.trim().replace(/[:–]/g,'-').match(/^(\d{1,2})\s*-\s*(\d{1,2})$/);if(raw)canli=[+raw[1],+raw[2]];else ad+=' (İY skoru girilmedi, maç öncesi)'}
     let lr=null;if(ligAktif()){lr=await ligHazirla(X);if(!lr.hata){X=lr.X;ad+=' · 🏟️ '+lr.lk}}
@@ -906,9 +916,9 @@ const cxShinHizli=(a,b,c)=>{const q1=1/a,qx=1/b,q2=1/c,Bs=q1+qx+q2;let lo=0,hi=0
   for(let i=0;i<30;i++){const z=(lo+hi)/2,f=v=>(Math.sqrt(z*z+4*(1-z)*v*v/Bs)-z)/(2*(1-z));p1=f(q1);px=f(qx);p2=f(q2);if(p1+px+p2<1)hi=z;else lo=z}
   const t=p1+px+p2;return[p1/t,px/t,p2/t]};
 function cxNokta(p){const{B,lh,la}=cxKova(),k=Math.min(B-1,Math.floor(p[0]*B))*B+Math.min(B-1,Math.floor(p[2]*B)),lg=x=>Math.log(x/(1-x));return[Math.log(lh[k]),Math.log(la[k]),lg(Math.min(Math.max(p[1],1e-4),1-1e-4))]}
-function cxArsiv(X){if(X._cx&&X._cx.n===X.n)return X._cx;const n=X.n,A=new Float32Array(n),Bv=new Float32Array(n),C=new Float32Array(n),ok=new Uint8Array(n);
-  for(let i=0;i<n;i++){const a=X.O[0][i],b=X.O[1][i],c=X.O[2][i];if(!(a>1.01&&b>1.01&&c>1.01))continue;const v=cxNokta(cxShinHizli(a,b,c));A[i]=v[0];Bv[i]=v[1];C[i]=v[2];ok[i]=1}
-  return X._cx={n,A,B:Bv,C,ok}}
+function cxArsiv(X){const HX=haricMaske(X);if(X._cx&&X._cx.n===X.n)return X._cx;const n=X.n,A=new Float32Array(n),Bv=new Float32Array(n),C=new Float32Array(n),ok=new Uint8Array(n);
+  for(let i=0;i<n;i++){const a=X.O[0][i],b=X.O[1][i],c=X.O[2][i];if(!(a>1.01&&b>1.01&&c>1.01)||HX[i])continue;const v=cxNokta(cxShinHizli(a,b,c));A[i]=v[0];Bv[i]=v[1];C[i]=v[2];ok[i]=1}
+  return X._cx={n,A,B:Bv,C,ok,ligli:X._haric.ligli}}
 function cxIkiz(X,o){ // V2 + Chrono-X tek çatıda: V2'nin dinamik oran bandı (gerekirse x1.5 genişler) → bant içinde Chrono-X uzayında
   // (ev/dep gol beklentisi + beraberlik olasılığı) mesafe ÷ V2 zaman ağırlığı → en yakın 15/20 maç (V2 kuralı), eşitlikte yeni maç önce
   const n=X.n,Z=cxArsiv(X),[o1,ox,o2]=o,[fh0,fd0,fa0]=v2Filtre(o1,ox,o2);
@@ -1151,6 +1161,7 @@ async function radarHazirla(){
   if(KAYNAK!=='i'&&B.maclar.length&&!B.maclar.some(m=>m.acilis))return{hata:WARN('🛰️ '+KAYNAK_AD[KAYNAK]+' oranları şu an otomatik gelmiyor, maçlar oransız listeleniyor. Radar için üstten <b>İddaa</b> kaynağını seç.')};
   const anahtar=KAYNAK+'|'+B.tarih;let R=RADAR_ON[anahtar];
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
+    if(KAYNAK==='b')try{await ligYukle()}catch(_){}
     let X;if(KAYNAK==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}X=D4;INFOI='Yerel Oran Hafızası · iddaa açılış · '+D4.n.toLocaleString('tr-TR')+' maç';bilgi()}else X=D;
     const H=v4Hazirla(X),d2=new Float64Array(X.n),tmp=new Float64Array(X.n),e=new Uint8Array(OLN),L=[];
     const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
