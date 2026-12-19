@@ -128,7 +128,7 @@ export async function iddaaCalis(kok, now = Date.now()) {
         if (x.ms) { m.ac = m.ac || x.ms; m.gu = x.ms; m.guZ = now; }
         if (x.au) { m.acAU = m.acAU || x.au; m.guAU = x.au; }
         if (x.kg) { m.acKG = m.acKG || x.kg; m.guKG = x.kg; }
-        if (x.iy05) m.guI05 = x.iy05; if (x.iy15) m.guI15 = x.iy15; // oran alarmı için güncel İY alt/üst
+        if (durum.kaynak === 'Nesine') { m.guI05 = x.iy05 || null; m.guI15 = x.iy15 || null; } // oran alarmı için güncel İY alt/üst
       }
       durum.son = now; indirildi = true;
     } catch (e) { hata = String(e.message || e); if (/Maçkolik HTTP (403|429)/.test(hata)) { durum.yavasBitis = now + 3 * 3600e3; hata += ' (yavaş mod 3 saat)'; } }
