@@ -916,7 +916,7 @@ function cxIkizKart(X,o){const IK=cxIkiz(X,o),L=IK.L,S=X.S,iyL=[],msL=[];let row
   const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
   return{iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),html:nl?`<div class="card"><div class="mut">İKİZ MAÇLAR · V2 + Chrono-X (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${rows}</table></div>
 <div class="card"><div class="g">${col('İY skor olasılığı',skorK(iyL))}${col('MS skor olasılığı',skorK(msL))}</div>
-<div class="mut" style="margin-top:6px">V2 + Chrono-X: V2 oran bandındaki ${IK.havuz.toLocaleString('tr-TR')} maç${IK.carpan>1?` (bant x${IK.carpan.toFixed(1)} genişletildi)`:''} içinden, gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç (yakın tarih öncelikli). Skor olasılığı bu listeden.</div></div>`:''}}
+<div class="mut tg-gizle" style="margin-top:6px">V2 + Chrono-X: V2 oran bandındaki ${IK.havuz.toLocaleString('tr-TR')} maç${IK.carpan>1?` (bant x${IK.carpan.toFixed(1)} genişletildi)`:''} içinden, gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç (yakın tarih öncelikli). Skor olasılığı bu listeden.</div></div>`:''}}
 function chronoPanel(X,o,etiket,kapanis){
   const r=chronoHesapla(o,kapanis),{m,kal}=r,B={...CHRONO.base,...(kapanis?{'6':CHRONO.baseK6}:{})};
   const oran={...m,t21:kal.t21,alti:kal.alti};
@@ -933,12 +933,12 @@ function chronoPanel(X,o,etiket,kapanis){
   return`<div class="card"><div class="mut">⏱️ Chrono-X · ${esc(etiket)}</div>
 <div class="mut">Shin olasılık → 1: %${(r.p[0]*100).toFixed(0)} X: %${(r.p[1]*100).toFixed(0)} 2: %${(r.p[2]*100).toFixed(0)} · Beklenen gol ${r.lh.toFixed(2)}-${r.la.toFixed(2)}</div>
 <div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
-<div class="mut" style="margin-top:6px">Maç 5'er dakikalık dilimlerle simüle edilir; gol hızı skora, dakikaya ve takım gücüne göre değişir.</div></div>
+<div class="mut tg-gizle" style="margin-top:6px">Maç 5'er dakikalık dilimlerle simüle edilir; gol hızı skora, dakikaya ve takım gücüne göre değişir.</div></div>
 <div class="card"><div class="mut">🎯 SÜRPRİZ RADARI · Chrono-X</div><table><tr><th>Olay</th><th>Tahmin</th><th>Genel</th><th>Kat</th></tr>${radar}</table>
-<div class="mut" style="margin-top:6px">2/1 ve 6+ kalibrasyon denkleminden. Geriye dönük testte ilk %5'te ${kapanis?'(kapanış oranlarıyla) 2/1 ≈ %5.5, 6+ ≈ %24':'2/1 ≈ %6, 6+ ≈ %19'} isabet.</div></div>
-${iymsKart(r.HF,v2GenelHF(X),0,'Chrono-X')}
+<div class="mut tg-gizle" style="margin-top:6px">2/1 ve 6+ kalibrasyon denkleminden. Geriye dönük testte ilk %5'te ${kapanis?'(kapanış oranlarıyla) 2/1 ≈ %5.5, 6+ ≈ %24':'2/1 ≈ %6, 6+ ≈ %19'} isabet.</div></div>
+${iymsKart(r.HF,v2GenelHF(X),0,'Chrono-X').replace('<div class="card"','<div class="card tg-gizle"')}
 ${ikiz}
-<div class="card"><div class="mut">⏱️ CHRONO-X SKOR OLASILIĞI (simülasyondan)</div>${skT}</div>`}
+<div class="card tg-gizle"><div class="mut">⏱️ CHRONO-X SKOR OLASILIĞI (simülasyondan)</div>${skT}</div>`}
 
 /* ---------- 🎯 Reversal v2 · Bant filtresi (v68 REVERSAL PRO v2, Python'dan birebir) ---------- */
 let AC_GORUS='h',KP_GORUS='c';
