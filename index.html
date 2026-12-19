@@ -1287,6 +1287,8 @@ setInterval(alKontrol,60e3);alSayac();setTimeout(alKontrol,3000);
    Eşikler Bwin arşivinde 2024–2026 (922 gün) walk-forward testiyle seçildi; site Chrono-X ölçeğine çevrildi.
    Testte: 6+ ≈ %28 (sabah) / %30 (kapanış onaylı), 2/1 ≈ %4.6, 1/2 ≈ %3.8 / %4.8. veri/secki.mjs aynı eşikleri buradan okur. */
 const SECKI_ESIK={sabah:{alti:3.45,t21:1.55,t12:2.0},kapanis:{alti:3.5,t21:1.5,t12:1.9}};
+// Seçkiye girmeyenler: kadın/genç/rezerv maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar (amatör kupa eşleşmeleri)
+const SECKI_UYGUN=(ev,dep,lig,o)=>!(RD_DIS.test(lig||'')||/\((K|W|U\d{2})\)|\bU\d{2}\b|Kadın|Women|Ladies/i.test((ev||'')+' '+(dep||'')+' '+(lig||''))||HAZIRLIK_RE.test(lig||'')||Math.min(+o[0],+o[2])<1.10);
 let SECKI_KARNE=null,SECKI_KZ=0;
 async function seckiKarne(){if(SECKI_KARNE&&Date.now()-SECKI_KZ<30*60e3)return SECKI_KARNE;try{const t=await veriTaban();const r=await fetch(t+'/secki_karne.json?v='+Math.floor(Date.now()/6e5),{cache:'no-store'});if(r.ok){SECKI_KARNE=await r.json();SECKI_KZ=Date.now()}}catch(_){}return SECKI_KARNE}
 function seckiKat(o,kap){const r=chronoHesapla(o.map(Number),kap),B=CHRONO.base,b6=kap?CHRONO.baseK6:B['6'];return{r,kat:{alti:r.kal.alti/b6,t21:r.kal.t21/B['21'],t12:r.m.t12/B['12']},p:{alti:r.kal.alti,t21:r.kal.t21,t12:r.m.t12}}}
@@ -1294,8 +1296,8 @@ async function radarSecki(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
   const B=radarGunu();if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
   const gor=new Set(),L=[],simdi=Date.now();
-  for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;if(HAZIRLIK_RE.test(m.lig||''))continue;
-    const a=m.ev+'|'+m.dep;if(gor.has(a))continue;gor.add(a);const s=seckiKat(m.acilis,false);L.push({...m,s})}
+  for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;if(!SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis))continue;
+    const a=m.ev+'|'+m.dep;if(gor.has(a))continue;gor.add(a);const s=seckiKat(m.acilis,false);L.push({...m,tarih:m.tarih||B.tarih,s})}
   const gun=String(B.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:L.length};
   if(!L.length)return WARN('Bugün açılış oranı olan maç yok.');
   const K=await seckiKarne(),kk=K&&K.kaynak&&K.kaynak[KAYNAK];
@@ -1305,8 +1307,8 @@ async function radarSecki(){
     const k=seckiKat(x.kapanis,true);return k.kat[ol]>=SECKI_ESIK.kapanis[ol]?'<span class="rd-ok">✅ onaylı</span>':'<span class="rd-no">❌ elendi</span>'};
   const sonuc=(x,ol)=>{const iy=skorAyir(x.iy),ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti')return`<span class="mut">${x.durum==='basladi'?'●':''}</span>`;const[a,b]=iy||[0,0],[c,d]=ms,y={t21:a<b&&c>d,t12:a>b&&c<d,alti:c+d>=6}[ol];return`<span class="${y?'rd-ok':'rd-no'}">${y?'✓':'✗'} ${esc(x.ms)}</span>`};
   let h=`<div class="card rd-bas"><div class="mut">💎 GÜNÜN SEÇKİSİ · ${KAYNAK_AD[KAYNAK]} · ${gun} · ${L.length} maç tarandı</div>
-<div class="mut" style="margin-top:4px">Sadece Chrono-X'in çok güçlü sinyal verdiği maçlar. Sabah açılış oranıyla seçilir; maça 10 dk kala kapanış oranıyla yeniden kontrol edilir (✅ onaylı / ❌ elendi). Liste boş kalabilir, bu normaldir.</div></div>`;
-  for(const[ol,ad,ik,test]of[['alti','6+ GOL','🔥','testte ≈ %28, onaylıda ≈ %30'],['t21','İY/MS 2/1','🔄','testte ≈ %4.6 (genel %2.6)'],['t12','İY/MS 1/2','🔃','testte ≈ %3.8, onaylıda ≈ %4.8 (genel %2.1)']]){
+<div class="mut" style="margin-top:4px">Sadece Chrono-X'in çok güçlü sinyal verdiği maçlar (kadın/genç maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar hariç). Sabah açılış oranıyla seçilir; maça 10 dk kala kapanış oranıyla yeniden kontrol edilir (✅ onaylı / ❌ elendi). Liste boş kalabilir, bu normaldir.</div></div>`;
+  for(const[ol,ad,ik,test]of[['alti','6+ GOL','🔥','testte ≈ %24 (genel %7.4)'],['t21','İY/MS 2/1','🔄','testte ≈ %4.6 (genel %2.6)'],['t12','İY/MS 1/2','🔃','testte ≈ %3.8, onaylıda ≈ %4.8 (genel %2.1)']]){
     const S=L.filter(x=>x.s.kat[ol]>=SECKI_ESIK.sabah[ol]).sort((a,b)=>b.s.kat[ol]-a.s.kat[ol]);
     const z=kk&&kk[ol];
     h+=`<div class="card"><div class="rd-ttl">${ik} ${ad} · ${S.length} maç <span class="mut" style="font-weight:400">· eşik ${SECKI_ESIK.sabah[ol]}x · ${test}</span></div>

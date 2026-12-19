@@ -10,8 +10,9 @@ function chronoYukle() {
   const k = s.indexOf('const SECKI_ESIK='), l = s.indexOf(';', k);
   const a = s.indexOf('const RD_DIS'), b = s.indexOf('\n', s.indexOf('const ligUygun', a));
   const h = s.indexOf('const HARIC_TARIH='), h2 = s.indexOf(';', h);
-  if (i < 0 || j < 0 || k < 0 || a < 0 || h < 0) throw new Error('Chrono-X / lig kodu index.html içinde bulunamadı');
-  return new Function(s.slice(i, j) + '\n' + s.slice(k, l + 1) + '\n' + s.slice(a, b) + '\n' + s.slice(h, h2 + 1) + '\nreturn {chronoHesapla, CHRONO, SECKI_ESIK, ligUygun, HAZIRLIK_RE};')();
+  const u = s.indexOf('const SECKI_UYGUN='), u2 = s.indexOf('\n', u);
+  if (i < 0 || j < 0 || k < 0 || a < 0 || h < 0 || u < 0) throw new Error('Chrono-X / lig kodu index.html içinde bulunamadı');
+  return new Function(s.slice(i, j) + '\n' + s.slice(k, l + 1) + '\n' + s.slice(a, b) + '\n' + s.slice(h, h2 + 1) + '\n' + s.slice(u, u2) + '\nreturn {chronoHesapla, CHRONO, SECKI_ESIK, ligUygun, HAZIRLIK_RE, SECKI_UYGUN};')();
 }
 
 const BURO = { b: null, w: 'bw', f: 'bf', p: 'pn', c: 'cr' };
@@ -34,10 +35,10 @@ export async function seckiCalis(kok) {
   const gunler = fs.readdirSync(kv).map(f => (f.match(/^gun_(\d{4}-\d{2}-\d{2})\.json$/) || [])[1]).filter(d => d && d < bugun).sort().slice(-30);
   let yeni = 0;
   for (const d of gunler) {
-    const hedef = path.join(kv, `secki_gun_${d}.json`); if (fs.existsSync(hedef)) continue;
+    const hedef = path.join(kv, `secki_gun_${d}.json`); if (fs.existsSync(hedef) && JSON.parse(fs.readFileSync(hedef, 'utf8')).v === 2) continue;
     const sonuc = {};
-    const ekle = (k, ac, kp, iy, ms) => {
-      const a = skor(iy), b = skor(ms); if (!a || !b) return;
+    const ekle = (k, ac, kp, iy, ms, ev, dep, lig) => {
+      const a = skor(iy), b = skor(ms); if (!a || !b || !C.SECKI_UYGUN(ev, dep, lig, ac)) return;
       const y = { t21: a[0] < a[1] && b[0] > b[1], t12: a[0] > a[1] && b[0] < b[1], alti: b[0] + b[1] >= 6 };
       const s = seckiDegerlendir(C, ac, kp), R = sonuc[k] || (sonuc[k] = {});
       for (const ol of ['t21', 't12', 'alti']) {
@@ -50,21 +51,21 @@ export async function seckiCalis(kok) {
       const g = JSON.parse(fs.readFileSync(path.join(kv, `gun_${d}.json`), 'utf8')).m || {};
       for (const m of Object.values(g)) {
         if (m.st !== 'bitti' || m.iptal || C.HAZIRLIK_RE.test((m.c || '') + ' ' + (m.l || ''))) continue;
-        for (const [k, alan] of Object.entries(BURO)) { const x = alan ? m[alan] : m; if (x && x.ac) ekle(k, x.ac, x.kp, m.iy, m.ms); }
+        for (const [k, alan] of Object.entries(BURO)) { const x = alan ? m[alan] : m; if (x && x.ac) ekle(k, x.ac, x.kp, m.iy, m.ms, m.h, m.a, m.l); }
       }
     } catch {}
     try {
       const g = JSON.parse(fs.readFileSync(path.join(kv, `iddaa_gun_${d}.json`), 'utf8')).m || {};
-      for (const m of Object.values(g)) if (m.bitti && m.ac && C.ligUygun(m.lig || '') && !C.HAZIRLIK_RE.test(m.lig || '')) ekle('i', m.ac, m.kp, m.iy, m.ms); // sitedeki iddaa Radar lig kuralı
+      for (const m of Object.values(g)) if (m.bitti && m.ac && C.ligUygun(m.lig || '') && !C.HAZIRLIK_RE.test(m.lig || '')) ekle('i', m.ac, m.kp, m.iy, m.ms, m.ev, m.dep, m.lig); // sitedeki iddaa Radar lig kuralı
     } catch {}
-    fs.writeFileSync(hedef, JSON.stringify(sonuc)); yeni++;
+    fs.writeFileSync(hedef, JSON.stringify({ v: 2, ...sonuc })); yeni++;
   }
   // son 30 günün toplamı
   const karne = { guncel: new Date().toISOString(), gunler: [], kaynak: {} };
   for (const d of gunler) {
     const f = path.join(kv, `secki_gun_${d}.json`); if (!fs.existsSync(f)) continue; karne.gunler.push(d);
     const s = JSON.parse(fs.readFileSync(f, 'utf8'));
-    for (const [k, R] of Object.entries(s)) for (const [ol, z] of Object.entries(R)) {
+    for (const [k, R] of Object.entries(s)) if (k !== 'v') for (const [ol, z] of Object.entries(R)) {
       const T = ((karne.kaynak[k] ||= {})[ol] ||= { sabah: [0, 0], onayli: [0, 0], tum: [0, 0] });
       for (const a of ['sabah', 'onayli', 'tum']) { T[a][0] += z[a][0]; T[a][1] += z[a][1]; }
     }
