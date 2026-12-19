@@ -40,6 +40,34 @@ export function ayikla(html) {
   return out.filter(x => x.ev && x.dep && x.ko);
 }
 
+// Nesine herkese açık iddaa bülteni (resmî iddaa kodları ve oranları; Maçkolik ile aynı kodlar).
+// 19.12.2026: Maçkolik iddaa sayfası sunucumuza 403 verdiği için birincil kaynak Nesine, Maçkolik yedek.
+const NESINE = 'https://cdnbulten.nesine.com/api/bulten/getprebultenfull';
+// Nesine lig adı -> sitedeki (Maçkolik) "Ülke - Lig" biçimi (Radar lig filtresi bu biçimi bekliyor)
+const NS_LIG = { 'Türkiye Süper Ligi': 'Türkiye - Süper Lig', 'Türkiye 1. Lig': 'Türkiye - TFF 1. Lig', 'Almanya Bundesliga 2': 'Almanya - 2. Bundesliga',
+  'Hollanda 1. Lig': 'Hollanda - 2. Lig', 'Portekiz Premier Lig': 'Portekiz - Primeira Liga', 'Belçika Pro Lig': 'Belçika - 1. Lig A', 'Japonya J Ligi': 'Japonya - Japon 1. Ligi',
+  'Macaristan 1. Ligi': 'Macaristan - NB I', 'Avustralya A-Ligi': 'Avustralya - A Lig' };
+const NS_COK = ['Güney Kore', 'Suudi Arabistan', 'Kuzey İrlanda', 'Güney Afrika', 'Bosna Hersek', 'Hong Kong', 'El Salvador', 'Çek Cumhuriyeti', 'Birleşik Arap Emirlikleri', 'Afrika (CAF)'];
+export function nesineLig(n) {
+  n = String(n || '').trim(); if (!n) return ''; if (NS_LIG[n]) return NS_LIG[n];
+  const c = NS_COK.find(x => n.startsWith(x + ' ')); if (c) return c + ' - ' + n.slice(c.length + 1);
+  const i = n.indexOf(' '); return i > 0 ? n.slice(0, i) + ' - ' + n.slice(i + 1) : n;
+}
+export function nesineAyikla(j) {
+  const lig = new Map((j?.sg?.LA || []).map(l => [String(l.LID), l.N]));
+  const out = [];
+  for (const e of j?.sg?.EA || []) {
+    if (e.TYPE !== 1 || !e.MA || !e.MA.length || !e.HN || !e.AN || !e.ESD) continue;
+    const pz = (id, sov) => { const m = e.MA.find(x => x.MTID === id && (sov == null || x.SOV === sov)); if (!m) return null; const o = n => num((m.OCA.find(x => x.N === n) || {}).O); return o; };
+    const ms = pz(1), au = pz(12, 2.5), kg = pz(38);
+    const v = (f, ns) => { if (!f) return null; const a = ns.map(f); return a.every(Boolean) ? a : null; };
+    const ln = nesineLig(lig.get(String(e.LC)));
+    out.push({ kod: String(e.C), ko: e.ESD, ev: temiz(e.HN), dep: temiz(e.AN), lig: ln, kisa: ln,
+      ms: v(ms, [1, 2, 3]), au: v(au, [2, 1]), kg: v(kg, [1, 2]) }); // au = [Üst, Alt], kg = [Var, Yok]
+  }
+  return out;
+}
+
 // ---- takım adı eşleştirme
 const KATLA = { 'ş': 's', 'ı': 'i', 'ğ': 'g', 'ü': 'u', 'ö': 'o', 'ç': 'c', 'â': 'a', 'é': 'e', 'á': 'a', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ñ': 'n', 'ã': 'a' };
 const DOLGU = new Set(['fc', 'sk', 'fk', 'ac', 'cf', 'sc', 'as', 'afc', 'club', 'kulubu', 'cd', 'ca', 'ud', 'rc', 'sv', 'vfb', 'vfl', 'tsg', 'bk', 'if', 'ff', 'de', 'la', 'the', 'united', 'city', 'utd', 'real', 'sporting', 'athletic', 'atletico', 'st', 'saint', 'al']);
@@ -72,16 +100,27 @@ export async function iddaaCalis(kok, now = Date.now()) {
   // ne zaman indirilecek: 10 dakikada bir; 15 dk içinde başlayacak maç varsa her turda
   // Maçkolik 403 (engel) verirse 3 saat boyunca yavaş mod: 25 dakikada bir + maça 15 dk kala, en sık 10 dakikada bir
   const yakin = hepsi().some(m => !m.kilit && m.ko - now <= 15 * 60e3 && m.ko > now - 5 * 60e3);
-  const yavas = now < (durum.yavasBitis || 0);
-  const aralik = yavas ? 25 * 60e3 : 9.5 * 60e3, enAz = yavas ? 9.5 * 60e3 : 0;
+  const yavas = now < (durum.yavasBitis || 0); // yalnız Maçkolik yedeği için
+  const aralik = 9.5 * 60e3, enAz = 0;
   let indirildi = false, hata = null;
   if (now - (durum.sonDeneme || 0) >= enAz && (now - durum.son >= aralik || yakin)) {
     durum.sonDeneme = now;
     try {
-      const r = await fetch(URL_, { headers: { 'user-agent': UA, 'accept-language': 'tr-TR,tr;q=0.9' } });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      const liste = ayikla(await r.text());
-      if (!liste.length) throw new Error('sayfada maç bulunamadı (yapı değişmiş olabilir)');
+      let liste = null;
+      try {
+        const r = await fetch(NESINE, { headers: { 'user-agent': 'PreCision-X veri (github actions)', accept: 'application/json' } });
+        if (!r.ok) throw new Error('Nesine HTTP ' + r.status);
+        liste = nesineAyikla(await r.json());
+        if (!liste.length) throw new Error('Nesine bülteninde maç bulunamadı');
+        durum.kaynak = 'Nesine';
+      } catch (eN) {
+        if (yavas) throw new Error(String(eN.message || eN) + ' · Maçkolik yedeği yavaş modda');
+        const r = await fetch(URL_, { headers: { 'user-agent': UA, 'accept-language': 'tr-TR,tr;q=0.9' } });
+        if (!r.ok) throw new Error(String(eN.message || eN) + ' · Maçkolik HTTP ' + r.status);
+        liste = ayikla(await r.text());
+        if (!liste.length) throw new Error('sayfada maç bulunamadı (yapı değişmiş olabilir)');
+        durum.kaynak = 'Maçkolik';
+      }
       for (const x of liste) {
         const t = istTarih(x.ko); if (!gunler[t]) gunler[t] = oku(`iddaa_gun_${t}.json`, null) || { tarih: t, m: {} };
         const g = gunler[t], m = g.m[x.kod] || (g.m[x.kod] = { kod: x.kod, d: t, s: istSaat(x.ko), ko: x.ko, ev: x.ev, dep: x.dep, lig: x.lig, kisa: x.kisa });
@@ -91,7 +130,7 @@ export async function iddaaCalis(kok, now = Date.now()) {
         if (x.kg) { m.acKG = m.acKG || x.kg; m.guKG = x.kg; }
       }
       durum.son = now; indirildi = true;
-    } catch (e) { hata = String(e.message || e); if (/HTTP 403|HTTP 429/.test(hata)) { durum.yavasBitis = now + 3 * 3600e3; hata += ' (yavaş mod 3 saat)'; } }
+    } catch (e) { hata = String(e.message || e); if (/Maçkolik HTTP (403|429)/.test(hata)) { durum.yavasBitis = now + 3 * 3600e3; hata += ' (yavaş mod 3 saat)'; } }
   }
   // kapanış kilidi: başlama saati geçince son görülen oran
   for (const m of hepsi()) if (!m.kilit && now >= m.ko) { m.kilit = 1; m.kp = m.gu || null; m.kpAU = m.guAU || null; m.kpKG = m.guKG || null; m.kZ = m.guZ || null; }
