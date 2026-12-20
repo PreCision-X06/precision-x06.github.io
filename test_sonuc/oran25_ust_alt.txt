@@ -1,0 +1,143 @@
+1X2 + 2.5 Alt/Üst testi — İdeal arşivi (Bet365 açılış), 633,544 maç; test 20,000 rastgele maç, havuz 613,544
+Küçük Brier/log-loss = iyi. "fark" = yeni yöntem - eski yöntem (negatif = yeni daha iyi), [%95 güven aralığı].
+ilk%5/ilk%10 = o olay için en yüksek tahmin verilen maçlarda gerçekleşme oranı (Radar mantığı).
+
+--- İY/MS 2/1  (genel oran %2.51)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.02563      +0.09%   3.70%   3.15%
+V3 + 2.5                    0.02563      +0.09%   3.50%   3.30%
+CX0 ham bant (bugün)        0.02579      -0.51%   3.30%   2.90%
+V3 + Üst + Alt              0.02563      +0.09%   3.50%   3.20%
+CX2 olasılık + 2.5          0.02580      -0.57%   3.70%   3.30%
+CX3 olas. + Üst + Alt       0.02582      -0.62%   3.00%   3.05%
+   fark V3 + 2.5 vs V3 (1X2): -0.000001 [-0.000017,+0.000016]
+   fark V3 + Üst + Alt vs V3 (1X2): -0.000001 [-0.000017,+0.000015]
+   fark V3 + Üst + Alt vs V3 + 2.5: +0.000000 [-0.000002,+0.000002]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): +0.000028 [-0.000058,+0.000106]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.000012 [-0.000035,+0.000057]
+
+--- İY/MS 1/2  (genel oran %2.02)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.01764      +0.26%   3.20%   3.35%
+V3 + 2.5                    0.01763      +0.28%   2.50%   2.85%
+CX0 ham bant (bugün)        0.01780      -0.69%   2.10%   2.05%
+V3 + Üst + Alt              0.01763      +0.29%   2.80%   2.85%
+CX2 olasılık + 2.5          0.01780      -0.69%   1.90%   2.40%
+CX3 olas. + Üst + Alt       0.01783      -0.86%   1.80%   1.95%
+   fark V3 + 2.5 vs V3 (1X2): -0.000004 [-0.000016,+0.000010]
+   fark V3 + Üst + Alt vs V3 (1X2): -0.000005 [-0.000019,+0.000009]
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000002 [-0.000003,+0.000001]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): +0.000030 [-0.000039,+0.000100]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.000031 [-0.000010,+0.000077]
+
+--- 6+ gol  (genel oran %6.56)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.05832      +2.29%  16.50%  14.60%
+V3 + 2.5                    0.05800      +2.84%  19.90%  16.20%
+CX0 ham bant (bugün)        0.05946      +0.39%  12.30%  10.30%
+V3 + Üst + Alt              0.05799      +2.85%  20.10%  16.35%
+CX2 olasılık + 2.5          0.05903      +1.11%  14.50%  11.95%
+CX3 olas. + Üst + Alt       0.05902      +1.13%  13.80%  12.25%
+   fark V3 + 2.5 vs V3 (1X2): -0.000328 [-0.000482,-0.000175] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.000335 [-0.000503,-0.000167] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000007 [-0.000029,+0.000012]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.000439 [-0.000698,-0.000218] ✔ anlamlı iyi
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: -0.000012 [-0.000122,+0.000103]
+
+--- MS 2.5 Üst  (genel oran %50.49)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.24381      +2.47%  67.70%  66.10%
+V3 + 2.5                    0.24164      +3.34%  70.40%  67.40%
+CX0 ham bant (bugün)        0.24708      +1.16%  64.40%  61.55%
+V3 + Üst + Alt              0.24159      +3.35%  70.30%  67.70%
+CX2 olasılık + 2.5          0.24631      +1.47%  64.20%  62.15%
+CX3 olas. + Üst + Alt       0.24616      +1.53%  62.80%  61.65%
+   fark V3 + 2.5 vs V3 (1X2): -0.002171 [-0.002764,-0.001590] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.002215 [-0.002829,-0.001594] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000044 [-0.000089,-0.000003] ✔ anlamlı iyi
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.000921 [-0.001822,-0.000171] ✔ anlamlı iyi
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: -0.000151 [-0.000659,+0.000311]
+
+--- KG Var  (genel oran %51.11)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.24798      +0.79%  60.40%  58.85%
+V3 + 2.5                    0.24686      +1.24%  62.70%  60.60%
+CX0 ham bant (bugün)        0.25062      -0.27%  52.70%  52.30%
+V3 + Üst + Alt              0.24686      +1.24%  62.20%  60.80%
+CX2 olasılık + 2.5          0.24973      +0.09%  57.20%  55.75%
+CX3 olas. + Üst + Alt       0.24979      +0.06%  55.10%  54.95%
+   fark V3 + 2.5 vs V3 (1X2): -0.001119 [-0.001531,-0.000696] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.001122 [-0.001546,-0.000699] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000003 [-0.000036,+0.000028]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.000822 [-0.001675,-0.000003] ✔ anlamlı iyi
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.000069 [-0.000419,+0.000563]
+
+--- İY 1.5 Üst  (genel oran %33.44)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.21918      +1.41%  49.50%  45.20%
+V3 + 2.5                    0.21831      +1.81%  49.00%  45.85%
+CX0 ham bant (bugün)        0.22131      +0.46%  44.80%  40.40%
+V3 + Üst + Alt              0.21830      +1.81%  48.70%  46.10%
+CX2 olasılık + 2.5          0.22092      +0.63%  43.60%  42.15%
+CX3 olas. + Üst + Alt       0.22124      +0.49%  43.00%  40.45%
+   fark V3 + 2.5 vs V3 (1X2): -0.000870 [-0.001239,-0.000455] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.000885 [-0.001272,-0.000456] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000015 [-0.000050,+0.000023]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.000067 [-0.000842,+0.000778]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.000323 [-0.000111,+0.000741]
+
+--- İY 2-1/1-2/2-2  (genel oran %6.69)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                    0.06402      +0.22%  10.00%   9.10%
+V3 + 2.5                    0.06393      +0.35%  10.10%   9.25%
+CX0 ham bant (bugün)        0.06443      -0.43%   7.80%   7.50%
+V3 + Üst + Alt              0.06393      +0.36%  10.10%   9.20%
+CX2 olasılık + 2.5          0.06447      -0.49%   8.50%   7.70%
+CX3 olas. + Üst + Alt       0.06449      -0.52%   8.10%   7.75%
+   fark V3 + 2.5 vs V3 (1X2): -0.000081 [-0.000142,-0.000019] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.000088 [-0.000149,-0.000022] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: -0.000007 [-0.000013,+0.000000]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): +0.000057 [-0.000162,+0.000279]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.000024 [-0.000107,+0.000156]
+
+--- İY/MS 9lu  (taban log-loss 1.9412)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                    1.86132  31.46%  65.20%
+V3 + 2.5                    1.85982  31.53%  65.44%
+CX0 ham bant (bugün)        1.92004  29.76%  61.86%
+V3 + Üst + Alt              1.85992  31.54%  65.40%
+CX2 olasılık + 2.5          1.91683  29.89%  62.02%
+CX3 olas. + Üst + Alt       1.91630  29.90%  61.88%
+   fark V3 + 2.5 vs V3 (1X2): -0.00150 [-0.00257,-0.00050] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.00141 [-0.00251,-0.00036] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: +0.00009 [-0.00007,+0.00025]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.00374 [-0.00879,+0.00052]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: -0.00053 [-0.00330,+0.00234]
+
+--- MS skor  (taban log-loss 3.0026)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                    2.89578  12.19%  33.01%
+V3 + 2.5                    2.88537  12.29%  33.67%
+CX0 ham bant (bugün)        3.02245  10.76%  29.70%
+V3 + Üst + Alt              2.88565  12.31%  33.66%
+CX2 olasılık + 2.5          3.01093  10.87%  30.29%
+CX3 olas. + Üst + Alt       3.01168  10.91%  29.89%
+   fark V3 + 2.5 vs V3 (1X2): -0.01041 [-0.01305,-0.00803] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.01013 [-0.01295,-0.00778] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: +0.00028 [-0.00010,+0.00067]
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.01077 [-0.01778,-0.00242] ✔ anlamlı iyi
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: +0.00075 [-0.00356,+0.00495]
+
+--- İY skor  (taban log-loss 2.0202)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                    1.96783  31.18%  67.58%
+V3 + 2.5                    1.96461  31.18%  67.70%
+CX0 ham bant (bugün)        2.02559  30.34%  66.19%
+V3 + Üst + Alt              1.96487  31.16%  67.66%
+CX2 olasılık + 2.5          2.02511  30.43%  66.04%
+CX3 olas. + Üst + Alt       2.02374  30.39%  66.00%
+   fark V3 + 2.5 vs V3 (1X2): -0.00322 [-0.00477,-0.00160] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 (1X2): -0.00296 [-0.00456,-0.00126] ✔ anlamlı iyi
+   fark V3 + Üst + Alt vs V3 + 2.5: +0.00026 [+0.00002,+0.00049] ✘ anlamlı kötü
+   fark CX3 olas. + Üst + Alt vs CX0 ham bant (bugün): -0.00184 [-0.00713,+0.00309]
+   fark CX3 olas. + Üst + Alt vs CX2 olasılık + 2.5: -0.00137 [-0.00464,+0.00145]
