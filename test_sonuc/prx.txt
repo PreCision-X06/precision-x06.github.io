@@ -1,0 +1,134 @@
+Prx testi — Bet365 açılış arşivi (2015+), açılış+kapanış 1X2 ve açılış 2.5 olan 385,044 maç; test 20,000 rastgele maç
+Hepsi aynı çekirdek (V3: Gauss, HAVUZ_K=1500, zaman ağırlığı 8 yıl yarı ömür, m=30 yumuşatma). Küçük Brier/log-loss = iyi.
+
+--- İY/MS 2/1  (genel %2.51)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.02525      +0.10%   4.00%   4.10%
+V3 Plus (açılış 1X2+2.5)           0.02524      +0.13%   3.80%   3.70%
+Panorama (açılış+kapanış 1X2)      0.02525      +0.12%   3.60%   3.70%
+Prx (Panorama + açılış 2.5)        0.02524      +0.14%   3.40%   3.35%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000007 [-0.000024,+0.000009]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.000007 [-0.000016,+0.000004]
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.000005 [-0.000026,+0.000014]
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.000004 [-0.000019,+0.000013]
+
+--- İY/MS 1/2  (genel %2.07)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.01882      +0.32%   3.00%   3.10%
+V3 Plus (açılış 1X2+2.5)           0.01882      +0.33%   2.70%   3.35%
+Panorama (açılış+kapanış 1X2)      0.01881      +0.35%   3.10%   3.20%
+Prx (Panorama + açılış 2.5)        0.01881      +0.38%   4.00%   3.55%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000002 [-0.000017,+0.000011]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.000005 [-0.000013,+0.000003]
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.000006 [-0.000026,+0.000012]
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.000008 [-0.000022,+0.000005]
+
+--- 6+ gol  (genel %6.52)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.05761      +2.28%  16.10%  14.80%
+V3 Plus (açılış 1X2+2.5)           0.05740      +2.62%  18.10%  15.30%
+Panorama (açılış+kapanış 1X2)      0.05794      +1.71%  17.80%  14.65%
+Prx (Panorama + açılış 2.5)        0.05763      +2.24%  18.10%  15.60%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000204 [-0.000336,-0.000079] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.000311 [-0.000397,-0.000213] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): +0.000332 [+0.000143,+0.000508] ✘ anlamlı kötü
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.000224 [+0.000070,+0.000381] ✘ anlamlı kötü
+
+--- MS 2.5 Üst  (genel %50.23)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.24326      +2.70%  66.00%  64.55%
+V3 Plus (açılış 1X2+2.5)           0.24141      +3.44%  68.10%  67.40%
+Panorama (açılış+kapanış 1X2)      0.24449      +2.20%  66.40%  64.40%
+Prx (Panorama + açılış 2.5)        0.24191      +3.24%  68.40%  67.25%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.001855 [-0.002394,-0.001302] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.002589 [-0.003035,-0.002090] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): +0.001230 [+0.000557,+0.001901] ✘ anlamlı kötü
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.000496 [+0.000062,+0.000917] ✘ anlamlı kötü
+
+--- KG Var  (genel %51.16)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.24760      +0.88%  58.60%  59.70%
+V3 Plus (açılış 1X2+2.5)           0.24667      +1.26%  63.60%  61.30%
+Panorama (açılış+kapanış 1X2)      0.24830      +0.60%  57.60%  59.75%
+Prx (Panorama + açılış 2.5)        0.24748      +0.93%  62.30%  61.15%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000929 [-0.001341,-0.000513] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.000824 [-0.001109,-0.000505] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): +0.000708 [+0.000226,+0.001111] ✘ anlamlı kötü
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.000812 [+0.000428,+0.001134] ✘ anlamlı kötü
+
+--- İY 1.5 Üst  (genel %33.31)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.22027      +1.52%  48.10%  45.15%
+V3 Plus (açılış 1X2+2.5)           0.21962      +1.81%  48.50%  45.40%
+Panorama (açılış+kapanış 1X2)      0.22096      +1.21%  47.20%  45.10%
+Prx (Panorama + açılış 2.5)        0.21984      +1.71%  49.30%  46.50%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000652 [-0.001030,-0.000300] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.001120 [-0.001407,-0.000823] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): +0.000684 [+0.000129,+0.001152] ✘ anlamlı kötü
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.000217 [-0.000138,+0.000511]
+
+--- MS 1  (genel %43.34)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.21805     +11.23%  81.90%  76.80%
+V3 Plus (açılış 1X2+2.5)           0.21812     +11.20%  82.20%  76.30%
+Panorama (açılış+kapanış 1X2)      0.21604     +12.04%  83.40%  78.05%
+Prx (Panorama + açılış 2.5)        0.21704     +11.64%  82.70%  78.25%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): +0.000066 [-0.000111,+0.000259]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): +0.001002 [+0.000813,+0.001205] ✘ anlamlı kötü
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.002012 [-0.002914,-0.001088] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.001076 [-0.001954,-0.000162] ✔ anlamlı iyi
+
+--- MS X  (genel %25.70)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.18779      +1.61%  35.60%  34.40%
+V3 Plus (açılış 1X2+2.5)           0.18772      +1.64%  37.40%  34.70%
+Panorama (açılış+kapanış 1X2)      0.18811      +1.44%  35.20%  33.95%
+Prx (Panorama + açılış 2.5)        0.18791      +1.54%  35.40%  34.15%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.000071 [-0.000259,+0.000093]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.000202 [-0.000358,-0.000048] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): +0.000321 [+0.000020,+0.000627] ✘ anlamlı kötü
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.000190 [-0.000046,+0.000396]
+
+--- MS 2  (genel %30.96)
+yöntem                               Brier tabana göre   ilk%5  ilk%10
+V3 (açılış 1X2)                    0.19009     +11.03%  71.00%  62.35%
+V3 Plus (açılış 1X2+2.5)           0.19015     +11.00%  70.90%  62.70%
+Panorama (açılış+kapanış 1X2)      0.18864     +11.71%  70.50%  63.10%
+Prx (Panorama + açılış 2.5)        0.18945     +11.33%  70.00%  63.15%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): +0.000059 [-0.000101,+0.000232]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): +0.000813 [+0.000620,+0.001002] ✘ anlamlı kötü
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.001452 [-0.002260,-0.000710] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.000699 [-0.001533,+0.000023]
+
+--- İY/MS 9lu
+yöntem                            log-loss   ilk-1   ilk-3
+V3 (açılış 1X2)                    1.86292  31.03%  65.06%
+V3 Plus (açılış 1X2+2.5)           1.86203  31.23%  64.98%
+Panorama (açılış+kapanış 1X2)      1.85929  31.61%  65.41%
+Prx (Panorama + açılış 2.5)        1.86079  31.70%  65.52%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.00089 [-0.00184,+0.00010]
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): +0.00150 [+0.00073,+0.00232] ✘ anlamlı kötü
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.00363 [-0.00636,-0.00091] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.00124 [-0.00369,+0.00117]
+
+--- MS skor
+yöntem                            log-loss   ilk-1   ilk-3
+V3 (açılış 1X2)                    2.89648  12.85%  33.84%
+V3 Plus (açılış 1X2+2.5)           2.88862  12.86%  34.23%
+Panorama (açılış+kapanış 1X2)      2.88940  13.14%  33.82%
+Prx (Panorama + açılış 2.5)        2.88474  12.97%  34.22%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.00787 [-0.01032,-0.00515] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.00466 [-0.00615,-0.00287] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.00708 [-0.01140,-0.00357] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): -0.00388 [-0.00755,-0.00074] ✔ anlamlı iyi
+
+--- İY skor
+yöntem                            log-loss   ilk-1   ilk-3
+V3 (açılış 1X2)                    1.97339  31.44%  67.27%
+V3 Plus (açılış 1X2+2.5)           1.97020  31.46%  67.22%
+Panorama (açılış+kapanış 1X2)      1.97241  31.39%  67.17%
+Prx (Panorama + açılış 2.5)        1.97023  31.43%  67.08%
+   fark V3 Plus (açılış 1X2+2.5) vs V3 (açılış 1X2): -0.00319 [-0.00469,-0.00174] ✔ anlamlı iyi
+   fark Prx (Panorama + açılış 2.5) vs Panorama (açılış+kapanış 1X2): -0.00218 [-0.00312,-0.00105] ✔ anlamlı iyi
+   fark Panorama (açılış+kapanış 1X2) vs V3 (açılış 1X2): -0.00098 [-0.00337,+0.00120]
+   fark Prx (Panorama + açılış 2.5) vs V3 Plus (açılış 1X2+2.5): +0.00003 [-0.00197,+0.00210]
