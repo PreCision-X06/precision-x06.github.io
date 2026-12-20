@@ -738,12 +738,13 @@ function lg25(X){if(X._lg25)return X._lg25;const n=X.n,L=new Float64Array(n).fil
 function sk25(X,a1,a2,L,ok){if(X._sk25)return X._sk25;let m=0;const s=[0,0,0],s2=[0,0,0];
   for(let i=0;i<X.n;i++){if(!ok[i]||L[i]!==L[i])continue;m++;const v=[a1[i],a2[i],L[i]];for(let q=0;q<3;q++){s[q]+=v[q];s2[q]+=v[q]*v[q]}}
   const sd=s.map((x,q)=>Math.sqrt(Math.max(s2[q]/(m||1)-(x/(m||1))**2,1e-12)));return X._sk25=(sd[0]+sd[1])/2/sd[2]}
+function kKucuk(a,k){const x=Float64Array.from(a);let l=0,r=x.length-1;k--;while(r>l){const p=x[(l+r)>>1];let i=l,j=r;while(i<=j){while(x[i]<p)i++;while(x[j]>p)j--;if(i<=j){const t=x[i];x[i]=x[j];x[j]=t;i++;j--}}if(k<=j)r=j;else if(k>=i)l=i;else break}return x[k]} // k. en küçük (1 tabanlı)
 function v3PlusHesapla(X,o1,ox,o2,au){
   const H=v4Hazirla(X),S=X.S,n=X.n,L=lg25(X),[p1,pX,p2]=guc(o1,ox,o2),q1=Math.log(p1/pX),q2=Math.log(p2/pX),c25=sk25(X,H.a1,H.a2,L,H.gecerli),ql=lgt(guc2(au[0],au[1])[0]);
   const idx=[];for(let i=0;i<n;i++)if(H.gecerli[i]&&L[i]===L[i])idx.push(i);
   const m=idx.length;if(m<50)return null;
   const d2=new Float64Array(m);for(let j=0;j<m;j++){const i=idx[j],a=H.a1[i]-q1,b=H.a2[i]-q2,e=(L[i]-ql)*c25;d2[j]=a*a+b*b+e*e}
-  const k=Math.max(1,Math.min(X.havuzK||V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[k-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
+  const k=Math.max(1,Math.min(X.havuzK||V4.HAVUZ_K,m)),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kKucuk(d2,k)),V4.SIGMA_TABAN),s2=2*sigma*sigma;
   const w=new Float64Array(m),e=new Uint8Array(OLN),T=new Float64Array(OLN);let sw=0,sq=0;
   for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*H.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}
   if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=H.genel[q]});
@@ -774,7 +775,7 @@ function golDagilim(X,o,au){
   const idx=[];for(let i=0;i<n;i++)if(H.gecerli[i]&&(!au||L[i]===L[i]))idx.push(i);
   const m=idx.length;if(m<50)return null;
   const d2=new Float64Array(m);for(let j=0;j<m;j++){const i=idx[j],a=H.a1[i]-q1,b=H.a2[i]-q2,e=au?(L[i]-ql)*c25:0;d2[j]=a*a+b*b+e*e}
-  const k=Math.max(1,Math.min(V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[k-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
+  const k=Math.max(1,Math.min(V4.HAVUZ_K,m)),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kKucuk(d2,k)),V4.SIGMA_TABAN),s2=2*sigma*sigma;
   const yeni=()=>({T:new Float64Array(11),I:new Float64Array(7),E:new Float64Array(8),D:new Float64Array(8),kg:0}),W=yeni(),G=yeni();let sw=0,sq=0;
   const ekle=(A,i,w)=>{const ih=S[4*i],ia=S[4*i+1],fh=S[4*i+2],fa=S[4*i+3];A.T[Math.min(fh+fa,10)]+=w;A.I[Math.min(ih+ia,6)]+=w;A.E[Math.min(fh,7)]+=w;A.D[Math.min(fa,7)]+=w;if(fh>0&&fa>0)A.kg+=w};
   for(let j=0;j<m;j++){const i=idx[j],w=Math.exp(-d2[j]/s2)*H.z[i];ekle(G,i,1);if(!(w>0))continue;sw+=w;sq+=w*w;ekle(W,i,w)}
@@ -1431,7 +1432,10 @@ async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya
   if(!(await arsivSec(KAYNAK)))return null;
   if(kap){if(KAYNAK==='b'&&!D2){D2=await loadDB(DB2,DN2,N2);if(EK.length)D2=ekle(D2,EK,11)}return D2||null}
   return D}
+const SECKI_ON=new Map();
 async function seckiKat2(m,kap){ // 6+ / 2/1: V3 Plus ya da v68 V3 · 1/2: Chrono-X
+  const ak=[KAYNAK,kap?1:0,SECKI_YENI?1:0,(kap?m.kapanis:m.acilis).join(','),(m.acilisAltUst||[]).join(',')].join('|');if(SECKI_ON.has(ak))return SECKI_ON.get(ak);const sonuc=await seckiKat2_(m,kap);SECKI_ON.set(ak,sonuc);return sonuc}
+async function seckiKat2_(m,kap){
   const o=(kap?m.kapanis:m.acilis).map(Number),cx=seckiKat(o,kap);if(!SECKI_YENI)return{p:cx.p,kat:cx.kat,yontem:'Chrono-X',eski:1};const X=await seckiArsiv(kap);let r=null,yontem='Chrono-X';
   const au=!kap&&KAYNAK==='b'&&m.acilisAltUst&&m.acilisAltUst.length===2&&m.acilisAltUst.every(v=>+v>1.01)?m.acilisAltUst.map(Number):null;
   if(X){if(au&&X===D){await v25Yukle();r=v3PlusHesapla(X,o[0],o[1],o[2],au);if(r)yontem='V3 Plus'}if(!r){r=v4Hesapla(X,o[0],o[1],o[2]);if(r)yontem='V3'}}
