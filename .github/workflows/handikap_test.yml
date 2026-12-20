@@ -10,27 +10,25 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
         with: {node-version: 20}
-      - name: Canli kayit modulu denemesi (2 tur)
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Gecmis ilk yari istatistikleri (Flashscore, son 7 gun)
+        env: {GUN: '7', SURE_DK: '105'}
+        run: node veri/iy_gecmis.mjs
+      - name: Devre arasi testi
         run: |
-          rm -rf veri-dal/canli veri-dal/kv/canli_durum.json
-          node -e "import('./veri/canli.mjs').then(async m=>{console.log(JSON.stringify(await m.canliCalis('veri-dal')))})"
-          sleep 110
-          node -e "import('./veri/canli.mjs').then(async m=>{console.log(JSON.stringify(await m.canliCalis('veri-dal')))})"
-          mkdir -p test_sonuc
-          { ls -la veri-dal/canli; for f in veri-dal/canli/*.jsonl; do echo "== $f ($(wc -l < $f) satir)"; head -c 1500 $f; echo; done; } > test_sonuc/canli_kayit.txt
-          cat test_sonuc/canli_kayit.txt
+          pip install -q numpy scikit-learn
+          python arsiv/iy_analiz.py test_sonuc/iy_gecmis.jsonl
       - name: Sonuclari dala yaz
         if: always()
         run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add test_sonuc || true
-          git commit -m "canli kayit denemesi [skip ci]" || true
+          git commit -m "devre arasi testi [skip ci]" || true
           git push || true
