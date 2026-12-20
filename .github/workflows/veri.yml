@@ -35,6 +35,9 @@ jobs:
         env:
           # CortenScore'u yeniden acmak icin: CS_KAPALI'yi '0' yap ve asagidaki satirlarin basindaki # isaretlerini kaldir
           CS_KAPALI: '1'
+          # Seçki karnesi gece (03-07) sitenin V3 Plus koduyla, şifreli arşivleri açarak hesaplanır
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          NODE_OPTIONS: --max-old-space-size=5000
           # CS_KEY1: ${{ secrets.CS_KEY1 }}
           # CS_KEY2: ${{ secrets.CS_KEY2 }}
           # CS_KEY3: ${{ secrets.CS_KEY3 }}
