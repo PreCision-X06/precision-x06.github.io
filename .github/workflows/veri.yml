@@ -57,7 +57,7 @@ jobs:
                 git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push basarisiz"
               fi
             )
-            ARA=300; [ -f /tmp/px_yakin ] && ARA=60
+            ARA=300; [ -f /tmp/px_canli ] && ARA=120; [ -f /tmp/px_yakin ] && ARA=60
             KALAN=$((ARA - (SECONDS - BAS)))
             if [ $KALAN -gt 0 ]; then sleep $KALAN; fi
           done
