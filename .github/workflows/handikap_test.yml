@@ -10,27 +10,20 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 20}
-      - uses: actions/checkout@v4
-        with: {ref: veri, path: veri-dal}
-      - name: Veri dongusu tek tur (yeni flash.mjs)
-        env: {CS_KAPALI: '1'}
-        run: |
-          node veri/calistir.mjs veri-dal 2>&1 | tail -15
-          python3 -c "
-          import json;j=json.load(open('veri-dal/public/gol_gun.json'));m=j['mac'];print('gol_gun maç',len(m))
-          for k,v in list(m.items())[:2]: print(k, v['e'][:3], v['d'][:2])
-          import os;print('kor_gol',len(json.load(open('veri-dal/kv/kor_gol.json'))))
-          " > /tmp/o.txt 2>&1; mkdir -p test_sonuc; cp /tmp/o.txt test_sonuc/gol_form.txt; cat /tmp/o.txt
+        with: {node-version: 22}
+      - name: Onizleme kod testi (Gol Motoru dahil)
+        env:
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
+        run: node --max-old-space-size=6000 veri/onizleme_test.mjs onizleme.html
       - name: Sonuclari dala yaz
         if: always()
         run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add test_sonuc || true
-          git commit -m "devre arasi testi [skip ci]" || true
+          git commit -m "onizleme testi [skip ci]" || true
           git push || true
