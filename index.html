@@ -1281,12 +1281,12 @@ async function radarHazirla(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
   const B=radarGunu();if(!B||!B.maclar)return{hata:WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.')};
   if(KAYNAK!=='i'&&B.maclar.length&&!B.maclar.some(m=>m.acilis))return{hata:WARN('🛰️ '+KAYNAK_AD[KAYNAK]+' oranları şu an otomatik gelmiyor, maçlar oransız listeleniyor. Radar için üstten <b>İddaa</b> kaynağını seç.')};
-  const anahtar=KAYNAK+'|'+B.tarih;let R=RADAR_ON[anahtar];
+  const anahtar=KAYNAK+'|'+B.tarih+'|n';let R=RADAR_ON[anahtar];
   if(!R||R.sig!==B.maclar.filter(m=>m.acilis).length){
     if(KAYNAK==='b')try{await ligYukle()}catch(_){}
     let X;if(KAYNAK==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}X=D4;INFOI='Yerel Oran Hafızası · iddaa açılış · '+D4.n.toLocaleString('tr-TR')+' maç';bilgi()}else X=D;
     const H=v4Hazirla(X),d2=new Float64Array(X.n),tmp=new Float64Array(X.n),e=new Uint8Array(OLN),L=[];
-    const ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig)));
+    const uy=await radarFiltre(B),ML=B.maclar.filter(m=>m.acilis&&m.acilis.every(x=>+x>1)&&(KAYNAK!=='i'||ligUygun(m.lig))&&uy(m));
     for(let j=0;j<ML.length;j++){const m=ML[j],r=radarMac(X,H,m.acilis.map(Number),d2,tmp,e);L.push({...m,...r});
       if(j%8===7){$('#go').textContent=`Bülten taranıyor… ${j+1}/${ML.length}`;await new Promise(z=>setTimeout(z,0))}}
     try{const I=(!['b','i'].includes(KAYNAK))?IDEAL:await idealYukle();if(!I)throw new Error(KAYNAK_AD[KAYNAK]+' Alt/Üst arşivi yok');for(let j=0;j<L.length;j++){const x=L[j],au=(x.acilisAltUst||[]).map(Number);
@@ -1404,6 +1404,8 @@ setInterval(alKontrol,60e3);alSayac();setTimeout(alKontrol,3000);
 /* ---------- 💎 Günün Seçkisi: Chrono-X kat eşiklerini geçen az sayıda maç; kapanışta yeniden onay ----------
    Eşikler Bwin arşivinde 2024–2026 (922 gün) walk-forward testiyle seçildi; site Chrono-X ölçeğine çevrildi.
    Testte: 6+ ≈ %28 (sabah) / %30 (kapanış onaylı), 2/1 ≈ %4.6, 1/2 ≈ %3.8 / %4.8. veri/secki.mjs aynı eşikleri buradan okur. */
+const SECKI_YENI_GUN='2026-12-21';let SECKI_YENI=true; // bu tarihten önceki bültenlerde eski kural (Chrono-X, Nesine süzgeçsiz)
+const SECKI_ESIK_ESKI={sabah:{alti:3.45,t21:1.55,t12:2.0},kapanis:{alti:3.5,t21:1.5,t12:1.9}};
 const SECKI_ESIK={sabah:{alti:2.6,t21:1.591,t12:2.0},sabahV3:{alti:2.6,t21:1.573},kapanis:{alti:2.07,t21:1.275,t12:1.9}};
 /* 20.12.2026: 6+ ve 2/1 artık V3 Plus'tan (Bet365 + 2.5 açılışı; yoksa ya da diğer bürolarda kendi arşiviyle v68 V3), 1/2 Chrono-X'te kaldı.
    Test (Bet365, 2024-07 sonrası 20 bin maç, havuz 2015-2024/06): 6+ kat ≥2.6 → 239 maç %23 isabet (genel %6.2; Chrono-X aynı hacimde %13.7);
@@ -1412,6 +1414,15 @@ const SECKI_ESIK={sabah:{alti:2.6,t21:1.591,t12:2.0},sabahV3:{alti:2.6,t21:1.573
 // Seçkiye girmeyenler: kadın/genç/rezerv maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar (amatör kupa eşleşmeleri)
 const SECKI_UYGUN=(ev,dep,lig,o)=>!(RD_DIS.test(lig||'')||/\((K|W|U\d{2})\)|\bU\d{2}\b|Kadın|Women|Ladies/i.test((ev||'')+' '+(dep||'')+' '+(lig||''))||HAZIRLIK_RE.test(lig||'')||Math.min(+o[0],+o[2])<1.10);
 let SECKI_KARNE=null,SECKI_KZ=0;
+// 20.12.2026: Radar ve Seçki'de büro bültenleri (Maçkolik kaynaklı) Nesine bültenine göre süzülür: maç iddaa koduyla Nesine'de olmalı,
+// ligi Radar'ın iddaa lig filtresinden geçmeli; kadın/genç/hazırlık maçları ve favori oranı 1.10'un altındaki maçlar girmez.
+let NES_KOD=null,NES_Z=0;
+async function nesineKodlar(){if(NES_KOD&&Date.now()-NES_Z<3e5)return NES_KOD;const S=new Set();let ok=false;
+  for(const f of['iddaa_dun.json','iddaa_bugun.json','iddaa_yarin.json']){try{const r=await fetch(VERI_URL+'/'+f+'?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)continue;const j=await r.json();ok=true;
+    for(const m of j.maclar||[])if(ligUygun(m.lig||'')&&SECKI_UYGUN(m.ev,m.dep,m.lig,[9,9,9]))S.add(String(m.kod))}catch(_){}}
+  if(ok){NES_KOD=S;NES_Z=Date.now()}return NES_KOD}
+async function radarFiltre(B){if(KAYNAK==='i'||String(B.tarih)<SECKI_YENI_GUN)return()=>true;const K=await nesineKodlar(),kodlu=(B.maclar||[]).some(m=>m.iddaa!=null);
+  return m=>SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis||[9,9,9])&&(!K||!kodlu||(m.iddaa!=null&&K.has(String(m.iddaa))))}
 async function seckiKarne(){if(SECKI_KARNE&&Date.now()-SECKI_KZ<30*60e3)return SECKI_KARNE;try{const t=await veriTaban();const r=await fetch(t+'/secki_karne.json?v='+Math.floor(Date.now()/6e5),{cache:'no-store'});if(r.ok){SECKI_KARNE=await r.json();SECKI_KZ=Date.now()}}catch(_){}return SECKI_KARNE}
 function seckiKat(o,kap){const r=chronoHesapla(o.map(Number),kap),B=CHRONO.base,b6=kap?CHRONO.baseK6:B['6'];return{r,kat:{alti:r.kal.alti/b6,t21:r.kal.t21/B['21'],t12:r.m.t12/B['12']},p:{alti:r.kal.alti,t21:r.kal.t21,t12:r.m.t12}}}
 async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya da kapanış arşivi
@@ -1421,23 +1432,25 @@ async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya
   if(kap){if(KAYNAK==='b'&&!D2){D2=await loadDB(DB2,DN2,N2);if(EK.length)D2=ekle(D2,EK,11)}return D2||null}
   return D}
 async function seckiKat2(m,kap){ // 6+ / 2/1: V3 Plus ya da v68 V3 · 1/2: Chrono-X
-  const o=(kap?m.kapanis:m.acilis).map(Number),cx=seckiKat(o,kap),X=await seckiArsiv(kap);let r=null,yontem='Chrono-X';
+  const o=(kap?m.kapanis:m.acilis).map(Number),cx=seckiKat(o,kap);if(!SECKI_YENI)return{p:cx.p,kat:cx.kat,yontem:'Chrono-X',eski:1};const X=await seckiArsiv(kap);let r=null,yontem='Chrono-X';
   const au=!kap&&KAYNAK==='b'&&m.acilisAltUst&&m.acilisAltUst.length===2&&m.acilisAltUst.every(v=>+v>1.01)?m.acilisAltUst.map(Number):null;
   if(X){if(au&&X===D){await v25Yukle();r=v3PlusHesapla(X,o[0],o[1],o[2],au);if(r)yontem='V3 Plus'}if(!r){r=v4Hesapla(X,o[0],o[1],o[2]);if(r)yontem='V3'}}
   const p={t12:cx.p.t12},kat={t12:cx.kat.t12};
   for(const ol of['alti','t21']){if(r&&r.genel[ol]>0){p[ol]=r.oran[ol];kat[ol]=r.oran[ol]/r.genel[ol]}else{p[ol]=cx.p[ol];kat[ol]=0}}
   return{p,kat,yontem}}
-const seckiEsik=(s,ol)=>ol==='t12'?SECKI_ESIK.sabah.t12:(s.yontem==='V3 Plus'?SECKI_ESIK.sabah[ol]:SECKI_ESIK.sabahV3[ol]);
-async function seckiSunucu(k,ac,kp,au){KAYNAK=k;const m={acilis:ac,kapanis:kp,acilisAltUst:au},out={};
+const seckiKapEsik=ol=>(SECKI_YENI?SECKI_ESIK:SECKI_ESIK_ESKI).kapanis[ol];
+const seckiEsik=(s,ol)=>s.eski?SECKI_ESIK_ESKI.sabah[ol]:ol==='t12'?SECKI_ESIK.sabah.t12:(s.yontem==='V3 Plus'?SECKI_ESIK.sabah[ol]:SECKI_ESIK.sabahV3[ol]);
+async function seckiSunucu(k,ac,kp,au){KAYNAK=k;SECKI_YENI=true;const m={acilis:ac,kapanis:kp,acilisAltUst:au},out={};
   for(const faz of['sabah','kapanis']){const o=faz==='sabah'?ac:kp;if(!o||!o.every(v=>+v>1.01))continue;
     if(faz==='kapanis'&&!(out.sabah&&(out.sabah.alti||out.sabah.t21||out.sabah.t12)))continue; // onay yalnız sabah seçilenlere bakılır
-    const s=await seckiKat2(m,faz==='kapanis');out[faz]={};for(const ol of['alti','t21','t12'])out[faz][ol]=faz==='sabah'?s.kat[ol]>=seckiEsik(s,ol):s.kat[ol]>=SECKI_ESIK.kapanis[ol]}
+    const s=await seckiKat2(m,faz==='kapanis');out[faz]={};for(const ol of['alti','t21','t12'])out[faz][ol]=faz==='sabah'?s.kat[ol]>=seckiEsik(s,ol):s.kat[ol]>=seckiKapEsik(ol)}
   return out}
 async function radarSecki(){
   if(!(GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun))await maclariYukle();
   const B=radarGunu();if(!B||!B.maclar)return WARN('Günün bülteni alınamadı, biraz sonra tekrar dene.');
-  const gor=new Set(),L=[],simdi=Date.now();
-  for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;if(!SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis))continue;
+  SECKI_YENI=String(B.tarih)>=SECKI_YENI_GUN;
+  const gor=new Set(),L=[],simdi=Date.now(),uy=await radarFiltre(B);
+  for(const m of B.maclar){if(!(m.acilis&&m.acilis.every(x=>+x>1.01)))continue;if(KAYNAK==='i'&&!ligUygun(m.lig))continue;if(!uy(m))continue;if(!SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis))continue;
     const a=m.ev+'|'+m.dep;if(gor.has(a))continue;gor.add(a);const s=await seckiKat2(m,false);L.push({...m,tarih:m.tarih||B.tarih,s});
     if(L.length%6===0){$('#go').textContent=`Seçki taranıyor… ${L.length}`;await new Promise(z=>setTimeout(z,0))}}
   const gun=String(B.tarih).split('-').reverse().join('.');RADAR_SON={gun,n:L.length};
@@ -1446,16 +1459,16 @@ async function radarSecki(){
   const yz=(a)=>a&&a[0]?`%${(100*a[1]/a[0]).toFixed(1)} <small class="mut">(${a[1]}/${a[0]})</small>`:'<span class="mut">—</span>';
   const durum=(x,ol)=>{const ko=koMs(x),bekle=x.durum==='bekliyor'&&ko-simdi>10*60e3;
     if(!(x.kapanis&&x.kapanis.every(v=>+v>1.01)))return`<span class="mut">${x.durum==='bekliyor'?'⏳ kapanış':'—'}</span>`;if(bekle)return'<span class="mut">⏳ kapanış</span>';
-    const k=x.sk&&x.sk[ol];if(k==null)return'<span class="mut">—</span>';return k>=SECKI_ESIK.kapanis[ol]?'<span class="rd-ok">✅ onaylı</span>':'<span class="rd-no">❌ elendi</span>'};
+    const k=x.sk&&x.sk[ol];if(k==null)return'<span class="mut">—</span>';return k>=seckiKapEsik(ol)?'<span class="rd-ok">✅ onaylı</span>':'<span class="rd-no">❌ elendi</span>'};
   const sonuc=(x,ol)=>{const iy=skorAyir(x.iy),ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti')return`<span class="mut">${x.durum==='basladi'?'●':''}</span>`;const[a,b]=iy||[0,0],[c,d]=ms,y={t21:a<b&&c>d,t12:a>b&&c<d,alti:c+d>=6}[ol];return`<span class="${y?'rd-ok':'rd-no'}">${y?'✓':'✗'} ${esc(x.ms)}</span>`};
   let h=`<div class="card rd-bas"><div class="mut">💎 GÜNÜN SEÇKİSİ · ${KAYNAK_AD[KAYNAK]} · ${gun} · ${L.length} maç tarandı</div>
-<div class="mut" style="margin-top:4px">6+ ve 2/1: V3 Plus'ın (Bet365, 1X2 + 2.5 açılışı; diğer bürolarda kendi arşiviyle v68 V3) çok güçlü sinyal verdiği maçlar · 1/2: Chrono-X (kadın/genç maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar hariç). Sabah açılış oranıyla seçilir; maça 10 dk kala kapanış oranıyla yeniden kontrol edilir (✅ onaylı / ❌ elendi). Liste boş kalabilir, bu normaldir.</div></div>`;
-  for(const[ol,ad,ik,test]of[['alti','6+ GOL','🔥','V3 Plus · testte ≈ %23 (genel %6.2)'],['t21','İY/MS 2/1','🔄','V3 Plus · testte ≈ %3.4, kapanış onaylıda ≈ %5 (genel %2.8)'],['t12','İY/MS 1/2','🔃','testte ≈ %3.8, onaylıda ≈ %4.8 (genel %2.1)']]){
+<div class="mut" style="margin-top:4px">${SECKI_YENI?"6+ ve 2/1: V3 Plus'ın (Bet365, 1X2 + 2.5 açılışı; diğer bürolarda kendi arşiviyle v68 V3) çok güçlü sinyal verdiği maçlar · 1/2: Chrono-X · yalnız Nesine bültenindeki maçlar":"Sadece Chrono-X'in çok güçlü sinyal verdiği maçlar"} (kadın/genç maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar hariç). Sabah açılış oranıyla seçilir; maça 10 dk kala kapanış oranıyla yeniden kontrol edilir (✅ onaylı / ❌ elendi). Liste boş kalabilir, bu normaldir.</div></div>`;
+  for(const[ol,ad,ik,test]of[['alti','6+ GOL','🔥',SECKI_YENI?'V3 Plus · testte ≈ %23 (genel %6.2)':'testte ≈ %24 (genel %7.4)'],['t21','İY/MS 2/1','🔄',SECKI_YENI?'V3 Plus · testte ≈ %3.4, kapanış onaylıda ≈ %5 (genel %2.8)':'testte ≈ %4.6 (genel %2.6)'],['t12','İY/MS 1/2','🔃','testte ≈ %3.8, onaylıda ≈ %4.8 (genel %2.1)']]){
     const S=L.filter(x=>x.s.kat[ol]>=seckiEsik(x.s,ol)).sort((a,b)=>b.s.kat[ol]-a.s.kat[ol]);
     for(const x of S){if(!(x.kapanis&&x.kapanis.every(v=>+v>1.01))||(x.durum==='bekliyor'&&koMs(x)-simdi>10*60e3))continue;
       if(!x.sk||x.sk[ol]==null){const k=await seckiKat2(x,true);x.sk={...(x.sk||{}),...k.kat}}}
     const z=kk&&kk[ol];
-    h+=`<div class="card"><div class="rd-ttl">${ik} ${ad} · ${S.length} maç <span class="mut" style="font-weight:400">· eşik ${SECKI_ESIK.sabah[ol]}x · ${test}</span></div>
+    h+=`<div class="card"><div class="rd-ttl">${ik} ${ad} · ${S.length} maç <span class="mut" style="font-weight:400">· eşik ${(SECKI_YENI?SECKI_ESIK:SECKI_ESIK_ESKI).sabah[ol]}x · ${test}</span></div>
 ${S.length?`<table><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th>Kapanış</th><th></th></tr>${S.map(x=>`<tr><td><b>${esc(x.ev)} - ${esc(x.dep)}</b><br><small class="mut">${esc(x.saat)} · ${esc(x.lig)} · ${x.acilis.map(v=>(+v).toFixed(2)).join(' ')}</small></td><td>%${(x.s.p[ol]*100).toFixed(1)}</td><td><b>${x.s.kat[ol].toFixed(1)}x</b></td><td>${durum(x,ol)}</td><td>${sonuc(x,ol)}</td></tr>`).join('')}</table>`:'<div class="mut">Bugün bu eşiği geçen maç yok.</div>'}
 <div class="mut tg-gizle" style="margin-top:6px">Son ${K&&K.gunler?K.gunler.length:0} gün karnesi · seçki: ${yz(z&&z.sabah)} · kapanış onaylı: ${yz(z&&z.onayli)} · tüm maçlar: ${yz(z&&z.tum)}</div></div>`}
   return h}

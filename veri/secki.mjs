@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { motorKur } from './secki_motor.mjs';
-const SURUM = 3, TUR_GUN = 1; // her turda en çok 1 gün hesaplanır (V3 çekirdeği ağır)
+const SURUM = 3, TUR_GUN = 1, YENI_GUN = process.env.SECKI_YENI_GUN || '2026-12-21'; // bu günden önceki günler eski (v2, Chrono-X) kayıtlarıyla kalır // her turda en çok 1 gün hesaplanır (V3 çekirdeği ağır)
 
 // Sitedeki Chrono-X kodunu index.html'den al: model ve eşikler tek kaynakta kalsın
 function chronoYukle() {
@@ -39,10 +39,13 @@ export async function seckiCalis(kok) {
   let yeni = 0, M = null;
   const surum = d => { try { return JSON.parse(fs.readFileSync(path.join(kv, `secki_gun_${d}.json`), 'utf8')).v; } catch { return 0; } };
   for (const d of [...gunler].reverse()) {
-    const hedef = path.join(kv, `secki_gun_${d}.json`); if (surum(d) === SURUM) continue;
+    const hedef = path.join(kv, `secki_gun_${d}.json`); if (d < YENI_GUN || surum(d) === SURUM) continue;
     if (yeni >= TUR_GUN) break;
     try { M = M || await motorKur(); } catch (e) { return { hata: 'motor: ' + e.message }; }
     const sonuc = {}, is = [];
+    // site ile aynı: büro bültenlerinde yalnız Nesine bülteninde olan (Radar iddaa lig filtresinden geçen) maçlar
+    let NK = null; try { const gi = JSON.parse(fs.readFileSync(path.join(kv, `iddaa_gun_${d}.json`), 'utf8')).m || {};
+      NK = new Set(Object.values(gi).filter(x => C.ligUygun(x.lig || '') && C.SECKI_UYGUN(x.ev, x.dep, x.lig, [9, 9, 9])).map(x => String(x.kod))); } catch {}
     const ekle = (k, ac, kp, iy, ms, ev, dep, lig, au) => {
       const a = skor(iy), b = skor(ms); if (!a || !b || !C.SECKI_UYGUN(ev, dep, lig, ac)) return;
       is.push([k, ac, kp, au || null, a, b]); };
@@ -59,6 +62,7 @@ export async function seckiCalis(kok) {
       const g = JSON.parse(fs.readFileSync(path.join(kv, `gun_${d}.json`), 'utf8')).m || {};
       for (const m of Object.values(g)) {
         if (m.st !== 'bitti' || m.iptal || C.HAZIRLIK_RE.test((m.c || '') + ' ' + (m.l || ''))) continue;
+        if (NK && NK.size && !(m.iddaa != null && NK.has(String(m.iddaa)))) continue;
         for (const [k, alan] of Object.entries(BURO)) { const x = alan ? m[alan] : m; if (x && x.ac) ekle(k, x.ac, x.kp, m.iy, m.ms, m.h, m.a, m.l, k === 'b' ? m.acAU : null); }
       }
     } catch {}
@@ -73,7 +77,7 @@ export async function seckiCalis(kok) {
   // son 30 günün toplamı
   const karne = { guncel: new Date().toISOString(), gunler: [], kaynak: {} };
   for (const d of gunler) {
-    const f = path.join(kv, `secki_gun_${d}.json`); if (surum(d) !== SURUM) continue; karne.gunler.push(d); // yalnız yeni kuralla hesaplanan günler
+    const f = path.join(kv, `secki_gun_${d}.json`); if (surum(d) !== (d < YENI_GUN ? 2 : SURUM)) continue; karne.gunler.push(d); // yalnız yeni kuralla hesaplanan günler
     const s = JSON.parse(fs.readFileSync(f, 'utf8'));
     for (const [k, R] of Object.entries(s)) if (k !== 'v') for (const [ol, z] of Object.entries(R)) {
       const T = ((karne.kaynak[k] ||= {})[ol] ||= { sabah: [0, 0], onayli: [0, 0], tum: [0, 0] });

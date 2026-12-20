@@ -24,6 +24,7 @@ jobs:
       - name: Sunucu Secki karnesi (1 gun)
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          SECKI_YENI_GUN: '2026-12-19'
         run: |
           mkdir -p test_sonuc
           /usr/bin/time -v node --max-old-space-size=6000 -e "import('./veri/secki.mjs').then(async m=>{const t=Date.now();const r=await m.seckiCalis('veri-dal');console.log('SONUC',JSON.stringify(r),((Date.now()-t)/1000).toFixed(0)+' sn')})" 2>&1 | grep -E "SONUC|Maximum resident|Elapsed|rror" | tee test_sonuc/secki_sunucu.txt
