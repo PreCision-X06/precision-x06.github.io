@@ -32,8 +32,11 @@ Oran Akışı arşivi 567432 · 2.5 açılışlı 548376
 ✔ Gol Motoru 2.5 Üst ile V3 Plus uyumlu (57.5 / 57.5)
 ✔ Dağılım toplamı 1 (1.0000)
 ✔ Gol Motoru gerçek maç + form (Once Caldas - America Cali)
+✔ seckiHizli = v3PlusHesapla (1.5,4.2,6)
+✔ seckiHizli = v3PlusHesapla (2.6,3.25,2.5)
+✔ seckiHizli = v4Hesapla (3.4,3.6,2.05)
 ✔ Seçki bugün eski kural (0.3 sn)
-✔ Seçki yeni kural (60.9 sn)
+✔ Seçki yeni kural (9.9 sn)
   Seçki satırları (yeni): 8 · PSV - Zwolle | Brighton - Ipswich Town | Carlisle - Aldershot | Halifax - Solihull | St. Truidense - Kortrijk | HB Sheva - H Ramat Gan
 ✘ Radar 2.5 Üst: yeni kuralda kadın/genç maçı yok (eski 13 → yeni 1)
   Radar 2.5 Üst (yeni): PSV - Zwolle | Beşiktaş - Ç. Rizespor | Go Ahead - Ajax | Deportivo - Real Madrid | NEC Nijmegen - Den Haag | Sable - Rennes | SC Verl - TSV Havelse | Vaduz - Lugano | Stuttgart II - Saarbrücken | Cambuur - Groningen
