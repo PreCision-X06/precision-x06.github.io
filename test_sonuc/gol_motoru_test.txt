@@ -1,0 +1,12 @@
+Gol motoru testi — football-data 19 lig · eğitim 76411 maç (2024-07 öncesi) · test 15811 maç (sonrası)
+Oran: yalnız 1X2 + 2.5 oranları + lig ortalaması · Tam: + takım eğilimleri (gol / isabetli şut / şut, atılan ve yenen)
+Brier / log-loss küçük = iyi; fark negatif = Tam daha iyi. "piyasa" = 2.5 oranının marjsız olasılığı (yalnız 2.5 Üst için).
+
+1.5 Üst     genel %75.6 · Oran Brier 0.1808 · Tam Brier 0.1808 · fark -0.00002 [-0.00007,+0.00003] · ilk%10 Oran %87.5 / Tam %87.7
+2.5 Üst     genel %52.0 · Oran Brier 0.2428 · Tam Brier 0.2428 · fark -0.00000 [-0.00007,+0.00007] · ilk%10 Oran %68.9 / Tam %69.3 · piyasa Brier 0.2423
+3.5 Üst     genel %29.2 · Oran Brier 0.2007 · Tam Brier 0.2007 · fark -0.00000 [-0.00006,+0.00006] · ilk%10 Oran %45.9 / Tam %46.2
+KG Var      genel %53.8 · Oran Brier 0.2467 · Tam Brier 0.2466 · fark -0.00005 [-0.00011,+0.00001] · ilk%10 Oran %63.6 / Tam %63.9
+İY 0.5 Üst  genel %70.7 · Oran Brier 0.2045 · Tam Brier 0.2045 · fark -0.00001 [-0.00006,+0.00003] · ilk%10 Oran %80.8 / Tam %81.2
+İY 1.5 Üst  genel %34.2 · Oran Brier 0.2211 · Tam Brier 0.2211 · fark +0.00002 [-0.00004,+0.00007] · ilk%10 Oran %47.6 / Tam %47.9
+Oran: ev gol sapma 1.0726 · dep gol sapma 1.0974 · beklenen/gerçek toplam 2.704/2.727
+Tam: ev gol sapma 1.0724 · dep gol sapma 1.0972 · beklenen/gerçek toplam 2.704/2.727
