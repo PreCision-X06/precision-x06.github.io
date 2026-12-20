@@ -12,6 +12,7 @@ const el = sel => { const t = { value: deger[sel] ?? '', innerHTML: '', textCont
   return kayit[sel] = kayit[sel] || new Proxy(t, { get: (o, k) => k in o ? o[k] : P, set: (o, k, v) => { o[k] = v; return true } }) };
 const document = new Proxy({}, { get: (o, k) => k === 'querySelector' ? sel => el(sel) : k === 'querySelectorAll' ? () => [] : k === 'getElementById' ? id => el('#' + id) : P });
 const dosyaFetch = async u => { const ad = String(u).split('?')[0].split('/').pop();
+  if (/raw\.githubusercontent/.test(String(u)) && fs.existsSync('veri-dal/public/' + ad)) return new Response(fs.readFileSync('veri-dal/public/' + ad));
   if (/^https?:/.test(String(u)) || !fs.existsSync(ad)) return new Response('', { status: 404 });
   return new Response(fs.readFileSync(ad)) };
 const ctx = { document, window: null, navigator: {}, localStorage: { getItem: () => null, setItem() {}, removeItem() {} }, sessionStorage: { getItem: () => null, setItem() {} },
@@ -19,7 +20,7 @@ const ctx = { document, window: null, navigator: {}, localStorage: { getItem: ()
   matchMedia: () => ({ matches: false, addEventListener() {} }), getComputedStyle: () => P, Blob, Response, DecompressionStream, CompressionStream, TextDecoder, TextEncoder, crypto: globalThis.crypto,
   atob, btoa, URL, console, setTimeout, clearTimeout, setInterval: () => 0, clearInterval() {}, fetch: dosyaFetch, performance, structuredClone, Intl, AbortController, FileReader: P,
   HTMLElement: P, MutationObserver: P, IntersectionObserver: P, ResizeObserver: P, Worker: P, process: { env: { PX_SIFRE: process.env.PX_SIFRE } } };
-ctx.addEventListener = () => {}; ctx.removeEventListener = () => {}; ctx.dispatchEvent = () => {};
+ctx.require_fs = f => fs.readFileSync(f, 'utf8'); ctx.addEventListener = () => {}; ctx.removeEventListener = () => {}; ctx.dispatchEvent = () => {};
 ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
 vm.createContext(ctx);
 process.on('unhandledRejection',e=>console.log('YAKALANMAYAN HATA:',e&&e.stack||e));process.on('uncaughtException',e=>console.log('YAKALANMAYAN HATA:',e&&e.stack||e));
@@ -60,6 +61,11 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
   const g=golDagilim(D,[1.5,4.2,6],[1.7,2.15]),vp=v3PlusHesapla(D,1.5,4.2,6,[1.7,2.15]);let u=0;for(let k=3;k<11;k++)u+=g.P.T[k];
   ok('Gol Motoru 2.5 Üst ile V3 Plus uyumlu ('+(u*100).toFixed(1)+' / '+(vp.oran.ms25*100).toFixed(1)+')',Math.abs(u-vp.oran.ms25)<0.02);
   const toplam=[...g.P.T].reduce((a,b)=>a+b,0);ok('Dağılım toplamı 1 ('+toplam.toFixed(4)+')',Math.abs(toplam-1)<1e-6);
+  // gerçek bülten maçıyla (form dahil) panel
+  try{const GG=JSON.parse(require_fs('veri-dal/public/gol_gun.json')).mac,B=JSON.parse(require_fs('veri-dal/public/bugun.json')).maclar;
+    const mm=B.find(x=>GG[x.ev+'|'+x.dep]&&x.acilis&&x.acilisAltUst);
+    if(mm){MACLAR=[{...mm,tarih:'2026-12-20'}];SECKEY=mkey(MACLAR[0]);document.querySelector('#q').value=mm.acilis.join(' ');document.querySelector('#q25').value=mm.acilisAltUst.join(' ');
+      await run();o=document.querySelector('#out').innerHTML;ok('Gol Motoru gerçek maç + form ('+mm.ev+' - '+mm.dep+')',o.includes('GÜNCEL FORM · MS')&&!o.includes('Hata:'))}else out.push('form testi: uygun maç yok')}catch(e){out.push('form testi hatası '+e.message)}
   out.push('Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): '+[...g.P.T].slice(0,7).map((v,k)=>k+':'+(v*100).toFixed(1)).join(' ')+' · İY0.5Ü '+((1-g.P.I[0])*100).toFixed(1));
   return out.join('\\n')})()`;
 const sonuc = await vm.runInContext(test, ctx);

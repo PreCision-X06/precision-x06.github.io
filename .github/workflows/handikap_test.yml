@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - name: Onizleme kod testi (Gol Motoru dahil)
