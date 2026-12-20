@@ -1,0 +1,52 @@
+Devre arası testi — Flashscore son günler, 531 maç (oran + ilk yarı istatistiği olan), xG olan 436
+A: oran + devre skoru · B: A + İY şut/isabetli/korner/kırmızı · C: B + İY xG/büyük fırsat/ceza sahası (yalnız xG olan liglerde)
+log-loss küçük = iyi. "fark" negatif = istatistik ekleyen model daha iyi. ilk%10 = modelin en yüksek verdiği %10 maçta gerçekleşme oranı.
+
+--- 2Y gol (genel %80.6)
+  [tüm maçlar, 531 maç]
+    A: log-loss 0.4977 · Brier 0.1580 · AUC 0.510 · ilk%10 %81.1 · ilk%20 %82.1
+    B: log-loss 0.4965 · Brier 0.1576 · AUC 0.544 · ilk%10 %88.7 · ilk%20 %81.1
+    fark B-A: -0.0012 [-0.0118,+0.0105]
+  [xG olan maçlar, 436 maç]
+    A: log-loss 0.4991 · Brier 0.1596 · AUC 0.545 · ilk%10 %86.0 · ilk%20 %85.1
+    B: log-loss 0.4955 · Brier 0.1586 · AUC 0.600 · ilk%10 %86.0 · ilk%20 %85.1
+    C: log-loss 0.5027 · Brier 0.1606 · AUC 0.573 · ilk%10 %83.7 · ilk%20 %83.9
+    fark B-A: -0.0036 [-0.0207,+0.0128]
+    fark C-A: +0.0036 [-0.0138,+0.0210]
+    fark C-B: +0.0072 [+0.0028,+0.0116] ✘ anlamlı kötü
+
+--- MS 2.5 Üst (genel %60.5)
+  [tüm maçlar, 531 maç]
+    A: log-loss 0.5261 · Brier 0.1792 · AUC 0.794 · ilk%10 %100.0 · ilk%20 %96.2
+    B: log-loss 0.5294 · Brier 0.1803 · AUC 0.792 · ilk%10 %100.0 · ilk%20 %96.2
+    fark B-A: +0.0034 [-0.0044,+0.0107]
+  [xG olan maçlar, 436 maç]
+    A: log-loss 0.5273 · Brier 0.1800 · AUC 0.790 · ilk%10 %100.0 · ilk%20 %95.4
+    B: log-loss 0.5291 · Brier 0.1806 · AUC 0.789 · ilk%10 %100.0 · ilk%20 %96.6
+    C: log-loss 0.5168 · Brier 0.1757 · AUC 0.804 · ilk%10 %100.0 · ilk%20 %95.4
+    fark B-A: +0.0018 [-0.0072,+0.0108]
+    fark C-A: -0.0105 [-0.0298,+0.0093]
+    fark C-B: -0.0124 [-0.0296,+0.0053]
+
+--- 2Y 2+ gol (genel %50.5)
+  [tüm maçlar, 531 maç]
+    A: log-loss 0.6847 · Brier 0.2457 · AUC 0.582 · ilk%10 %56.6 · ilk%20 %66.0
+    B: log-loss 0.6838 · Brier 0.2450 · AUC 0.594 · ilk%10 %67.9 · ilk%20 %64.2
+    fark B-A: -0.0009 [-0.0122,+0.0107]
+  [xG olan maçlar, 436 maç]
+    A: log-loss 0.6857 · Brier 0.2461 · AUC 0.580 · ilk%10 %60.5 · ilk%20 %66.7
+    B: log-loss 0.6830 · Brier 0.2447 · AUC 0.595 · ilk%10 %67.4 · ilk%20 %59.8
+    C: log-loss 0.6785 · Brier 0.2422 · AUC 0.618 · ilk%10 %62.8 · ilk%20 %65.5
+    fark B-A: -0.0027 [-0.0184,+0.0125]
+    fark C-A: -0.0072 [-0.0288,+0.0132]
+    fark C-B: -0.0045 [-0.0197,+0.0105]
+
+--- Basit kural örnekleri: 2. yarıda gol oranı
+  tüm maçlar: 531 maç · 2Y gol %80.6
+  İY 0-0: 120 maç · 2Y gol %81.7
+  İY 0-0 · İY xG toplam ≥1.0: 35 maç · 2Y gol %82.9
+  İY 0-0 · İY xG toplam <0.5: 21 maç · 2Y gol %81.0
+  İY 0-0 · isabetli şut ≥5: 21 maç · 2Y gol %100.0
+  İY 0-0 · isabetli şut ≤2: 64 maç · 2Y gol %78.1
+  İY 0-0 · maç öncesi gol beklentisi ≥3.0: 52 maç · 2Y gol %84.6
+  İY 0-0 · beklenti ≥3.0 · xG ≥1.0: 22 maç · 2Y gol %81.8
