@@ -1433,12 +1433,25 @@ async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya
   if(kap){if(KAYNAK==='b'&&!D2){D2=await loadDB(DB2,DN2,N2);if(EK.length)D2=ekle(D2,EK,11)}return D2||null}
   return D}
 const SECKI_ON=new Map();
+function seckiHizli(X,o,au){ // olayDoldur: e[10]=6+ gol, e[8]=İY/MS 2/1 — v4Hesapla (au yok) / v3PlusHesapla (au var) ile aynı sonuç
+  const H=v4Hazirla(X),S=X.S,n=X.n,plus=!!au;let C=X._skH;
+  if(!C||C.H!==H){C=X._skH={H};const e=new Uint8Array(OLN);
+    const kur=(ok)=>{const I=[];for(let i=0;i<n;i++)if(H.gecerli[i]&&ok(i))I.push(i);const m=I.length,a=new Float64Array(m),b=new Float64Array(m),z=new Float64Array(m),ea=new Uint8Array(m),et=new Uint8Array(m);
+      I.forEach((i,j)=>{a[j]=H.a1[i];b[j]=H.a2[i];z[j]=H.z[i];olayDoldur(S,i,e);ea[j]=e[10];et[j]=e[8]});return{I,m,a,b,z,ea,et,d:new Float64Array(m)}};
+    C.duz=kur(()=>true);C.kur=kur}
+  if(plus&&!C.p){const L=lg25(X);C.p=C.kur(i=>L[i]===L[i]);C.p.l=Float64Array.from(C.p.I,i=>L[i])}
+  const T=plus?C.p:C.duz,m=T.m;if(m<50)return null;
+  const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),c25=plus?sk25(X,H.a1,H.a2,lg25(X),H.gecerli):0,ql=plus?lgt(guc2(au[0],au[1])[0]):0,d=T.d;
+  for(let j=0;j<m;j++){const x=T.a[j]-q1,y=T.b[j]-q2;let v=x*x+y*y;if(plus){const w=(T.l[j]-ql)*c25;v+=w*w}d[j]=v}
+  const k=Math.max(1,Math.min(X.havuzK||V4.HAVUZ_K,m)),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kKucuk(d,k)),V4.SIGMA_TABAN),s2=2*sigma*sigma;
+  let sw=0,ta=0,tt=0;for(let j=0;j<m;j++){const x=Math.exp(-d[j]/s2)*T.z[j];if(!(x>0))continue;sw+=x;if(T.ea[j])ta+=x;if(T.et[j])tt+=x}
+  if(!(sw>0))return null;return{oran:{alti:ta/sw,t21:tt/sw},genel:{alti:H.genel[10],t21:H.genel[8]}}}
 async function seckiKat2(m,kap){ // 6+ / 2/1: V3 Plus ya da v68 V3 · 1/2: Chrono-X
   const ak=[KAYNAK,kap?1:0,SECKI_YENI?1:0,(kap?m.kapanis:m.acilis).join(','),(m.acilisAltUst||[]).join(',')].join('|');if(SECKI_ON.has(ak))return SECKI_ON.get(ak);const sonuc=await seckiKat2_(m,kap);SECKI_ON.set(ak,sonuc);return sonuc}
 async function seckiKat2_(m,kap){
   const o=(kap?m.kapanis:m.acilis).map(Number),cx=seckiKat(o,kap);if(!SECKI_YENI)return{p:cx.p,kat:cx.kat,yontem:'Chrono-X',eski:1};const X=await seckiArsiv(kap);let r=null,yontem='Chrono-X';
   const au=!kap&&KAYNAK==='b'&&m.acilisAltUst&&m.acilisAltUst.length===2&&m.acilisAltUst.every(v=>+v>1.01)?m.acilisAltUst.map(Number):null;
-  if(X){if(au&&X===D){await v25Yukle();r=v3PlusHesapla(X,o[0],o[1],o[2],au);if(r)yontem='V3 Plus'}if(!r){r=v4Hesapla(X,o[0],o[1],o[2]);if(r)yontem='V3'}}
+  if(X){if(au&&X===D){await v25Yukle();r=seckiHizli(X,o,au);if(r)yontem='V3 Plus'}if(!r){r=seckiHizli(X,o,null);if(r)yontem='V3'}}
   const p={t12:cx.p.t12},kat={t12:cx.kat.t12};
   for(const ol of['alti','t21']){if(r&&r.genel[ol]>0){p[ol]=r.oran[ol];kat[ol]=r.oran[ol]/r.genel[ol]}else{p[ol]=cx.p[ol];kat[ol]=0}}
   return{p,kat,yontem}}

@@ -66,6 +66,10 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
     const mm=B.find(x=>GG[x.ev+'|'+x.dep]&&x.acilis&&x.acilisAltUst);
     if(mm){MACLAR=[{...mm,tarih:'2026-12-20'}];SECKEY=mkey(MACLAR[0]);document.querySelector('#q').value=mm.acilis.join(' ');document.querySelector('#q25').value=mm.acilisAltUst.join(' ');
       await run();o=document.querySelector('#out').innerHTML;ok('Gol Motoru gerçek maç + form ('+mm.ev+' - '+mm.dep+')',o.includes('GÜNCEL FORM · MS')&&!o.includes('Hata:'))}else out.push('form testi: uygun maç yok')}catch(e){out.push('form testi hatası '+e.message)}
+  // hafif Seçki çekirdeği = tam çekirdek
+  for(const[o,au]of[[[1.5,4.2,6],[1.7,2.15]],[[2.6,3.25,2.5],[1.95,1.85]],[[3.4,3.6,2.05],null]]){
+    const h=seckiHizli(D,o,au),t=au?v3PlusHesapla(D,...o,au):v4Hesapla(D,...o);
+    ok('seckiHizli = '+(au?'v3PlusHesapla':'v4Hesapla')+' ('+o+')',Math.abs(h.oran.alti-t.oran.alti)<1e-9&&Math.abs(h.oran.t21-t.oran.t21)<1e-9&&Math.abs(h.genel.alti-t.genel.alti)<1e-12)}
   // Seçki ve Radar: bugün eski kural, yarın (21.12) yeni kural (V3 Plus + Nesine süzgeci)
   try{MODE=4;KAYNAK='b';SECKEY='';RD_SEKME='secki';let t0=Date.now();await run();o=document.querySelector('#out').innerHTML;
     ok('Seçki bugün eski kural ('+((Date.now()-t0)/1000).toFixed(1)+' sn)',o.includes('GÜNÜN SEÇKİSİ')&&o.includes('Sadece Chrono-X')&&!o.includes('Hata:'));
