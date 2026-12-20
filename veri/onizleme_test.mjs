@@ -19,6 +19,7 @@ const ctx = { document, window: null, navigator: {}, localStorage: { getItem: ()
   matchMedia: () => ({ matches: false, addEventListener() {} }), getComputedStyle: () => P, Blob, Response, DecompressionStream, CompressionStream, TextDecoder, TextEncoder, crypto: globalThis.crypto,
   atob, btoa, URL, console, setTimeout, clearTimeout, setInterval: () => 0, clearInterval() {}, fetch: dosyaFetch, performance, structuredClone, Intl, AbortController, FileReader: P,
   HTMLElement: P, MutationObserver: P, IntersectionObserver: P, ResizeObserver: P, Worker: P, process: { env: { PX_SIFRE: process.env.PX_SIFRE } } };
+ctx.addEventListener = () => {}; ctx.removeEventListener = () => {}; ctx.dispatchEvent = () => {};
 ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
 vm.createContext(ctx);
 vm.runInContext(kod, ctx, { filename: 'onizleme.js' });
