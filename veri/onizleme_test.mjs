@@ -65,4 +65,5 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
 const sonuc = await vm.runInContext(test, ctx);
 console.log(sonuc);
 fs.mkdirSync('test_sonuc', { recursive: true }); fs.writeFileSync('test_sonuc/onizleme_test.txt', sonuc + '\n');
+try { fs.writeFileSync('test_sonuc/gol_panel.html', kayit['#out'].innerHTML); } catch (e) { console.log('panel yazılamadı', e.message); }
 if (sonuc.includes('✘')) process.exitCode = 1;
