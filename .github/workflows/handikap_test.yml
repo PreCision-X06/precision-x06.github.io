@@ -15,12 +15,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 20}
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - name: Gol motoru testi (football-data 19 lig)
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
+      - name: Veri dongusu tek tur (yeni flash.mjs)
+        env: {CS_KAPALI: '1'}
         run: |
-          pip install -q numpy pandas scikit-learn scipy requests
-          python arsiv/gol_kur.py /tmp/gol.json --test
+          node veri/calistir.mjs veri-dal 2>&1 | tail -15
+          python3 -c "
+          import json;j=json.load(open('veri-dal/public/gol_gun.json'));m=j['mac'];print('gol_gun maç',len(m))
+          for k,v in list(m.items())[:2]: print(k, v['e'][:3], v['d'][:2])
+          import os;print('kor_gol',len(json.load(open('veri-dal/kv/kor_gol.json'))))
+          " > /tmp/o.txt 2>&1; mkdir -p test_sonuc; cp /tmp/o.txt test_sonuc/gol_form.txt; cat /tmp/o.txt
       - name: Sonuclari dala yaz
         if: always()
         run: |
