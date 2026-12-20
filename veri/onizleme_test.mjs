@@ -72,11 +72,11 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
     RD_SEKME='ms25';await run();const r0=document.querySelector('#out').innerHTML;
     GUNLER.b.bugun.tarih='2026-12-21';RD_SEKME='secki';t0=Date.now();await run();o=document.querySelector('#out').innerHTML;
     ok('Seçki yeni kural ('+((Date.now()-t0)/1000).toFixed(1)+' sn)',o.includes('V3 Plus')&&o.includes('Nesine')&&!o.includes('Hata:'));
-    out.push('  Seçki satırları (yeni): '+(o.match(/<tr>/g)||[]).length+' · '+[...o.matchAll(/<b>([^<]{3,60} - [^<]{3,60})<\/b>/g)].slice(0,8).map(x=>x[1]).join(' | '));
+    out.push('  Seçki satırları (yeni): '+(o.match(/<tr>/g)||[]).length+' · '+[...o.matchAll(/<b>([^<]{3,60} - [^<]{3,60})<\\/b>/g)].slice(0,8).map(x=>x[1]).join(' | '));
     RD_SEKME='ms25';await run();const r1=document.querySelector('#out').innerHTML;
     const kad=t=>(t.match(/\(K\)|Kadın|U19|U21/g)||[]).length;
     ok('Radar 2.5 Üst: yeni kuralda kadın/genç maçı yok (eski '+kad(r0)+' → yeni '+kad(r1)+')',kad(r1)===0);
-    out.push('  Radar 2.5 Üst (yeni): '+[...r1.matchAll(/<b>([^<]{3,60} - [^<]{3,60})<\/b>/g)].slice(0,10).map(x=>x[1]).join(' | '))}catch(e){ok('Seçki/Radar hatası '+(e.stack||e),false)}
+    out.push('  Radar 2.5 Üst (yeni): '+[...r1.matchAll(/<b>([^<]{3,60} - [^<]{3,60})<\\/b>/g)].slice(0,10).map(x=>x[1]).join(' | '))}catch(e){ok('Seçki/Radar hatası '+(e.stack||e),false)}
   out.push('Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): '+[...g.P.T].slice(0,7).map((v,k)=>k+':'+(v*100).toFixed(1)).join(' ')+' · İY0.5Ü '+((1-g.P.I[0])*100).toFixed(1));
   return out.join('\\n')})()`;
 const sonuc = await vm.runInContext(test, ctx);

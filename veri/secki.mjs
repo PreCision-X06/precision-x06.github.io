@@ -38,7 +38,10 @@ export async function seckiCalis(kok) {
   const gunler = fs.readdirSync(kv).map(f => (f.match(/^gun_(\d{4}-\d{2}-\d{2})\.json$/) || [])[1]).filter(d => d && d < bugun).sort().slice(-30);
   let yeni = 0, M = null;
   const surum = d => { try { return JSON.parse(fs.readFileSync(path.join(kv, `secki_gun_${d}.json`), 'utf8')).v; } catch { return 0; } };
+  // V3 çekirdeği ağır (bir gün ≈ 5-7 dk): yalnız gece 03:00-07:00 arası (İstanbul) hesaplanır, gündüz oran döngüsünü bekletmesin
+  const saat = new Date(Date.now() + 3 * 3600e3).getUTCHours(), gece = (saat >= 3 && saat < 7) || process.env.SECKI_HER_SAAT;
   for (const d of [...gunler].reverse()) {
+    if (!gece) break;
     const hedef = path.join(kv, `secki_gun_${d}.json`); if (d < YENI_GUN || surum(d) === SURUM) continue;
     if (yeni >= TUR_GUN) break;
     try { M = M || await motorKur(); } catch (e) { return { hata: 'motor: ' + e.message }; }
