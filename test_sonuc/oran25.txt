@@ -1,0 +1,123 @@
+1X2 + 2.5 Alt/Üst testi — İdeal arşivi (Bet365 açılış), 633,544 maç; test 20,000 rastgele maç, havuz 613,544
+Küçük Brier/log-loss = iyi. "fark" = yeni yöntem - eski yöntem (negatif = yeni daha iyi), [%95 güven aralığı].
+ilk%5/ilk%10 = o olay için en yüksek tahmin verilen maçlarda gerçekleşme oranı (Radar mantığı).
+
+--- İY/MS 2/1  (genel oran %2.51)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.02563      +0.09%   3.70%   3.15%
+V3 + 2.5                   0.02563      +0.09%   3.50%   3.30%
+CX0 ham bant (bugün)       0.02579      -0.51%   3.30%   2.90%
+CX1 olasılık filtresi      0.02575      -0.38%   2.90%   3.10%
+CX2 olasılık + 2.5         0.02581      -0.60%   3.20%   3.00%
+   fark V3 + 2.5 vs V3 (1X2): -0.000001 [-0.000017,+0.000016]
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): -0.000033 [-0.000110,+0.000052]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): +0.000024 [-0.000067,+0.000116]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: +0.000056 [-0.000045,+0.000143]
+
+--- İY/MS 1/2  (genel oran %2.02)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.01764      +0.26%   3.20%   3.35%
+V3 + 2.5                   0.01763      +0.28%   2.50%   2.85%
+CX0 ham bant (bugün)       0.01780      -0.69%   2.10%   2.05%
+CX1 olasılık filtresi      0.01780      -0.66%   2.90%   2.00%
+CX2 olasılık + 2.5         0.01782      -0.79%   1.80%   2.00%
+   fark V3 + 2.5 vs V3 (1X2): -0.000004 [-0.000016,+0.000010]
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): -0.000006 [-0.000071,+0.000049]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): +0.000017 [-0.000056,+0.000083]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: +0.000023 [-0.000045,+0.000098]
+
+--- 6+ gol  (genel oran %6.56)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.05832      +2.29%  16.50%  14.60%
+V3 + 2.5                   0.05800      +2.84%  19.90%  16.20%
+CX0 ham bant (bugün)       0.05946      +0.39%  12.30%  10.30%
+CX1 olasılık filtresi      0.05932      +0.62%  13.30%  11.55%
+CX2 olasılık + 2.5         0.05900      +1.15%  14.70%  12.10%
+   fark V3 + 2.5 vs V3 (1X2): -0.000328 [-0.000482,-0.000175] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): -0.000136 [-0.000361,+0.000071]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.000455 [-0.000680,-0.000230] ✔ anlamlı iyi
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.000318 [-0.000558,-0.000080] ✔ anlamlı iyi
+
+--- MS 2.5 Üst  (genel oran %50.49)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.24381      +2.47%  67.70%  66.10%
+V3 + 2.5                   0.24164      +3.34%  70.40%  67.40%
+CX0 ham bant (bugün)       0.24708      +1.16%  64.40%  61.55%
+CX1 olasılık filtresi      0.24760      +0.95%  60.90%  59.95%
+CX2 olasılık + 2.5         0.24632      +1.46%  63.30%  62.50%
+   fark V3 + 2.5 vs V3 (1X2): -0.002171 [-0.002764,-0.001590] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): +0.000520 [-0.000219,+0.001293]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.000753 [-0.001710,+0.000150]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.001273 [-0.002137,-0.000342] ✔ anlamlı iyi
+
+--- KG Var  (genel oran %51.11)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.24798      +0.79%  60.40%  58.85%
+V3 + 2.5                   0.24686      +1.24%  62.70%  60.60%
+CX0 ham bant (bugün)       0.25062      -0.27%  52.70%  52.30%
+CX1 olasılık filtresi      0.25070      -0.30%  54.00%  53.05%
+CX2 olasılık + 2.5         0.24983      +0.05%  56.90%  55.60%
+   fark V3 + 2.5 vs V3 (1X2): -0.001119 [-0.001531,-0.000696] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): +0.000083 [-0.000712,+0.000838]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.000783 [-0.001658,+0.000019]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.000866 [-0.001686,-0.000005] ✔ anlamlı iyi
+
+--- İY 1.5 Üst  (genel oran %33.44)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.21918      +1.41%  49.50%  45.20%
+V3 + 2.5                   0.21831      +1.81%  49.00%  45.85%
+CX0 ham bant (bugün)       0.22131      +0.46%  44.80%  40.40%
+CX1 olasılık filtresi      0.22172      +0.27%  44.40%  41.10%
+CX2 olasılık + 2.5         0.22105      +0.58%  43.80%  41.15%
+   fark V3 + 2.5 vs V3 (1X2): -0.000870 [-0.001239,-0.000455] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): +0.000409 [-0.000263,+0.001108]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.000264 [-0.001018,+0.000519]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.000672 [-0.001468,+0.000159]
+
+--- İY 2-1/1-2/2-2  (genel oran %6.69)
+yöntem                       Brier tabana göre   ilk%5  ilk%10
+V3 (1X2)                   0.06402      +0.22%  10.00%   9.10%
+V3 + 2.5                   0.06393      +0.35%  10.10%   9.25%
+CX0 ham bant (bugün)       0.06443      -0.43%   7.80%   7.50%
+CX1 olasılık filtresi      0.06449      -0.53%   8.00%   7.35%
+CX2 olasılık + 2.5         0.06447      -0.49%   7.90%   7.70%
+   fark V3 + 2.5 vs V3 (1X2): -0.000081 [-0.000142,-0.000019] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): +0.000059 [-0.000156,+0.000231]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): +0.000038 [-0.000195,+0.000247]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.000021 [-0.000238,+0.000199]
+
+--- İY/MS 9lu  (taban log-loss 1.9412)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                   1.86132  31.46%  65.20%
+V3 + 2.5                   1.85982  31.53%  65.44%
+CX0 ham bant (bugün)       1.92004  29.76%  61.86%
+CX1 olasılık filtresi      1.91703  29.55%  62.02%
+CX2 olasılık + 2.5         1.91704  29.89%  62.00%
+   fark V3 + 2.5 vs V3 (1X2): -0.00150 [-0.00257,-0.00050] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): -0.00301 [-0.00708,+0.00124]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.00301 [-0.00781,+0.00177]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: +0.00001 [-0.00461,+0.00416]
+
+--- MS skor  (taban log-loss 3.0026)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                   2.89578  12.19%  33.01%
+V3 + 2.5                   2.88537  12.29%  33.67%
+CX0 ham bant (bugün)       3.02245  10.76%  29.70%
+CX1 olasılık filtresi      3.02222  10.87%  30.03%
+CX2 olasılık + 2.5         3.01186  10.56%  30.13%
+   fark V3 + 2.5 vs V3 (1X2): -0.01041 [-0.01305,-0.00803] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): -0.00023 [-0.00642,+0.00722]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.01059 [-0.01792,-0.00235] ✔ anlamlı iyi
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.01036 [-0.01894,-0.00273] ✔ anlamlı iyi
+
+--- İY skor  (taban log-loss 2.0202)
+yöntem                    log-loss   ilk-1   ilk-3
+V3 (1X2)                   1.96783  31.18%  67.58%
+V3 + 2.5                   1.96461  31.18%  67.70%
+CX0 ham bant (bugün)       2.02559  30.34%  66.19%
+CX1 olasılık filtresi      2.02567  30.60%  66.30%
+CX2 olasılık + 2.5         2.02378  30.42%  66.17%
+   fark V3 + 2.5 vs V3 (1X2): -0.00322 [-0.00477,-0.00160] ✔ anlamlı iyi
+   fark CX1 olasılık filtresi vs CX0 ham bant (bugün): +0.00008 [-0.00474,+0.00492]
+   fark CX2 olasılık + 2.5 vs CX0 ham bant (bugün): -0.00180 [-0.00724,+0.00295]
+   fark CX2 olasılık + 2.5 vs CX1 olasılık filtresi: -0.00188 [-0.00768,+0.00333]
