@@ -17,14 +17,16 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: 1X2 + 2.5 testi (V3 / Chrono-X ikizleri, ideal arsivi)
+      - name: V3 + Chrono-X birlesim testi
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
         run: |
           pip install -q numpy cryptography
-          python arsiv/oran25_backtest.py test_sonuc
+          python arsiv/birlesim_test.py test_sonuc
       - name: Sonuclari dala yaz
         if: always()
         run: |
