@@ -198,13 +198,18 @@ olc = (sd(A1) + sd(A2)) / 2
 ALR3 = np.c_[A1, A2, LG * olc / sd(LG)]
 cxo = CX[tr].std(0).mean()
 CX4 = np.c_[CX, LG * cxo / sd(LG)]
+# Üst ve Alt ayrı ayrı (marj dahil ham oranların logu), her biri ALR / CX ölçeğine getirilmiş
+LU, LA_ = np.log(O[:, 3]), np.log(O[:, 4])
+ALR4 = np.c_[A1, A2, LU * olc / sd(LU), LA_ * olc / sd(LA_)]
+CX5 = np.c_[CX, LU * cxo / sd(LU), LA_ * cxo / sd(LA_)]
 
 TAH = {}
 log('V3'); TAH['V3 (1X2)'] = v3(ALR)
 log('V3+2.5'); TAH['V3 + 2.5'] = v3(ALR3)
 log('CX0'); TAH['CX0 ham bant (bugün)'] = liste_tahmin(cx0())
-log('CX1'); TAH['CX1 olasılık filtresi'] = liste_tahmin(cx_olas(ALR, CX))
+log('V3+UA'); TAH['V3 + Üst + Alt'] = v3(ALR4)
 log('CX2'); TAH['CX2 olasılık + 2.5'] = liste_tahmin(cx_olas(ALR3, CX4))
+log('CX3'); TAH['CX3 olas. + Üst + Alt'] = liste_tahmin(cx_olas(ALR4, CX5))
 
 # ---- değerlendirme
 Ete = E[te]
@@ -213,7 +218,7 @@ def ga(f):
     m = f[B].mean(1); lo, hi = np.percentile(m, [2.5, 97.5]); return f.mean(), lo, hi
 def isaret(lo, hi): return ' ✔ anlamlı iyi' if hi < 0 else (' ✘ anlamlı kötü' if lo > 0 else '')
 
-CIFT = [('V3 + 2.5', 'V3 (1X2)'), ('CX1 olasılık filtresi', 'CX0 ham bant (bugün)'), ('CX2 olasılık + 2.5', 'CX0 ham bant (bugün)'), ('CX2 olasılık + 2.5', 'CX1 olasılık filtresi')]
+CIFT = [('V3 + 2.5', 'V3 (1X2)'), ('V3 + Üst + Alt', 'V3 (1X2)'), ('V3 + Üst + Alt', 'V3 + 2.5'), ('CX3 olas. + Üst + Alt', 'CX0 ham bant (bugün)'), ('CX3 olas. + Üst + Alt', 'CX2 olasılık + 2.5')]
 R = [f'1X2 + 2.5 Alt/Üst testi — İdeal arşivi (Bet365 açılış), {n:,} maç; test {len(te):,} rastgele maç, havuz {len(tr):,}',
      'Küçük Brier/log-loss = iyi. "fark" = yeni yöntem - eski yöntem (negatif = yeni daha iyi), [%95 güven aralığı].',
      'ilk%5/ilk%10 = o olay için en yüksek tahmin verilen maçlarda gerçekleşme oranı (Radar mantığı).', '']
@@ -223,7 +228,7 @@ for j, ad in enumerate(BN):
     los = {}
     for m, p in TAH.items():
         pj = p[:, j]; l = (pj - y) ** 2; los[m] = l; o = np.argsort(-pj, kind='stable')
-        R.append(f'{m:24s} {l.mean():9.5f} {100*(1-l.mean()/((base[j]-y)**2).mean()):+10.2f}% {100*y[o[:len(o)//20]].mean():6.2f}% {100*y[o[:len(o)//10]].mean():6.2f}%')
+        R.append(f'{m:25s} {l.mean():9.5f} {100*(1-l.mean()/((base[j]-y)**2).mean()):+10.2f}% {100*y[o[:len(o)//20]].mean():6.2f}% {100*y[o[:len(o)//10]].mean():6.2f}%')
     for a_, b_ in CIFT:
         f, lo, hi = ga(los[a_] - los[b_]); R.append(f'   fark {a_} vs {b_}: {f:+.6f} [{lo:+.6f},{hi:+.6f}]{isaret(lo, hi)}')
     R.append('')
@@ -234,9 +239,9 @@ for ad, (o0, K) in ofs.items():
     for m, p in TAH.items():
         q = p[:, o0:o0 + K]; q = q / q.sum(1, keepdims=True); l = -np.log(q[np.arange(len(c)), c]); los[m] = l
         top = np.argsort(-q, 1, kind='stable')
-        R.append(f'{m:24s} {l.mean():9.5f} {100*(top[:,0]==c).mean():6.2f}% {100*(top[:,:3]==c[:,None]).any(1).mean():6.2f}%')
+        R.append(f'{m:25s} {l.mean():9.5f} {100*(top[:,0]==c).mean():6.2f}% {100*(top[:,:3]==c[:,None]).any(1).mean():6.2f}%')
     for a_, b_ in CIFT:
         f, lo, hi = ga(los[a_] - los[b_]); R.append(f'   fark {a_} vs {b_}: {f:+.5f} [{lo:+.5f},{hi:+.5f}]{isaret(lo, hi)}')
     R.append('')
-open(f'{OUT}/oran25.txt', 'w').write('\n'.join(R))
+open(f'{OUT}/oran25_ust_alt.txt', 'w').write('\n'.join(R))
 print('\n'.join(R)); log('bitti')
