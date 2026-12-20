@@ -81,7 +81,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .rzler{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.rz{font-size:12px;padding:3px 7px;border-radius:7px;border:1px solid var(--line)}
 .rz.ok{background:#1f3a2a;border-color:#2f6b45}.rz.no{background:#1b1c20;color:var(--mut)}.rz small{opacity:.7}
 .dsel{flex:1;padding:9px;font-size:14px;border-radius:9px}
-.rdgrid{display:grid;grid-template-columns:1fr 1fr 1fr}.rdgrid .rg[data-r=ortak]{grid-column:1/-1}
+.rdgrid{display:grid;grid-template-columns:1fr 1fr 1fr}.rdgrid .rg[data-r=ortak]{grid-column:1/-1}.rdgrid .rg[data-r=secki]{grid-column:1/-1}
 .rg{margin:0;padding:8px 2px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
 .rg.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 .rd-g td:nth-child(2),.rd-g th:nth-child(2){text-align:left}.rd-g td small{white-space:nowrap}.rd-ok{color:#4ade80;font-weight:600}.rd-no{color:#f87171}.rd-ttl{font-weight:700;font-size:14px;color:var(--acc2);margin-bottom:6px}
@@ -589,7 +589,7 @@ function defterCiz(){
 
 /* ---------- Arayüz ---------- */
 let MODE=0,KAYNAK='b',EKI=[],D4=null;
-const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Mercek: aynı akış imzasındaki tüm maçlar.','Günün Bet365 bülteni açılış oranlarıyla taranır. Alt sekmeden listeyi seç.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.','','Günün iddaa bülteni açılış oranlarıyla taranır. Alt sekmeden listeyi seç.']};
+const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + açılış 2.5 Alt/Üst (2.5 kutusu otomatik dolar, yoksa elle yaz).','Günün Bet365 bülteni açılış oranlarıyla taranır. Alt sekmeden listeyi seç.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.','','Günün iddaa bülteni açılış oranlarıyla taranır. Alt sekmeden listeyi seç.']};
 for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir (19 lig).';
 NOTLAR.w=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Bwin'));NOTLAR.f=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Betfair'));NOTLAR.p=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Pinnacle'));NOTLAR.c=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Crown'));
 // Bwin: aynı bülten (bugun.json), oranlar maç.bwin alanından; analiz Bet365 arşiviyle yapılır
