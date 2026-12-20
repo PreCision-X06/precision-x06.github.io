@@ -1,0 +1,28 @@
+Seçki testi — Bet365 arşivi, test 20,000 maç (2024-07 sonrası, rastgele örnek), havuz 2015-01..2024-06
+kat = olasılık / genel oran. Chrono-X: sitedeki eşikler. V3 Plus / V3: aynı sayıda maç seçecek eşik (sonuca bakmadan).
+
+--- 6+ gol (test genel %6.17)
+  Chrono-X sabah : 51 maç (%0.3) → isabet %13.73 (alt sınır %6.81)
+  Chrono-X onaylı: 30 maç → isabet %16.67
+  V3 Plus sabah           : eşik kat ≥ 2.958 → 51 maç → isabet %19.61 (alt sınır %11.02)
+  V3 Plus + V3 kapanış onayı : kapanış kat ≥ 2.361 → 30 maç → isabet %20.00 · elenen 21 maçta %19.05
+  V3 sabah (diğer bürolar): eşik kat ≥ 2.761 → 52 maç → isabet %13.46 (alt sınır %6.68)
+  V3 Plus eşik tablosu (kat → maç / isabet):  1.2: 5207/%11.5 · 1.4: 3628/%12.9 · 1.6: 2577/%14.4 · 1.8: 1637/%16.7 · 2.0: 1074/%16.8 · 2.2: 668/%17.7 · 2.4: 404/%20.3 · 2.6: 239/%23.0 · 2.8: 123/%22.0 · 3.0: 38/%23.7
+
+--- İY/MS 2/1 (test genel %2.75)
+  Chrono-X sabah : 147 maç (%0.7) → isabet %3.40 (alt sınır %1.46)
+  Chrono-X onaylı: 100 maç → isabet %2.00
+  V3 Plus sabah           : eşik kat ≥ 1.591 → 147 maç → isabet %3.40 (alt sınır %1.46)
+  V3 Plus + V3 kapanış onayı : kapanış kat ≥ 1.275 → 100 maç → isabet %5.00 · elenen 47 maçta %0.00
+  V3 sabah (diğer bürolar): eşik kat ≥ 1.573 → 149 maç → isabet %2.01 (alt sınır %0.69)
+  V3 Plus eşik tablosu (kat → maç / isabet):  1.2: 4913/%3.5 · 1.4: 1985/%4.0 · 1.6: 132/%3.8
+
+--- İY/MS 1/2 (test genel %2.37)
+  Chrono-X sabah : 40 maç (%0.2) → isabet %7.50 (alt sınır %2.58)
+  Chrono-X onaylı: 23 maç → isabet %4.35
+  V3 Plus sabah           : eşik kat ≥ 2.100 → 40 maç → isabet %2.50 (alt sınır %0.44)
+  V3 Plus + V3 kapanış onayı : kapanış kat ≥ 1.606 → 23 maç → isabet %4.35 · elenen 17 maçta %0.00
+  V3 sabah (diğer bürolar): eşik kat ≥ 1.890 → 40 maç → isabet %7.50 (alt sınır %2.58)
+  V3 Plus eşik tablosu (kat → maç / isabet):  1.2: 5853/%3.4 · 1.4: 3765/%3.7 · 1.6: 2296/%3.3 · 1.8: 872/%2.8 · 2.0: 142/%1.4
+
+ÖNERİLEN EŞİKLER (site için): {"sabah": {"alti": 2.958, "t21": 1.591, "t12": 2.1}, "kapanis": {"alti": 2.361, "t21": 1.275, "t12": 1.606}, "sabahV3": {"alti": 2.761, "t21": 1.573, "t12": 1.89}}
