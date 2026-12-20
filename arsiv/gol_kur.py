@@ -51,6 +51,19 @@ for r in df[['Lig', 'HomeTeam', 'AwayTeam', 'FTHG', 'FTAG', 'HST', 'AST', 'HS', 
                 if x == x: s[i] = float(x) if s[i] != s[i] else s[i] + AL * (x - s[i])
             s[6] += 1
 F = np.array(F, float)
+from collections import deque
+son = {}; K6 = []
+for r in df[['Lig', 'HomeTeam', 'AwayTeam', 'FTHG', 'FTAG', 'HTHG', 'HTAG']].itertuples(index=False):
+    hk, ak = (r.Lig, r.HomeTeam), (r.Lig, r.AwayTeam); row = []
+    for k in (hk, ak):
+        q = son.get(k)
+        row += list(np.mean(q, 0)) if q and len(q) >= 4 else [np.nan] * 4
+    K6.append(row)
+    if r.HTHG == r.HTHG and r.HTAG == r.HTAG:
+        for k, v in ((hk, [r.FTHG, r.FTAG, r.HTHG, r.HTAG]), (ak, [r.FTAG, r.FTHG, r.HTAG, r.HTHG])):
+            son.setdefault(k, deque(maxlen=6)).append(v)
+K6 = np.array(K6, float)
+for i, c in enumerate(['h6gf', 'h6ga', 'h6if', 'h6ia', 'a6gf', 'a6ga', 'a6if', 'a6ia']): df[c] = K6[:, i]
 kol = ['hgf', 'hga', 'hsf', 'hsa', 'htf', 'hta', 'hn', 'agf', 'aga', 'asf', 'asa', 'atf', 'ata', 'an']
 for i, c in enumerate(kol): df[c] = F[:, i]
 son_tarih = {}
@@ -62,6 +75,8 @@ def ozellik(d, lgm, tam):
     X = [np.log(d.h / d.a), d.d, np.log(lgm), np.nan_to_num(np.log(d.o25 / (1 - d.o25)), nan=0.0), d.o25.notna().astype(float)]
     if tam:
         X += [lg(d.hgf), lg(d.hga), lg(d.agf), lg(d.aga), lg(d.hsf.fillna(d.hgf * 3)), lg(d.hsa.fillna(d.hga * 3)), lg(d.asf.fillna(d.agf * 3)), lg(d.asa.fillna(d.aga * 3))]
+    if tam == 'kisa':
+        X += [lg(d[c].fillna(d[c].mean()) + 0.1) for c in ['h6gf', 'h6ga', 'h6if', 'h6ia', 'a6gf', 'a6ga', 'a6if', 'a6ia']]
     return np.nan_to_num(np.clip(np.column_stack(X), -10, 10), nan=0.0)
 
 def egit(E, lgm, lgmIY, tam):
@@ -78,7 +93,7 @@ if TEST:
            'Oran: yalnız 1X2 + 2.5 oranları + lig ortalaması · Tam: + takım eğilimleri (gol / isabetli şut / şut, atılan ve yenen)',
            'Brier / log-loss küçük = iyi; fark negatif = Tam daha iyi. "piyasa" = 2.5 oranının marjsız olasılığı (yalnız 2.5 Üst için).', '']
     P = {}
-    for ad, tam in (('Oran', False), ('Tam', True)):
+    for ad, tam in (('Oran', False), ('Tam', True), ('Kısa', 'kisa')):
         m = egit(tr, lgm, lgmIY, tam); X = ozellik(te, te.Lig.map(lgm), tam); XI = ozellik(te, te.Lig.map(lgmIY), tam)
         P[ad] = {k: m[k].predict(X if not k.startswith('iy') else XI) for k in m}
     yh, ya, yih, yia = te.FTHG.to_numpy(), te.FTAG.to_numpy(), te.HTHG.to_numpy(), te.HTAG.to_numpy()
@@ -87,22 +102,26 @@ if TEST:
         M = ph[:, :, None] * pa[:, None, :]; T = k[:, None] + k[None, :]
         return {f'{c} Üst': (M * (T > c)).sum((1, 2)) for c in cizgi} | {'KG Var': (M * ((k[:, None] > 0) & (k[None, :] > 0))).sum((1, 2))}
     G = yh + ya; GI = yih + yia
-    Y = {'1.5 Üst': G > 1.5, '2.5 Üst': G > 2.5, '3.5 Üst': G > 3.5, 'KG Var': (yh > 0) & (ya > 0), 'İY 0.5 Üst': GI > 0.5, 'İY 1.5 Üst': GI > 1.5}
+    Y = {'1.5 Üst': G > 1.5, '2.5 Üst': G > 2.5, '3.5 Üst': G > 3.5, 'KG Var': (yh > 0) & (ya > 0), 'İY 0.5 Üst': GI > 0.5, 'İY 1.5 Üst': GI > 1.5, 'İY 2.5 Üst': GI > 2.5,
+         '0-1 gol': G <= 1, '2-3 gol': (G >= 2) & (G <= 3), '4-5 gol': (G >= 4) & (G <= 5), '6+ gol': G >= 6}
     rng = np.random.default_rng(1); B = rng.integers(0, len(te), size=(1000, len(te)))
     PR = {}
     for ad in P:
-        o = olas(P[ad]['ev'], P[ad]['dep'], [1.5, 2.5, 3.5]); oi = olas(P[ad]['iyEv'], P[ad]['iyDep'], [0.5, 1.5])
-        PR[ad] = {**{k: o[k] for k in ['1.5 Üst', '2.5 Üst', '3.5 Üst', 'KG Var']}, 'İY 0.5 Üst': oi['0.5 Üst'], 'İY 1.5 Üst': oi['1.5 Üst']}
+        o = olas(P[ad]['ev'], P[ad]['dep'], [1.5, 2.5, 3.5, 5.5]); oi = olas(P[ad]['iyEv'], P[ad]['iyDep'], [0.5, 1.5, 2.5])
+        PR[ad] = {**{k: o[k] for k in ['1.5 Üst', '2.5 Üst', '3.5 Üst', 'KG Var']}, 'İY 0.5 Üst': oi['0.5 Üst'], 'İY 1.5 Üst': oi['1.5 Üst'], 'İY 2.5 Üst': oi['2.5 Üst'],
+                  '0-1 gol': 1 - o['1.5 Üst'], '2-3 gol': o['1.5 Üst'] - o['3.5 Üst'], '4-5 gol': o['3.5 Üst'] - o['5.5 Üst'], '6+ gol': o['5.5 Üst']}
     pz = te.o25.to_numpy()
     for k, y in Y.items():
         y = y.astype(float); b = {ad: (PR[ad][k] - y) ** 2 for ad in PR}
+        fk = (b['Kısa'] - b['Oran'])[B].mean(1); klo, khi = np.percentile(fk, [2.5, 97.5])
         f = (b['Tam'] - b['Oran'])[B].mean(1); lo, hi = np.percentile(f, [2.5, 97.5])
         ek = ''
         if k == '2.5 Üst':
             ok = ~np.isnan(pz); ek = f' · piyasa Brier {((pz[ok]-y[ok])**2).mean():.4f}'
         o = np.argsort(-PR['Tam'][k]); oo = np.argsort(-PR['Oran'][k]); n10 = len(y) // 10
         out.append(f'{k:11s} genel %{100*y.mean():.1f} · Oran Brier {b["Oran"].mean():.4f} · Tam Brier {b["Tam"].mean():.4f} · fark {(b["Tam"]-b["Oran"]).mean():+.5f} [{lo:+.5f},{hi:+.5f}]'
-                   + (' ✔ anlamlı iyi' if hi < 0 else ' ✘ anlamlı kötü' if lo > 0 else '') + f' · ilk%10 Oran %{100*y[oo[:n10]].mean():.1f} / Tam %{100*y[o[:n10]].mean():.1f}' + ek)
+                   + (' ✔ anlamlı iyi' if hi < 0 else ' ✘ anlamlı kötü' if lo > 0 else '') + f' · ilk%10 Oran %{100*y[oo[:n10]].mean():.1f} / Tam %{100*y[o[:n10]].mean():.1f}' + ek
+                   + f'\n            Kısa form (son 6 maç MS+İY) fark {(b["Kısa"]-b["Oran"]).mean():+.5f} [{klo:+.5f},{khi:+.5f}]' + (' ✔ anlamlı iyi' if khi < 0 else ' ✘ anlamlı kötü' if klo > 0 else '') + f' · ilk%10 %{100*y[np.argsort(-PR["Kısa"][k])[:n10]].mean():.1f}')
     for ad in P:
         dev = lambda mu, y: 2 * np.sum(np.where(y > 0, y * np.log(np.where(y > 0, y, 1) / mu), 0) - (y - mu))
         out.append(f'{ad}: ev gol sapma {dev(P[ad]["ev"], yh)/len(yh):.4f} · dep gol sapma {dev(P[ad]["dep"], ya)/len(ya):.4f} · beklenen/gerçek toplam {np.mean(P[ad]["ev"]+P[ad]["dep"]):.3f}/{G.mean():.3f}')
