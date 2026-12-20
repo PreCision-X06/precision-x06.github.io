@@ -1,0 +1,58 @@
+// Önizleme sayfasının yeni kodlarını (V3 Plus, Klasik Analiz, Prx) gerçek arşivlerle, tarayıcısız çalıştırır.
+// Şifre GitHub sırrından (PX_SIFRE) gelir; hiçbir veri yazılmaz, yalnız özet sonuç.
+import fs from 'node:fs';
+import vm from 'node:vm';
+const html = fs.readFileSync(process.argv[2] || 'onizleme.html', 'utf8');
+const kod = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).join('\n;\n');
+const deger = { '#q25': '1.70 2.15', '#oaIlk': '1.50 4.20 6.00', '#oaSimdi': '1.42 4.50 7.00', '#q': '1.50 4.20 6.00', '#iy': '' };
+const kayit = {};
+const P = new Proxy(function () {}, { get: (t, k) => k === Symbol.toPrimitive ? () => '' : k === 'then' ? undefined : k === 'length' ? 0 : P, apply: () => P, construct: () => P, set: () => true });
+const el = sel => { const t = { value: deger[sel] ?? '', innerHTML: '', textContent: '', checked: false, disabled: false, dataset: {},
+  classList: { toggle() {}, add() {}, remove() {}, contains: () => false }, addEventListener() {}, focus() {}, select() {}, scrollIntoView() {}, querySelector: () => null, querySelectorAll: () => [] };
+  return kayit[sel] = kayit[sel] || new Proxy(t, { get: (o, k) => k in o ? o[k] : P, set: (o, k, v) => { o[k] = v; return true } }) };
+const document = new Proxy({}, { get: (o, k) => k === 'querySelector' ? sel => el(sel) : k === 'querySelectorAll' ? () => [] : k === 'getElementById' ? id => el('#' + id) : P });
+const dosyaFetch = async u => { const ad = String(u).split('?')[0].split('/').pop();
+  if (/^https?:/.test(String(u)) || !fs.existsSync(ad)) return new Response('', { status: 404 });
+  return new Response(fs.readFileSync(ad)) };
+const ctx = { document, window: null, navigator: {}, localStorage: { getItem: () => null, setItem() {}, removeItem() {} }, sessionStorage: { getItem: () => null, setItem() {} },
+  location: { reload() {}, search: '', hash: '', href: '' }, history: P, alert() {}, confirm: () => false, Notification: P, Image: P, Audio: P, requestAnimationFrame: () => 0,
+  matchMedia: () => ({ matches: false, addEventListener() {} }), getComputedStyle: () => P, Blob, Response, DecompressionStream, CompressionStream, TextDecoder, TextEncoder, crypto: globalThis.crypto,
+  atob, btoa, URL, console, setTimeout, clearTimeout, setInterval: () => 0, clearInterval() {}, fetch: dosyaFetch, performance, structuredClone, Intl, AbortController, FileReader: P,
+  HTMLElement: P, MutationObserver: P, IntersectionObserver: P, ResizeObserver: P, Worker: P, process: { env: { PX_SIFRE: process.env.PX_SIFRE } } };
+ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
+vm.createContext(ctx);
+vm.runInContext(kod, ctx, { filename: 'onizleme.js' });
+const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ ')+ad);
+  const cig=await anahtarAc(process.env.PX_SIFRE);ANAHTAR=await crypto.subtle.importKey('raw',cig,'AES-GCM',false,['decrypt']);
+  D=await loadDB(DB,DN,N);out.push('D '+D.n);
+  await v25Yukle();let say=0;for(let i=0;i<N;i++)if(V25.u[i]>100)say++;out.push('2.5 açılışı olan maç '+say);
+  const L=lg25(D);let fin=0;for(let i=0;i<D.n;i++)if(L[i]===L[i])fin++;ok('lg25 sayısı tutarlı ('+fin+')',fin===say);
+  for(const [t,au] of [[[1.50,4.20,6.00],[1.70,2.15]],[[1.50,4.20,6.00],[2.30,1.60]],[[2.40,3.20,3.00],[2.05,1.80]]]){
+    const r3=v4Hesapla(D,...t),rp=v3PlusHesapla(D,...t,au);
+    const f=r=>['ms1','ms25','kg','alti','t21','t12'].map(k=>k+' '+(r.oran[k]*100).toFixed(1)).join(' · ')+' · ne '+r.ne.toFixed(0);
+    out.push('oran '+t+' 2.5 '+au);out.push('   V3      : '+f(r3));out.push('   V3 Plus : '+f(rp)+' · havuz '+rp.m);
+    out.push('   V3 Plus ilk 3 ikiz: '+rp.liste.slice(0,3).map(i=>D.team[i]+' '+D.S[4*i+2]+'-'+D.S[4*i+3]).join(' | '));
+    const h=v4Panel(D,t,'test',null,rp);ok('v4Panel V3 Plus html ('+h.length+')',h.length>1000);}
+  // yüksek 2.5 Üst oranı (düşük gol beklentisi) daha az 2.5 Üst vermeli
+  const a=v3PlusHesapla(D,1.5,4.2,6,[1.70,2.15]).oran.ms25,b=v3PlusHesapla(D,1.5,4.2,6,[2.30,1.60]).oran.ms25;ok('2.5 yönü doğru (düşük Üst oranı → daha çok 2.5 Üst: '+(a*100).toFixed(1)+' > '+(b*100).toFixed(1)+')',a>b);
+  // tam akış: Açılış · V3 Plus
+  MACLAR=[];SECKEY='';MODE=0;KAYNAK='b';AC_GORUS='p';await run();let o=document.querySelector('#out').innerHTML;
+  ok('Açılış V3 Plus paneli',o.includes('V3 PLUS')&&!o.includes('gerekli'));
+  AC_GORUS='b';await run();o=document.querySelector('#out').innerHTML;ok('Klasik Analiz paneli ('+o.length+')',o.length>1000&&!o.includes('Hata:'));
+  AC_GORUS='h';await run();o=document.querySelector('#out').innerHTML;ok('V3 paneli',o.length>1000&&!o.includes('Hata:'));
+  // lig filtresi + V3 Plus
+  await ligYukle();const lk=[...ligSayim(D)].sort((x,y)=>y[1]-x[1])[0][0];const Y=altKume(D,lk);const rl=v3PlusHesapla(Y,1.5,4.2,6,[1.70,2.15]);
+  ok('Lig alt kümesi ('+lk+', '+Y.n+' maç) V3 Plus havuz '+(rl&&rl.m),!!rl&&rl.m>50);
+  // kapanış: Chrono-X yok, V3
+  MODE=1;KP_GORUS='h';await run();o=document.querySelector('#out').innerHTML;ok('Kapanış V3 paneli',o.length>1000&&!o.includes('Hata:')&&!o.includes('Chrono'));
+  // Oran Akışı: Panorama ve Prx
+  MODE=3;OA_EL=true;OA_GORUS='p';await run();o=document.querySelector('#out').innerHTML;ok('Panorama paneli ('+o.length+')',o.includes('PANORAMA')&&!o.includes('Hata:'));
+  const X=await oaYukle();let n25=0;for(let i=0;i<X.n;i++)if(X.L25[i]===X.L25[i])n25++;out.push('Oran Akışı arşivi '+X.n+' · 2.5 açılışlı '+n25);
+  const rp0=oaHesapla(X,[1.5,4.2,6],[1.42,4.5,7]),rpx=oaHesapla(X,[1.5,4.2,6],[1.42,4.5,7],[1.7,2.15]);
+  const f=r=>['ms1','ms25','kg','alti','t21'].map(k=>k+' '+(r.oran[k]*100).toFixed(1)).join(' · ');out.push('   Panorama: '+f(rp0));out.push('   Prx     : '+f(rpx));
+  OA_GORUS='x';await run();o=document.querySelector('#out').innerHTML;ok('Prx paneli',o.includes('PRX')&&o.includes('🧬')&&!o.includes('Hata:')&&!o.includes('gerekli'));
+  return out.join('\\n')})()`;
+const sonuc = await vm.runInContext(test, ctx);
+console.log(sonuc);
+fs.mkdirSync('test_sonuc', { recursive: true }); fs.writeFileSync('test_sonuc/onizleme_test.txt', sonuc + '\n');
+if (sonuc.includes('✘')) process.exitCode = 1;

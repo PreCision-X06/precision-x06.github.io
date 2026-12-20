@@ -14,24 +14,20 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: 20}
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - name: v25 arsivi + Prx testi
+        with: {node-version: 22}
+      - name: Onizleme kod testi (V3 Plus / Klasik / Prx, gercek arsivlerle)
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
-        run: |
-          pip install -q numpy cryptography
-          python arsiv/v25_kur.py --test
+        run: node --max-old-space-size=6000 veri/onizleme_test.mjs onizleme.html
       - name: Sonuclari dala yaz
         if: always()
         run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add test_sonuc v25.bin || true
-          git commit -m "1X2+2.5 test sonuclari [skip ci]" || true
+          git add test_sonuc || true
+          git commit -m "onizleme test sonuclari [skip ci]" || true
           git push || true
