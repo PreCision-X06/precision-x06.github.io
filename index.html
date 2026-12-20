@@ -33,7 +33,7 @@ input[type=file]{display:none}
 #splash.off{opacity:0}#splash{animation:spx .4s 1.8s forwards}@keyframes spx{to{opacity:0;visibility:hidden}}#splash img{width:min(62vw,280px);height:auto}
 .hd{display:flex;align-items:center;gap:10px;margin:4px 0 12px}.hd h1{margin:0}
 .logo{height:40px;width:auto;border-radius:8px;background:#fff;padding:2px}
-.g1{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}.tabs .tab{order:2}.tabs .tab:first-child{order:0}.tabs .tab-v3{order:1}.tabs .tab-gol{order:3}.tab{margin:0;padding:9px 2px;font-size:13px;background:var(--card);color:var(--fg);border:1px solid var(--line)}.tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.g1{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:10px}.tabs .tab{order:2;grid-column:span 2}.tabs .tab:first-child{order:0}.tabs .tab-v3{order:1}.tabs .tab:nth-child(6),.tabs .tab-gol{grid-column:span 3}.tabs .tab-gol{order:3}.tab{margin:0;padding:9px 2px;font-size:13px;background:var(--card);color:var(--fg);border:1px solid var(--line)}.tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 
 /* ---------- PreCision-X teması (kömür + bakır) ---------- */
 :root,:root[data-theme]{--bg:#0e0f11;--fg:#ece7e2;--mut:#9b948d;--card:#17181b;--line:#2a2b30;--acc:#c27a4b;--acc2:#e3a170;--hot:#f0a46d;color-scheme:dark}
