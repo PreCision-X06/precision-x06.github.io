@@ -21,12 +21,12 @@ jobs:
         with: {node-version: 20}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: V3 + Chrono-X birlesim testi
+      - name: Arsiv eslesme testi
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
         run: |
           pip install -q numpy cryptography
-          python arsiv/birlesim_test.py test_sonuc
+          python arsiv/eslesme_test.py
       - name: Sonuclari dala yaz
         if: always()
         run: |
