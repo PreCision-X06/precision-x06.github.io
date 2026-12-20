@@ -3,10 +3,27 @@ Oran: yalnız 1X2 + 2.5 oranları + lig ortalaması · Tam: + takım eğilimleri
 Brier / log-loss küçük = iyi; fark negatif = Tam daha iyi. "piyasa" = 2.5 oranının marjsız olasılığı (yalnız 2.5 Üst için).
 
 1.5 Üst     genel %75.6 · Oran Brier 0.1808 · Tam Brier 0.1808 · fark -0.00002 [-0.00007,+0.00003] · ilk%10 Oran %87.5 / Tam %87.7
+            Kısa form (son 6 maç MS+İY) fark -0.00002 [-0.00009,+0.00005] · ilk%10 %87.9
 2.5 Üst     genel %52.0 · Oran Brier 0.2428 · Tam Brier 0.2428 · fark -0.00000 [-0.00007,+0.00007] · ilk%10 Oran %68.9 / Tam %69.3 · piyasa Brier 0.2423
+            Kısa form (son 6 maç MS+İY) fark +0.00003 [-0.00007,+0.00014] · ilk%10 %69.5
 3.5 Üst     genel %29.2 · Oran Brier 0.2007 · Tam Brier 0.2007 · fark -0.00000 [-0.00006,+0.00006] · ilk%10 Oran %45.9 / Tam %46.2
+            Kısa form (son 6 maç MS+İY) fark +0.00006 [-0.00003,+0.00014] · ilk%10 %46.7
 KG Var      genel %53.8 · Oran Brier 0.2467 · Tam Brier 0.2466 · fark -0.00005 [-0.00011,+0.00001] · ilk%10 Oran %63.6 / Tam %63.9
+            Kısa form (son 6 maç MS+İY) fark -0.00006 [-0.00014,+0.00003] · ilk%10 %64.0
 İY 0.5 Üst  genel %70.7 · Oran Brier 0.2045 · Tam Brier 0.2045 · fark -0.00001 [-0.00006,+0.00003] · ilk%10 Oran %80.8 / Tam %81.2
+            Kısa form (son 6 maç MS+İY) fark -0.00003 [-0.00009,+0.00003] · ilk%10 %81.2
 İY 1.5 Üst  genel %34.2 · Oran Brier 0.2211 · Tam Brier 0.2211 · fark +0.00002 [-0.00004,+0.00007] · ilk%10 Oran %47.6 / Tam %47.9
+            Kısa form (son 6 maç MS+İY) fark +0.00002 [-0.00005,+0.00010] · ilk%10 %47.6
+İY 2.5 Üst  genel %12.2 · Oran Brier 0.1060 · Tam Brier 0.1060 · fark +0.00002 [-0.00000,+0.00005] · ilk%10 Oran %19.7 / Tam %20.2
+            Kısa form (son 6 maç MS+İY) fark +0.00001 [-0.00002,+0.00005] · ilk%10 %20.0
+0-1 gol     genel %24.4 · Oran Brier 0.1808 · Tam Brier 0.1808 · fark -0.00002 [-0.00007,+0.00003] · ilk%10 Oran %34.0 / Tam %33.3
+            Kısa form (son 6 maç MS+İY) fark -0.00002 [-0.00009,+0.00005] · ilk%10 %33.6
+2-3 gol     genel %46.3 · Oran Brier 0.2483 · Tam Brier 0.2483 · fark +0.00001 [-0.00001,+0.00003] · ilk%10 Oran %48.0 / Tam %49.1
+            Kısa form (son 6 maç MS+İY) fark +0.00002 [-0.00000,+0.00005] · ilk%10 %48.8
+4-5 gol     genel %23.4 · Oran Brier 0.1774 · Tam Brier 0.1774 · fark -0.00001 [-0.00005,+0.00002] · ilk%10 Oran %32.4 / Tam %32.8
+            Kısa form (son 6 maç MS+İY) fark +0.00001 [-0.00004,+0.00006] · ilk%10 %33.1
+6+ gol      genel %5.8 · Oran Brier 0.0535 · Tam Brier 0.0535 · fark +0.00000 [-0.00001,+0.00002] · ilk%10 Oran %13.4 / Tam %13.5
+            Kısa form (son 6 maç MS+İY) fark +0.00002 [-0.00001,+0.00004] · ilk%10 %13.6
 Oran: ev gol sapma 1.0726 · dep gol sapma 1.0974 · beklenen/gerçek toplam 2.704/2.727
 Tam: ev gol sapma 1.0724 · dep gol sapma 1.0972 · beklenen/gerçek toplam 2.704/2.727
+Kısa: ev gol sapma 1.0726 · dep gol sapma 1.0974 · beklenen/gerçek toplam 2.703/2.727
