@@ -232,7 +232,7 @@ export function statKorner(txt) {
   return sek.Match ? [...sek.Match, ...(sek['1st Half'] || [null, null])] : null;
 }
 async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
-  const T = oku('kor_takim.json', {}), M = oku('kor_mac.json', {});
+  const T = oku('kor_takim.json', {}), M = oku('kor_mac.json', {}), GM = oku('kor_gol.json', {}); // GM: Gol Motoru formu [ko, evId, depId, msEv, msDep, iyEv, iyDep, evAd, depAd]
   let say = 0;
   const al = async (u, json) => { if (say >= KOR_MAX) throw new Error('tur sınırı'); say++; return getir(u, json); };
   const maclar = [];
@@ -245,7 +245,7 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
     // 1) takımın son maç listesi (günde bir)
     for (const [id, wu] of takimlar) {
       const x = T[id] || (T[id] = { ad: wu, z: 0, mac: [] });
-      if (now - x.z < 20 * 3600e3 || !wu) continue;
+      if ((now - x.z < 20 * 3600e3 && x.g) || !wu) continue; // x.g: gol formu da alındı
       if (say >= KOR_MAX / 2) break; // turun yarısı listelere, kalanı istatistiklere
       const txt = await al(`https://www.flashscore.com/team/${wu}/${id}/results/`, false);
       const L = [];
@@ -254,9 +254,10 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
         const f = {}; for (const p of blok.split('¬')) { const i = p.indexOf('÷'); if (i > 0 && !(p.slice(0, i) in f)) f[p.slice(0, i)] = p.slice(i + 1); }
         if (f.AC !== '3' || !f.PX || !f.PY) continue;
         L.push([+f.AD * 1000, f.AA, f.PX, f.PY]);
+        if (f.AG != null && f.AH != null && f.BC != null && f.BD != null && !GM[f.AA]) GM[f.AA] = [+f.AD * 1000, f.PX, f.PY, +f.AG, +f.AH, +f.AG - +f.BC, +f.AH - +f.BD, f.AE || '', f.AF || ''];
       }
       L.sort((a, b) => b[0] - a[0]);
-      x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now;
+      x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now; x.g = 1; x.gm = [...new Set(L.map(r => r[1]))].slice(0, 14);
       for (const [ko, mid, h, a] of L.slice(0, KOR_SON)) if (!M[mid]) M[mid] = [ko, h, a, 'bekle'];
     }
     // 2) eksik maç istatistikleri: takım takım (yakın maçın takımı önce)
@@ -284,7 +285,15 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
   for (const m of maclar) { const e = egilim(m.fsT[0]), d = egilim(m.fsT[2]); if (e && d) cikti[m.h + '|' + m.a] = { e, d }; }
   // eski maç kayıtlarını buda (60 gün)
   for (const [k, v] of Object.entries(M)) if (now - v[0] > 400 * 864e5) delete M[k];
-  yaz('kor_takim.json', T); yaz('kor_mac.json', M);
+  // Gol Motoru: iki takımın son 10 maçı [zaman(sn), ev mi, MS attığı, MS yediği, İY attığı, İY yediği, rakip]
+  const form = (id, ko) => { const x = T[id]; if (!x || !x.gm) return null;
+    return [...new Set(x.gm)].map(mid => GM[mid]).filter(v => v && v[0] < (ko || now) - 2 * 3600e3).sort((a, b) => b[0] - a[0]).slice(0, 10).map(v => { const ev = v[1] === id;
+      return [Math.round(v[0] / 1000), ev ? 1 : 0, ev ? v[3] : v[4], ev ? v[4] : v[3], ev ? v[5] : v[6], ev ? v[6] : v[5], ev ? v[8] : v[7]]; }); };
+  const gol = {};
+  for (const m of maclar) { const e = form(m.fsT[0], m.ko), d = form(m.fsT[2], m.ko); if (e && d && e.length >= 3 && d.length >= 3) gol[m.h + '|' + m.a] = { e, d }; }
+  for (const [k, v] of Object.entries(GM)) if (now - v[0] > 400 * 864e5) delete GM[k];
+  yaz('kor_takim.json', T); yaz('kor_mac.json', M); yaz('kor_gol.json', GM);
+  fs.writeFileSync(path.join(pub, 'gol_gun.json'), JSON.stringify({ z: now, mac: gol }));
   fs.writeFileSync(path.join(pub, 'korner_gun.json'), JSON.stringify({ z: now, mac: cikti }));
   return { istek: say, mac: Object.keys(cikti).length, bekleyen: Object.values(M).filter(v => v[3] === 'bekle').length, hata };
 }
