@@ -1,33 +1,36 @@
 name: Handikap / 2.5 test (ayri dal, siteye dokunmaz)
-
 on:
   push:
     branches: [handikap-test]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: handikap-test
-
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
-        with: {node-version: 22}
-      - name: Canli istatistik kesfi
-        env:
-          PX_SIFRE: ${{ secrets.PX_SIFRE }}
-        run: node veri/canli_stat_probe.mjs
+        with: {node-version: 20}
+      - name: Canli kayit modulu denemesi (2 tur)
+        run: |
+          rm -rf veri-dal/canli veri-dal/kv/canli_durum.json
+          node -e "import('./veri/canli.mjs').then(async m=>{console.log(JSON.stringify(await m.canliCalis('veri-dal')))})"
+          sleep 110
+          node -e "import('./veri/canli.mjs').then(async m=>{console.log(JSON.stringify(await m.canliCalis('veri-dal')))})"
+          mkdir -p test_sonuc
+          { ls -la veri-dal/canli; for f in veri-dal/canli/*.jsonl; do echo "== $f ($(wc -l < $f) satir)"; head -c 1500 $f; echo; done; } > test_sonuc/canli_kayit.txt
+          cat test_sonuc/canli_kayit.txt
       - name: Sonuclari dala yaz
         if: always()
         run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add test_sonuc || true
-          git commit -m "onizleme test sonuclari [skip ci]" || true
+          git commit -m "canli kayit denemesi [skip ci]" || true
           git push || true
