@@ -54,6 +54,13 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
   const rp0=oaHesapla(X,[1.5,4.2,6],[1.42,4.5,7]),rpx=oaHesapla(X,[1.5,4.2,6],[1.42,4.5,7],[1.7,2.15]);
   const f=r=>['ms1','ms25','kg','alti','t21'].map(k=>k+' '+(r.oran[k]*100).toFixed(1)).join(' · ');out.push('   Panorama: '+f(rp0));out.push('   Prx     : '+f(rpx));
   OA_GORUS='x';await run();o=document.querySelector('#out').innerHTML;ok('Prx paneli',o.includes('PRX')&&o.includes('🧬')&&!o.includes('Hata:')&&!o.includes('gerekli'));
+  // Gol Motoru
+  MODE=7;KAYNAK='b';SECKEY='';AC_GORUS='h';await run();o=document.querySelector('#out').innerHTML;
+  ok('Gol Motoru paneli',o.includes('GOL MOTORU')&&o.includes('0-1 gol')&&o.includes('İY 1.5 Üst')&&!o.includes('Hata:'));
+  const g=golDagilim(D,[1.5,4.2,6],[1.7,2.15]),vp=v3PlusHesapla(D,1.5,4.2,6,[1.7,2.15]);let u=0;for(let k=3;k<11;k++)u+=g.P.T[k];
+  ok('Gol Motoru 2.5 Üst ile V3 Plus uyumlu ('+(u*100).toFixed(1)+' / '+(vp.oran.ms25*100).toFixed(1)+')',Math.abs(u-vp.oran.ms25)<0.02);
+  const toplam=[...g.P.T].reduce((a,b)=>a+b,0);ok('Dağılım toplamı 1 ('+toplam.toFixed(4)+')',Math.abs(toplam-1)<1e-6);
+  out.push('Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): '+[...g.P.T].slice(0,7).map((v,k)=>k+':'+(v*100).toFixed(1)).join(' ')+' · İY0.5Ü '+((1-g.P.I[0])*100).toFixed(1));
   return out.join('\\n')})()`;
 const sonuc = await vm.runInContext(test, ctx);
 console.log(sonuc);
