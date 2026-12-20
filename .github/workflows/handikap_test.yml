@@ -17,9 +17,9 @@ jobs:
         with: {node-version: 20}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: Gecmis ilk yari istatistikleri (Flashscore, son 7 gun)
-        env: {GUN: '7', SURE_DK: '105'}
-        run: node veri/iy_gecmis.mjs
+      - name: Gecmis ilk yari istatistikleri (takim sayfalari, son 4 ay)
+        env: {SURE_DK: '110'}
+        run: node veri/iy_gecmis2.mjs
       - name: Devre arasi testi
         run: |
           pip install -q numpy scikit-learn
