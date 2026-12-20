@@ -17,13 +17,10 @@ jobs:
         with: {node-version: 20}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: Gecmis ilk yari istatistikleri (takim sayfalari, son 4 ay)
-        env: {SURE_DK: '110'}
-        run: node veri/iy_gecmis2.mjs
-      - name: Devre arasi testi
+      - name: Gol motoru testi (football-data 19 lig)
         run: |
-          pip install -q numpy scikit-learn
-          python arsiv/iy_analiz.py test_sonuc/iy_gecmis.jsonl
+          pip install -q numpy pandas scikit-learn scipy requests
+          python arsiv/gol_kur.py /tmp/gol.json --test
       - name: Sonuclari dala yaz
         if: always()
         run: |
