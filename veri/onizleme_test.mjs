@@ -22,10 +22,12 @@ const ctx = { document, window: null, navigator: {}, localStorage: { getItem: ()
 ctx.addEventListener = () => {}; ctx.removeEventListener = () => {}; ctx.dispatchEvent = () => {};
 ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
 vm.createContext(ctx);
+process.on('unhandledRejection',e=>console.log('YAKALANMAYAN HATA:',e&&e.stack||e));process.on('uncaughtException',e=>console.log('YAKALANMAYAN HATA:',e&&e.stack||e));
 vm.runInContext(kod, ctx, { filename: 'onizleme.js' });
 const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ ')+ad);
   const cig=await anahtarAc(process.env.PX_SIFRE);ANAHTAR=await crypto.subtle.importKey('raw',cig,'AES-GCM',false,['decrypt']);
-  D=await loadDB(DB,DN,N);out.push('D '+D.n);
+  try{await iceriGir(cig,false);await new Promise(r=>setTimeout(r,8000));ok('Giriş (iceriGir) hatasız',true)}catch(e){ok('Giriş HATASI: '+(e&&e.stack||e),false)}
+  if(!D)D=await loadDB(DB,DN,N);out.push('D '+D.n);
   await v25Yukle();let say=0;for(let i=0;i<N;i++)if(V25.u[i]>100)say++;out.push('2.5 açılışı olan maç '+say);
   const L=lg25(D);let fin=0;for(let i=0;i<D.n;i++)if(L[i]===L[i])fin++;ok('lg25 sayısı tutarlı ('+fin+')',fin===say);
   for(const [t,au] of [[[1.50,4.20,6.00],[1.70,2.15]],[[1.50,4.20,6.00],[2.30,1.60]],[[2.40,3.20,3.00],[2.05,1.80]]]){
