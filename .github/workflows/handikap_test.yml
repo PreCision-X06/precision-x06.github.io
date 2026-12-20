@@ -1,0 +1,36 @@
+name: Handikap test (ayri dal, siteye dokunmaz)
+
+on:
+  push:
+    branches: [handikap-test]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: handikap-test
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Kesif (Nesine / Flashscore / Titan handikap pazarlari)
+        run: node veri/handikap_probe.mjs || echo "probe hatasi"
+      - name: Backtest (football-data AH)
+        run: |
+          pip install -q numpy pandas
+          python arsiv/handikap_backtest.py handikap_sonuc || echo "backtest hatasi"
+      - name: Sonuclari dala yaz
+        run: |
+          git config user.name "px-veri-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add handikap_sonuc
+          git commit -m "handikap test sonuclari [skip ci]" || true
+          git push || true
