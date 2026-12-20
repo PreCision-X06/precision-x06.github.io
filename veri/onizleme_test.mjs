@@ -66,6 +66,10 @@ const test = `(async()=>{const out=[];const ok=(ad,s)=>out.push((s?'✔ ':'✘ '
     const mm=B.find(x=>GG[x.ev+'|'+x.dep]&&x.acilis&&x.acilisAltUst);
     if(mm){MACLAR=[{...mm,tarih:'2026-12-20'}];SECKEY=mkey(MACLAR[0]);document.querySelector('#q').value=mm.acilis.join(' ');document.querySelector('#q25').value=mm.acilisAltUst.join(' ');
       await run();o=document.querySelector('#out').innerHTML;ok('Gol Motoru gerçek maç + form ('+mm.ev+' - '+mm.dep+')',o.includes('GÜNCEL FORM · MS')&&!o.includes('Hata:'))}else out.push('form testi: uygun maç yok')}catch(e){out.push('form testi hatası '+e.message)}
+  // Seçki (bugünün bülteni, V3 Plus)
+  try{MODE=4;RD_SEKME='secki';KAYNAK='b';SECKEY='';const t0=Date.now();await run();o=document.querySelector('#out').innerHTML;
+    ok('Seçki sekmesi ('+((Date.now()-t0)/1000).toFixed(1)+' sn)',o.includes('GÜNÜN SEÇKİSİ')&&o.includes('V3 Plus')&&!o.includes('Hata:'));
+    out.push('  Seçki satır sayısı: '+(o.match(/<tr>/g)||[]).length)}catch(e){ok('Seçki hatası '+e.message,false)}
   out.push('Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): '+[...g.P.T].slice(0,7).map((v,k)=>k+':'+(v*100).toFixed(1)).join(' ')+' · İY0.5Ü '+((1-g.P.I[0])*100).toFixed(1));
   return out.join('\\n')})()`;
 const sonuc = await vm.runInContext(test, ctx);
