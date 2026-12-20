@@ -1,34 +1,35 @@
 ✔ Giriş (iceriGir) hatasız
-D 663854
+D 664439
 2.5 açılışı olan maç 634041
-✘ lg25 sayısı tutarlı (634027)
+✘ lg25 sayısı tutarlı (634609)
 oran 1.5,4.2,6 2.5 1.7,2.15
-   V3      : ms1 62.9 · ms25 56.9 · kg 54.7 · alti 7.5 · t21 3.4 · t12 1.2 · ne 2008
-   V3 Plus : ms1 63.6 · ms25 57.6 · kg 53.9 · alti 7.8 · t21 3.8 · t12 1.4 · ne 4340 · havuz 446029
-   V3 Plus ilk 3 ikiz: Dukla Prague 1-3 | Drita (Kos) 2-2 | Sivasspor 3-2
-✔ v4Panel V3 Plus html (3793)
+   V3      : ms1 62.9 · ms25 56.8 · kg 54.8 · alti 7.5 · t21 3.4 · t12 1.2 · ne 2006
+   V3 Plus : ms1 63.5 · ms25 57.5 · kg 54.0 · alti 7.8 · t21 3.8 · t12 1.4 · ne 4337 · havuz 446611
+   V3 Plus ilk 3 ikiz: Başakşehir 1-1 | Dukla Prague 1-3 | Drita (Kos) 2-2
+✔ v4Panel V3 Plus html (3789)
 oran 1.5,4.2,6 2.5 2.3,1.6
-   V3      : ms1 62.9 · ms25 56.9 · kg 54.7 · alti 7.5 · t21 3.4 · t12 1.2 · ne 2008
-   V3 Plus : ms1 60.0 · ms25 43.8 · kg 44.7 · alti 3.8 · t21 2.5 · t12 1.0 · ne 10068 · havuz 446029
+   V3      : ms1 62.9 · ms25 56.8 · kg 54.8 · alti 7.5 · t21 3.4 · t12 1.2 · ne 2006
+   V3 Plus : ms1 60.0 · ms25 43.8 · kg 44.7 · alti 3.8 · t21 2.5 · t12 1.0 · ne 10056 · havuz 446611
    V3 Plus ilk 3 ikiz: Gama 2-0 | Wydad 2-0 | America MG 3-0
 ✔ v4Panel V3 Plus html (3778)
 oran 2.4,3.2,3 2.5 2.05,1.8
    V3      : ms1 38.1 · ms25 41.6 · kg 50.8 · alti 3.3 · t21 2.2 · t12 1.7 · ne 2135
-   V3 Plus : ms1 39.4 · ms25 44.8 · kg 51.5 · alti 4.2 · t21 2.6 · t12 2.2 · ne 4895 · havuz 446029
+   V3 Plus : ms1 39.4 · ms25 44.8 · kg 51.4 · alti 4.2 · t21 2.6 · t12 2.2 · ne 4899 · havuz 446611
    V3 Plus ilk 3 ikiz: Tokyo 2-0 | Middlesbrough 1-0 | Mirandes 0-0
 ✔ v4Panel V3 Plus html (3773)
-✔ 2.5 yönü doğru (düşük Üst oranı → daha çok 2.5 Üst: 57.6 > 43.8)
+✔ 2.5 yönü doğru (düşük Üst oranı → daha çok 2.5 Üst: 57.5 > 43.8)
 ✔ Açılış V3 Plus paneli
-✔ Klasik Analiz paneli (7918)
+✔ Klasik Analiz paneli (7916)
 ✔ V3 paneli
 ✔ Lig alt kümesi (World | Club Friendly, 17406 maç) V3 Plus havuz 7724
 ✔ Kapanış V3 paneli
 ✔ Panorama paneli (10084)
-Oran Akışı arşivi 566847 · 2.5 açılışlı 547794
-   Panorama: ms1 64.8 · ms25 55.0 · kg 51.6 · alti 7.6 · t21 3.5
-   Prx     : ms1 64.2 · ms25 57.1 · kg 53.1 · alti 8.0 · t21 3.5
+Oran Akışı arşivi 567432 · 2.5 açılışlı 548376
+   Panorama: ms1 64.9 · ms25 54.9 · kg 51.6 · alti 7.6 · t21 3.5
+   Prx     : ms1 64.2 · ms25 57.0 · kg 53.1 · alti 8.0 · t21 3.5
 ✔ Prx paneli
 ✔ Gol Motoru paneli
-✔ Gol Motoru 2.5 Üst ile V3 Plus uyumlu (57.6 / 57.6)
+✔ Gol Motoru 2.5 Üst ile V3 Plus uyumlu (57.5 / 57.5)
 ✔ Dağılım toplamı 1 (1.0000)
-Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): 0:5.5 1:14.7 2:22.2 3:22.9 4:16.5 5:10.4 6:4.8 · İY0.5Ü 73.9
+✔ Gol Motoru gerçek maç + form (Colchester - Fleetwood)
+Örnek gol dağılımı (1.50 4.20 6.00 · 2.5 1.70/2.15): 0:5.5 1:14.7 2:22.4 3:22.9 4:16.4 5:10.4 6:4.7 · İY0.5Ü 73.9
