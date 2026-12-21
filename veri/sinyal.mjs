@@ -1,4 +1,4 @@
-// 🚨 Canlı İLK YARI gol sinyali — TEST sürümü (21.12.2026)
+// 🚨 Canlı İLK YARI gol sinyali — TEST sürümü (21.12.2026, Telegram secret'ları eklendi)
 // canli.mjs her turda canlı maçın istatistiğini buraya verir. Yalnız onemli.mjs'deki ligler (Avrupa 1.-2. ligleri + kupalar + UEFA). İki sinyal türü, maç başına en fazla birer kez:
 //   A) İY GOL ALARMI  : 20'–32' arası, skor 0-0, baskı var  -> hedef İY 0.5 Üst
 //   B) 2. GOL ALARMI  : 12'–30' arası, tek gol olmuş, ataklar sürüyor -> hedef İY 1.5 Üst
