@@ -1,4 +1,4 @@
-// Canlı istatistik kaydı (SİNYAL GÖNDERMEZ — yalnız veri biriktirir)
+// Canlı istatistik kaydı + 🚨 İY gol sinyali TEST (sinyal.mjs; TG_TOKEN/TG_CHAT yoksa sinyal yalnız kaydedilir)
 // - iddaa bülteninde (Nesine) Radar'ın lig filtresinden geçen maçlar (index.html'deki RD_DIS / RD_IZIN ile aynı)
 // - Flashscore'daki maçla eşlenir (başlama saati + takım adı); canlıyken her turda istatistik anlık görüntüsü:
 //     <veri-dal>/canli/<gün>.jsonl        {t, kod, id, ac, ade, sk, st:{xG, şut, isabetli şut, ...}}  (st: maç toplamı)
@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { esle, oranCoz } from './flash.mjs';
+import { sinyalBaslat } from './sinyal.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
@@ -75,6 +76,7 @@ export async function canliCalis(kok) {
   const liste = [...F.values()].map(f => ({ id: f.AA, ko: +f.AD * 1000, ev: f.AE, dep: f.AF }));
   const kullanilan = new Set(Object.values(d.es));
   const gun = istTarih(now), snap = [], bit = [];
+  const sig = sinyalBaslat(kok, now); // 🚨 İY gol sinyali (TEST)
   d.canli = {};
   for (const m of adaylar) {
     let id = d.es[m.kod];
@@ -85,6 +87,7 @@ export async function canliCalis(kok) {
         ozet.canli++; d.canli[id] = 1;
         const st = statAyristir(await al(STAT(id)));
         snap.push({ t: now, kod: m.kod, id, ac: +f.AC, ade: +f.ADE || +f.AD, sk: [+f.AG || 0, +f.AH || 0], st: st.Match || {} });
+        try { await sig.canli(m, id, f, st.Match || {}); } catch (e) { console.error('sinyal hatası', e.message); }
       } else if (f.AB === '3' && !d.bitti[id]) {
         const st = statAyristir(await al(STAT(id)));
         let b365 = null; try { const o = oranCoz(JSON.parse(await al(ODDS(id), HJ)), f.JA, f.JB); if (o.var) b365 = { ac: o.ac || null, au: o.acAU || null, kg: o.acKG || null, kp: o.gu || null, kpau: o.guAU || null }; } catch {}
@@ -92,12 +95,14 @@ export async function canliCalis(kok) {
         bit.push({ kod: m.kod, id, tarih: istTarih(m.ko), saat: m.saat, lig: m.lig, ev: m.ev, dep: m.dep, fsLig: f.lig, ms, iy: y2 ? [ms[0] - y2[0], ms[1] - y2[1]] : (m.iy ? m.iy.split('-').map(Number) : null),
           iddaa: { ac: m.acilis, kp: m.kapanis, acAU: m.acilisAltUst, kpAU: m.kapanisAltUst, acKG: m.acilisKG }, b365, st });
         d.bitti[id] = now; ozet.bitti++;
+        try { await sig.bitti(m, id, f); } catch (e) { console.error('sinyal hatası', e.message); }
       }
     } catch (e) { if (/tur sınırı/.test(e.message)) break; }
   }
   if (snap.length) fs.appendFileSync(path.join(dir, gun + '.jsonl'), snap.map(x => JSON.stringify(x)).join('\n') + '\n');
   if (bit.length) fs.appendFileSync(path.join(dir, 'bitti_' + gun + '.jsonl'), bit.map(x => JSON.stringify(x)).join('\n') + '\n');
   ozet.kayit = snap.length;
+  try { ozet.sinyal = sig.kapat(); } catch (e) { console.error('sinyal kayıt hatası', e.message); }
   // 3 günden eski eşleme / bitti kayıtlarını temizle
   for (const [k, t] of Object.entries(d.bitti)) if (now - t > 3 * 864e5) delete d.bitti[k];
   if (Object.keys(d.es).length > 3000) d.es = {};

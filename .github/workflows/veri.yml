@@ -37,6 +37,10 @@ jobs:
           CS_KAPALI: '1'
           # Seçki karnesi gece (03-07) sitenin V3 Plus koduyla, şifreli arşivleri açarak hesaplanır
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          # 🚨 Canli IY gol sinyali (TEST): bu uc secret yoksa sinyal gruba gitmez, yalnizca kaydedilir
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          TG_KONU: ${{ secrets.TG_KONU }}
           NODE_OPTIONS: --max-old-space-size=5000
           # CS_KEY1: ${{ secrets.CS_KEY1 }}
           # CS_KEY2: ${{ secrets.CS_KEY2 }}
