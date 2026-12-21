@@ -16,15 +16,18 @@ const top = (st, k) => { const v = st && st[k]; return Array.isArray(v) ? (+v[0]
 const r2 = x => Math.round(x * 100) / 100;
 
 export const ESIK = {
-  A: { dkMin: 20, dkMax: 32, xg: 0.6, isb: 3, bf: 2 },
-  B: { dkMin: 12, dkMax: 30, xg: 1.0, isb: 5, bf: 3 },
+  // isabetli şut tek başına yetmez: yanında en az isbXg kadar xG olmalı (21.12: Trabzon 0.23 xG ile gitti, tutmadı).
+  // Maçta xG verisi hiç yoksa isabetli şut eşiği 1 artırılır.
+  A: { dkMin: 20, dkMax: 32, xg: 0.6, isb: 3, isbXg: 0.35, bf: 2 },
+  B: { dkMin: 12, dkMax: 30, xg: 1.0, isb: 5, isbXg: 0.8, bf: 3 },
 };
 
 // Sinyal kararı (saf fonksiyon, test edilebilir)
 export function karar(dk, sk, st) {
   const gol = (sk[0] || 0) + (sk[1] || 0);
   const v = { xg: r2(top(st, 'xg')), sut: top(st, 'sut'), isb: top(st, 'isb'), bf: top(st, 'bf'), krn: top(st, 'krn') };
-  const ok = e => v.xg >= e.xg || v.isb >= e.isb || v.bf >= e.bf;
+  const xgVar = Array.isArray(st && st.xg);
+  const ok = e => v.xg >= e.xg || v.bf >= e.bf || (xgVar ? v.isb >= e.isb && v.xg >= e.isbXg : v.isb >= e.isb + 1);
   if (gol === 0 && dk >= ESIK.A.dkMin && dk <= ESIK.A.dkMax && ok(ESIK.A)) return { tur: 'A', v };
   if (gol === 1 && dk >= ESIK.B.dkMin && dk <= ESIK.B.dkMax && ok(ESIK.B)) return { tur: 'B', v };
   return null;
