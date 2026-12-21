@@ -1,3 +1,5 @@
 {"olay":"sinyal","id":"OCi6dG7E","kod":"3392710","mac":"Manisa FK - Sarıyer","lig":"Türkiye - TFF 1. Lig","tur":"B","dk":25,"sk":[1,0],"v":{"xg":1.84,"sut":5,"isb":2,"bf":2,"krn":0},"gonderildi":true,"t":1797873873780}
 {"olay":"sinyal","id":"p6CHfhbB","kod":"3472012","mac":"Hamkam - Kongsvinger","lig":"Norveç - Eliteserien, Düş./Yük.","tur":"A","dk":25,"sk":[0,0],"v":{"xg":0.66,"sut":5,"isb":1,"bf":1,"krn":1},"gonderildi":true,"t":1797873873780}
 {"olay":"sinyal","id":"KrLFrrfB","kod":"3397017","mac":"Trabzonspor - Kocaelispor","lig":"Türkiye - Süper Lig","tur":"A","dk":32,"sk":[0,0],"v":{"xg":0.23,"sut":6,"isb":3,"bf":0,"krn":4},"gonderildi":true,"t":1797874317290}
+{"olay":"sonuc","id":"OCi6dG7E","kod":"3392710","tur":"B","ok":true,"iy":[3,0],"t":1797875513640}
+{"olay":"sonuc","id":"KrLFrrfB","kod":"3397017","tur":"A","ok":false,"iy":[0,0],"t":1797875513640}
