@@ -1,5 +1,5 @@
 // 🚨 Canlı İLK YARI gol sinyali — TEST sürümü (21.12.2026)
-// canli.mjs her turda canlı maçın istatistiğini buraya verir. İki sinyal türü, maç başına en fazla birer kez:
+// canli.mjs her turda canlı maçın istatistiğini buraya verir. Yalnız onemli.mjs'deki ligler (Avrupa 1.-2. ligleri + kupalar + UEFA). İki sinyal türü, maç başına en fazla birer kez:
 //   A) İY GOL ALARMI  : 20'–32' arası, skor 0-0, baskı var  -> hedef İY 0.5 Üst
 //   B) 2. GOL ALARMI  : 12'–30' arası, tek gol olmuş, ataklar sürüyor -> hedef İY 1.5 Üst
 // Devre bitince sonuç (✅/❌) sinyal mesajına yanıt olarak yazılır.
@@ -8,6 +8,7 @@
 // Eşikler ilk 68 maçlık ön bakışla seçildi; henüz kanıtlanmış değil — bu hafta test.
 import fs from 'node:fs';
 import path from 'node:path';
+import { onemliMi } from './onemli.mjs';
 
 const TZ = 3 * 3600e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
@@ -69,6 +70,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
         return;
       }
       if (ac !== 12) return;
+      if (!onemliMi(m.lig)) return; // yalnız önemli maçlar (onemli.mjs)
       const dk = Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
       if (k) k.son = sk;
       const kr = karar(dk, sk, st);

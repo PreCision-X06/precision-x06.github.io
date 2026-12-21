@@ -10,6 +10,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { esle, oranCoz } from './flash.mjs';
 import { sinyalBaslat } from './sinyal.mjs';
+import { onemliMi } from './onemli.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
@@ -64,7 +65,7 @@ export async function canliCalis(kok) {
   const oku = f => { try { return JSON.parse(fs.readFileSync(path.join(kok, 'public', f), 'utf8')).maclar || []; } catch { return []; } };
   const uygun = ligFiltresi();
   const adaylar = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')]
-    .filter(m => m.ko && uygun(m.lig) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
+    .filter(m => m.ko && (uygun(m.lig) || onemliMi(m.lig)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
   const ozet = { aday: adaylar.length, canli: 0, kayit: 0, bitti: 0 };
   if (!adaylar.length) return ozet;
   if (now - d.son < ARALIK) { if (Object.keys(d.canli || {}).length) fs.writeFileSync('/tmp/px_canli', '1'); return { ...ozet, atlandi: 'aralık' }; }
