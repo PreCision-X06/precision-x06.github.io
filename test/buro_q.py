@@ -63,12 +63,13 @@ for r in R['b']:
         c.sort(key=lambda z:z[:2])
         if c and (len(c)==1 or not c[0][0] or c[1][1]-c[0][1]>.03):bul[b]=c[0][2]
     for b in bul:es[b]+=1
-    if len(bul)<6:continue
+    if len(set(bul)-{'i'})<5:continue
     i=f'{r[0]}|{r[1]}'
+    bul.pop('i',None)
     for b,x in bul.items():Y[b][i]=dict(ac=x[3],kp=x[4],lac=x[5],lkp=x[6],s=x[2])
 print('yil eslesme',dict(es),'6 buroda ortak',len(Y['b']))
 print('yil tarih',{b:(datetime.date(1970,1,1)+datetime.timedelta(min(r[0] for r in R[b])),datetime.date(1970,1,1)+datetime.timedelta(max(r[0] for r in R[b])),len(R[b])) for b in B if R[b]})
 import random;random.seed(5);K=sorted(Y['b']);K=random.sample(K,min(4500,len(K)))
 Y={b:{i:Y[b][i] for i in K} for b in B}
 print('hafta',{b:len(H[b]) for b in B},'ortak',len(set.intersection(*[set(H[b]) for b in B])),'yil test',len(K))
-json.dump(dict(hafta=H,yil=Y),open('/tmp/q.json','w'));json.dump(info,open('/tmp/info.json','w'))
+json.dump(dict(hafta={},yil=Y),open('/tmp/q.json','w'));json.dump(info,open('/tmp/info.json','w'))

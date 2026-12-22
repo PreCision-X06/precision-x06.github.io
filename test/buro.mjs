@@ -4,7 +4,7 @@ import { motorKur } from './motor.mjs';
 const [,,is,B]=process.argv;const {ctx,vm}=await motorKur();
 Object.assign(ctx,{__is:is,__B:B,__oku:f=>JSON.parse(fs.readFileSync(f,'utf8')),__yaz:(f,x)=>fs.writeFileSync(f,JSON.stringify(x)),__log:(...a)=>console.log(B,...a)});
 await vm.runInContext(`(async()=>{
- const gun=s=>Math.round(Date.parse(s)/864e5),HAF=gun('2026-12-15'),YIL=gun('2025-10-01');
+ const gun=s=>Math.round(Date.parse(s)/864e5),HAF=gun('2026-12-15'),YIL=gun('2026-03-01');
  const lo=(u,a)=>u>1.01&&a>1.01?lgt(guc2(u,a)[0]):NaN;
  const kisa=X=>{const Y={n:X.n,O:X.O,P:X.P,S:X.S,team:X.team,W:X.W,dt:X.dt,useT:X.useT};if(Array.isArray(X.ligDizi))Y.ligDizi=X.ligDizi;return Y};
  let XA,XK,PA=null,PK=null; // V3/Klasik havuzları; PA/PK: 2.5'li havuz

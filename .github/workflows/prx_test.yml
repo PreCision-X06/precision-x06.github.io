@@ -22,11 +22,11 @@ jobs:
           mkdir -p test_sonuc; L=test_sonuc/buro_log.txt; : > $L
           for b in b w f p c i; do echo $b; done | xargs -P3 -I{} sh -c 'node --max-old-space-size=5000 test/buro.mjs dok {} >> test_sonuc/buro_log.txt 2>&1' || true
           python3 test/buro_q.py >> $L 2>&1 || true
-          for b in b w f p c i; do echo $b; done | xargs -P3 -I{} sh -c 'node --max-old-space-size=5000 test/buro.mjs calis {} >> test_sonuc/buro_log.txt 2>&1' || true
-          for b in b w f p c i; do cp /tmp/r_$b.json test_sonuc/ || true; done
-          cp /tmp/info.json test_sonuc/buro_info.json || true
+          for b in f w b p c; do echo $b; done | xargs -P4 -I{} sh -c 'node --max-old-space-size=3800 test/buro.mjs calis {} >> test_sonuc/buro_log.txt 2>&1' || true
+          for b in b w f p c i; do cp /tmp/r_$b.json test_sonuc/y_$b.json || true; done
+          cp /tmp/info.json test_sonuc/buro_yinfo.json || true
           python3 -c "
-          import json;q=json.load(open('/tmp/q.json'));json.dump({k:{i:x['s'] for i,x in q[k]['b'].items()} if k=='yil' else {b:{i:[x['s'],x['ac'],x['kp']] for i,x in v.items()} for b,v in q[k].items()} for k in q},open('test_sonuc/buro_s.json','w'))" || true
+          import json;q=json.load(open('/tmp/q.json'));json.dump({k:{i:x['s'] for i,x in q[k]['b'].items()} if k=='yil' else {b:{i:[x['s'],x['ac'],x['kp']] for i,x in v.items()} for b,v in q[k].items()} for k in q},open('test_sonuc/buro_ys.json','w'))" || true
       - name: Yaz
         if: always()
         run: |
