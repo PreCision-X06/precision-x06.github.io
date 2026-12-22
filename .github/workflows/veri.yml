@@ -41,6 +41,8 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           TG_KONU: ${{ secrets.TG_KONU }}
+          # Canli gol botu ayri dongude ~30 sn'de bir calisir (asagida)
+          CANLI_AYRI: '1'
           NODE_OPTIONS: --max-old-space-size=5000
           # CS_KEY1: ${{ secrets.CS_KEY1 }}
           # CS_KEY2: ${{ secrets.CS_KEY2 }}
@@ -51,11 +53,23 @@ jobs:
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cd ..
-          BITIS=$((SECONDS + 330*60 - 600))
-          while [ $SECONDS -lt $BITIS ]; do
-            BAS=$SECONDS
-            git pull -q --ff-only origin main || true
-            node veri/calistir.mjs veri-dal || echo "calistirma hatasi"
+          # --- Canli gol botu: arka planda, ana dongunun suresinden bagimsiz ---
+          CD=/tmp/px_canli_veri; mkdir -p $CD/kv $CD/canli
+          cp veri-dal/kv/canli_durum.json veri-dal/kv/sinyal_durum.json $CD/kv/ 2>/dev/null || true
+          cp veri-dal/canli/*.jsonl $CD/canli/ 2>/dev/null || true
+          rm -f /tmp/px_dur
+          (
+            while [ ! -f /tmp/px_dur ]; do
+              B=$SECONDS
+              timeout 100 node veri/canli_tur.mjs veri-dal $CD || true
+              K=$((30 - (SECONDS - B))); [ $K -lt 5 ] && K=5
+              sleep $K
+            done
+          ) &
+          CANLI_PID=$!
+          kaydet() {
+            cp $CD/kv/*.json veri-dal/kv/ 2>/dev/null || true
+            cp $CD/canli/*.jsonl veri-dal/canli/ 2>/dev/null || true
             (
               cd veri-dal
               git add -A
@@ -63,11 +77,25 @@ jobs:
                 git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
                 git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push basarisiz"
               fi
-            )
-            ARA=300; [ -f /tmp/px_canli ] && ARA=120; [ -f /tmp/px_yakin ] && ARA=60
-            KALAN=$((ARA - (SECONDS - BAS)))
-            if [ $KALAN -gt 0 ]; then sleep $KALAN; fi
+            ) || true
+          }
+          BITIS=$((SECONDS + 330*60 - 600))
+          while [ $SECONDS -lt $BITIS ]; do
+            BAS=$SECONDS
+            git pull -q --ff-only origin main || true
+            node veri/calistir.mjs veri-dal || echo "calistirma hatasi"
+            rm -f /tmp/px_sinyal
+            kaydet
+            while :; do
+              ARA=300; [ -f /tmp/px_canli ] && ARA=120; [ -f /tmp/px_yakin ] && ARA=60
+              [ $((SECONDS - BAS)) -ge $ARA ] && break
+              # yeni sinyal gittiyse durumu hemen kaydet (yeniden baslamada ikinci kez gitmesin)
+              if [ -f /tmp/px_sinyal ]; then rm -f /tmp/px_sinyal; kaydet; fi
+              sleep 5
+            done
           done
+          touch /tmp/px_dur; wait $CANLI_PID || true
+          kaydet
       - name: Kendini yeniden baslat
         if: always()
         env:

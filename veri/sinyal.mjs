@@ -33,6 +33,14 @@ export function karar(dk, sk, st) {
   return null;
 }
 
+const dakika = (f, now) => Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
+const turu = f => { const g = (+f.AG || 0) + (+f.AH || 0); return g === 0 ? 'A' : g === 1 ? 'B' : null; };
+// Maç şu an bir sinyalin dakika/skor penceresinde mi (istatistik çekmeye değer mi)
+export function pencerede(f, now) {
+  const e = ESIK[turu(f)], dk = dakika(f, now);
+  return !!e && +f.AC === 12 && dk >= e.dkMin && dk <= e.dkMax;
+}
+
 export function sinyalBaslat(kok, now = Date.now()) {
   const kv = path.join(kok, 'kv'), dir = path.join(kok, 'canli');
   const dF = path.join(kv, 'sinyal_durum.json');
@@ -40,6 +48,8 @@ export function sinyalBaslat(kok, now = Date.now()) {
   const tg = process.env.TG_TOKEN && process.env.TG_CHAT ? { t: process.env.TG_TOKEN, c: process.env.TG_CHAT, k: String(process.env.TG_KONU || '').replace(/\D/g, '') } : null;
   const ozet = { yeni: 0, sonuc: 0, kuru: !tg };
   const log = x => fs.appendFileSync(path.join(dir, 'sinyal_' + istTarih(now) + '.jsonl'), JSON.stringify(x) + '\n');
+
+  const kaydet = () => { fs.mkdirSync(kv, { recursive: true }); fs.writeFileSync(dF + '.yeni', JSON.stringify(d)); fs.renameSync(dF + '.yeni', dF); };
 
   async function gonder(text, yanit) {
     if (!tg) return null;
@@ -53,6 +63,8 @@ export function sinyalBaslat(kok, now = Date.now()) {
   }
 
   return {
+    verildi: (id, f) => !!d.s[id] && d.s[id].l.some(s => s.tur === turu(f)),
+    bekleyen: () => Object.values(d.s).some(k => !k.bitti && now - (k.ilk || 0) < 2 * 3600e3),
     // her canlı maç için her turda çağrılır. m: iddaa maçı, f: flash feed kaydı, st: maç istatistiği
     async canli(m, id, f, st) {
       const ac = +f.AC, sk = [+f.AG || 0, +f.AH || 0];
@@ -68,14 +80,15 @@ export function sinyalBaslat(kok, now = Date.now()) {
             log({ olay: 'sonuc', id, kod: m.kod, tur: s.tur, ok: tuttu, iy, t: now });
             ozet.sonuc++;
           }
-          k.bitti = now;
+          k.bitti = now; kaydet();
         }
         return;
       }
       if (ac !== 12) return;
       if (!onemliMi(m.lig)) return; // yalnız önemli maçlar (onemli.mjs)
-      const dk = Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
+      const dk = dakika(f, now);
       if (k) k.son = sk;
+      if (!st) return; // istatistik çekilmedi (hızlı tur)
       const kr = karar(dk, sk, st);
       if (!kr || (k && k.l.some(s => s.tur === kr.tur))) return;
       const v = kr.v;
@@ -86,6 +99,8 @@ export function sinyalBaslat(kok, now = Date.now()) {
       const msg = await gonder(text);
       const kayit = d.s[id] = k || { l: [], son: sk, ilk: now };
       kayit.l.push({ tur: kr.tur, dk, sk, v, msg, t: now });
+      kaydet(); // hemen yaz: tur yarıda kesilirse aynı sinyal ikinci kez gitmesin
+      fs.writeFileSync('/tmp/px_sinyal', '1');
       log({ olay: 'sinyal', id, kod: m.kod, mac: `${m.ev} - ${m.dep}`, lig: m.lig, tur: kr.tur, dk, sk, v, gonderildi: !!msg, t: now });
       ozet.yeni++;
     },
@@ -93,7 +108,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
     async bitti(m, id, f) { if (d.s[id] && !d.s[id].bitti) await this.canli(m, id, f, {}); },
     kapat() {
       for (const [k, v] of Object.entries(d.s)) if (now - (v.ilk || 0) > 2 * 864e5) delete d.s[k];
-      fs.writeFileSync(dF, JSON.stringify(d));
+      kaydet();
       return ozet;
     },
   };
