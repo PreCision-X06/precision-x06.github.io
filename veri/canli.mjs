@@ -14,7 +14,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { esle, oranCoz } from './flash.mjs';
 import { sinyalBaslat, pencerede } from './sinyal.mjs';
-import { onemliMi } from './onemli.mjs';
+import { onemliMac } from './onemli.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
@@ -70,14 +70,14 @@ export async function canliCalis(kok, yaz = kok) {
   const oku = f => { try { return JSON.parse(fs.readFileSync(path.join(kok, 'public', f), 'utf8')).maclar || []; } catch { return []; } };
   const uygun = ligFiltresi();
   const adaylar = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')]
-    .filter(m => m.ko && (uygun(m.lig) || onemliMi(m.lig)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
+    .filter(m => m.ko && (uygun(m.lig) || onemliMac(m)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
   const ozet = { aday: adaylar.length, canli: 0, kayit: 0, bitti: 0 };
   if (!adaylar.length) { fs.rmSync(BAYRAK, { force: true }); return ozet; }
   if (now < (d.blok || 0)) return { ...ozet, atlandi: 'Flashscore sınırı, bekleniyor' };
   const tam = now - d.son >= ARALIK;
   const sig = sinyalBaslat(yaz, now); // 🚨 İY gol sinyali (TEST)
   // hızlı tur yalnız ilk yarısı süren önemli maç ya da sonucu bekleyen sinyal varsa
-  if (!tam && !adaylar.some(m => onemliMi(m.lig) && m.ko <= now && m.ko >= now - 50 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
+  if (!tam && !adaylar.some(m => onemliMac(m) && m.ko <= now && m.ko >= now - 50 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
   ozet.tur = tam ? 'tam' : 'hızlı';
   if (tam) d.son = now;
   const kaydet = () => { fs.writeFileSync(dF + '.yeni', JSON.stringify(d)); fs.renameSync(dF + '.yeni', dF); };
@@ -99,7 +99,7 @@ export async function canliCalis(kok, yaz = kok) {
   for (const m of adaylar) {
     let id = d.es[m.kod];
     if (!id) { const e = esle({ ko: m.ko, h: m.ev, a: m.dep }, liste, kullanilan); if (!e) continue; id = d.es[m.kod] = e.id; kullanilan.add(id); }
-    const f = F.get(id); if (f) isler.push({ m, id, f, p: f.AB === '2' && onemliMi(m.lig) && pencerede(f, now) && !sig.verildi(id, f) });
+    const f = F.get(id); if (f) isler.push({ m, id, f, p: f.AB === '2' && onemliMac(m) && pencerede(f, now) && !sig.verildi(id, f) });
   }
   isler.sort((a, b) => b.p - a.p); // sinyal penceresindeki maçlar önce: sinyal diğerlerini beklemesin
   ozet.canli = isler.filter(x => x.f.AB === '2').length;

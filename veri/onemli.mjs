@@ -4,6 +4,9 @@
 // Lig eklemek: EKLE listesine bültendeki tam adı yaz. Çıkarmak: CIKAR listesine yaz.
 export const EKLE = [];
 export const CIKAR = [];
+// Tek maç eklemek (ligi kapsamda olmasa da): bültendeki maç kodu
+export const EKLE_MAC = ['3464391']; // 22.12.2026 Mansfield - Leyton Orient (İngiltere - 1. Lig)
+export const onemliMac = m => onemliMi(m.lig) || EKLE_MAC.includes(String(m.kod));
 
 const ULKE = ['Almanya', 'Andorra', 'Arnavutluk', 'Avusturya', 'Azerbaycan', 'Belarus', 'Beyaz Rusya', 'Belçika', 'Bosna Hersek', 'Bosna-Hersek', 'Bulgaristan',
   'Cebelitarık', 'Çek Cumhuriyeti', 'Çekya', 'Danimarka', 'Ermenistan', 'Estonya', 'Faroe Adaları', 'Finlandiya', 'Fransa', 'Galler', 'Gürcistan', 'Hollanda',

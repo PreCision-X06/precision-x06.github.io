@@ -8,7 +8,7 @@
 // Eşikler ilk 68 maçlık ön bakışla seçildi; henüz kanıtlanmış değil — bu hafta test.
 import fs from 'node:fs';
 import path from 'node:path';
-import { onemliMi } from './onemli.mjs';
+import { onemliMac } from './onemli.mjs';
 
 const TZ = 3 * 3600e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
@@ -85,7 +85,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
         return;
       }
       if (ac !== 12) return;
-      if (!onemliMi(m.lig)) return; // yalnız önemli maçlar (onemli.mjs)
+      if (!onemliMac(m)) return; // yalnız önemli maçlar (onemli.mjs)
       const dk = dakika(f, now);
       if (k) k.son = sk;
       if (!st) return; // istatistik çekilmedi (hızlı tur)
