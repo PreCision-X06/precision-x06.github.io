@@ -1,45 +1,103 @@
-f acilis 114542 2016-01-21..2026-12-20 kapanis 114522 2016-01-21..2026-12-20 2.5 ac 114250 2.5 kp 114198 yil cift 86855
-w acilis 1020546 2010-01-02..2026-07-31 kapanis 1021060 2010-01-02..2026-07-31 2.5 ac 0 2.5 kp 0 yil cift 48744
-c acilis 210901 2024-05-04..2026-12-17 kapanis 210901 2024-05-04..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 95459
-i acilis 133443 2023-01-03..2026-07-29 kapanis 380668 2020-01-01..2026-11-03 2.5 ac 0 2.5 kp 0 yil cift 569
-p acilis 334588 2023-11-21..2026-12-17 kapanis 334588 2023-11-21..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 155201
-b acilis 663854 2010-01-02..2026-11-04 kapanis 653813 2010-01-02..2026-07-31 2.5 ac 634027 2.5 kp 547794 yil cift 17323
-yil eslesme {'b': 17323, 'w': 16765, 'p': 15905, 'c': 15443, 'f': 13221, 'i': 140} 6 buroda ortak 106
-yil tarih {'b': (datetime.date(2025, 10, 1), datetime.date(2026, 7, 31), 17323), 'w': (datetime.date(2025, 10, 1), datetime.date(2026, 7, 31), 48744), 'f': (datetime.date(2025, 10, 1), datetime.date(2026, 12, 14), 86855), 'p': (datetime.date(2025, 10, 1), datetime.date(2026, 12, 14), 155201), 'c': (datetime.date(2025, 10, 1), datetime.date(2026, 12, 14), 95459), 'i': (datetime.date(2025, 10, 3), datetime.date(2026, 7, 25), 569)}
-hafta {'b': 413, 'w': 1069, 'f': 862, 'p': 978, 'c': 807, 'i': 1100} ortak 339 yil test 106
-f acilis 114542 2016-01-21..2026-12-20 kapanis 114522 2016-01-21..2026-12-20 2.5 ac 114250 2.5 kp 114198 yil cift 86855
-f dogrulama 0.01977,0.02331,0.04544 0.01977,0.02331,0.04544 true
-f hafta 862 havuz 114309 114289 114019 113968
-w acilis 1020546 2010-01-02..2026-07-31 kapanis 1021060 2010-01-02..2026-07-31 2.5 ac 0 2.5 kp 0 yil cift 48744
-w dogrulama 0.02813,0.01919,0.03851 0.02813,0.01919,0.03851 true
-w hafta 1069 havuz 795166 795659 null null
-b acilis 663854 2010-01-02..2026-11-04 kapanis 653813 2010-01-02..2026-07-31 2.5 ac 634027 2.5 kp 547794 yil cift 17323
-b dogrulama 0.02619,0.02487,0.05051 0.02619,0.02487,0.05051 true
-b hafta 413 havuz 457280 460507 433971 385639
-f hafta bitti
-f yil 106 havuz 27437 27434 27329 27326
-f yil bitti
-p acilis 334588 2023-11-21..2026-12-17 kapanis 334588 2023-11-21..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 155201
-p dogrulama 0.03109,0.02277,0.07445 0.03109,0.02277,0.07445 true
-p hafta 978 havuz 322923 322923 null null
-b hafta bitti
-b yil 106 havuz 427301 440035 413066 369023
-b yil bitti
-c acilis 210901 2024-05-04..2026-12-17 kapanis 210901 2024-05-04..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 95459
-c dogrulama 0.03300,0.02746,0.08472 0.03300,0.02746,0.08472 true
-c hafta 807 havuz 201259 201259 null null
-p hafta bitti
-p yil 106 havuz 171460 171460 null null
-p yil bitti
-i acilis 133443 2023-01-03..2026-07-29 kapanis 380668 2020-01-01..2026-11-03 2.5 ac 0 2.5 kp 0 yil cift 569
-i dogrulama 0.03081,0.02914,0.08445 0.03081,0.02914,0.08445 true
-i hafta 1100 havuz 133443 380668 null null
-c hafta bitti
-c yil 106 havuz 109059 109059 null null
-c yil bitti
-w hafta bitti
-i hafta bitti
-i yil 106 havuz 101279 311394 null null
-w yil 106 havuz 749476 749637 null null
-i yil bitti
-w yil bitti
+f acilis 114542 2016-01-21..2026-12-20 kapanis 114522 2016-01-21..2026-12-20 2.5 ac 114250 2.5 kp 114198 yil cift 62225
+p acilis 334588 2023-11-21..2026-12-17 kapanis 334588 2023-11-21..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 101209
+w acilis 1020546 2010-01-02..2026-07-31 kapanis 1021060 2010-01-02..2026-07-31 2.5 ac 0 2.5 kp 0 yil cift 28655
+i acilis 133443 2023-01-03..2026-07-29 kapanis 380668 2020-01-01..2026-11-03 2.5 ac 0 2.5 kp 0 yil cift 248
+c acilis 210901 2024-05-04..2026-12-17 kapanis 210901 2024-05-04..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 63804
+b acilis 663854 2010-01-02..2026-11-04 kapanis 653813 2010-01-02..2026-07-31 2.5 ac 634027 2.5 kp 547794 yil cift 8185
+yil eslesme {'b': 8185, 'w': 7949, 'f': 6569, 'p': 7152, 'c': 6986, 'i': 65} 6 buroda ortak 5576
+yil tarih {'b': (datetime.date(2026, 3, 1), datetime.date(2026, 7, 31), 8185), 'w': (datetime.date(2026, 3, 1), datetime.date(2026, 7, 31), 28655), 'f': (datetime.date(2026, 3, 1), datetime.date(2026, 12, 14), 62225), 'p': (datetime.date(2026, 3, 1), datetime.date(2026, 12, 14), 101209), 'c': (datetime.date(2026, 3, 1), datetime.date(2026, 12, 14), 63804), 'i': (datetime.date(2026, 3, 1), datetime.date(2026, 7, 25), 248)}
+Traceback (most recent call last):
+  File "/home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro_q.py", line 73, in <module>
+    Y={b:{i:Y[b][i] for i in K} for b in B}
+            ~~~~^^^
+KeyError: '20617|Quilmes'
+p acilis 334588 2023-11-21..2026-12-17 kapanis 334588 2023-11-21..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 101209
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/q.json'
+    at Object.readFileSync (node:fs:440:20)
+    at __oku (file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:5:57)
+    at evalmachine.<anonymous>:34:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:6:1 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/q.json'
+}
+
+Node.js v22.24.0
+c acilis 210901 2024-05-04..2026-12-17 kapanis 210901 2024-05-04..2026-12-17 2.5 ac 0 2.5 kp 0 yil cift 63804
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/q.json'
+    at Object.readFileSync (node:fs:440:20)
+    at __oku (file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:5:57)
+    at evalmachine.<anonymous>:34:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:6:1 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/q.json'
+}
+
+Node.js v22.24.0
+f acilis 114542 2016-01-21..2026-12-20 kapanis 114522 2016-01-21..2026-12-20 2.5 ac 114250 2.5 kp 114198 yil cift 62225
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/q.json'
+    at Object.readFileSync (node:fs:440:20)
+    at __oku (file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:5:57)
+    at evalmachine.<anonymous>:34:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:6:1 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/q.json'
+}
+
+Node.js v22.24.0
+w acilis 1020546 2010-01-02..2026-07-31 kapanis 1021060 2010-01-02..2026-07-31 2.5 ac 0 2.5 kp 0 yil cift 28655
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/q.json'
+    at Object.readFileSync (node:fs:440:20)
+    at __oku (file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:5:57)
+    at evalmachine.<anonymous>:34:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:6:1 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/q.json'
+}
+
+Node.js v22.24.0
+b acilis 663854 2010-01-02..2026-11-04 kapanis 653813 2010-01-02..2026-07-31 2.5 ac 634027 2.5 kp 547794 yil cift 8185
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/q.json'
+    at Object.readFileSync (node:fs:440:20)
+    at __oku (file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:5:57)
+    at evalmachine.<anonymous>:34:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/precision-x06.github.io/precision-x06.github.io/test/buro.mjs:6:1 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/q.json'
+}
+
+Node.js v22.24.0
