@@ -1,0 +1,43 @@
+mac 548493 gecmis 525145 test havuzu 23348 test 20000
+--- 2/1  test orani 2.86%  gecmis 2.48%
+V3 (acilis)            beceri +0.29%  AUC 0.593  ilk%1 3.5%  ilk%5 4.4%  ilk%10 4.7%  en dusuk%10 1.2%
+Panorama               beceri +0.21%  AUC 0.578  ilk%1 6.0%  ilk%5 4.1%  ilk%10 4.0%  en dusuk%10 1.4%
+PRX (simdiki)          beceri +0.25%  AUC 0.588  ilk%1 3.5%  ilk%5 3.8%  ilk%10 4.0%  en dusuk%10 1.1%
+Prx hareket 1          beceri +0.30%  AUC 0.594  ilk%1 6.0%  ilk%5 4.2%  ilk%10 4.2%  en dusuk%10 1.1%
+Prx hareket 2          beceri +0.28%  AUC 0.592  ilk%1 4.0%  ilk%5 4.2%  ilk%10 4.3%  en dusuk%10 0.9%
+Prx hareket 6          beceri +0.22%  AUC 0.581  ilk%1 2.5%  ilk%5 3.9%  ilk%10 3.8%  en dusuk%10 1.6%
+Prx havuz 300          beceri +0.27%  AUC 0.588  ilk%1 4.0%  ilk%5 4.1%  ilk%10 3.9%  en dusuk%10 1.1%
+Prx havuz 5000         beceri +0.22%  AUC 0.587  ilk%1 4.5%  ilk%5 3.7%  ilk%10 4.0%  en dusuk%10 1.1%
+Prx har2 hav5000       beceri +0.26%  AUC 0.591  ilk%1 6.0%  ilk%5 4.2%  ilk%10 4.0%  en dusuk%10 1.1%
+Kapanis+2.5            beceri +0.28%  AUC 0.588  ilk%1 4.5%  ilk%5 3.7%  ilk%10 4.2%  en dusuk%10 0.9%
+Makine ogrenmesi (tavan) beceri +0.28%  AUC 0.593  ilk%1 2.5%  ilk%5 4.3%  ilk%10 4.0%  en dusuk%10 1.0%
+  PRX en yakin 20 mac icinde kac tane var -> gercekte olan: 0: 11952 mac, %2.7 | 1: 6157 mac, %3.0 | 2: 1541 mac, %3.0 | 3: 295 mac, %4.4 | 4+: 55 mac, %3.6
+  listede en az 1: gercek 2/1 maclarinda %42.8, digerlerinde %40.2
+--- 1/2  test orani 2.28%  gecmis 2.02%
+V3 (acilis)            beceri +0.16%  AUC 0.581  ilk%1 3.0%  ilk%5 3.8%  ilk%10 3.2%  en dusuk%10 1.2%
+Panorama               beceri +0.22%  AUC 0.589  ilk%1 5.0%  ilk%5 3.2%  ilk%10 3.0%  en dusuk%10 0.9%
+PRX (simdiki)          beceri +0.22%  AUC 0.589  ilk%1 3.0%  ilk%5 3.1%  ilk%10 2.9%  en dusuk%10 0.8%
+Prx hareket 1          beceri +0.20%  AUC 0.587  ilk%1 3.0%  ilk%5 2.1%  ilk%10 2.6%  en dusuk%10 0.8%
+Prx hareket 2          beceri +0.21%  AUC 0.588  ilk%1 4.0%  ilk%5 2.3%  ilk%10 3.0%  en dusuk%10 0.9%
+Prx hareket 6          beceri +0.22%  AUC 0.588  ilk%1 3.5%  ilk%5 3.5%  ilk%10 3.1%  en dusuk%10 0.8%
+Prx havuz 300          beceri +0.20%  AUC 0.585  ilk%1 5.0%  ilk%5 3.4%  ilk%10 3.1%  en dusuk%10 0.8%
+Prx havuz 5000         beceri +0.22%  AUC 0.590  ilk%1 3.0%  ilk%5 2.9%  ilk%10 3.0%  en dusuk%10 0.9%
+Prx har2 hav5000       beceri +0.21%  AUC 0.589  ilk%1 3.0%  ilk%5 2.7%  ilk%10 2.9%  en dusuk%10 0.9%
+Kapanis+2.5            beceri +0.24%  AUC 0.594  ilk%1 4.0%  ilk%5 3.7%  ilk%10 3.2%  en dusuk%10 0.9%
+Makine ogrenmesi (tavan) beceri +0.24%  AUC 0.593  ilk%1 4.0%  ilk%5 2.9%  ilk%10 2.9%  en dusuk%10 0.7%
+  PRX en yakin 20 mac icinde kac tane var -> gercekte olan: 0: 13164 mac, %2.2 | 1: 5431 mac, %2.5 | 2: 1181 mac, %2.3 | 3: 200 mac, %1.0 | 4+: 24 mac, %4.2
+  listede en az 1: gercek 1/2 maclarinda %35.9, digerlerinde %34.1
+--- 6+  test orani 6.84%  gecmis 6.49%
+V3 (acilis)            beceri +2.54%  AUC 0.661  ilk%1 26.0%  ilk%5 18.8%  ilk%10 16.3%  en dusuk%10 2.2%
+Panorama               beceri +1.38%  AUC 0.661  ilk%1 16.0%  ilk%5 15.6%  ilk%10 14.1%  en dusuk%10 2.4%
+PRX (simdiki)          beceri +2.04%  AUC 0.673  ilk%1 18.5%  ilk%5 16.9%  ilk%10 15.5%  en dusuk%10 2.5%
+Prx hareket 1          beceri +2.65%  AUC 0.672  ilk%1 25.5%  ilk%5 18.5%  ilk%10 15.7%  en dusuk%10 2.3%
+Prx hareket 2          beceri +2.36%  AUC 0.672  ilk%1 26.0%  ilk%5 17.1%  ilk%10 15.2%  en dusuk%10 2.2%
+Prx hareket 6          beceri +1.75%  AUC 0.673  ilk%1 17.0%  ilk%5 14.6%  ilk%10 14.9%  en dusuk%10 2.6%
+Prx havuz 300          beceri +2.64%  AUC 0.677  ilk%1 25.5%  ilk%5 18.2%  ilk%10 15.8%  en dusuk%10 2.4%
+Prx havuz 5000         beceri +1.62%  AUC 0.670  ilk%1 17.0%  ilk%5 15.0%  ilk%10 15.2%  en dusuk%10 2.5%
+Prx har2 hav5000       beceri +1.91%  AUC 0.669  ilk%1 17.0%  ilk%5 16.4%  ilk%10 15.1%  en dusuk%10 2.3%
+Kapanis+2.5            beceri +3.09%  AUC 0.676  ilk%1 31.5%  ilk%5 19.4%  ilk%10 16.7%  en dusuk%10 1.9%
+Makine ogrenmesi (tavan) beceri +3.37%  AUC 0.680  ilk%1 30.5%  ilk%5 20.0%  ilk%10 17.6%  en dusuk%10 1.9%
+  PRX en yakin 20 mac icinde kac tane var -> gercekte olan: 0: 6451 mac, %4.5 | 1: 6226 mac, %6.0 | 2: 3867 mac, %7.4 | 3: 1853 mac, %10.1 | 4+: 1603 mac, %14.4
+  listede en az 1: gercek 6+ maclarinda %78.9, digerlerinde %66.9
