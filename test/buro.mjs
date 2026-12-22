@@ -1,8 +1,8 @@
 // node buro.mjs dok <b>  -> /tmp/h_<b>.json (geçmiş sorgular) ; node buro.mjs calis <b> -> /tmp/r_<b>.json
 import fs from 'node:fs';
 import { motorKur } from './motor.mjs';
-const [,,is,B]=process.argv;const {ctx,vm}=await motorKur();
-Object.assign(ctx,{__is:is,__B:B,__oku:f=>JSON.parse(fs.readFileSync(f,'utf8')),__yaz:(f,x)=>fs.writeFileSync(f,JSON.stringify(x)),__log:(...a)=>console.log(B,...a)});
+const [,,is,B,sh]=process.argv;const {ctx,vm}=await motorKur();
+Object.assign(ctx,{__is:is,__B:B,__sh:sh,__oku:f=>JSON.parse(fs.readFileSync(f,'utf8')),__yaz:(f,x)=>fs.writeFileSync(f,JSON.stringify(x)),__log:(...a)=>console.log(B,...a)});
 await vm.runInContext(`(async()=>{
  const gun=s=>Math.round(Date.parse(s)/864e5),HAF=gun('2026-12-15'),YIL=gun('2026-03-01');
  const lo=(u,a)=>u>1.01&&a>1.01?lgt(guc2(u,a)[0]):NaN;
@@ -37,12 +37,12 @@ await vm.runInContext(`(async()=>{
  const say=(X,L,s)=>{const S=X.S,c=[0,0,0],iy={},ms={};for(const i of L){const h=hfNo(S,i);c[0]+=h===6;c[1]+=h===2;c[2]+=S[4*i+2]+S[4*i+3]>=6;const a=S[4*i]+'-'+S[4*i+1],b=S[4*i+2]+'-'+S[4*i+3];iy[a]=(iy[a]||0)+1;ms[b]=(ms[b]||0)+1}
   const sr=(o,k)=>1+Object.entries(o).sort((x,y)=>y[1]-x[1]).map(x=>x[0]).indexOf(k);return[...c,L.length,sr(iy,s[0]+'-'+s[1]),sr(ms,s[2]+'-'+s[3])]};
  const Q=__oku('/tmp/q.json'),out={};let kont=0;
- for(const [ad,cut,qs] of [['hafta',HAF,Q.hafta[__B]||{}],['yil',YIL,Q.yil[__B]||{}]]){const R=out[ad]={};
+ for(const [ad,cut,qs] of [['yil',YIL,Q.yil[__B]||{}]]){const R=out[ad]={};
   const HV={ac:hazir(kes(XA,cut),false),kp:hazir(kes(XK,cut),false)};HV.acP=PA?hazir(kes(PA,cut),true):null;HV.kpP=PK?hazir(kes(PK,cut),true):null;
   if(!kont++){const e=Object.entries(qs)[0];if(e){const X=HV.ac.X,o=e[1].ac,r=v4Hesapla(X,...o),y=v3(HV.ac,o);__log('dogrulama',['t21','t12','alti'].map(k=>yumusat(r.oran[k],r.ne,r.genel[k]).toFixed(5)).join(),y.p.map(v=>v.toFixed(5)).join(),String(r.liste)===String(y.liste))}}
   __log(ad,Object.keys(qs).length,'havuz',HV.ac.m,HV.kp.m,HV.acP&&HV.acP.m,HV.kpP&&HV.kpP.m);
-  for(const [id,x] of Object.entries(qs)){const z=R[id]={};for(const f of['ac','kp']){const o=x[f];if(!o)continue;const T=HV[f],X=T.X;
+  for(const [id,x] of Object.entries(qs).filter((_,j)=>__sh==null||j%4===+__sh)){const z=R[id]={};for(const f of['ac','kp']){const o=x[f];if(!o)continue;const T=HV[f],X=T.X;
     const k=v2Hesapla(X,...o);z[f+'K']=[null,say(X,k.liste,x.s)];const r=v3(T,o);z[f+'3']=[r.p,say(X,r.liste,x.s)];
     const l=x['l'+f],P=HV[f+'P'];if(P&&P.m>20000&&l!=null&&l===l){const u=v3(P,o,l);z[f+'P']=[u.p,say(P.X,u.liste,x.s)]}}}
-  __yaz('/tmp/r_'+__B+'.json',out);__log(ad,'bitti')}
+  __yaz('/tmp/r_'+__B+(__sh??'')+'.json',out);__log(ad,'bitti')}
 })()`,ctx);
