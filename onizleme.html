@@ -862,10 +862,6 @@ function oaKur(satir){
     for(let q=0;q<OLN;q++)G[q]/=ng||1;
     const GH=new Float64Array(9);for(let i=0;i<n;i++)if(gecerli[i])GH[hfNo(S,i)]++;for(let j=0;j<9;j++)GH[j]/=ng||1;
     const X={n,S,dt,team,OO,KK,R,a1,a2,d1,d2,z,gecerli,L25,genel:G,genelHF:Array.from(GH)};X.v4={iyGenel:{}};return X}
-// Prx: 2015 öncesi maçlar kullanılmaz; genel oranlar da yalnız 2015 sonrası, 2.5 açılışı bilinen maçlardan
-function prxHazirla(X){if(X._prx)return X._prx;const n=X.n,ok=new Uint8Array(n),e=new Uint8Array(OLN),G=new Float64Array(OLN),HF=new Float64Array(9);let m=0;
-  for(let i=0;i<n;i++){if(!X.gecerli[i]||X.L25[i]!==X.L25[i]||(X.dt[i]&&X.dt[i]<HARIC_TARIH))continue;ok[i]=1;m++;olayDoldur(X.S,i,e);for(let q=0;q<OLN;q++)G[q]+=e[q];HF[hfNo(X.S,i)]++}
-  for(let q=0;q<OLN;q++)G[q]/=m||1;for(let j=0;j<9;j++)HF[j]/=m||1;return X._prx={ok,genel:G,genelHF:Array.from(HF),m}}
 
 const HF_AD=['1/1','1/X','1/2','X/1','X/X','X/2','2/1','2/X','2/2'];
 const hfNo=(S,i)=>{const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3];return(a>b?0:a===b?1:2)*3+(c>d?0:c===d?1:2)};
@@ -902,20 +898,20 @@ ${elle?'<div class="mut" style="margin-top:4px">✍️ Oranlar elle girildi.</di
 
 // Panorama: açılış konumu + hareket yönü/şiddeti → v68 çekirdeği (havuz + en benzer 20)
 function oaHesapla(X,o,k,au){ // au verilirse Prx: açılış 2.5 Üst/Alt da benzerliğe girer (2.5'i bilinen maçlar)
-  const n=X.n,S=X.S,p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]),Y=au?prxHazirla(X):null,GEC=Y?Y.ok:X.gecerli,GEN=Y?Y.genel:X.genel,c25=au?sk25(X,X.a1,X.a2,X.L25,Y.ok):0,ql=au?lgt(guc2(au[0],au[1])[0]):0;
+  const n=X.n,S=X.S,p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]),c25=au?sk25(X,X.a1,X.a2,X.L25,X.gecerli):0,ql=au?lgt(guc2(au[0],au[1])[0]):0;
   const q1=Math.log(p[0]/p[1]),q2=Math.log(p[2]/p[1]),h1=Math.log(pk[0]/pk[1])-q1,h2=Math.log(pk[2]/pk[1])-q2,W=au?PRX_HAREKET*PRX_HAREKET:OA_HAREKET*OA_HAREKET;
   const idx=[],d2=[];
-  for(let i=0;i<n;i++){if(!GEC[i])continue;const e=au?(X.L25[i]-ql)*c25:0;const a=X.a1[i]-q1,b=X.a2[i]-q2,c=X.d1[i]-h1,d=X.d2[i]-h2;idx.push(i);d2.push(a*a+b*b+W*(c*c+d*d)+e*e)}
+  for(let i=0;i<n;i++){if(!X.gecerli[i])continue;let e=0;if(au){if(X.L25[i]!==X.L25[i])continue;e=(X.L25[i]-ql)*c25}const a=X.a1[i]-q1,b=X.a2[i]-q2,c=X.d1[i]-h1,d=X.d2[i]-h2;idx.push(i);d2.push(a*a+b*b+W*(c*c+d*d)+e*e)}
   const m=idx.length;if(m<50)return null;
   const kk=Math.max(1,Math.min(V4.HAVUZ_K,m)),sr=Float64Array.from(d2).sort(),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(sr[kk-1]),V4.SIGMA_TABAN),s2=2*sigma*sigma;
   const w=new Float64Array(m),e=new Uint8Array(OLN),T=new Float64Array(OLN);let sw=0,sq=0;
   const HF=new Float64Array(9);
   for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*X.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;HF[hfNo(S,idx[j])]+=x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}
-  if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=GEN[q]});
+  if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=X.genel[q]});
   const[lh,la]=lambdaCoz(pk[0],pk[2]);
   const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
   sira.sort((a,b)=>(w[b]-w[a])||(X.z[idx[b]]-X.z[idx[a]])||(idx[b]-idx[a]));
-  return{genelHF:Y?Y.genelHF:X.genelHF,iyms:Array.from(HF,v=>v/sw),oran,genel,ne,liste:tekil(X,sira.map(j=>idx[j]),V4.LISTE_K),probs:pk,lambda:[lh,la],m,marj:1/k[0]+1/k[1]+1/k[2]-1}}
+  return{iyms:Array.from(HF,v=>v/sw),oran,genel,ne,liste:tekil(X,sira.map(j=>idx[j]),V4.LISTE_K),probs:pk,lambda:[lh,la],m,marj:1/k[0]+1/k[1]+1/k[2]-1}}
 
 // Mercek: rasyo imzası ±tolerans içinde ve ilk oranları yakın maçların TAMAMI
 // Mercek: önce BİREBİR aynı maçlar (ilk + şimdiki 6 oran aynı), yetmezse kademe kademe en yakınlar
@@ -977,8 +973,8 @@ async function oaCalis(){
   let html=oaKart(m,o,k,OA_GORUS,kapanisYok,elle);globalThis.SON=null;
   if(OA_GORUS==='p'||OA_GORUS==='x'){const au=OA_GORUS==='x'?(au25()||(m&&m.acilisAltUst?m.acilisAltUst.map(Number):null)):null,prx=!!au,ad2=prx?'Prx':'Panorama';
     const r=oaHesapla(X,o,k,au);let p=v4Panel(X,k,'Oran Akışı · '+ad2,null,r);
-    if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,r.genelHF,r.ne,ad2+' havuzundan').replace('<div class="card"','<div class="card tg-gizle"');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
-    if(OA_GORUS==='x')html+=prx?`<div class="card"><div class="mut">🧬 PRX · açılış→kapanış 1X2 akışı + açılış 2.5 Alt/Üst</div><div style="margin-top:6px">2.5 Üst <b>${(+au[0]).toFixed(2)}</b> · Alt <b>${(+au[1]).toFixed(2)}</b> → piyasa 2.5 Üst %${(guc2(au[0],au[1])[0]*100).toFixed(0)}</div><div class="mut" style="margin-top:4px">İkiz maçlar Panorama gibi ilk oran + akış yönüne, ayrıca açılış 2.5 oranına göre seçilir (2015 ve sonrası, 2.5 açılışı bilinen maçlar). 2.5 kapanış oranları arşivde birikince o da eklenecek.</div></div>`
+    if(r){const i=p.indexOf('<div class="card"><div class="mut">İKİZ MAÇLAR');const kart=iymsKart(r.iyms,X.genelHF,r.ne,ad2+' havuzundan').replace('<div class="card"','<div class="card tg-gizle"');p=i>0?p.slice(0,i)+kart+p.slice(i):p+kart}
+    if(OA_GORUS==='x')html+=prx?`<div class="card"><div class="mut">🧬 PRX · açılış→kapanış 1X2 akışı + açılış 2.5 Alt/Üst</div><div style="margin-top:6px">2.5 Üst <b>${(+au[0]).toFixed(2)}</b> · Alt <b>${(+au[1]).toFixed(2)}</b> → piyasa 2.5 Üst %${(guc2(au[0],au[1])[0]*100).toFixed(0)}</div><div class="mut" style="margin-top:4px">İkiz maçlar Panorama gibi ilk oran + akış yönüne, ayrıca açılış 2.5 oranına göre seçilir (2.5 açılışı bilinen maçlar). 2.5 kapanış oranları arşivde birikince o da eklenecek.</div></div>`
       :WARN('🧬 Prx için 2.5 Alt/Üst açılış oranı gerekli (bu maçta gelmedi). Kutuya yaz: Üst Alt → 1.85 1.95 · Şimdilik Panorama sonucu gösteriliyor.');
     html+=p}
   else html+=oaMercekPanel(X,o,k);
