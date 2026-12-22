@@ -76,7 +76,9 @@ export function sinyalBaslat(kok, now = Date.now()) {
           for (const s of k.l) {
             const hedef = s.tur === 'A' ? 1 : 2, tuttu = iy[0] + iy[1] >= hedef;
             s.ok = tuttu; s.iy = iy;
-            await gonder(`${tuttu ? '✅ TUTTU' : '❌ Olmadı'} · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
+            // gol anında "TUTTU" gittiyse devrede tekrar yazma; gol sonradan iptal edildiyse (VAR) düzelt
+            if (!s.gol) await gonder(`${tuttu ? '✅ TUTTU' : '❌ Olmadı'} · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
+            else if (!tuttu) await gonder(`❌ Düzeltme: gol iptal edildi, olmadı · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
             log({ olay: 'sonuc', id, kod: m.kod, tur: s.tur, ok: tuttu, iy, t: now });
             ozet.sonuc++;
           }
@@ -87,7 +89,16 @@ export function sinyalBaslat(kok, now = Date.now()) {
       if (ac !== 12) return;
       if (!onemliMac(m)) return; // yalnız önemli maçlar (onemli.mjs)
       const dk = dakika(f, now);
-      if (k) k.son = sk;
+      if (k) {
+        k.son = sk;
+        // beklenen gol geldiyse devreyi bekleme, hemen yaz
+        for (const s of k.l) if (!s.gol && sk[0] + sk[1] >= (s.tur === 'A' ? 1 : 2)) {
+          const g = await gonder(`✅ TUTTU · GOL ${dk > 45 ? '45+' : dk + "'"} · ${sk[0]}-${sk[1]}\n${m.ev} - ${m.dep}`, s.msg);
+          if (tg && !g) continue; // gönderilemedi: sonraki turda yeniden denenir, olmazsa devrede yazılır
+          s.gol = { dk, sk }; kaydet(); fs.writeFileSync('/tmp/px_sinyal', '1');
+          log({ olay: 'gol', id, kod: m.kod, tur: s.tur, dk, sk, t: now });
+        }
+      }
       if (!st) return; // istatistik çekilmedi (hızlı tur)
       const kr = karar(dk, sk, st);
       if (!kr || (k && k.l.some(s => s.tur === kr.tur))) return;
