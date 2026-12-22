@@ -23,8 +23,9 @@ export async function motorKur() {
     fetch: yerel, performance, structuredClone, Intl, AbortController, FileReader: P, HTMLElement: P, MutationObserver: P, IntersectionObserver: P, ResizeObserver: P, Worker: P,
     addEventListener() {}, removeEventListener() {}, dispatchEvent() {}, __sifre: process.env.PX_SIFRE };
   ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
+  /*BUROYAMA*/ const kod2=kod.replace('return{D:D_,D2:D2_,','return{RAW:{A,S0,TEAM,tm0,n,fl,ia,ik,LIGAD,lg0},D:D_,D2:D2_,'); if(kod2===kod) throw new Error('yama');
   vm.createContext(ctx);
-  vm.runInContext(kod, ctx, { filename: 'index.js' });
+  vm.runInContext(kod2, ctx, { filename: 'index.js' });
   await vm.runInContext(`(async()=>{const c=await anahtarAc(__sifre);ANAHTAR=await crypto.subtle.importKey('raw',c,'AES-GCM',false,['decrypt']);D=await loadDB(DB,DN,N);AKTIF='b';KAYNAK='b'})()`, ctx);
   return { ctx, vm };
 }

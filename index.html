@@ -831,7 +831,7 @@ function oaElGoster(){$('#oaEl').classList.toggle('hide',MODE!==3);$('#oaElAlan'
   $('#oaElBtn').textContent=OA_EL?'🔄 Otomatik orana dön':'✍️ Oranları elle gir'}
 function oaElDoldur(m){if(!m||!m.acilis)return;$('#oaIlk').value=fmt(m.acilis);$('#oaSimdi').value=m.kapanis?fmt(m.kapanis):''}
 let OA=null,OA_YUK=null,OA_GORUS='p'; // Mercek kaldırıldı (2026-12-13): yalnız Panorama
-const OA_DOSYA='oa.bin?v=1',OA_HAREKET=3.5; // hareketin açılış konumuna göre ağırlığı
+const OA_DOSYA='oa.bin?v=1',OA_HAREKET=3.5,PRX_HAREKET=1; // hareketin açılış konumuna göre ağırlığı (Panorama · Prx)
 async function oaYukle(){
   if(OA)return OA;if(OA_YUK)return OA_YUK;
   return OA_YUK=(async()=>{
@@ -899,7 +899,7 @@ ${elle?'<div class="mut" style="margin-top:4px">✍️ Oranlar elle girildi.</di
 // Panorama: açılış konumu + hareket yönü/şiddeti → v68 çekirdeği (havuz + en benzer 20)
 function oaHesapla(X,o,k,au){ // au verilirse Prx: açılış 2.5 Üst/Alt da benzerliğe girer (2.5'i bilinen maçlar)
   const n=X.n,S=X.S,p=guc(o[0],o[1],o[2]),pk=guc(k[0],k[1],k[2]),c25=au?sk25(X,X.a1,X.a2,X.L25,X.gecerli):0,ql=au?lgt(guc2(au[0],au[1])[0]):0;
-  const q1=Math.log(p[0]/p[1]),q2=Math.log(p[2]/p[1]),h1=Math.log(pk[0]/pk[1])-q1,h2=Math.log(pk[2]/pk[1])-q2,W=OA_HAREKET*OA_HAREKET;
+  const q1=Math.log(p[0]/p[1]),q2=Math.log(p[2]/p[1]),h1=Math.log(pk[0]/pk[1])-q1,h2=Math.log(pk[2]/pk[1])-q2,W=au?PRX_HAREKET*PRX_HAREKET:OA_HAREKET*OA_HAREKET;
   const idx=[],d2=[];
   for(let i=0;i<n;i++){if(!X.gecerli[i])continue;let e=0;if(au){if(X.L25[i]!==X.L25[i])continue;e=(X.L25[i]-ql)*c25}const a=X.a1[i]-q1,b=X.a2[i]-q2,c=X.d1[i]-h1,d=X.d2[i]-h2;idx.push(i);d2.push(a*a+b*b+W*(c*c+d*d)+e*e)}
   const m=idx.length;if(m<50)return null;

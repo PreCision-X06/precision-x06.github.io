@@ -1,4 +1,4 @@
-name: Prx test (ayri dal, siteye dokunmaz)
+name: Buro testi (ayri dal, siteye dokunmaz)
 on:
   push:
     branches: [prx-test]
@@ -7,23 +7,29 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - name: Prx
+      - name: Test
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          HTML: onizleme.html
         run: |
-          mkdir -p test_sonuc
-          HTML=onizleme.html node --max-old-space-size=9000 test/panel.mjs > test_sonuc/panel.txt 2>&1 || true
-          true
+          mkdir -p test_sonuc; L=test_sonuc/buro_log.txt; : > $L
+          for b in b w f p c i; do echo $b; done | xargs -P3 -I{} sh -c 'node --max-old-space-size=5000 test/buro.mjs dok {} >> test_sonuc/buro_log.txt 2>&1' || true
+          python3 test/buro_q.py >> $L 2>&1 || true
+          for b in b w f p c i; do echo $b; done | xargs -P3 -I{} sh -c 'node --max-old-space-size=5000 test/buro.mjs calis {} >> test_sonuc/buro_log.txt 2>&1' || true
+          for b in b w f p c i; do cp /tmp/r_$b.json test_sonuc/ || true; done
+          cp /tmp/info.json test_sonuc/buro_info.json || true
+          python3 -c "
+          import json;q=json.load(open('/tmp/q.json'));json.dump({k:{i:x['s'] for i,x in q[k]['b'].items()} if k=='yil' else {b:{i:[x['s'],x['ac'],x['kp']] for i,x in v.items()} for b,v in q[k].items()} for k in q},open('test_sonuc/buro_s.json','w'))" || true
       - name: Yaz
         if: always()
         run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add test_sonuc; git commit -qm "prx testi [skip ci]" || true; git push
+          git add test_sonuc; git commit -qm "buro testi [skip ci]" || true; git push
