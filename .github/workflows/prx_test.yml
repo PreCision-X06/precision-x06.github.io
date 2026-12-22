@@ -1,4 +1,4 @@
-name: Buro testi (ayri dal, siteye dokunmaz)
+name: Aksam testi (ayri dal, siteye dokunmaz)
 on:
   push:
     branches: [prx-test]
@@ -7,36 +7,18 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      matrix:
-        b: [b, w, f, p, c]
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - name: Test
-        env:
+      - env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
           HTML: onizleme.html
-          B: ${{ matrix.b }}
-        run: |
-          mkdir -p test_sonuc; L=test_sonuc/ylog_$B.txt; : > $L
-          for b in b w f p c i; do echo $b; done | xargs -P3 -I{} sh -c "node --max-old-space-size=5000 test/buro.mjs dok {} >> $L 2>&1" || true
-          python3 test/buro_q.py >> $L 2>&1
-          seq 0 3 | xargs -P4 -I{} sh -c "node --max-old-space-size=3900 test/buro.mjs calis $B {} >> $L 2>&1" || true
-          python3 -c "
-          import json
-          B='$B';o={}
-          for k in range(4):o.update(json.load(open(f'/tmp/r_{B}{k}.json'))['yil'])
-          json.dump({'yil':o},open(f'test_sonuc/y_{B}.json','w'))
-          q=json.load(open('/tmp/q.json'))['yil']['b']
-          if B=='b':json.dump({'yil':{i:x['s'] for i,x in q.items()}},open('test_sonuc/buro_ys.json','w'))" >> $L 2>&1 || true
-      - name: Yaz
-        if: always()
-        run: |
+        run: node --max-old-space-size=9000 test/aksam.mjs > test_sonuc/aksam.txt 2>&1 || true
+      - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add test_sonuc; git commit -qm "buro testi ${{ matrix.b }} [skip ci]" || true
-          for i in 1 2 3 4 5 6; do git push -q && break; sleep $((RANDOM%8+2)); git pull -q --rebase; done
+          git add test_sonuc; git commit -qm "aksam testi [skip ci]" || true; git push
