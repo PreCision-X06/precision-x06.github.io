@@ -8,7 +8,7 @@ const KOK = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 
 export async function motorKur() {
   if (!process.env.PX_SIFRE) throw new Error('PX_SIFRE yok');
-  const html = fs.readFileSync(path.join(KOK, 'index.html'), 'utf8');
+  const html = fs.readFileSync(path.join(KOK, process.env.HTML||'index.html'), 'utf8');
   const kod = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).join('\n;\n');
   const P = new Proxy(function () {}, { get: (t, k) => k === Symbol.toPrimitive ? () => '' : k === 'then' ? undefined : k === 'length' ? 0 : P, apply: () => P, construct: () => P, set: () => true });
   const el = () => new Proxy({ value: '', innerHTML: '', textContent: '', dataset: {}, classList: { toggle() {}, add() {}, remove() {}, contains: () => false },

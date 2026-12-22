@@ -19,13 +19,14 @@ jobs:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
         run: |
           mkdir -p test_sonuc
-          node --max-old-space-size=9000 test/prx.mjs > test_sonuc/prx_bilbao.txt 2>&1 || true
-          tail -3 test_sonuc/prx_bilbao.txt
+          node --max-old-space-size=9000 test/prx.mjs > test_sonuc/prx_eski.txt 2>&1 || true
+          HTML=onizleme.html node --max-old-space-size=9000 test/prx.mjs > test_sonuc/prx_yeni.txt 2>&1 || true
+          true
       - name: Geriye donuk test
         run: |
-          pip install -q numpy lightgbm scikit-learn
+          pip install -q numpy
           gcc -O3 -march=native -ffast-math -fopenmp test/bt.c -o /tmp/bt -lm
-          python3 test/ozet.py > test_sonuc/prx_geri.txt 2>&1 || true
+          python3 test/ozet.py > test_sonuc/prx_geri2.txt 2>&1 || true
       - name: Yaz
         if: always()
         run: |

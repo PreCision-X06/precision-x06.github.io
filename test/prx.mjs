@@ -11,7 +11,7 @@ const out=await vm.runInContext(`(async()=>{const L=[];const y=(...a)=>L.push(a.
  EK=__ek;const X=await oaYukle();const o=[2,3.6,3.4],k=[1.85,3.8,3.9],au=[1.73,2.1];
  let g=0,g25=0,eski=0,s21=0;for(let i=0;i<X.n;i++)if(X.gecerli[i]){g++;if(X.L25[i]===X.L25[i]){g25++;if(X.dt[i]<HARIC_TARIH)eski++;if(hfNo(X.S,i)===6)s21++}}
  y('arsiv',X.n,'gecerli',g,'2.5li',g25,'2015 oncesi',eski,'2/1 sayisi',s21);
- const c25=sk25(X,X.a1,X.a2,X.L25,X.gecerli);y('c25',c25);
+ const c25=sk25(X,X.a1,X.a2,X.L25,typeof prxHazirla==='function'?prxHazirla(X).ok:X.gecerli);y('c25',c25);
  const tar=i=>new Date(X.dt[i]*864e5).toISOString().slice(0,10),f2=a=>a.map(x=>x.toFixed(2)).join('/');
  const sat=i=>tar(i)+' '+String(X.team[i]).slice(0,20)+' | '+f2([0,1,2].map(q=>X.OO[q][i]))+' > '+f2([0,1,2].map(q=>X.KK[q][i]))+' | IY '+X.S[4*i]+'-'+X.S[4*i+1]+' MS '+X.S[4*i+2]+'-'+X.S[4*i+3]+' '+HF_AD[hfNo(X.S,i)];
  for(const [ad,a] of [['PRX',au],['PANORAMA',null]]){const r=oaHesapla(X,o,k,a);y('=====',ad,'m',r.m,'ne',r.ne.toFixed(0));
