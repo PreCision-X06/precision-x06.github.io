@@ -1,0 +1,15 @@
+n 133443 son 2026-07-29
+genel 6+ 7497 mac %6.5 ters 7497 mac %5.2
+tabloda 6+ >=0: 7497 mac %6.5
+tabloda 6+ >=1: 5046 mac %7.6
+tabloda 6+ >=2: 2713 mac %8.9
+tabloda 6+ >=3: 1290 mac %10.9
+tabloda 6+ >=4: 545 mac %11.9
+tabloda 6+ >=5: 202 mac %17.8
+tabloda ters =0: 2753 mac %4.8
+tabloda ters =1: 2654 mac %5.0
+tabloda ters =2: 1372 mac %6.6
+tabloda ters >=3: 718 mac %5.0
+tahmin ust 0.05: 375 mac %17.3
+tahmin ust 0.1: 750 mac %14.9
+tahmin ust 0.2: 1499 mac %13.5
