@@ -9,3 +9,5 @@
 {"olay":"gol","id":"026Feq5D","kod":"3445000","tur":"A","dk":24,"sk":[0,1],"t":1798039424869}
 {"olay":"sinyal","id":"026Feq5D","kod":"3445000","mac":"Ofi Crete - Asteras T.","lig":"Yunanistan - Kupası, PO","tur":"B","dk":24,"sk":[0,1],"v":{"xg":0.93,"sut":4,"isb":3,"bf":3,"krn":1},"gonderildi":true,"t":1798039424869}
 {"olay":"sinyal","id":"6mHtqB2E","kod":"3452279","mac":"Olympiakos - Aek","lig":"Yunanistan - Süper Lig","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.84,"sut":7,"isb":2,"bf":2,"krn":2},"gonderildi":true,"t":1798049941969}
+{"olay":"gol","id":"6mHtqB2E","kod":"3452279","tur":"A","dk":24,"sk":[1,0],"t":1798050181846}
+{"olay":"sinyal","id":"6mHtqB2E","kod":"3452279","mac":"Olympiakos - Aek","lig":"Yunanistan - Süper Lig","tur":"B","dk":24,"sk":[1,0],"v":{"xg":1.05,"sut":8,"isb":3,"bf":3,"krn":2},"gonderildi":true,"t":1798050181846}
