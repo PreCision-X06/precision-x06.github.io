@@ -43,6 +43,10 @@ jobs:
           TG_KONU: ${{ secrets.TG_KONU }}
           # Canli gol botu ayri dongude ~30 sn'de bir calisir (asagida)
           CANLI_AYRI: '1'
+          # Gunun Surpriz Listesi: secim modulu sifreli, anahtari SURPRIZ_KEY sirrinda (yoksa calismaz)
+          SURPRIZ_KEY: ${{ secrets.SURPRIZ_KEY }}
+          # Listeyi gruba gondermek icin '1' yap
+          SURPRIZ_TG: '0'
           NODE_OPTIONS: --max-old-space-size=5000
           # CS_KEY1: ${{ secrets.CS_KEY1 }}
           # CS_KEY2: ${{ secrets.CS_KEY2 }}
@@ -67,9 +71,24 @@ jobs:
             done
           ) &
           CANLI_PID=$!
+          # --- Gunun Surpriz Listesi: arka planda, dakikada bir (agir hesap yalniz yeni mac / kapanis varsa) ---
+          SD=/tmp/px_surpriz_veri; mkdir -p $SD/kv $SD/public
+          cp veri-dal/kv/surpriz_durum.json $SD/kv/ 2>/dev/null || true
+          cp veri-dal/public/surpriz.json $SD/public/ 2>/dev/null || true
+          (
+            pip install -q pillow >/dev/null 2>&1 || pip install -q --break-system-packages pillow >/dev/null 2>&1 || true
+            [ -f /usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf ] || sudo apt-get install -y -q fonts-dejavu-core >/dev/null 2>&1 || true
+            while [ ! -f /tmp/px_dur ]; do
+              timeout 600 node veri/surpriz_tur.mjs veri-dal $SD || true
+              for _ in 1 2 3 4 5 6; do [ -f /tmp/px_dur ] || sleep 10; done
+            done
+          ) &
+          SURPRIZ_PID=$!
           kaydet() {
             cp $CD/kv/*.json veri-dal/kv/ 2>/dev/null || true
             cp $CD/canli/*.jsonl veri-dal/canli/ 2>/dev/null || true
+            cp $SD/kv/*.json veri-dal/kv/ 2>/dev/null || true
+            cp $SD/public/*.json veri-dal/public/ 2>/dev/null || true
             (
               cd veri-dal
               git add -A
@@ -94,7 +113,7 @@ jobs:
               sleep 5
             done
           done
-          touch /tmp/px_dur; wait $CANLI_PID || true
+          touch /tmp/px_dur; wait $CANLI_PID $SURPRIZ_PID || true
           kaydet
       - name: Kendini yeniden baslat
         if: always()

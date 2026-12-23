@@ -5,7 +5,7 @@
 export const EKLE = ['İngiltere - 1. Lig'];
 export const CIKAR = [];
 // Tek maç eklemek (ligi kapsamda olmasa da): bültendeki maç kodu
-export const EKLE_MAC = [];
+export const EKLE_MAC = ['3466183', '3466188', '3466178', '3466193']; // 23.12.2026 Japonya İmparatorluk Kupası
 export const onemliMac = m => onemliMi(m.lig) || EKLE_MAC.includes(String(m.kod));
 
 const ULKE = ['Almanya', 'Andorra', 'Arnavutluk', 'Avusturya', 'Azerbaycan', 'Belarus', 'Beyaz Rusya', 'Belçika', 'Bosna Hersek', 'Bosna-Hersek', 'Bulgaristan',

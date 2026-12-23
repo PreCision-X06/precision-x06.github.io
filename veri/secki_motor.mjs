@@ -26,5 +26,5 @@ export async function motorKur() {
   vm.createContext(ctx);
   vm.runInContext(kod, ctx, { filename: 'index.js' });
   await vm.runInContext(`(async()=>{const c=await anahtarAc(__sifre);ANAHTAR=await crypto.subtle.importKey('raw',c,'AES-GCM',false,['decrypt']);D=await loadDB(DB,DN,N);AKTIF='b';KAYNAK='b'})()`, ctx);
-  return { degerlendir: (k, ac, kp, au) => ctx.seckiSunucu(k, ac, kp, au) };
+  return { ctx, degerlendir: (k, ac, kp, au) => ctx.seckiSunucu(k, ac, kp, au) };
 }
