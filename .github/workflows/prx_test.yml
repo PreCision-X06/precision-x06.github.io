@@ -19,7 +19,7 @@ jobs:
           HTML: onizleme.html
         run: |
           pip install -q pillow || pip install -q --break-system-packages pillow; ls /usr/share/fonts/truetype/dejavu/ || sudo apt-get install -y -q fonts-dejavu-core
-          export SURPRIZ_KEY=deneme; (node veri/surpriz_tur.mjs veri-dal /tmp/sd; node veri/surpriz_tur.mjs veri-dal /tmp/sd; node test/sifre.mjs; ls -R /tmp/sd) > test_sonuc/sifre_log.txt 2>&1 || true
+          node --max-old-space-size=5000 test/iddaa.mjs > test_sonuc/iddaa.txt 2>&1 || true
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
