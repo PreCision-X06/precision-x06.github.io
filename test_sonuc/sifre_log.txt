@@ -1,0 +1,12 @@
+sürpriz listesi: {"n":1}
+sürpriz listesi: {"n":2}
+{"tarih":"x","ş":"ğüİ","n":2}
+/tmp/sd:
+kv
+public
+
+/tmp/sd/kv:
+surpriz_durum.json
+
+/tmp/sd/public:
+surpriz.json
