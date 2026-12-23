@@ -13,11 +13,13 @@ jobs:
       - uses: actions/checkout@v4
         with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
-        with: {node-version: 22}
+        with: {node-version: 20}
       - env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
           HTML: onizleme.html
-        run: node --max-old-space-size=9000 test/aksam.mjs > test_sonuc/kapanis22.txt 2>&1 || true
+        run: |
+          pip install -q pillow || pip install -q --break-system-packages pillow; ls /usr/share/fonts/truetype/dejavu/ || sudo apt-get install -y -q fonts-dejavu-core
+          node --max-old-space-size=5000 test/tablo.mjs > test_sonuc/tablo_log.txt 2>&1 || true
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
