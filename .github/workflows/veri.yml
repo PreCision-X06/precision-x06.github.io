@@ -59,7 +59,7 @@ jobs:
           cd ..
           # --- Canli gol botu: arka planda, ana dongunun suresinden bagimsiz ---
           CD=/tmp/px_canli_veri; mkdir -p $CD/kv $CD/canli
-          cp veri-dal/kv/canli_durum.json veri-dal/kv/sinyal_durum.json $CD/kv/ 2>/dev/null || true
+          cp veri-dal/kv/canli_durum.json veri-dal/kv/sinyal_durum.json veri-dal/kv/devre_durum.json $CD/kv/ 2>/dev/null || true
           cp veri-dal/canli/*.jsonl $CD/canli/ 2>/dev/null || true
           rm -f /tmp/px_dur
           (
