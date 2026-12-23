@@ -6,3 +6,5 @@
 {"olay":"sonuc","id":"8d1IuEWF","kod":"3466193","tur":"A","ok":false,"iy":[0,0],"t":1798022902440}
 {"olay":"sinyal","id":"xrpXDQKs","kod":"3444999","mac":"AE Kifisia - PAE PS Kalamata","lig":"Yunanistan - Kupası, PO","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.75,"sut":5,"isb":3,"bf":1,"krn":5},"gonderildi":true,"t":1798039154339}
 {"olay":"sinyal","id":"026Feq5D","kod":"3445000","mac":"Ofi Crete - Asteras T.","lig":"Yunanistan - Kupası, PO","tur":"A","dk":22,"sk":[0,0],"v":{"xg":0.29,"sut":4,"isb":3,"bf":2,"krn":1},"gonderildi":true,"t":1798039304422}
+{"olay":"gol","id":"026Feq5D","kod":"3445000","tur":"A","dk":24,"sk":[0,1],"t":1798039424869}
+{"olay":"sinyal","id":"026Feq5D","kod":"3445000","mac":"Ofi Crete - Asteras T.","lig":"Yunanistan - Kupası, PO","tur":"B","dk":24,"sk":[0,1],"v":{"xg":0.93,"sut":4,"isb":3,"bf":3,"krn":1},"gonderildi":true,"t":1798039424869}
