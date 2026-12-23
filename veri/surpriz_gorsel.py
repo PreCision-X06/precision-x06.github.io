@@ -18,6 +18,7 @@ d.text((M, y), g['baslik'], font=B, fill='#9a4a1c'); y += 56
 d.text((M, y), kis(g['mac'], BB, W - 2 * M), font=BB, fill='#111'); y += 62
 d.text((M, y), kis(g['alt'], K, W - 2 * M), font=K, fill='#444'); y += 52
 cift(y); y += 26
+ALEV = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'alev.png')).convert('RGBA'); ALEV = ALEV.resize((round(ALEV.width * 40 / ALEV.height), 40), Image.LANCZOS)
 d.text((M, y), 'İKİZ MAÇLAR (en benzer %d)' % len(R), font=B, fill='#111'); y += 58
 C = [560, 680, 800]; m = [620, 740, 910]; y0 = y
 d.text((M + 12, y), 'Ev sahibi', font=N, fill='#111')
@@ -28,7 +29,7 @@ for t, a, b, h, alti in R:
     if onem: d.rectangle((M, y, W - M, y + 56), fill='#ffe3c4')
     f = B if onem else N
     d.text((M + 12, y + 8), kis(t, f, C[0] - M - 24), font=f, fill='#111'); orta(m[0], y + 8, a, f); orta(m[1], y + 8, b, f); orta(m[2], y + 8, h, f)
-    if onem: d.ellipse((W - M - 40, y + 18, W - M - 20, y + 38), fill='#d9480f')
+    if onem: im.paste(ALEV, (W - M - 14 - ALEV.width, y + 28 - ALEV.height // 2), ALEV)
     y += 60
 for x in C: d.line((x, y0 - 6, x, y), fill='#111', width=3)
 y += 12; cift(y); y += 28

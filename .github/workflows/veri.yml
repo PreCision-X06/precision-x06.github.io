@@ -45,8 +45,8 @@ jobs:
           CANLI_AYRI: '1'
           # Gunun Surpriz Listesi: secim modulu sifreli, anahtari SURPRIZ_KEY sirrinda (yoksa calismaz)
           SURPRIZ_KEY: ${{ secrets.SURPRIZ_KEY }}
-          # Listeyi gruba gondermek icin '1' yap
-          SURPRIZ_TG: '0'
+          # Liste maclari gruba gider (acilis 12:30, kapanis maca ~10 dk kala). Kapatmak icin '0' yap
+          SURPRIZ_TG: '1'
           NODE_OPTIONS: --max-old-space-size=5000
           # CS_KEY1: ${{ secrets.CS_KEY1 }}
           # CS_KEY2: ${{ secrets.CS_KEY2 }}
