@@ -26,22 +26,26 @@ try {
   let durum = {}; if (fs.existsSync(dF)) durum = JSON.parse(ac(Buffer.from(JSON.parse(fs.readFileSync(dF, 'utf8')).v, 'base64'), gk));
   const tg = process.env.SURPRIZ_TG === '1' && process.env.TG_TOKEN && process.env.TG_CHAT ? { t: process.env.TG_TOKEN, c: process.env.TG_CHAT, k: String(process.env.TG_KONU || '').replace(/\D/g, '') } : null;
   const kaydet = d => yazAtom(dF, JSON.stringify({ v: kapa(JSON.stringify(d), gk).toString('base64') }));
-  const o = await M.tur({
+  let gonderTek = async () => null;
+  const N = {
     kok, durum, simdi: Date.now(), kaydet,
     oku: a => { try { return JSON.parse(fs.readFileSync(path.join(kok, a), 'utf8')); } catch { return null; } },
     tablolar: async isler => (await import('./surpriz_motor.mjs')).tablolar(kok, isler),
     yayinla: j => { yazAtom(path.join(yaz, 'public', 'surpriz.json'), JSON.stringify({ z: Date.now(), v: kapa(JSON.stringify(j), siteAnahtari()).toString('base64') })); fs.writeFileSync('/tmp/px_sinyal', '1'); },
-    gonder: !tg ? null : async (gorsel, yazi, yanit) => {
-      const j = `/tmp/px_g_${process.pid}.json`, p = `/tmp/px_g_${process.pid}.png`; fs.writeFileSync(j, JSON.stringify(gorsel));
-      execFileSync('python3', [path.join(BU, 'surpriz_gorsel.py'), j, p]);
-      const fd = new FormData(); fd.append('chat_id', tg.c); if (tg.k) fd.append('message_thread_id', tg.k); fd.append('caption', yazi);
+    // gorseller: 1 ya da 2 tablo (büro başına bir görsel); 2 ise tek albüm olarak gider
+    gonder: !tg ? null : async (gorseller, yazi, yanit) => {
+      const P = gorseller.map((g, n) => { const j = `/tmp/px_g_${process.pid}_${n}.json`, p = j.replace('.json', '.png'); fs.writeFileSync(j, JSON.stringify(g)); execFileSync('python3', [path.join(BU, 'surpriz_gorsel.py'), j, p]); const b = fs.readFileSync(p); fs.rmSync(j); fs.rmSync(p); return new Blob([b], { type: 'image/png' }); });
+      const fd = new FormData(); fd.append('chat_id', tg.c); if (tg.k) fd.append('message_thread_id', tg.k);
       if (yanit) fd.append('reply_parameters', JSON.stringify({ message_id: yanit, allow_sending_without_reply: true }));
-      fd.append('photo', new Blob([fs.readFileSync(p)], { type: 'image/png' }), 'analiz.png');
-      const r = await (await fetch(`https://api.telegram.org/bot${tg.t}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30e3) })).json();
-      fs.rmSync(j, { force: true }); fs.rmSync(p, { force: true });
-      if (!r.ok) { console.error('telegram:', r.description); return null; }
-      return r.result.message_id;
+      const tek = P.length === 1;
+      if (tek) { fd.append('caption', yazi); fd.append('photo', P[0], 'analiz.png'); }
+      else { fd.append('media', JSON.stringify(P.map((_, n) => ({ type: 'photo', media: 'attach://g' + n, ...(n ? {} : { caption: yazi }) })))); P.forEach((b, n) => fd.append('g' + n, b, `analiz${n + 1}.png`)); }
+      const r = await (await fetch(`https://api.telegram.org/bot${tg.t}/${tek ? 'sendPhoto' : 'sendMediaGroup'}`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30e3) })).json();
+      if (!r.ok) { console.error('telegram:', r.description); if (!tek && r.error_code !== 429) return gonderTek(gorseller, yazi, yanit); return null; }
+      return (tek ? r.result : r.result[0]).message_id;
     },
-  });
+  };
+  if (N.gonder) gonderTek = (g, y, r) => N.gonder(g.slice(0, 1), y, r); // albüm gitmezse ilk tablo tek başına
+  const o = await M.tur(N);
   if (o) console.log('sürpriz listesi:', JSON.stringify(o)); // yalnız sayılar
 } catch (e) { console.error('sürpriz listesi hatası', e.message); }
