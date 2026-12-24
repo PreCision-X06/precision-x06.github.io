@@ -1,16 +1,16 @@
-87ae665408f8be949931e030777688f6  /tmp/sd/kv/surpriz_durum.json
+5b45e355a9d71d5f5c3b96a33f5ed5e8  /tmp/sd/kv/surpriz_durum.json
 
-real	0m3.203s
-user	0m1.608s
-sys	0m0.148s
+real	0m3.200s
+user	0m1.772s
+sys	0m0.141s
 cikis 0
-02618d60e97a44f6273ae7efd5094bab  /tmp/sd/kv/surpriz_durum.json
+97817f736d97b031334a3756820620e8  /tmp/sd/kv/surpriz_durum.json
 
-real	0m0.058s
-user	0m0.046s
-sys	0m0.014s
+real	0m0.061s
+user	0m0.051s
+sys	0m0.012s
 cikis 0
-02618d60e97a44f6273ae7efd5094bab  /tmp/sd/kv/surpriz_durum.json
+97817f736d97b031334a3756820620e8  /tmp/sd/kv/surpriz_durum.json
 1 20
 2 20
 3 20
@@ -19,6 +19,6 @@ cikis 0
 6 20
 7 20
 
-real	0m33.999s
-user	0m34.396s
-sys	0m0.427s
+real	0m33.643s
+user	0m34.077s
+sys	0m0.414s
