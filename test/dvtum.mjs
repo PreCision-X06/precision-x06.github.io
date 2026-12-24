@@ -1,0 +1,14 @@
+import fs from 'node:fs';import {canliCalis} from '../veri/canli.mjs';
+const K='/tmp/gk',Y='/tmp/gy';for(const x of[K,Y])fs.rmSync(x,{recursive:true,force:true});fs.mkdirSync(K+'/public',{recursive:true});fs.mkdirSync(Y,{recursive:true});
+let now=Date.now();const n0=Date.now;Date.now=()=>now;const ko=now-52*6e4;
+const M=[['1','Türkiye - Kupası','Adana','Amed',[6,4.5,1.3],'1','0'],['2','Japonya - Kupası','Kobe','Tokyo',[1.4,4.5,6],'1','0'],['3','İspanya - Gençler Onur Ligi','Aa','Bbbb',[1.3,5,7],'0','1'],['4','Kuveyt - Premier Lig','Dengeli','Karsi',[2.5,3,2.6],'0','1'],['5','Portekiz - Primeira Liga','Sporting','Estoril',[1.2,6,12],'0','1'],['6','İtalya - Serie A','Orta','Roma',[1.6,3.9,5],'0','2'],['8','Mısır - Premier Lig','Cleopatra','Ahly',[5,3.2,1.66],'2','0'],['7','Brezilya - Kupa','Kirmizi','Kartli',[1.25,5,9],'0','1']];
+const bl={maclar:M.map(m=>({kod:m[0],lig:m[1],ev:m[2],dep:m[3],acilis:m[4],kapanis:m[4],ko,saat:'x'}))};fs.writeFileSync(K+'/public/iddaa_bugun.json',JSON.stringify(bl));for(const f of['iddaa_dun','dun','bugun'])fs.writeFileSync(`${K}/public/${f}.json`,'{"maclar":[]}');
+let faz='2',req=[],msg=[];const son={1:[1,3],5:[3,1],8:[2,2],7:[1,1]};process.env.TG_TOKEN='t';process.env.TG_CHAT='c';process.env.TG_KONU='7';for(const f of['arsiv','iddaa_arsiv'])fs.copyFileSync('veri-dal/public/'+f+'.json',K+'/public/'+f+'.json');
+globalThis.fetch=async(u,o)=>{u=String(u);if(u.includes('telegram')){if(u.endsWith('sendPhoto')){const f=o.body;msg.push('[FOTO] '+f.get('caption')+' | konu '+f.get('message_thread_id'));fs.writeFileSync('test_sonuc/dv'+msg.length+'.png',Buffer.from(await f.get('photo').arrayBuffer()));return new Response('{"ok":true,"result":{"message_id":'+msg.length+'}}')}const b=JSON.parse(o.body);msg.push(b.text+' | yanit '+b.reply_parameters?.message_id);return new Response('{"ok":true,"result":{"message_id":'+msg.length+'}}')}req.push(u.split('/').pop().slice(0,22));
+ if(u.includes('df_st'))return new Response('SE÷Match¬~SG÷Total shots¬SH÷7¬SI÷3¬~'+(u.endsWith('id7')?'SG÷Red cards¬SH÷1¬SI÷0¬~':'')+(u.endsWith('id5')?'SG÷Expected goals (xG)¬SH÷0.35¬SI÷1.15¬~':''));
+ if(u.includes('/feed/f_1'))return new Response('ZA÷X¬~'+M.map(m=>{const s=faz==='3'&&son[m[0]]||[m[5],m[6]];return`AA÷id${m[0]}¬AD÷${ko/1000}¬AE÷${m[2]}¬AF÷${m[3]}¬AB÷${faz}¬AC÷${faz==='2'?38:m[0]==='1'?10:3}¬AG÷${m[0]==='1'&&faz==='3'?1:s[0]}¬AH÷${m[0]==='1'&&faz==='3'?4:s[1]}¬BA÷${m[5]}¬BB÷${m[6]}¬BC÷${s[0]-m[5]}¬BD÷${s[1]-m[6]}¬`}).join('~'));
+ return new Response('{}')};
+for(let i=0;i<3;i++){req=[];const q=process.hrtime.bigint();console.log('tur',i,JSON.stringify(await canliCalis(K,Y)),req.join(' '),'sn',Number(process.hrtime.bigint()-q)/1e9);now+=60e3}
+faz='3';now+=55*6e4;console.log('son',JSON.stringify(await canliCalis(K,Y)));console.log(msg.join('\n---\n'));console.log(fs.readdirSync(Y+'/canli'));
+
+process.exit(0)

@@ -73,7 +73,7 @@ export async function canliCalis(kok, yaz = kok) {
   const adaylar = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')]
     .filter(m => m.ko && (uygun(m.lig) || onemliMac(m)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
   const ozet = { aday: adaylar.length, canli: 0, kayit: 0, bitti: 0 };
-  let bt = null; const dv = devreBaslat(yaz, now, () => bt || (bt = [...oku('dun.json'), ...oku('bugun.json')])); // 🔄 devre arası alarmı (TEST)
+  let bt = null; const dv = devreBaslat(yaz, now, () => bt || (bt = [...oku('dun.json'), ...oku('bugun.json')]), kok); // 🔄 devre arası alarmı (TEST)
   // 🔥 güçlü geri dönüş: kapsam dışı ligler ve kupalar (yalnız maç listesi okunur; istatistik ancak alarm çıkacaksa çekilir)
   const genis = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')].filter(m => m.ko && !onemliMac(m) && genisLig(m.lig) && m.ko <= now - 40 * DK && m.ko >= now - 4 * 3600e3
     && (dv.bekleyen(m.kod) || (m.ko >= now - 80 * DK && dv.guclu(m))));
