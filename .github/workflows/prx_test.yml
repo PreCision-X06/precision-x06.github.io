@@ -22,6 +22,7 @@ jobs:
         run: |
           SD=/tmp/sd; mkdir -p $SD/kv $SD/public; cp veri-dal/kv/surpriz_durum.json $SD/kv/; md5sum $SD/kv/surpriz_durum.json > test_sonuc/st.txt
           for i in 1 2; do (time timeout 400 node veri/surpriz_tur.mjs veri-dal $SD; echo "cikis $?") >> test_sonuc/st.txt 2>&1 || true; md5sum $SD/kv/surpriz_durum.json >> test_sonuc/st.txt; done
+          (time node test/tablo.mjs) >> test_sonuc/st.txt 2>&1 || true
           cp $SD/kv/surpriz_durum.json test_sonuc/st_durum.json
       - run: |
           git config user.name "px-veri-bot"
