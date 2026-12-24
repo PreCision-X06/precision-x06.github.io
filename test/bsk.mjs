@@ -1,10 +1,8 @@
-// Tek seferlik yoklama: Flashscore bülten akışı (basketbol) ve Nesine bülteni, botun kullandığı başlıklarla
-const UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-const H={'user-agent':UA,referer:'https://www.flashscore.com/',origin:'https://www.flashscore.com'};
-const al=async(u,h)=>{try{const r=await fetch(u,{headers:h,signal:AbortSignal.timeout(25000)});return[r.status,await r.text()]}catch(e){return[0,String(e)]}};
-for(const d of[0,-1,-4,-5]){const[c,t]=await al(`https://global.flashscore.ninja/2/x/feed/f_3_${d}_3_en_1`,H);const B=t.split('~ZA÷').slice(1);
- console.log('\n### flashscore gun',d,c,t.length,'lig',B.length);console.log(B.map(x=>x.split('¬')[0]).filter(x=>/NBA|Euroleague|TURKEY/i.test(x)).join(' | '));
- const o=B.find(x=>/^TURKEY: Super Lig/i.test(x))||B.find(x=>/^TURKEY/i.test(x));if(o)console.log(o.slice(0,1500))}
-{const[c,t]=await al('https://cdnbulten.nesine.com/api/bulten/getprebultenfull',{'user-agent':UA,accept:'application/json'});console.log('\n### nesine',c,t.length);
- try{const j=JSON.parse(t),lg=new Map(j.sg.LA.map(l=>[String(l.LID),l.N])),T={};for(const e of j.sg.EA){const x=T[e.TYPE]??={n:0,l:{}};x.n++;const l=lg.get(String(e.LID));x.l[l]=(x.l[l]||0)+1}
- for(const k in T)console.log('TYPE',k,T[k].n,k==='1'?'':JSON.stringify(T[k].l).slice(0,1500));const b=j.sg.EA.filter(e=>e.TYPE===2);for(const e of b.slice(0,1))console.log(JSON.stringify(e).slice(0,4000))}catch(e){console.log(e.message,t.slice(0,200))}}
+import fs from 'node:fs';
+const r=await fetch('https://cdnbulten.nesine.com/api/bulten/getprebultenfull',{headers:{'user-agent':'PreCision-X veri (github actions)',accept:'application/json'}});const j=await r.json();
+console.log(Object.keys(j.sg).map(k=>k+':'+(Array.isArray(j.sg[k])?j.sg[k].length:typeof j.sg[k])));for(const k of Object.keys(j.sg))if(k!=='EA'&&Array.isArray(j.sg[k]))console.log(k,JSON.stringify(j.sg[k].slice(0,3)).slice(0,600));
+const E=j.sg.EA.filter(e=>e.TYPE===2);const LA=j.sg.LA||[];const L=new Map(LA.map(l=>[String(l.LID??l.LC??l.ID),l]));
+console.log('alanlar',Object.keys(E[0]));const say={};for(const e of E)(say[e.LC]??=[]).push(e.D+' '+e.T+' '+e.HN+' - '+e.AN+' ['+e.C+'] '+e.MA.length);
+for(const k in say)console.log(k,JSON.stringify(L.get(k)||LA.find(l=>Object.values(l).map(String).includes(k))||null),say[k].slice(0,12).join(' | '));
+fs.writeFileSync('test_sonuc/nesine_bsk.json',JSON.stringify(E.map(e=>({C:e.C,LC:e.LC,HN:e.HN,AN:e.AN,ESD:e.ESD,MA:e.MA.map(m=>[m.MTID,m.SOV,m.MS,m.OCA.map(o=>[o.N,o.O])])}))));
+const w=await fetch('https://en.wikipedia.org/w/api.php?action=parse&page='+encodeURIComponent('2026–27 Basketbol Süper Ligi')+'&prop=wikitext&format=json&formatversion=2&redirects=1',{headers:{'user-agent':'PreCision-X/1.0 (https://precision-x06.github.io)'}});const t=await w.text();console.log('wiki',w.status,t.length);try{fs.writeFileSync('test_sonuc/wiki_bsl.txt',JSON.parse(t).parse.wikitext)}catch(e){console.log(e.message,t.slice(0,300))}
