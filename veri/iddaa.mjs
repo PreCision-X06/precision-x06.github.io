@@ -110,7 +110,8 @@ export async function iddaaCalis(kok, now = Date.now()) {
       try {
         const r = await fetch(NESINE, { headers: { 'user-agent': 'PreCision-X veri (github actions)', accept: 'application/json' } });
         if (!r.ok) throw new Error('Nesine HTTP ' + r.status);
-        liste = nesineAyikla(await r.json());
+        const nj = await r.json(); globalThis.PX_NESINE = nj; // basketbol bülteni de aynı yanıttan (basket.mjs)
+        liste = nesineAyikla(nj);
         if (!liste.length) throw new Error('Nesine bülteninde maç bulunamadı');
         durum.kaynak = 'Nesine';
       } catch (eN) {

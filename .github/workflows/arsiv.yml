@@ -11,6 +11,7 @@ on:
         default: '48'
   schedule:
     - cron: '41 4,16 * * *' # Korner modeli + takım korner verisi (football-data), günde 2 kez (her gün; gün kısıtı yok)
+    - cron: '20 18 * * *' # Basketbol: açık kaynaklar akşam güncellenince bir kez daha
     - cron: '5 21 * * *' # Her gün 00:05 (İstanbul): 07:00'de duran arşiv zincirlerini yeniden başlat
   push:
     branches: [main]
@@ -80,6 +81,12 @@ jobs:
           (git fetch -q origin betfair-ham && git worktree add -q ham origin/betfair-ham) || echo "ham yok"
           python arsiv/korner_kur.py korner.json ham/ham
           git add korner.json && (git diff --cached --quiet || (git commit -qm "korner: model + takım korner verisi" && git pull -q --rebase -X theirs && git push -q))
+
+      - name: Basketbol takım verisi (NBA, EuroLeague, Türkiye; açık kaynaklar)
+        if: always() && env.IS == 'korner'
+        run: |
+          pip install -q pyarrow && python arsiv/basket_kur.py basket.json /tmp/basket_ham || echo "basketbol hatası"
+          git add basket.json && (git diff --cached --quiet || (git commit -qm "basketbol: takım verisi" && git pull -q --rebase -X theirs && git push -q))
 
       - name: Pinnacle / Crown geçmiş arşivi (Titan007)
         if: env.IZIN == '1' && env.IS == 'titan'
