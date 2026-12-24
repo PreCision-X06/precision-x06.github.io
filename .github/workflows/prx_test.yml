@@ -12,7 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 20}
-      - run: node test/bsk.mjs > test_sonuc/bsk.txt 2>&1 || true
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas numpy pyarrow; (time python arsiv/basket_kur.py basket.json /tmp/basket_ham) > test_sonuc/basket_kur.txt 2>&1; cp basket.json test_sonuc/basket_yeni.json
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
