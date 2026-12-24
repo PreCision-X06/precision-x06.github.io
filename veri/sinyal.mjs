@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { onemliMac } from './onemli.mjs';
+import { kutla } from './yilbasi.mjs';
 
 const TZ = 3 * 3600e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
@@ -54,7 +55,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
   async function gonder(text, yanit) {
     if (!tg) return null;
     try {
-      const body = { chat_id: tg.c, text, disable_web_page_preview: true };
+      const body = { chat_id: tg.c, text: kutla(text), disable_web_page_preview: true };
       if (tg.k) body.message_thread_id = +tg.k;
       if (yanit) body.reply_parameters = { message_id: yanit, allow_sending_without_reply: true };
       const r = await fetch(`https://api.telegram.org/bot${tg.t}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });

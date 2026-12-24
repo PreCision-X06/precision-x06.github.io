@@ -39,4 +39,14 @@ for x, ad, L in ((M, 'İY skor olasılığı', g['iy']), (558, 'MS skor olasıl�
         t = '%d maç' % n; z = ' (%%%d)' % round(100 * n / len(R)); e = x + 462
         d.text((x, yy), s, font=N, fill='#111'); w2 = d.textlength(z, font=K); d.text((e - w2, yy + 5), z, font=K, fill='#666'); d.text((e - w2 - d.textlength(t, font=B), yy), t, font=B, fill='#111'); yy += 56
 y += 50 + 56 * 5 + 10; cift(y); y += 24; orta(W / 2, y, 'PreCision-X · Oran Hafızası', K, '#9a4a1c')
-im.crop((0, 0, W, min(H, y + 60))).save(sys.argv[2])
+im = im.crop((0, 0, W, min(H, y + 60)))
+# 🎄 01.01.2027 11:00'e (İstanbul) kadar yılbaşı çerçevesi: üstte ışıklar, altta karlı çamlar (hata olursa sade görsel gider)
+import time
+SIMDI = float(os.environ.get('YB_TEST') or time.time())
+if SIMDI < 1798790400:
+    try:
+        BU = os.path.dirname(os.path.abspath(__file__)); ac = lambda a: Image.open(os.path.join(BU, a)).convert('RGBA')
+        ust, alt = ac('yb_ust.png'), ac('yb_alt2.png' if SIMDI >= 1798750800 else 'yb_alt1.png'); yeni = Image.new('RGB', (W, im.height + 50 + alt.height), '#fffdf8')
+        yeni.paste(im, (0, 50)); yeni.paste(ust, (0, 0), ust); yeni.paste(alt, (0, 50 + im.height), alt); im = yeni
+    except Exception as e: print('yılbaşı çerçevesi atlandı', e)
+im.save(sys.argv[2])

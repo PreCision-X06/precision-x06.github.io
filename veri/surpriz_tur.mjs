@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
+import { kutla } from './yilbasi.mjs';
 
 const [kok, yaz] = process.argv.slice(2), BU = path.dirname(new URL(import.meta.url).pathname);
 const ac = (b, k) => { const d = crypto.createDecipheriv('aes-256-gcm', k, b.subarray(0, 12)); d.setAuthTag(b.subarray(-16)); return Buffer.concat([d.update(b.subarray(12, -16)), d.final()]); };
@@ -38,8 +39,8 @@ try {
       const fd = new FormData(); fd.append('chat_id', tg.c); if (tg.k) fd.append('message_thread_id', tg.k);
       if (yanit) fd.append('reply_parameters', JSON.stringify({ message_id: yanit, allow_sending_without_reply: true }));
       const tek = P.length === 1;
-      if (tek) { fd.append('caption', yazi); fd.append('photo', P[0], 'analiz.png'); }
-      else { fd.append('media', JSON.stringify(P.map((_, n) => ({ type: 'photo', media: 'attach://g' + n, ...(n ? {} : { caption: yazi }) })))); P.forEach((b, n) => fd.append('g' + n, b, `analiz${n + 1}.png`)); }
+      if (tek) { fd.append('caption', kutla(yazi)); fd.append('photo', P[0], 'analiz.png'); }
+      else { fd.append('media', JSON.stringify(P.map((_, n) => ({ type: 'photo', media: 'attach://g' + n, ...(n ? {} : { caption: kutla(yazi) }) })))); P.forEach((b, n) => fd.append('g' + n, b, `analiz${n + 1}.png`)); }
       const r = await (await fetch(`https://api.telegram.org/bot${tg.t}/${tek ? 'sendPhoto' : 'sendMediaGroup'}`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30e3) })).json();
       if (!r.ok) { console.error('telegram:', r.description); if (!tek && r.error_code !== 429) return gonderTek(gorseller, yazi, yanit); return null; }
       return (tek ? r.result : r.result[0]).message_id;

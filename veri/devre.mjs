@@ -5,6 +5,7 @@
 // bu yüzden 1 farklı biten bütün devreler (gönderilsin gönderilmesin) canli/devre_<gün>.jsonl'a yazılır, sonradan ölçülür.
 import fs from 'node:fs';
 import path from 'node:path';
+import { kutla } from './yilbasi.mjs';
 
 export const DEVRE = { favori: 0.55, xg: 0.5, denk: 0.30, denkXg: 0.6, denkFark: 0.3 };
 const istTarih = ms => new Date(ms + 3 * 3600e3).toISOString().slice(0, 10);
@@ -34,7 +35,7 @@ export function devreBaslat(yaz, now, bultenler) {
   async function gonder(text, yanit) {
     if (!tg) return null;
     try {
-      const body = { chat_id: tg.c, text, disable_web_page_preview: true }; if (tg.k) body.message_thread_id = +tg.k;
+      const body = { chat_id: tg.c, text: kutla(text), disable_web_page_preview: true }; if (tg.k) body.message_thread_id = +tg.k;
       if (yanit) body.reply_parameters = { message_id: yanit, allow_sending_without_reply: true };
       const j = await (await fetch(`https://api.telegram.org/bot${tg.t}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })).json();
       return j.ok ? j.result.message_id : (console.error('telegram:', j.description), null);
