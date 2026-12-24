@@ -1,0 +1,9 @@
+/home/runner/work/precision-x06.github.io/precision-x06.github.io/arsiv/basket_kur.py:96: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  simdi = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime('%Y-%m-%d %H:%M'); r2 = lambda x: round(float(x), 2); hata = 0
+NBA 5720 30 (739973, 2026, 'Washington Wizards', 'Toronto Raptors', 109, 102, 54, 56, '2026-12-23')
+EuroLeague 1253 20 (2026133, 2026, 'Olimpia Milano', 'Paris Basketball', 103, 94, 47, 45, '19. hafta')
+Türkiye 91 16 2026-12-20
+
+real	0m9.268s
+user	0m5.837s
+sys	0m0.591s
