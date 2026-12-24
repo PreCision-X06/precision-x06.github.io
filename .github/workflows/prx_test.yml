@@ -19,7 +19,7 @@ jobs:
           HTML: index.html
         run: |
           pip install -q pillow || pip install -q --break-system-packages pillow; ls /usr/share/fonts/truetype/dejavu/ || sudo apt-get install -y -q fonts-dejavu-core
-          node --max-old-space-size=5000 test/iddaa_yil.mjs > test_sonuc/iy_log.txt 2>&1 || true
+          node --max-old-space-size=5000 test/bf_yil.mjs > test_sonuc/bfy_log.txt 2>&1 || true
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
