@@ -33,6 +33,8 @@ try {
     oku: a => { try { return JSON.parse(fs.readFileSync(path.join(kok, a), 'utf8')); } catch { return null; } },
     tablolar: async isler => (await import('./surpriz_motor.mjs')).tablolar(kok, isler),
     yayinla: j => { yazAtom(path.join(yaz, 'public', 'surpriz.json'), JSON.stringify({ z: Date.now(), v: kapa(JSON.stringify(j), siteAnahtari()).toString('base64') })); fs.writeFileSync('/tmp/px_sinyal', '1'); },
+    // yönetici defteri: anahtarı bot tokeninden türetilir, yalnız tokeni kayıtlı cihaz (site #yonetici) açabilir
+    yakinYayinla: !process.env.TG_TOKEN ? null : j => { yazAtom(path.join(yaz, 'public', 'yakin.json'), JSON.stringify({ v: kapa(JSON.stringify(j), crypto.createHash('sha256').update('px-yakin|' + process.env.TG_TOKEN.trim()).digest()).toString('base64') })); fs.writeFileSync('/tmp/px_sinyal', '1'); },
     // gorseller: 1 ya da 2 tablo (büro başına bir görsel); 2 ise tek albüm olarak gider
     gonder: !tg ? null : async (gorseller, yazi, yanit) => {
       const P = gorseller.map((g, n) => { const j = `/tmp/px_g_${process.pid}_${n}.json`, p = j.replace('.json', '.png'); fs.writeFileSync(j, JSON.stringify(g)); execFileSync('python3', [path.join(BU, 'surpriz_gorsel.py'), j, p]); const b = fs.readFileSync(p); fs.rmSync(j); fs.rmSync(p); return new Blob([b], { type: 'image/png' }); });
