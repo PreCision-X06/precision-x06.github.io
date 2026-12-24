@@ -1,9 +1,12 @@
 // 🚨 Canlı gol botunun izlediği "önemli maçlar" (iddaa bülteni lig adına göre)
-// Kapsam (21.12.2026): Avrupa (UEFA) ülkelerinin 1. ve 2. ligleri + bu ülkelerin kupaları + UEFA kulüp turnuvaları.
+// Kapsam (21.12.2026): Avrupa (UEFA) ülkelerinin 1. ve 2. ligleri + UEFA kulüp turnuvaları. Ülke kupaları dışarıda (23.12.2026).
 // Kadın / genç (U19, U21, U23, Primavera...) / özel bahis ligleri dışarıda.
 // Lig eklemek: EKLE listesine bültendeki tam adı yaz. Çıkarmak: CIKAR listesine yaz.
-export const EKLE = [];
+export const EKLE = ['İngiltere - 1. Lig'];
 export const CIKAR = [];
+// Tek maç eklemek (ligi kapsamda olmasa da): bültendeki maç kodu
+export const EKLE_MAC = [];
+export const onemliMac = m => onemliMi(m.lig) || EKLE_MAC.includes(String(m.kod));
 
 const ULKE = ['Almanya', 'Andorra', 'Arnavutluk', 'Avusturya', 'Azerbaycan', 'Belarus', 'Beyaz Rusya', 'Belçika', 'Bosna Hersek', 'Bosna-Hersek', 'Bulgaristan',
   'Cebelitarık', 'Çek Cumhuriyeti', 'Çekya', 'Danimarka', 'Ermenistan', 'Estonya', 'Faroe Adaları', 'Finlandiya', 'Fransa', 'Galler', 'Gürcistan', 'Hollanda',
@@ -37,8 +40,8 @@ export function onemliMi(lig) {
   // UEFA kulüp turnuvaları
   if (/^(Avrupa|UEFA)$/i.test(ulke)) return /Şampiyonlar Ligi|Avrupa Ligi|Konferans Ligi|Süper Kupa/i.test(ad);
   if (!ULKE.includes(ulke)) return false;
-  // kupalar (lig kupası, kral kupası, süper kupa dahil)
-  if (/Kupa/i.test(ad)) return true;
+  // ülke kupaları kapsam dışı (23.12.2026); tek maç istenirse EKLE_MAC'e kodu yazılır
+  if (/Kupa/i.test(ad)) return false;
   // İngiltere / İskoçya: yalnız ilk iki lig (numaralı ligler ve "… Premier Ligi" adlı alt ligler 3. seviye ve aşağısı)
   if (NUMARASIZ.includes(ulke)) return /^(Premier Lig|Premiership|Championship)$/i.test(ad);
   if (UST.test(ad)) return true;

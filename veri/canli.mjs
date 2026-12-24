@@ -14,7 +14,8 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { esle, oranCoz } from './flash.mjs';
 import { sinyalBaslat, pencerede } from './sinyal.mjs';
-import { onemliMi } from './onemli.mjs';
+import { onemliMac } from './onemli.mjs';
+import { devreBaslat } from './devre.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
@@ -70,14 +71,15 @@ export async function canliCalis(kok, yaz = kok) {
   const oku = f => { try { return JSON.parse(fs.readFileSync(path.join(kok, 'public', f), 'utf8')).maclar || []; } catch { return []; } };
   const uygun = ligFiltresi();
   const adaylar = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')]
-    .filter(m => m.ko && (uygun(m.lig) || onemliMi(m.lig)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
+    .filter(m => m.ko && (uygun(m.lig) || onemliMac(m)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
   const ozet = { aday: adaylar.length, canli: 0, kayit: 0, bitti: 0 };
   if (!adaylar.length) { fs.rmSync(BAYRAK, { force: true }); return ozet; }
   if (now < (d.blok || 0)) return { ...ozet, atlandi: 'Flashscore sınırı, bekleniyor' };
   const tam = now - d.son >= ARALIK;
   const sig = sinyalBaslat(yaz, now); // 🚨 İY gol sinyali (TEST)
-  // hızlı tur yalnız ilk yarısı süren önemli maç ya da sonucu bekleyen sinyal varsa
-  if (!tam && !adaylar.some(m => onemliMi(m.lig) && m.ko <= now && m.ko >= now - 50 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
+  let bt = null; const dv = devreBaslat(yaz, now, () => bt || (bt = [...oku('dun.json'), ...oku('bugun.json')])); // 🔄 devre arası alarmı (TEST)
+  // hızlı tur yalnız ilk yarısı (ve devre arası) süren önemli maç ya da sonucu bekleyen sinyal varsa
+  if (!tam && !adaylar.some(m => onemliMac(m) && m.ko <= now && m.ko >= now - 66 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
   ozet.tur = tam ? 'tam' : 'hızlı';
   if (tam) d.son = now;
   const kaydet = () => { fs.writeFileSync(dF + '.yeni', JSON.stringify(d)); fs.renameSync(dF + '.yeni', dF); };
@@ -99,7 +101,7 @@ export async function canliCalis(kok, yaz = kok) {
   for (const m of adaylar) {
     let id = d.es[m.kod];
     if (!id) { const e = esle({ ko: m.ko, h: m.ev, a: m.dep }, liste, kullanilan); if (!e) continue; id = d.es[m.kod] = e.id; kullanilan.add(id); }
-    const f = F.get(id); if (f) isler.push({ m, id, f, p: f.AB === '2' && onemliMi(m.lig) && pencerede(f, now) && !sig.verildi(id, f) });
+    const f = F.get(id); if (f) isler.push({ m, id, f, p: f.AB === '2' && onemliMac(m) && pencerede(f, now) && !sig.verildi(id, f) });
   }
   isler.sort((a, b) => b.p - a.p); // sinyal penceresindeki maçlar önce: sinyal diğerlerini beklemesin
   ozet.canli = isler.filter(x => x.f.AB === '2').length;
@@ -108,13 +110,17 @@ export async function canliCalis(kok, yaz = kok) {
       if (!tam) {
         if (p) await sig.canli(m, id, f, statAyristir(await al(STAT(id))).Match || {});
         else if (f.AB === '2' || f.AB === '3') await sig.canli(m, id, f, null); // istek yok: yalnız devre sonucu
+        if (f.AB === '2' && onemliMac(m) && dv.bak(m, id, f)) await dv.devre(m, id, f, statAyristir(await al(STAT(id))).Match || {});
+        else if (f.AB === '3') await dv.bitti(m, id, f);
         continue;
       }
       if (f.AB === '2') {
         const st = statAyristir(await al(STAT(id)));
         snap.push({ t: now, kod: m.kod, id, ac: +f.AC, ade: +f.ADE || +f.AD, sk: [+f.AG || 0, +f.AH || 0], st: st.Match || {} });
         try { await sig.canli(m, id, f, st.Match || {}); } catch (e) { console.error('sinyal hatası', e.message); }
+        if (onemliMac(m) && dv.bak(m, id, f)) try { await dv.devre(m, id, f, st.Match || {}); } catch (e) { console.error('devre hatası', e.message); }
       } else if (f.AB === '3' && !d.bitti[id]) {
+        try { await dv.bitti(m, id, f); } catch (e) { console.error('devre hatası', e.message); }
         const st = statAyristir(await al(STAT(id)));
         let b365 = null; try { const o = oranCoz(JSON.parse(await al(ODDS(id), HJ)), f.JA, f.JB); if (o.var) b365 = { ac: o.ac || null, au: o.acAU || null, kg: o.acKG || null, kp: o.gu || null, kpau: o.guAU || null }; } catch {}
         const ms = [+f.AG || 0, +f.AH || 0], y2 = f.BC != null && f.BD != null ? [+f.BC, +f.BD] : null;
@@ -128,6 +134,7 @@ export async function canliCalis(kok, yaz = kok) {
   if (snap.length) fs.appendFileSync(path.join(dir, gun + '.jsonl'), snap.map(x => JSON.stringify(x)).join('\n') + '\n');
   if (bit.length) fs.appendFileSync(path.join(dir, 'bitti_' + gun + '.jsonl'), bit.map(x => JSON.stringify(x)).join('\n') + '\n');
   ozet.kayit = snap.length;
+  try { dv.kapat(); } catch (e) { console.error('devre kayıt hatası', e.message); }
   try { ozet.sinyal = sig.kapat(); } catch (e) { console.error('sinyal kayıt hatası', e.message); }
   // 3 günden eski eşleme / bitti kayıtlarını temizle
   for (const [k, t] of Object.entries(d.bitti)) if (now - t > 3 * 864e5) delete d.bitti[k];

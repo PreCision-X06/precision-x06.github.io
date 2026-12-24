@@ -8,7 +8,8 @@
 // Eşikler ilk 68 maçlık ön bakışla seçildi; henüz kanıtlanmış değil — bu hafta test.
 import fs from 'node:fs';
 import path from 'node:path';
-import { onemliMi } from './onemli.mjs';
+import { onemliMac } from './onemli.mjs';
+import { kutla } from './yilbasi.mjs';
 
 const TZ = 3 * 3600e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
@@ -17,7 +18,7 @@ const r2 = x => Math.round(x * 100) / 100;
 
 export const ESIK = {
   // isabetli şut tek başına yetmez: yanında en az isbXg kadar xG olmalı (21.12: Trabzon 0.23 xG ile gitti, tutmadı).
-  // Maçta xG verisi hiç yoksa isabetli şut eşiği 1 artırılır.
+  // Maçta xG verisi hiç yoksa sinyal verilmez (23.12: xG'siz 2 sinyalin 2'si de tutmadı).
   A: { dkMin: 20, dkMax: 32, xg: 0.6, isb: 3, isbXg: 0.35, bf: 2 },
   B: { dkMin: 12, dkMax: 30, xg: 1.0, isb: 5, isbXg: 0.8, bf: 3 },
 };
@@ -26,8 +27,8 @@ export const ESIK = {
 export function karar(dk, sk, st) {
   const gol = (sk[0] || 0) + (sk[1] || 0);
   const v = { xg: r2(top(st, 'xg')), sut: top(st, 'sut'), isb: top(st, 'isb'), bf: top(st, 'bf'), krn: top(st, 'krn') };
-  const xgVar = Array.isArray(st && st.xg);
-  const ok = e => v.xg >= e.xg || v.bf >= e.bf || (xgVar ? v.isb >= e.isb && v.xg >= e.isbXg : v.isb >= e.isb + 1);
+  if (!Array.isArray(st && st.xg)) return null;
+  const ok = e => v.xg >= e.xg || v.bf >= e.bf || (v.isb >= e.isb && v.xg >= e.isbXg);
   if (gol === 0 && dk >= ESIK.A.dkMin && dk <= ESIK.A.dkMax && ok(ESIK.A)) return { tur: 'A', v };
   if (gol === 1 && dk >= ESIK.B.dkMin && dk <= ESIK.B.dkMax && ok(ESIK.B)) return { tur: 'B', v };
   return null;
@@ -54,7 +55,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
   async function gonder(text, yanit) {
     if (!tg) return null;
     try {
-      const body = { chat_id: tg.c, text, disable_web_page_preview: true };
+      const body = { chat_id: tg.c, text: kutla(text), disable_web_page_preview: true };
       if (tg.k) body.message_thread_id = +tg.k;
       if (yanit) body.reply_parameters = { message_id: yanit, allow_sending_without_reply: true };
       const r = await fetch(`https://api.telegram.org/bot${tg.t}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
@@ -76,7 +77,9 @@ export function sinyalBaslat(kok, now = Date.now()) {
           for (const s of k.l) {
             const hedef = s.tur === 'A' ? 1 : 2, tuttu = iy[0] + iy[1] >= hedef;
             s.ok = tuttu; s.iy = iy;
-            await gonder(`${tuttu ? '✅ TUTTU' : '❌ Olmadı'} · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
+            // gol anında "TUTTU" gittiyse devrede tekrar yazma; gol sonradan iptal edildiyse (VAR) düzelt
+            if (!s.gol) await gonder(`${tuttu ? '✅ TUTTU' : '❌ Olmadı'} · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
+            else if (!tuttu) await gonder(`❌ Düzeltme: gol iptal edildi, olmadı · İY ${iy[0]}-${iy[1]}\n${m.ev} - ${m.dep}`, s.msg);
             log({ olay: 'sonuc', id, kod: m.kod, tur: s.tur, ok: tuttu, iy, t: now });
             ozet.sonuc++;
           }
@@ -85,9 +88,18 @@ export function sinyalBaslat(kok, now = Date.now()) {
         return;
       }
       if (ac !== 12) return;
-      if (!onemliMi(m.lig)) return; // yalnız önemli maçlar (onemli.mjs)
+      if (!onemliMac(m)) return; // yalnız önemli maçlar (onemli.mjs)
       const dk = dakika(f, now);
-      if (k) k.son = sk;
+      if (k) {
+        k.son = sk;
+        // beklenen gol geldiyse devreyi bekleme, hemen yaz
+        for (const s of k.l) if (!s.gol && sk[0] + sk[1] >= (s.tur === 'A' ? 1 : 2)) {
+          const g = await gonder(`✅ TUTTU · GOL ${dk > 45 ? '45+' : dk + "'"} · ${sk[0]}-${sk[1]}\n${m.ev} - ${m.dep}`, s.msg);
+          if (tg && !g) continue; // gönderilemedi: sonraki turda yeniden denenir, olmazsa devrede yazılır
+          s.gol = { dk, sk }; kaydet(); fs.writeFileSync('/tmp/px_sinyal', '1');
+          log({ olay: 'gol', id, kod: m.kod, tur: s.tur, dk, sk, t: now });
+        }
+      }
       if (!st) return; // istatistik çekilmedi (hızlı tur)
       const kr = karar(dk, sk, st);
       if (!kr || (k && k.l.some(s => s.tur === kr.tur))) return;
