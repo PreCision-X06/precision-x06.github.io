@@ -1,26 +1,108 @@
-[
-  'eventVersion:number',
-  'marketVersion:number',
-  'oddVersion:number',
-  'drawNo:number',
-  'FB:number',
-  'EA:189',
-  'EWMA:7',
-  'LA:87',
-  'BMV:object'
-]
-EWMA [{"C":3498085,"TYPE":137,"D":"24.12.2026","ESD":1798085700000,"HN":"Manchester City FC (Cash)","AN":"Borussia Dortmund (Azir)","LC":"137_49044","LN":"GT Şamp. Ligi 2 (2x6 Dakika)","LO":30000,"NID":3498085},{"C":3498053,"TYPE":137,"D":"24.12.2026","ESD":1798086600000,"HN":"Borussia Dortmund (Azir)","AN":"Lille OSC (Mateo)","LC":"137_49044","LN":"GT Şamp. Ligi 2 (2x6 Dakika)","LO":30000,"NID":3498053},{"C":3490472,"TYPE":153,"D":"24.12.2026","ESD":1798086900000,"HN":"Philadelphia 76ers (Krakow)","AN":"Oklahoma City Thunder (Cairo)","LC":"153_51500","LN":"NBA Ligi (4x5 Dakika)","LO":30000,"NID":3
-LA [{"LID":1209,"N":"Avusturya Bundesliga, Şampiyonluk Turu","CC":"AT","SO":1585},{"LID":1258,"N":"Çekya 1. Lig, Şampiyonluk Turu","CC":"CZ","SO":4010},{"LID":1262,"N":"Danimarka Süper Lig, Şampiyonluk Turu","CC":"DK","SO":5010}]
-alanlar [
-  'C',    'EV',   'HN',   'AN',
-  'TYPE', 'GT',   'D',    'ESD',
-  'ED',   'DAY',  'T',    'P',
-  'LC',   'BC',   'LE',   'BP',
-  'BS',   'NS',   'MA',   'MSA',
-  'CE',   'BRID', 'NID',  'OLE',
-  'HPI',  'API',  'EMBS'
-]
-581 {"LID":581,"N":"Avustralya Basketbol Ligi","CC":"AU","SO":1100} 24.12.2026 11:00 Adelaide 36ers - Perth Wildcats [3402755] 51
-10279 {"LID":10279,"N":"Çin CBA","CC":"CN","SO":4010} 24.12.2026 14:35 Beijing R. F. - Qingdao E. [3402804] 47
-28409 {"LID":28409,"N":"Güney Kore KBL Basketbol Ligi","CC":"KR","SO":8300} 24.12.2026 13:00 KCC Egis - Dongbu Promy [3402763] 59 | 24.12.2026 13:00 KT Sonicboom - Anyang KGC [3402764] 44
-wiki 200 40530
+2026-12-24T10:35:35.923Z 4477187 undefined 1074680912 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":55,"153":4,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
+2026-12-24T10:35:51.297Z 4478102 undefined 1074685223 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":55,"153":4,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
+2026-12-24T10:36:06.676Z 4478102 undefined 1074685223 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":55,"153":4,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
+2026-12-24T10:36:22.475Z 4473380 undefined 1074676267 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":53,"153":2,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
+2026-12-24T10:36:38.005Z 4475356 undefined 1074685223 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":55,"153":4,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
+2026-12-24T10:36:53.419Z 4475356 undefined 1074685223 null null max-age=60 {"1":357,"2":77,"4":169,"6":5,"16":25,"23":17,"137":55,"153":4,"-1":69,"-2":10,"-23":5}
+   Çin CBA#10279 1 24.12 14:35 Beijing R. F.-Qingdao E.
+   Almanya Pro A#22462 1 26.12 21:30 Paderborn Baskets-Gottingen
+   Almanya Basketbol Ligi#619 9 26.12 22:00 Mitteldeutscher-Niners Chemnitz | 26.12 20:30 Ludwigsburg-Frankfurt | 26.12 22:00 Rasta Vechta-Telekom Bonn
+   İspanya LEB Oro#22643 1 26.12 21:00 Gipuzkoa-Iberojet Pa
+   Avustralya Basketbol Ligi#581 3 26.12 11:30 Tasmania Jackjumpers-Melbourne Phoenix | 25.12 11:30 Sydney Kings-Illawarra Hawks | 27.12 09:00 Brisbane Bullets-Cairns Taipans
+   Fransa Basketbol Ligi#10235 4 26.12 20:30 Paris-Saint Quentin | 26.12 19:30 Strasbourg-Sluc Nancy Basket | 27.12 18:00 Boulazac Dord.-Nanterre 92
+   VTB Birleşik Ligi#10027 2 26.12 12:30 Dinamo Vladivostok-Enisey Krasnoyarsk | 25.12 17:30 Parma Permsk-MBA Moscow
+   ABA Liga, Grup B#54251 4 26.12 18:00 Cluj Napoca-Partizan | 25.12 18:30 BC Dubai-KK Bosna Royal Sarajevo | 27.12 20:00 Spartak Subotica-Mega Bemax
+   ABA Liga, Grup A#54250 5 26.12 20:30 Buducnost-Fmp Beograd | 27.12 18:00 BK Inter Bratislava-Kızıl Yıldız | 27.12 22:00 Borac Cacak-KK Igokea
+   İtalya Basketbol Ligi#10236 8 26.12 22:30 Verona-Reyer Venezia | 26.12 22:00 Virtus Bologna-Derthona Basket | 27.12 14:00 BC Roma Spqr-Cantu
+   Japonya B2. Ligi#5821 11 26.12 08:05 Kumamoto V.-Saitama Broncos | 26.12 07:05 N. Albirex-Tokyo Hac | 26.12 09:05 Iwate Big Bulls-Bambitious
+   Japonya B. Lig#5609 2 25.12 13:05 Levanga Hokkaido-Gunma Crane | 25.12 13:05 Utsunomiya Brex-Nishinomiya
+   NBA#138 5 25.12 22:30 Boston-Miami | 25.12 20:00 New York-San Antonio | 26.12 01:00 LA Lakers-Philadelphia
+   İspanya Basketbol Ligi#10234 9 27.12 23:00 Barcelona-Real Madrid | 27.12 15:00 Tenerife-Bilbao Basket | 27.12 18:30 Leyma Basquet Coruna-Unicaja Malaga
+   İngiltere SLB Ligi#46779 4 27.12 19:00 Leicester Riders-Newcastle Eagles | 27.12 20:30 Cheshire Phoenix-Manchester Basketball | 27.12 19:00 Liverpool-Caledonia Gladiators
+   Yunanistan Basketbol Ligi#2029 7 27.12 20:30 Promitheas-Aek | 27.12 14:00 Peristeri-Aris | 27.12 18:30 PAOK-Panathinaikos
+   PBA, Filipinler Governors Kupası, P.off#32508 1 25.12 14:00 Tropang Giga-Road Warriors
