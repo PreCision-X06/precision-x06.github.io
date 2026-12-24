@@ -89,6 +89,11 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .ara-s{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;margin:0 0 4px;padding:9px 10px;font-size:14px;background:#1d1e22!important;color:var(--fg)!important;border:1px solid var(--line);border-radius:9px}
 .ara-s small{color:var(--mut);white-space:nowrap}.ara-s b{font-weight:600}
 .hide{display:none!important}
+.ty-b{font-size:16px;font-weight:600;line-height:1.4;margin:0 0 10px}.ty table{font-size:14.5px}.ty td,.ty th{padding:7px 4px}.ty th{font-size:12px;color:var(--mut);font-weight:400}.ty td:nth-child(n+2){width:72px;font-variant-numeric:tabular-nums}
+.ty-h td{color:var(--mut);font-size:12.5px;padding-top:12px!important}.ty em{font-style:normal;font-size:12px;font-weight:600;padding:2px 7px;border-radius:6px;margin-left:6px;background:#2a2b30;color:#c9c2ba}.ty em.s2{background:var(--acc2);color:#140c07}
+.ty-s{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);font-size:14.5px}.ty-s>span:first-child small{display:block;color:var(--mut);font-size:12px}.ty-s>span:last-child{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.ty-s b{background:#2a2b30;border-radius:7px;padding:5px 9px;white-space:nowrap}.ty-s b.r{background:none;box-shadow:inset 0 0 0 1px var(--acc);color:var(--acc2)}.ty-s small{font-weight:400;color:var(--mut)}.ty-u{font-size:14px;line-height:1.45;padding:10px 4px}.ty>.mut{margin-top:10px}
+#out.kagit .ty em,#out.kagit .ty-s b{background:#e8e6df;color:#111}#out.kagit .ty em.s2{background:#111;color:#fff}#out.kagit .ty-s b.r{background:none;box-shadow:inset 0 0 0 1px #111}
 #yldDug{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#yldDug:empty{display:none}.yld{width:auto;margin:0;padding:8px 11px;font-size:13px;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:9px;font-weight:500}.yld.on{color:var(--acc2);border-color:#c27a4b88}
 .yld-m{display:block;margin:0;padding:10px 0;text-align:left;background:none;color:var(--fg);border-radius:0;border-bottom:1px solid var(--line);font-weight:400;font-size:15px;letter-spacing:0}.yld-m .u{display:flex;justify-content:space-between;gap:10px}.yld-m .u small{color:var(--mut);white-space:nowrap}
 .yld-m .o{display:flex;justify-content:space-between;gap:6px;margin-top:5px;font-size:13px;color:#c9c2ba;font-variant-numeric:tabular-nums}.yld-m .o i{font-style:normal;color:var(--mut)}.yld-m .o i{margin-right:4px}.yld-m .o>span{white-space:nowrap}.yld-m .dus{color:#4ade80}.yld-m .cik{color:#f0a46d}
@@ -504,6 +509,7 @@ function v4Panel(X,o,etiket,canli,rHazir){
     iyL.push(a+'-'+b);msL.push(c+'-'+d);
     const ates=hf==='2/1'||hf==='1/2'||c+d>=6,yildiz=hf==='1/X'||hf==='2/X';
     satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,X.R?16:18)}</td>${X.R?`<td><small>${[0,1,2].map(q=>Math.round(X.R[q][i])).join('·')}</small></td>`:''}<td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yildiz?' ***':''}</td></tr>`}
+  globalThis.TBL=Array.from(r.liste,i=>[S[4*i],S[4*i+1],S[4*i+2],S[4*i+3]]);
   const nl=r.liste.length,say=L=>{const c={};L.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran:O,genel:r.genel,ne,probs:r.probs,lambda:r.lambda,katlar,iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli};
   const skorK=L=>say(L).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
@@ -774,12 +780,13 @@ async function run(){
     if(KAYNAK==='b'&&X===D)try{await ligYukle()}catch(_){}
     let canli=null;
     if(MODE===2){const raw=$('#iy').value.trim().replace(/[:–]/g,'-').match(/^(\d{1,2})\s*-\s*(\d{1,2})$/);if(raw)canli=[+raw[1],+raw[2]];else ad+=' (İY skoru girilmedi, maç öncesi)'}
-    let lr=null;if(ligAktif()){lr=await ligHazirla(X);if(!lr.hata){X=lr.X;ad+=' · 🏟️ '+lr.lk}}
-    globalThis.SON=null;
+    const X0=X;let lr=null;if(ligAktif()){lr=await ligHazirla(X);if(!lr.hata){X=lr.X;ad+=' · 🏟️ '+lr.lk}}
+    globalThis.SON=null;globalThis.TBL=null;
     if(lr&&lr.hata)html=WARN(lr.hata);
     else{html=(lr?lr.kart:'')+((MODE===0&&AC_GORUS==='p')?await v3PlusPanel(X,t,ad):(MODE===0&&AC_GORUS==='b')?v2Panel(X,t,ad):v4Panel(X,t,MODE===0?ad+' · v68 V3':ad,canli));
     const sm=MACLAR.find(x=>mkey(x)===SECKEY);
     if(globalThis.SON)html+=defterKarti({kaynak:KAYNAK,mod:MODE,etiket:ad,oranlar:t,canli,mac:sm?{tarih:sm.tarih,saat:sm.saat,ev:sm.ev,dep:sm.dep,lig:sm.lig}:null})}
+    if(!canli&&MODE!==2)try{html=await yorumHazir(X0,t)+html}catch(_){}
     html=kagitSar(html,...kagitBaslik(t));
   }catch(err){html=WARN('Hata: '+err.message)}
   $('#go').disabled=false;$('#go').textContent='Sorgula';
@@ -1185,6 +1192,7 @@ function v2Panel(X,o,etiket){
   if(!r.liste.length){globalThis.SON=null;return`<div class="card warn">${bantNot}<br>Bu oran bandına uygun geçmiş maç bulunamadı (genişletme sonrası bile).</div>`}
   const L=r.liste,n=L.length,e=new Uint8Array(OLN),T=new Float64Array(OLN),HF=new Float64Array(9),iyL=[],msL=[];
   for(const i of L){olayDoldur(S,i,e);for(let q=0;q<OLN;q++)T[q]+=e[q];HF[hfNo(S,i)]++;iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  globalThis.TBL=Array.from(L,i=>[S[4*i],S[4*i+1],S[4*i+2],S[4*i+3]]);
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
   const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran,genel:{},ne:n,probs:r.probs,katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
@@ -1711,6 +1719,36 @@ function araCiz(){
     :`<div class="mut">Bu sekmenin bülteninde "${esc($('#macAra').value)}" bulunamadı.</div>`;
   k.querySelectorAll('.ara-s').forEach(b=>b.addEventListener('click',()=>{const sel=$('#mac');sel.value=b.dataset.k;sel.dispatchEvent(new Event('change'));$('#macAra').value='';k.innerHTML='';$('#macAra').blur()}))}
 $('#macAra').addEventListener('input',araCiz);
+/* ---------- 📖 Tablo ne diyor?: ekrandaki 20 maçlık ikiz tabloyu okur ----------
+   "Tabloda" = ekrandaki maçlar; "Genelde" = aynı oranların geniş havuzu (v68 V3, 2.5 açılışı varsa V3 Plus). */
+function tabloOku(T,r){
+  const n=T.length,say=f=>T.reduce((s,q)=>s+(f(...q)?1:0),0),ol=k=>yumusat(r.oran[k],r.ne,r.genel[k]),h=k=>r?Math.round(ol(k)*100):null,yon=(a,b)=>a>b?0:a<b?2:1,AD=['1','X','2'];
+  const enc=L=>L.indexOf(Math.max(...L)),iy=[0,1,2].map(k=>say((a,b)=>yon(a,b)===k)),ms=[0,1,2].map(k=>say((a,b,c,d)=>yon(c,d)===k)),ii=enc(iy),mi=enc(ms);
+  const iki=(f,k,v,y)=>{const x=say(f),p=h(k);return x*2>=n?[v,x,p]:[y,n-x,p==null?null:100-p]};
+  const alti=say((a,b,c,d)=>c+d>=6),t12=say((a,b,c,d)=>a>b&&c<d),t21=say((a,b,c,d)=>a<b&&c>d);
+  const k6=r?ol('alti')/r.genel.alti:1,kt=r?(ol('t12')+ol('t21'))/(r.genel.t12+r.genel.t21):1,sev=(x,k,g,o)=>x>=g&&k>=1.2?2:x>=o&&k>=.8||x>=g?1:0;
+  // skorlar: tekrar eden; sürprizlerde tekrar yoksa diğer sürpriz skorlara en yakın olan
+  const sk={},ss={},st={};for(const[a,b,c,d]of T){const z=c+'-'+d;sk[z]=(sk[z]||0)+1;if(c+d>=6)ss[z]=(ss[z]||0)+1;const t=a>b&&c<d?'1/2':a<b&&c>d?'2/1':'';if(t&&c+d<6)st[t+' · '+z]=(st[t+' · '+z]||0)+1}
+  const tk=Object.entries(sk).sort((a,b)=>b[1]-a[1]).filter(q=>q[1]>1).slice(0,3),SS=Object.keys(ss),uz=z=>{const[a,b]=z.split('-').map(Number);return SS.reduce((s,y)=>{const[c,d]=y.split('-').map(Number);return s+Math.abs(a-c)+Math.abs(b-d)},0)};
+  return{n,iy:[AD[ii],iy[ii]],iy2:iy.map((v,k)=>[AD[k],v]).filter((_,k)=>k!==ii).sort((a,b)=>b[1]-a[1])[0],iykg:say((a,b)=>a>0&&b>0),iy15:iki((a,b)=>a+b>=2,'iy15','İY 1.5 Üst','İY 1.5 Alt'),
+    ms:[AD[mi],ms[mi],h(['ms1','msx','ms2'][mi])],u:iki((a,b,c,d)=>c+d>=3,'ms25','2.5 Üst','2.5 Alt'),kg:iki((a,b,c,d)=>c>0&&d>0,'kg','KG Var','KG Yok'),
+    alti:[alti,h('alti'),sev(alti,k6,4,2)],ters:[t12+t21,r?Math.round((ol('t12')+ol('t21'))*100):null,sev(t12+t21,kt,4,2)],tk,sur:(()=>{const A=SS.sort((a,b)=>ss[b]-ss[a]||uz(a)-uz(b)).map(z=>[z,ss[z]]),B=Object.entries(st).sort((a,b)=>b[1]-a[1]);return(t12+t21>alti?[...B.slice(0,1),...A.slice(0,1)]:[...A.slice(0,2),...(A.length<2?B.slice(0,1):[])])})()}}
+function tabloKart(T,r,sm){
+  if(!T||T.length<10)return'';const o=tabloOku(T,r&&r.ne>=100?r:null),S=['Zayıf','Orta','Güçlü'],sat=(ad,x,p,e)=>`<tr${e===2?' class="hot"':''}><td>${ad}${e!=null?` <em class="s${e}">${S[e]}</em>`:''}</td><td>${x}/${o.n}</td><td>${p==null?'–':'%'+p}</td></tr>`;
+  const taraf={1:'Ev sahibi',X:'Beraberlik',2:'Deplasman'},bas=[o.ms[1]*2>=o.n?`${taraf[o.ms[0]]} ağır basıyor`:'Net bir taraf yok',o.u[2]!=null&&o.u[2]<50?'gol tarafı kararsız':o.u[0]==='2.5 Üst'?'gol var':'gol az',o.alti[2]===2&&o.alti[0]>=o.ters[0]?'6+ sürprizi öne çıkıyor':o.ters[2]===2?'1/2 · 2/1 sürprizi öne çıkıyor':o.alti[2]||o.ters[2]?'sürpriz ihtimali orta':'sürpriz işareti zayıf'].join(', ')+'.';
+  const cip=(L,c)=>L.map(z=>`<b class="${c}">${z[0]}${z[1]>1?` <small>${z[1]} kez</small>`:''}</b>`).join('');let uy='';
+  if(sm&&sm.acilis&&sm.kapanis){const p=guc(...sm.acilis),q=guc(...sm.kapanis),i=q[0]-p[0]>q[2]-p[2]?0:2,f=q[i]-p[i];if(f>=.07)uy=`<div class="ty-u">🔔 Oranlar ${esc(i?sm.dep:sm.ev)} lehine çok değişti (kazanma ihtimali %${Math.round(p[i]*100)} → %${Math.round(q[i]*100)}). Kapanış sekmesine de bak.</div>`}
+  return`<div class="card ty tg-gizle"><div class="rd-ttl">📖 Tablo ne diyor?</div><p class="ty-b">${bas}</p>
+<table><tr><th></th><th>Tabloda</th><th>Genelde</th></tr>
+<tr class="ty-h"><td colspan="3">🔥 Sürpriz</td></tr>${sat('6+ gol',...o.alti)}${sat('1/2 · 2/1',...o.ters)}
+<tr class="ty-h"><td colspan="3">⏱️ İlk yarı</td></tr>${sat('İY '+o.iy[0],o.iy[1],null)}${sat('İY '+o.iy2[0],o.iy2[1],null)}${sat(...o.iy15)}${sat('İY KG Var',o.iykg,null)}
+<tr class="ty-h"><td colspan="3">🏁 Maç sonu</td></tr>${sat('MS '+o.ms[0],o.ms[1],o.ms[2])}${sat(...o.u)}${sat(...o.kg)}</table>
+<div class="ty-s"><span>📈 Trend skor</span><span>${o.tk.length?cip(o.tk,''):'<small>Tekrar eden skor yok</small>'}</span></div>
+<div class="ty-s"><span>💣 Sürpriz skor<small>çok riskli</small></span><span>${o.sur.length?cip(o.sur,'r'):'<small>Tabloda sürpriz skor yok</small>'}</span></div>${uy}
+<div class="mut">Tabloda: ekrandaki ${o.n} maç. Genelde: aynı oranlara yakın binlerce maç. İkisi birbirini destekliyorsa işaret daha sağlamdır. Kesin sonuç değildir.</div></div>`}
+async function yorumHazir(X,t){const T=globalThis.TBL;let r=null;const au=MODE===0&&X===D&&KAYNAK==='b'?au25():null;if(au)try{await v25Yukle();r=v3PlusHesapla(X,...t,au)}catch(_){}
+  return tabloKart(T,r||v4Hesapla(X,...t),MODE===0?MACLAR.find(m=>mkey(m)===SECKEY):null)}
+
 /* ---------- ⭐ Maçlarım: yıldızlanan maçlar ve takip edilen takımlar (yalnız bu cihazda saklanır) ---------- */
 const YLD_AN='px_yildiz_v1',yldTakim=t=>araNorm(t).replace(/\s+/g,' ').trim();
 const yldOku=()=>{try{const y=JSON.parse(localStorage.getItem(YLD_AN));return{m:y.m||{},t:y.t||{}}}catch(_){return{m:{},t:{}}}};
