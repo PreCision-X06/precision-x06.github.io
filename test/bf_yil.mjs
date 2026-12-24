@@ -1,5 +1,5 @@
 import fs from 'node:fs';import { motorKur } from './motor.mjs';
-const {ctx,vm}=await motorKur();Object.assign(ctx,{__yaz:(f,x)=>fs.writeFileSync(f,JSON.stringify(x)),__log:(...a)=>console.log(...a)});
+const {ctx,vm}=await motorKur();Object.assign(ctx,{__yaz:(f,x)=>fs.writeFileSync(f,JSON.stringify(x)),__sh:+process.argv[2],__log:(...a)=>console.log(...a)});
 await vm.runInContext(`(async()=>{
  const gun=s=>Math.round(Date.parse(s)/864e5),YIL=gun('2025-08-01');
  const lo=(u,a)=>u>1.01&&a>1.01?lgt(guc2(u,a)[0]):NaN;
@@ -24,8 +24,8 @@ await vm.runInContext(`(async()=>{
 
  const pr=o=>{const i=o.map(v=>1/v),t=i[0]+i[1]+i[2];return i.map(v=>v/t)};
  const ay=[...new Set([...Array(18)].map((_,k)=>{const t=new Date(Date.UTC(2025,7+k,1));return Math.round(t/864e5)}))];const out=[];const t0=Date.now();
- for(let a=0;a<17;a++){const b=ay[a],e=ay[a+1],HF=hazir(kes(XF,b),true);let c=0;
+ for(let a=0;a<17;a++){if(a%6!==__sh)continue;const b=ay[a],e=ay[a+1],HF=hazir(kes(XF,b),true);let c=0;
   for(let i=0;i<n;i++){if(A[6][i]<b||A[6][i]>=e||![0,1,2].every(q=>A[q][i]>101))continue;const o=[0,1,2].map(q=>A[q][i]/100),p=pr(o),l=XF.L[i];if(!(l===l)||Math.abs(p[0]-p[2])>=.38)continue;c++;
    const s=[...S0.slice(4*i,4*i+4)],f=v3(HF,o,l);out.push([A[6][i],String(TEAM[tm0[i]]),s,o,[A[9][i]/100,A[10][i]/100],say(HF.X,f.liste,s).slice(0,3)])}
   __log(new Date(b*864e5).toISOString().slice(0,7),'havuz',HF.m,'mac',c,(Date.now()-t0)/1000)}
- __yaz('test_sonuc/bf_yil.json',out)})()`,ctx);process.exit(0);
+ __yaz('test_sonuc/bf_yil_'+__sh+'.json',out)})()`,ctx);process.exit(0);
