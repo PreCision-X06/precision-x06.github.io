@@ -1741,7 +1741,7 @@ function tabloKart(T,r,sm){
   return`<div class="card ty tg-gizle"><div class="rd-ttl">📖 Tablo ne diyor?</div><p class="ty-b">${bas}</p>
 <table><tr><th></th><th>Tabloda</th><th>Genelde</th></tr>
 <tr class="ty-h"><td colspan="3">🔥 Sürpriz</td></tr>${sat('6+ gol',...o.alti)}${sat('1/2 · 2/1',...o.ters)}
-<tr class="ty-h"><td colspan="3">⏱️ İlk yarı</td></tr>${sat('İY '+o.iy[0],o.iy[1],null)}${sat('İY '+o.iy2[0],o.iy2[1],null)}${sat(...o.iy15)}${sat('İY KG Var',o.iykg,null)}
+<tr class="ty-h"><td colspan="3">⏱️ İlk yarı</td></tr>${sat('İY '+o.iy[0],o.iy[1],null)}${o.iy2[1]?sat('İY '+o.iy2[0],o.iy2[1],null):''}${sat(...o.iy15)}${sat('İY KG Var',o.iykg,null)}
 <tr class="ty-h"><td colspan="3">🏁 Maç sonu</td></tr>${sat('MS '+o.ms[0],o.ms[1],o.ms[2])}${sat(...o.u)}${sat(...o.kg)}</table>
 <div class="ty-s"><span>📈 Trend skor</span><span>${o.tk.length?cip(o.tk,''):'<small>Tekrar eden skor yok</small>'}</span></div>
 <div class="ty-s"><span>💣 Sürpriz skor<small>çok riskli</small></span><span>${o.sur.length?cip(o.sur,'r'):'<small>Tabloda sürpriz skor yok</small>'}</span></div>${uy}

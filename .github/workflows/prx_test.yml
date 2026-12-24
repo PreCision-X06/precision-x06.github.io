@@ -21,7 +21,7 @@ jobs:
           TG_TOKEN: deneme
           NODE_OPTIONS: --max-old-space-size=5000
         run: |
-          mkdir -p test_sonuc; (timeout 200 node test/son.mjs; echo "son cikis $?"; timeout 200 node test/tablo.mjs; echo "tablo cikis $?") > test_sonuc/ozet.txt 2>&1 || true
+          mkdir -p test_sonuc; timeout 200 node test/devre.mjs > test_sonuc/ozet.txt 2>&1 || true
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

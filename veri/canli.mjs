@@ -15,7 +15,7 @@ import vm from 'node:vm';
 import { esle, oranCoz } from './flash.mjs';
 import { sinyalBaslat, pencerede } from './sinyal.mjs';
 import { onemliMac } from './onemli.mjs';
-import { devreBaslat } from './devre.mjs';
+import { devreBaslat, genisLig } from './devre.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
@@ -73,13 +73,17 @@ export async function canliCalis(kok, yaz = kok) {
   const adaylar = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')]
     .filter(m => m.ko && (uygun(m.lig) || onemliMac(m)) && m.ko <= now + 5 * DK && m.ko >= now - 4 * 3600e3);
   const ozet = { aday: adaylar.length, canli: 0, kayit: 0, bitti: 0 };
-  if (!adaylar.length) { fs.rmSync(BAYRAK, { force: true }); return ozet; }
+  let bt = null; const dv = devreBaslat(yaz, now, () => bt || (bt = [...oku('dun.json'), ...oku('bugun.json')])); // 🔄 devre arası alarmı (TEST)
+  // 🔥 güçlü geri dönüş: kapsam dışı ligler ve kupalar (yalnız maç listesi okunur; istatistik ancak alarm çıkacaksa çekilir)
+  const genis = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')].filter(m => m.ko && !onemliMac(m) && genisLig(m.lig) && m.ko <= now - 40 * DK && m.ko >= now - 4 * 3600e3
+    && (dv.bekleyen(m.kod) || (m.ko >= now - 80 * DK && dv.guclu(m))));
+  if (!adaylar.length && !genis.length) { fs.rmSync(BAYRAK, { force: true }); return ozet; }
   if (now < (d.blok || 0)) return { ...ozet, atlandi: 'Flashscore sınırı, bekleniyor' };
   const tam = now - d.son >= ARALIK;
   const sig = sinyalBaslat(yaz, now); // 🚨 İY gol sinyali (TEST)
-  let bt = null; const dv = devreBaslat(yaz, now, () => bt || (bt = [...oku('dun.json'), ...oku('bugun.json')])); // 🔄 devre arası alarmı (TEST)
   // hızlı tur yalnız ilk yarısı (ve devre arası) süren önemli maç ya da sonucu bekleyen sinyal varsa
-  if (!tam && !adaylar.some(m => onemliMac(m) && m.ko <= now && m.ko >= now - 66 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
+  const gzTur = genis.some(m => m.ko >= now - 80 * DK) && now - (d.sonG || 0) >= 55e3;
+  if (!tam && !gzTur && !adaylar.some(m => onemliMac(m) && m.ko <= now && m.ko >= now - 66 * DK) && !sig.bekleyen()) return { ...ozet, atlandi: 'aralık' };
   ozet.tur = tam ? 'tam' : 'hızlı';
   if (tam) d.son = now;
   const kaydet = () => { fs.writeFileSync(dF + '.yeni', JSON.stringify(d)); fs.renameSync(dF + '.yeni', dF); };
@@ -96,6 +100,13 @@ export async function canliCalis(kok, yaz = kok) {
   for (const g of (new Date(now + TZ).getUTCHours() < 5 ? [-1, 0] : [0])) for (const f of feedHam(await al(FEED(g)))) F.set(f.AA, f);
   const liste = [...F.values()].map(f => ({ id: f.AA, ko: +f.AD * 1000, ev: f.AE, dep: f.AF }));
   const kullanilan = new Set(Object.values(d.es));
+  if (genis.length && (tam || gzTur)) d.sonG = now;
+  for (const m of genis) try {
+    let id = d.es[m.kod]; if (!id) { const e = esle({ ko: m.ko, h: m.ev, a: m.dep }, liste, kullanilan); if (!e) continue; id = d.es[m.kod] = e.id; kullanilan.add(id); }
+    const f = F.get(id); if (!f) continue;
+    if (f.AB === '3') await dv.bitti(m, id, f);
+    else if (f.AB === '2' && dv.bak(m, id, f) && dv.guclu(m, [+f.AG || 0, +f.AH || 0])) { let st = null; try { st = statAyristir(await al(STAT(id))).Match || null; } catch {} await dv.devre(m, id, f, st, true); }
+  } catch (e) { console.error('güçlü dönüş hatası', e.message); }
   const gun = istTarih(now), snap = [], bit = [];
   const isler = [];
   for (const m of adaylar) {
