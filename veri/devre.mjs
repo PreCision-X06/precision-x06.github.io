@@ -30,7 +30,8 @@ export function devreKarar(o, sk, st) {
 const GENIS_DISI = /Kad[ıi]n|Kraliçe|\bU ?\d\d|Gen[çc]|Rezerv|Primavera|Bahar|Revelacao|Next Gen|Haftal[ıi]k|Profesyonel Geli|Premier Lig 2|Premier Lig Kupas|Feeder|Amat[öo]r|Haz[ıi]rl[ıi]k/i;
 export const genisLig = l => !!l && !GENIS_DISI.test(l);
 
-export function devreBaslat(yaz, now, bultenler) {
+export function devreBaslat(yaz, now, bultenler, kok) {
+  const bas = Date.now(); // bir turda görsellere ayrılan süre sınırlı (aşılırsa alarm yazı olarak gider)
   const dF = path.join(yaz, 'kv', 'devre_durum.json');
   let d = { s: {} }; try { d = { ...d, ...JSON.parse(fs.readFileSync(dF, 'utf8')) }; } catch {}
   const kaydet = () => { fs.writeFileSync(dF + '.yeni', JSON.stringify(d)); fs.renameSync(dF + '.yeni', dF); };
@@ -45,7 +46,19 @@ export function devreBaslat(yaz, now, bultenler) {
       return j.ok ? j.result.message_id : (console.error('telegram:', j.description), null);
     } catch (e) { console.error('telegram hatası', e.message); return null; }
   }
-  const oran = m => { const b = bultenler().find(x => String(x.iddaa) === String(m.kod)); return (b && (b.kapanis || b.acilis)) || m.kapanis || m.acilis; };
+  // alarm + Canlı sekmesi tablosu tek mesaj; görsel hazırlanamazsa yazı olarak gider
+  async function gonderTablolu(text, is, bilgi) {
+    if (tg && kok && Date.now() - bas < 45e3) try {
+      const { devreGorsel } = await import('./devre_tablo.mjs'), g = await devreGorsel(kok, is, bilgi);
+      if (g) {
+        const fd = new FormData(); fd.append('chat_id', tg.c); if (tg.k) fd.append('message_thread_id', tg.k); fd.append('caption', kutla(text)); fd.append('photo', new Blob([g], { type: 'image/png' }), 'tablo.png');
+        const j = await (await fetch(`https://api.telegram.org/bot${tg.t}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(20e3) })).json();
+        if (j.ok) return j.result.message_id; console.error('telegram:', j.description);
+      }
+    } catch (e) { console.error('devre tablosu atlandı', e.message); if (e.name === 'TimeoutError') return null; } // zaman aşımında mesaj gitmiş olabilir, ikinci kez atılmaz
+    return gonder(text);
+  }
+  const oranK = m => { const b = bultenler().find(x => String(x.iddaa) === String(m.kod)), o = b && (b.kapanis || b.acilis); return o ? ['b', o] : ['i', m.kapanis || m.acilis]; }, oran = m => oranK(m)[1];
   return {
     // takımlardan biri maç öncesi favori eşiğini geçiyor mu; skor verilirse geride olan o mu
     guclu(m, sk) { const p = oranOlas(oran(m)); if (!p) return false; return sk ? (sk[0] < sk[1] ? p[0] : p[2]) >= DEVRE.favori : Math.max(p[0], p[2]) >= DEVRE.favori; },
@@ -58,8 +71,10 @@ export function devreBaslat(yaz, now, bultenler) {
       if (k.gonder) {
         const [b, t] = yuzde(k.p, k.n), on = k.g === 0 ? '2' : '1', don = k.g === 0 ? '2/1' : '1/2';
         const gc = k.tur === 'güçlü', geri = k.g === 0 ? m.ev : m.dep, ist = [k.xg && `xG ${k.xg[0].toFixed(2)} - ${k.xg[1].toFixed(2)}`, st && st.sut && `Şut ${st.sut.join('-')}${st.isb ? ` (isabetli ${st.isb.join('-')})` : ''}`].filter(Boolean).join(' | ');
-        kayit.msg = await gonder(`🧪 TEST · ${gc ? '🔥 GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? '🔄 GERİ DÖNÜŞ ADAYI' : '🔄 DEVRE ARASI ALARMI'}\n⚽ ${m.ev} - ${m.dep}\n🏆 ${m.lig || ''}\n⏱ İY ${sk[0]}-${sk[1]} · ${gc ? 'net favori geride' : k.tur === 'favori' ? 'favori geride' : 'dengeli maç, gerideki baskılı'}${k.n === 2 ? ' (2 gol)' : ''}: ${geri}\n` +
-          (ist ? ist + '\n' : '') + `🎯 ${don} ihtimali %${t} · ${on}/X ihtimali %${b}\n\n📊 PreCision-X`);
+        const [kay, o] = oranK(m);
+        kayit.msg = await gonderTablolu(`🧪 TEST · ${gc ? '🔥 GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? '🔄 GERİ DÖNÜŞ ADAYI' : '🔄 DEVRE ARASI ALARMI'}\n⚽ ${m.ev} - ${m.dep}\n🏆 ${m.lig || ''}\n⏱ İY ${sk[0]}-${sk[1]} · ${gc ? 'net favori geride' : k.tur === 'favori' ? 'favori geride' : 'dengeli maç, gerideki baskılı'}${k.n === 2 ? ' (2 gol)' : ''}: ${geri}\n` +
+          (ist ? ist + '\n' : '') + `🎯 ${don} ihtimali %${t} · ${on}/X ihtimali %${b}\n\n📊 PreCision-X`,
+          { kay, o: o.map(Number), iy: sk, gun: istTarih(now) }, { baslik: gc ? 'GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? 'GERİ DÖNÜŞ ADAYI' : 'DEVRE ARASI ALARMI', mac: [m.ev, m.dep], geri, skor: sk.join('-'), alt: `${m.lig || ''} · ${o.map(x => (+x).toFixed(2)).join('  ')}` });
         kayit.gitti = 1;
       }
       kaydet(); if (k.gonder) fs.writeFileSync('/tmp/px_sinyal', '1');
