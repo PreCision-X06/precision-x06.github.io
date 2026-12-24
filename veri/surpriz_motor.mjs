@@ -28,6 +28,6 @@ export async function tablolar(kok, isler) {
     const hav={},havuz=x=>{const a=(x.kay||'b')+x.faz+x.gun;if(!hav[a]){const ek=(id(x)?__eki:__ek).filter(r=>r[0]<x.gun);hav[a]=x.faz==='ac'?ekle(id(x)?I0:D0,ek,8):ekle(id(x)?IK:K0,ek,11)}return hav[a]}; // maçın kendi günü arşive girmez
     for(const x of __is){
       const X=havuz(x);
-      sakla(x,X,(x.faz==='ac'&&!id(x)?v3PlusHesapla(X,...x.o,x.au):v4Hesapla(X,...x.o)).liste)}
+      sakla(x,X,(x.v==='K'?v2Hesapla(X,...x.o):x.faz==='ac'&&!id(x)&&x.v!=='3'?v3PlusHesapla(X,...x.o,x.au):v4Hesapla(X,...x.o)).liste)}
     return JSON.stringify(out)})()`, ctx));
 }
