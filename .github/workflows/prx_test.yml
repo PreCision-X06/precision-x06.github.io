@@ -14,7 +14,16 @@ jobs:
         with: {ref: veri, path: veri-dal}
       - uses: actions/setup-node@v4
         with: {node-version: 20}
-      - run: mkdir -p test_sonuc; node deneme/l.mjs > test_sonuc/l.json 2>&1 || true
+      - env:
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          SURPRIZ_KEY: ${{ secrets.SURPRIZ_KEY }}
+          SURPRIZ_TG: '0'
+          TG_TOKEN: deneme
+          NODE_OPTIONS: --max-old-space-size=5000
+        run: |
+          mkdir -p test_sonuc; SD=/tmp/sd; mkdir -p $SD/kv $SD/public; cp veri-dal/kv/surpriz_durum.json $SD/kv/; echo > test_sonuc/st.txt
+          for i in 1 2 3; do (time SURPRIZ_TG=0 TG_TOKEN=deneme timeout 400 node veri/surpriz_tur.mjs veri-dal $SD; echo "cikis $?") >> test_sonuc/st.txt 2>&1 || true; md5sum $SD/kv/surpriz_durum.json >> test_sonuc/st.txt; done
+          cp $SD/kv/surpriz_durum.json test_sonuc/st_durum.json
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
