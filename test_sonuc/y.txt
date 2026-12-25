@@ -1,0 +1,24 @@
+== https://cdn.jsdelivr.net/gh/PreCision-X06/precision-x06.github.io@4f6898a75ed5364c4c953e64f2af7aef787901f7/public/basket_bulten.json
+200 83581 0.647684
+{"z":1798221865693,"maclar":[{"k":"3407376","ko":1798212600000,"t":"2026-12-25","s":"18:30","lig":"ABA Liga, Grup B","ev":"BC Dubai","dep":"KK Bosna Royal Sarajevo","lk":null,"o":{"h":[-19.5,1.55,1.65
+access-control-allow-origin: *
+timing-allow-origin: *
+cache-control: public, max-age=31536000, s-maxage=31536000, immutable
+age: 0
+== https://cdn.jsdelivr.net/gh/PreCision-X06/precision-x06.github.io@veri/public/basket_bulten.json
+404 101 0.172568
+Couldn't find the requested file /public/basket_bulten.json in PreCision-X06/precision-x06.github.io.
+access-control-allow-origin: *
+timing-allow-origin: *
+cache-control: no-cache, no-store, must-revalidate
+== https://cdn.jsdelivr.net/gh/PreCision-X06/precision-x06.github.io@4f6898a75ed5364c4c953e64f2af7aef787901f7/public/bugun.json
+200 72100 0.553301
+{"tarih":"2026-12-25","simdi":"21:04","maclar":[{"saat":"10:00","ulke":"Hong Kong","lig":"Senior Shield","ev":"Wofoo Tai PO","dep":"Eastern","hazirlik":0,"fs":"Tai Po - Eastern AA","durum":"bitti","ac
+access-control-allow-origin: *
+timing-allow-origin: *
+cache-control: public, max-age=31536000, s-maxage=31536000, immutable
+== https://raw.githubusercontent.com/PreCision-X06/precision-x06.github.io/4f6898a75ed5364c4c953e64f2af7aef787901f7/public/basket_bulten.json
+200 83581 0.144354
+{"z":1798221865693,"maclar":[{"k":"3407376","ko":1798212600000,"t":"2026-12-25","s":"18:30","lig":"ABA Liga, Grup B","ev":"BC Dubai","dep":"KK Bosna Royal Sarajevo","lk":null,"o":{"h":[-19.5,1.55,1.65
+cache-control: max-age=300
+access-control-allow-origin: *
