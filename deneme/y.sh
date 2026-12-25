@@ -1,0 +1,2 @@
+R=PreCision-X06/precision-x06.github.io; S=$(git ls-remote https://github.com/$R veri | cut -f1)
+for u in "https://cdn.jsdelivr.net/gh/$R@$S/public/basket_bulten.json" "https://cdn.jsdelivr.net/gh/$R@veri/public/basket_bulten.json" "https://cdn.jsdelivr.net/gh/$R@$S/public/bugun.json" "https://raw.githubusercontent.com/$R/$S/public/basket_bulten.json"; do echo "== $u"; curl -s -D h -o b -w "%{http_code} %{size_download} %{time_total}\n" "$u"; head -c 200 b; echo; grep -i "cache-control\|allow-origin\|^age" h; done
