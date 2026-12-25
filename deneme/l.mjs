@@ -1,0 +1,3 @@
+import{macListesi,oranlar}from'./basket365.mjs';
+const g=async f=>{const r=await fetch('https://lq3.titan007.com/NBA/'+f,{headers:{'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',referer:'https://lq3.titan007.com/nba.htm'}});const b=new Uint8Array(await r.arrayBuffer());try{return new TextDecoder('utf-8',{fatal:true}).decode(b)}catch{return new TextDecoder('gb18030').decode(b)}};
+const L=macListesi(await g('today.xml'),Date.now()),O=oranlar(await g('nbaGoal8.xml'));console.log(JSON.stringify(L.map(x=>({...x,...(O.get(x.id)||{})}))));
