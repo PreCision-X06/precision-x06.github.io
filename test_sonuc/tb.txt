@@ -1,0 +1,74 @@
+== robots lq3 200 User-agent: *
+Disallow: /*?*
+== robots nba Remote end closed connection without response 
+== robots 1x2 200 User-agent: *
+Disallow: /oddslist/
+Disallow: /detailList2.aspx?
+
+== robots 1x2d HTTP Error 404: Not Found 
+== sayfa 200 15665
+['timeZone.js', '/vbsxml/ballpub/basid.js', '//ai.titan007.com/DataRightsSDK.js?ver=', '/NewTop.js?ver=6', '/js/SocketHelper.js', '/js/pako_inflate.min.js', 'funcNba.js?ver=6', '/js/basketballWs.js?ver=6', '//img.titan007.com/img2/headcommon.js?ver=6', '/js/jquery-3.7.0.min.js?ver=6', '/js/event.js?ver=6', '//img.titan007.com/img2/bottomcommon.js', '//img2.titan007.com/js/fload_nba.js']
+36* satirlari ['                    <option value="8">36*</option>']
+-- ic 
+        function getMMddHH() {
+            const now = new Date();
+            const MM = String(now.getMonth() + 1).padStart(2, '0'); 
+            const dd = String(now.getDate()).padStart(2, '0');      
+            const HH = String(now.getHours()).padStart(2, '0');    
+            return MM + dd + HH;
+        }
+        document.write('<script type="text/javascript" src="//ai.titan007.com/DataRightsSDK.js?ver=' + getMMddHH() + '"><\/script>');
+    
+-- ic var t = 2;
+-- ic 
+        Config.getCookie("");
+        if (Config.language == null) Config.language = 0;
+
+        var oXmlHttp = zXmlHttp.createRequest();
+        var oXmlHttp2 = zXmlHttp.createRequest();
+        var oXmlHttpNba = zXmlHttp.createRequest();
+        var ypHttp = zXmlHttp.createRequest();
+        var i, j, xml1_xml, xml2_xml, B, k;
+        var count;
+        var nbaCount;
+
+        var kk, matchcount, matchdata, sclasscount, flOdds, loadFlOddsFileTime;
+        var output;
+        var selSclass = "0"
+        var html;
+        var optionSclass = ",";
+
+        var ScoreFile = "NBA/today2.xml";
+        if (Config.sortBy == 0) ScoreFile = "NBA/today.xml";
+
+        if (window.location.href.indexOf("?") > 0) {
+            selSclass = window.location.href.substring(window.location.href.indexOf("?") + 1);
+            if (selSclass != "1") selSclass = "0";
+        }
+
+        function seldate(date) {
+
+== js https://lq3.titan007.com/timeZone.js 200 4921
+[]
+== js https://lq3.titan007.com/vbsxml/ballpub/basid.js 200 10127
+[]
+== js https://ai.titan007.com/DataRightsSDK.js?ver= 200 12796
+['/DataRights.aspx?action=rights&enc=1&from=', '/DataRightsPop.aspx?', '/DataRightsSign.aspx?', 'https://m3.titan007.com/Guess/qiubi_add.aspx', 'https://m3.titan007.com/user/login.aspx?backurl=', 'https://users.titan007.com/user/qiubiadd.aspx', 'https://users.titan007.com/users/login.aspx?ReturnUrl=']
+== js https://lq3.titan007.com/NewTop.js?ver=6 200 23260
+['.htm', '.html', '//bf.titan007.com/tennis.htm', '//f1.titan007.com/f1/Live.aspx', '//f1.titan007.com/f1_bf.aspx', '//jc.titan007.com/index.aspx', '//jc.titan007.com/nba/index.aspx', '//lq3.titan007.com/nba.htm', '//nba.titan007.com/League/index_cn.aspx?SclassID=1', '//nba.titan007.com/League/index_cn.aspx?SclassID=5', '//nba.titan007.com/cn/cupmatch.aspx?SclassID=7', '//nowgoal.com/nba.htm', '//pl.zqsos.com/betfa/index.aspx', '//pl.zqsos.com/champion/index.aspx', '//sports.titan007.com/BB_Default.aspx?SclassID=1', '//sports.titan007.com/Default.aspx?SclassID=187', '//sports.titan007.com/FB_Default.aspx?SclassID=1', '//sports.titan007.com/SnookerDB.aspx', '//sports.titan007.com/baseball.aspx', '//sports.titan007.com/cn/scorePage/IsHockey.aspx', '//sports.titan007.com/football.aspx', '//sports.titan007.com/pingpong.aspx', '//sports.titan007.com/shuttlecock.aspx', '//sports.titan007.com/snooker.htm', '//sports.titan007.com/vollyball.aspx', '//users.titan007.com/users/header_bf.aspx?r=007', '//vip.titan007.com/AsianOdds_n.aspx?id=', '//vip.titan007.com/OverDown_n.aspx?id=', '//www.titan007.com/about/about.html', '//zq.titan007.com/cn/CupMatch/103.html', '//zq.titan007.com/cn/CupMatch/192.html', '//zq.titan007.com/cn/League/11.html', '//zq.titan007.com/cn/League/31.html', '//zq.titan007.com/cn/League/34.html', '//zq.titan007.com/cn/League/36.html', '//zq.titan007.com/cn/League/60.html', '//zq.titan007.com/cn/League/8.html', '//zq.titan007.com/cn/paiming.html', '//zq.titan007.com/cn/zh/yingchao.html', '//zq.titan007.com/info/index.htm', '//zq.titan007.com/zhibo.html', 'SelectTimeZone(&#39;timeZone/timezone_gb.htm&#39;)', 'cn.htm', 'sb.htm']
+== js https://lq3.titan007.com/js/SocketHelper.js 200 4352
+[]
+== js https://lq3.titan007.com/js/pako_inflate.min.js 200 27796
+[]
+== js https://lq3.titan007.com/funcNba.js?ver=6 200 197219
+[').html(_spreadBaInfo.freeInfo);', '.htm', '.html', '.js?', '.xml?t=', '//nba.titan007.com/ChatRoom.aspx?id=', '//nba.titan007.com/League/index_cn.aspx?SclassID=', '//nba.titan007.com/cn/Tech/TechTxtLive.aspx?matchid=', '//nba.titan007.com/odds/2in1Odds.aspx?id=', '//nba.titan007.com/odds/AsianOdds_n.aspx?id=', '//nba.titan007.com/odds/AsianOdds_n.aspx?id={0}', '//nba.titan007.com/odds/OverDown_n.aspx?ID=', '//nba.titan007.com/odds/OverDown_n.aspx?id=', '//users.titan007.com/Users/pctanchuang.aspx?k=400&from=0', '//users.titan007.com/fanku.aspx', '/Tech/TechTxtLive.aspx?matchid=', '/flashlive/bskflash.html?id=', '/nba.htm', '/nba2in1.htm', '/zhibo.html?Kind=2', 'NBA/ch_sbOddsBsk.xml?t=', 'NBA/change.xml?t=', 'NBA/position/basketballscore.txt', 'NBA/sbOddsDataBsk.js?', 'NBA\\\\today.xml', 'NBA\\\\today2.xml', '_ch.js?', 'nba.htm', 'nba2in1.htm', 'nba2in1_big.htm', 'nba_Oddsdata.aspx?date=', 'nba_Oddsdata.aspx?team=', 'nba_big.htm', 'nba_date.aspx?date=', 'nba_date.aspx?team=']
+== js https://lq3.titan007.com/js/basketballWs.js?ver=6 200 2265
+[]
+== js https://img.titan007.com/img2/headcommon.js?ver=6 200 15771
+['//bf.titan007.com/tennis.htm', '//cp.titan007.com/buy/JingCai.aspx', '//cp.titan007.com/buy/JingCaibasket.aspx', '//f1.titan007.com/f1/infodata/schedule.aspx', '//f1.titan007.com/f1/infodata/track.aspx', '//f1.titan007.com/f1_bf.aspx', '//f1.titan007.com/f1_schedule.aspx', '//jc.titan007.com/index.aspx', '//jc.titan007.com/nba/index.aspx', '//lq3.titan007.com/nba.htm', '//nba.titan007.com/League/index_cn.aspx?SclassID=1', '//nba.titan007.com/League/index_cn.aspx?SclassID=2', '//nba.titan007.com/League/index_cn.aspx?SclassID=5', '//nba.titan007.com/cn/cupmatch.aspx?SclassID=7', '//nba.titan007.com/index_cn.htm', '//sports.titan007.com/BB_Default.aspx?SclassID=1', '//sports.titan007.com/Default.aspx?SclassID=187', '//sports.titan007.com/FB_Default.aspx?SclassID=1', '//sports.titan007.com/SnookerDB.aspx', '//sports.titan007.com/baseball.aspx', '//sports.titan007.com/cn/infoData/baseball/Playoffs.aspx?SclassID=1', '//sports.titan007.com/cn/infoData/football/Normal.aspx?SclassID=1', '//sports.titan007.com/cn/infoData/hockey/sche.aspx?SclassID=1119&kind=87', '//sports.titan007.com/cn/infoData/snooker/SnookerDB.aspx', '//sports.titan007.com/cn/scorePage/Badminton_NextWeek.html', '//sports.titan007.com/cn/scorePage/IsHockey.aspx', '//sports.titan007.com/cn/scorePage/PingPong_NextWeek.html', '//sports.titan007.com/cn/scorePage/Vollyball_NextWeek.html', '//sports.titan007.com/pingpong.aspx', '//sports.titan007.com/shuttlecock.aspx', '//sports.titan007.com/snooker.htm', '//sports.titan007.com/vollyball.aspx', '//tennis.titan007.com/League/Default.aspx?ki=1', '//tennis.titan007.com/League/Default.aspx?p=/League/Player/', '//tennis.titan007.com/League/Default.aspx?p=/League/Ranking/', '//tennis.titan007.com/League/Default.aspx?p=/League/Technic/', '//tennis.titan007.com/League/Default.aspx?p=/League/Tour/History.aspx', '//users.titan007.com/member/uservip.aspx?viptype=4', '//users.titan007.com/users/bfheader.aspx?backurl=', '//zq.titan007.com/cn/CupMatch/75.html', '//zq.titan007.com/cn/League/11.html', '//zq.titan007.com/cn/League/31.html', '//zq.titan007.com/cn/League/34.html', '//zq.titan007.com/cn/League/36.html', '//zq.titan007.com/cn/League/60.html', '//zq.titan007.com/cn/League/8.html', '//zq.titan007.com/cn/paiming.html', '//zq.titan007.com/cn/zh/yingchao.html', '//zq.titan007.com/info/index.htm', '//zq.titan007.com/zhibo.html', '/1.htm', 'timeZone/timezone_gb.htm\\']
+== js https://lq3.titan007.com/js/event.js?ver=6 200 4727
+[').html(bllStr);']
+== js https://img.titan007.com/img2/bottomcommon.js 200 10310
+['//lq3.titan007.com/nba.htm', '//www.titan007.com/about/about.html', '//www.titan007.com/about/about.html#lank', '//www.titan007.com/about/about.html#private', '//www.titan007.com/about/about.html#userRule', '//www.titan007.com/map.htm', '//zq.titan007.com/info/index_cn.htm', 'https://hm.baidu.com/hm.js?00f9d0d89fa07b7fd6ba48e30617e8ad', 'https://hm.baidu.com/hm.js?1885a7e26803dd3e8d48cd053675be45', 'https://hm.baidu.com/hm.js?5ee25051f2fb71cfbf0bfa5bbd459b6f', 'https://hm.baidu.com/hm.js?88510887de522d2c461a669209947541', 'https://hm.baidu.com/hm.js?98542e6532c2461fba502767d0911275', 'https://hm.baidu.com/hm.js?9b2fa6e9a7be61eafab413cb6c2952b8']
+== js https://img2.titan007.com/js/fload_nba.js 200 2192
+['http://www.310win.com/f7.html']
