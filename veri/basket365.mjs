@@ -48,8 +48,9 @@ export async function basket365Calis(kok, now = Date.now(), al = fetch) {
   const D = oku(kv('basket_365.json'), { z: 0, m: {} }), A = oku(kv('basket_365_arsiv.json'), []); let hata = null, yeni = 0, kilit = 0, skor = 0;
   const yakin = Object.values(D.m).some(m => m.ko > now && m.ko - now <= 11 * DK);
   if (now >= (D.dur || 0) && now - D.z >= (yakin ? 1.5 : 5) * DK) try {
-    const getir = async f => { const r = await al(KOK + f, { headers: { 'user-agent': UA, referer: 'https://lq3.titan007.com/nba.htm' }, signal: AbortSignal.timeout(15e3) }); if (!r.ok) { if (r.status === 403 || r.status === 429) D.dur = now + 2 * SA; throw new Error('HTTP ' + r.status); } return r.text(); };
-    D.z = now; const L = macListesi(await getir('today.xml'), now), O = oranlar(await getir('nbaGoal8.xml'));
+    const getir = async f => { const r = await al(KOK + f, { headers: { 'user-agent': UA, referer: 'https://lq3.titan007.com/nba.htm' }, signal: AbortSignal.timeout(15e3) }); if (!r.ok) { if (r.status === 403 || r.status === 429) D.dur = now + 2 * SA; throw new Error('HTTP ' + r.status); }
+      const b = new Uint8Array(await r.arrayBuffer()); try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch { return new TextDecoder('gb18030').decode(b); } }; // liste GBK, oran dosyası UTF-8
+    D.z = now; const L = macListesi(await getir('today.xml'), now); D.liste = L.length; const O = oranlar(await getir('nbaGoal8.xml'));
     for (const x of L) {
       let m = D.m[x.id]; if (!m) { const t = ligTakim(x, B); if (!t || !O.has(x.id) || x.durum !== 0 || now >= x.ko) continue; m = D.m[x.id] = { ...t, lig: AD[t.lk], ev: t.e || x.ev, dep: t.d || x.dep, ac: {} }; yeni++; }
       if (x.ms && !m.ms) { m.ms = x.ms; m.iy = x.iy; }
@@ -67,7 +68,7 @@ export async function basket365Calis(kok, now = Date.now(), al = fetch) {
     const x = (B.lig[r.lk].skor || []).filter(g => g[1] === r.e && g[2] === r.d && (r.lk !== 'nba' || Math.abs(Date.parse(g[0]) - Date.parse(r.t)) <= 864e5)).pop();
     if (x) { r.ms = [x[3], x[4]]; if (x[5] != null) r.iy = [x[5], x[6]]; skor++; }
   }
-  yaz(kv('basket_365.json'), D); if (kilit || skor) yaz(kv('basket_365_arsiv.json'), A);
+  D.hata = hata; yaz(kv('basket_365.json'), D); if (kilit || skor) yaz(kv('basket_365_arsiv.json'), A);
   // siteye: iddaa bülteniyle aynı dosyada ayrı liste; aynı maçın iddaa kaydı anahtarla bağlanır
   const pF = path.join(kok, 'public', 'basket_bulten.json'), P = oku(pF, { z: now, maclar: [] });
   P.b365 = Object.entries(D.m).filter(([, m]) => m.gu && now - m.ko < 3 * SA).sort((a, b) => a[1].ko - b[1].ko).map(([k, m]) => {
