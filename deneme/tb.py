@@ -11,9 +11,7 @@ def al(u,ref='https://lq3.titan007.com/nba.htm'):
     except Exception as e:return str(e),''
 
 B='https://lq3.titan007.com/'
-s,x=al(B+'NBA/today.xml');print('== today',s,len(x));print(x[:1500])
-print('KNICKS',[m[:900] for m in re.findall(r'<m>.*?</m>|<h>.*?</h>|[^\n]*(?:尼克斯|Knicks)[^\n]*',x) if '尼克斯' in m or 'Knicks' in m][:3])
-s,o=al(B+'NBA/sbOddsDataBsk.js');print('== oran',s,len(o));print(o[:3500])
-s,f=al(B+'funcNba.js')
-for k in('sbOddsData','sData','oddsData','companyID','Company'):
-    for m in list(re.finditer(k,f))[:5]:print('--',k,re.sub(r'\s+',' ',f[max(0,m.start()-250):m.start()+450]))
+s,f=al(B+'funcNba.js');s2,h=al(B+'nba.htm')
+for n,t in(('func',f),('htm',h)):
+  for k in('nbaGoal','NbaGoal','goal"','Goal"',r'\.open\(',r'\.xml','flOdds','sbOdds','2in1Odds','oddslist','1x2'):
+    for m in list(re.finditer(k,t))[:7]:print('--',n,k,re.sub(r'\s+',' ',t[max(0,m.start()-120):m.start()+200]))
