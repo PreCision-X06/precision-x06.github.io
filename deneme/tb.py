@@ -16,8 +16,7 @@ M={}
 for m in re.findall(r'<h><!\[CDATA\[(.*?)\]\]></h>',x):
     a=m.split('^');M[a[0]]=(a[1].split(',')[0],a[4].replace('<br>',' '),a[8].split(',')[-1],a[10].split(',')[-1]) if len(a)>10 else a[:9]
 for c in(8,3,1,2,9):
-    s,g=al(B+f'NBA/nbaGoal{c}.xml');K=re.findall(r'CDATA\[(.*?)\]\]',g) or re.findall(r'<h>(.*?)</h>',g);print('== buro',c,s,len(g),'mac',len(K))
-    if c==8:print(g[:500])
+    s,g=al(B+f'NBA/nbaGoal{c}.xml');K=re.findall(r'<m>(.*?)</m>',g);print('== buro',c,s,len(g),'mac',len(K))
     for k in K:
         i=k.split(',')[0]
         if i in M and (c==8 or M[i][0]=='NBA'):print('  ',M[i],k)
