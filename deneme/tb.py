@@ -9,13 +9,11 @@ def al(u,ref='https://lq3.titan007.com/nba.htm'):
             except UnicodeDecodeError:pass
         return r.status,b.decode('utf-8','replace')
     except Exception as e:return str(e),''
-for h in('lq3','nba','1x2','1x2d'):
-    s,t=al(f'https://{h}.titan007.com/robots.txt');print('== robots',h,s,t[:700].replace('\r',''))
-s,t=al('https://lq3.titan007.com/nba.htm');print('== sayfa',s,len(t))
-S=re.findall(r'<script[^>]*src=["\']([^"\']+)',t);print(S);print('36* satirlari',[x[:200] for x in re.findall(r'[^\n]*36\*[^\n]*',t)][:4])
-for x in re.findall(r'<script[^>]*>([\s\S]*?)</script>',t):
-    if x.strip():print('-- ic',x[:900])
-for x in S:
-    u=urllib.request.urljoin('https://lq3.titan007.com/nba.htm',x) if hasattr(urllib.request,'urljoin') else __import__('urllib.parse').parse.urljoin('https://lq3.titan007.com/nba.htm',x)
-    if 'titan007' not in u or 'jquery' in u.lower():continue
-    s,j=al(u);print('== js',u,s,len(j));print(sorted(set(re.findall(r'["\']([^"\'\s<>]*(?:\.js|\.xml|\.txt|\.aspx|\.htm|\.json|ashx)[^"\'\s<>]*)',j)))[:60])
+
+B='https://lq3.titan007.com/'
+s,x=al(B+'NBA/today.xml');print('== today',s,len(x));print(x[:1500])
+print('KNICKS',[m[:900] for m in re.findall(r'<m>.*?</m>|<h>.*?</h>|[^\n]*(?:尼克斯|Knicks)[^\n]*',x) if '尼克斯' in m or 'Knicks' in m][:3])
+s,o=al(B+'NBA/sbOddsDataBsk.js');print('== oran',s,len(o));print(o[:3500])
+s,f=al(B+'funcNba.js')
+for k in('sbOddsData','sData','oddsData','companyID','Company'):
+    for m in list(re.finditer(k,f))[:5]:print('--',k,re.sub(r'\s+',' ',f[max(0,m.start()-250):m.start()+450]))
