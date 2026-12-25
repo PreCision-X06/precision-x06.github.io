@@ -21,7 +21,10 @@ jobs:
           TG_TOKEN: deneme
           NODE_OPTIONS: --max-old-space-size=5000
         run: |
-          mkdir -p test_sonuc; pip install -q --break-system-packages pillow > /dev/null 2>&1; timeout 200 node test/dvtum.mjs > test_sonuc/ozet.txt 2>&1 || true
+          SD=/tmp/sd; mkdir -p $SD/kv $SD/public; cp veri-dal/kv/surpriz_durum.json $SD/kv/; md5sum $SD/kv/surpriz_durum.json > test_sonuc/st.txt
+          for i in 1 2; do (time timeout 400 node veri/surpriz_tur.mjs veri-dal $SD; echo "cikis $?") >> test_sonuc/st.txt 2>&1 || true; md5sum $SD/kv/surpriz_durum.json >> test_sonuc/st.txt; done
+          (time node test/tablo.mjs) >> test_sonuc/st.txt 2>&1 || true
+          cp $SD/kv/surpriz_durum.json test_sonuc/st_durum.json; cp $SD/public/yakin.json test_sonuc/ || true
       - run: |
           git config user.name "px-veri-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
