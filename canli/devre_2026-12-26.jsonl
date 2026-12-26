@@ -26,3 +26,11 @@
 {"olay":"devre","id":"GpgLbSOq","kod":"3407287","mac":"Doncaster - Wigan Ath","lig":"İngiltere - 1. Lig","sk":[1,0],"g":1,"p":0.285,"tur":"zayıf","ideal":null,"xg":[0.62,0.07],"st":{"xg":[0.62,0.07],"top":[39,61],"sut":[5,3],"isb":[3,0],"bf":[1,0],"krn":[0,2],"sk":[1,1],"xgot":[0.96,0],"isz":[1,2],"blk":[1,1],"sic":[4,3],"dir":[0,0],"cs":[10,9],"kur":[0,2]},"gitti":false,"neden":"geride olan zayıf takım","t":1798300468122}
 {"olay":"devre","id":"2VnOIYGs","kod":"3452270","mac":"Sohar - AL Nahda","lig":"Umman - Sultan Kupası","sk":[1,0],"g":1,"p":0.643,"tur":"favori","ideal":"KG Var","xg":null,"st":{"top":[30,70],"sut":[2,8],"isb":[1,2],"krn":[2,2],"isz":[1,6]},"gitti":true,"neden":"","t":1798303108810}
 {"olay":"sonuc","id":"4WMtPAw3","kod":"3407171","sk":[2,1],"ms":[3,1],"son":"1/1","ideal":null,"gitti":false,"t":1798303991992}
+{"olay":"sonuc","id":"GEENOXSa","kod":"3407266","sk":[0,1],"ms":[0,1],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"bqu2VQaL","kod":"3407280","sk":[2,0],"ms":[2,1],"son":"1/1","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"QVtfXnV8","kod":"3407283","sk":[0,1],"ms":[0,2],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"xYSuJdAb","kod":"3407284","sk":[0,2],"ms":[0,2],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"Esz99qw2","kod":"3407286","sk":[1,0],"ms":[2,0],"son":"1/1","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"CpC83nUr","kod":"3407302","sk":[0,1],"ms":[0,2],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"pCPF1Qbe","kod":"3407305","sk":[0,1],"ms":[0,4],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"fP7eE3r1","kod":"3407306","sk":[1,0],"ms":[1,0],"son":"1/1","ideal":null,"gitti":false,"t":1798304141187}
