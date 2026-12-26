@@ -20,11 +20,6 @@ jobs:
           SURPRIZ_TG: '0'
           TG_TOKEN: deneme
           NODE_OPTIONS: --max-old-space-size=5000
-        run: |
-          mkdir -p test_sonuc; SD=/tmp/sd; mkdir -p $SD/kv $SD/public; cp veri-dal/kv/surpriz_durum.json $SD/kv/; echo > test_sonuc/st.txt
-          for i in 1 2 3; do (time SURPRIZ_TG=0 TG_TOKEN=deneme timeout 400 node veri/surpriz_tur.mjs veri-dal $SD; echo "cikis $?") >> test_sonuc/st.txt 2>&1 || true; md5sum $SD/kv/surpriz_durum.json >> test_sonuc/st.txt; done
-          cp $SD/kv/surpriz_durum.json test_sonuc/st_durum.json
-      - run: |
-          git config user.name "px-veri-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add test_sonuc; git commit -qm "liste testi [skip ci]" || true; git push
+        run: node deneme/id.mjs
+      - uses: actions/upload-artifact@v4
+        with: {name: id, path: id.enc, retention-days: 1}

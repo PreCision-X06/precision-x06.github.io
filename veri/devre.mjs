@@ -13,6 +13,19 @@ const oranOlas = o => { if (!Array.isArray(o) || o.length !== 3 || !o.every(x =>
 export const yuzde = (p, n = 1) => n === 2 ? (p >= 0.75 ? [25, 26] : p >= 0.65 ? [19, 15] : [16, 8])
   : p >= 0.75 ? [30, 43] : p >= 0.65 ? [29, 32] : p >= 0.535 ? [29, 23] : p >= 0.45 ? [28, 17] : p >= 0.35 ? [27, 12] : [23, 9];
 
+// İdeal gol tarafı: devreden sonra KG Var ve üst çizgisi ihtimali (ikinci yarı golleri: Poisson, 59.668 maç; 2025-10 sonrası ayrı sınandı: ideal >= .60 tahmin %74, gerçek %75)
+// o: maç öncesi 1X2, au: [2.5 üst, alt], sk: devre skoru, g: geride olan → {kg|null, cizgi, ust, ideal:'KG Var'|'2.5 Üst'...|null, y} | null
+const IG = [[-0.2297, 0.3189, -0.0345, 0.9334, -0.4226, 0.0357, -0.0429, -0.0023, -0.0261], [-0.3512, 0.4083, -0.0161, -0.8026, -0.1996, 0.0234, -0.0082, 0.0128, -0.0235]];
+export function devreIdeal(o, au, sk, g) {
+  const p = oranOlas(o); if (!p || !Array.isArray(au) || au.length !== 2 || !au.every(x => +x > 1)) return null;
+  const q = (1 / au[0]) / (1 / au[0] + 1 / au[1]), lo = Math.log(q / (1 - q)), f = g === 0 ? p[0] - p[2] : p[2] - p[0], iki = Math.abs(sk[0] - sk[1]) === 2 ? 1 : 0, t = sk[0] + sk[1];
+  const [lg, ll] = IG.map(k => Math.exp([1, lo, lo * lo, f, f * f, iki, iki * f, Math.min(t, 5), g === 0 ? 1 : 0].reduce((a, x, i) => a + x * k[i], 0)));
+  const L = Math.max(2, t), l = lg + ll; let c = 0, e = Math.exp(-l); for (let k = 0; k <= L - t; k++) { c += e; e *= l / (k + 1); }
+  const kg = sk[g] > 0 ? null : 1 - Math.exp(-lg), ust = 1 - c, kgIyi = kg != null && kg >= ust, y = kgIyi ? kg : ust; // öndeki zaten gol attı
+  return { kg, cizgi: L + 0.5, ust, ideal: y >= 0.6 ? (kgIyi ? 'KG Var' : `${L}.5 Üst`) : null, y };
+}
+export const idealTuttu = (ad, ms) => ad === 'KG Var' ? ms[0] > 0 && ms[1] > 0 : ms[0] + ms[1] > parseFloat(ad);
+
 // Karar (saf fonksiyon). o: maç öncesi 1X2, sk: devre skoru [ev, dep], st: devre istatistiği
 export function devreKarar(o, sk, st) {
   const p = oranOlas(o), fark = sk[0] - sk[1], n = Math.abs(fark); if (!p || n < 1 || n > 2) return null;
@@ -58,35 +71,39 @@ export function devreBaslat(yaz, now, bultenler, kok) {
     } catch (e) { console.error('devre tablosu atlandı', e.message); if (e.name === 'TimeoutError') return null; } // zaman aşımında mesaj gitmiş olabilir, ikinci kez atılmaz
     return gonder(text);
   }
-  const oranK = m => { const b = bultenler().find(x => String(x.iddaa) === String(m.kod)), o = b && (b.kapanis || b.acilis); return o ? ['b', o] : ['i', m.kapanis || m.acilis]; }, oran = m => oranK(m)[1];
+  // yalnız Bet365 (kullanıcı kararı 25.12.2026): Bet365 oranı yoksa alarm yok, İddaa oranına düşülmez
+  const b365 = m => bultenler().find(x => String(x.iddaa) === String(m.kod) && (x.kapanis || x.acilis)), oran = m => { const b = b365(m); return b ? b.kapanis || b.acilis : null; };
   return {
     // takımlardan biri maç öncesi favori eşiğini geçiyor mu; skor verilirse geride olan o mu
     guclu(m, sk) { const p = oranOlas(oran(m)); if (!p) return false; return sk ? (sk[0] < sk[1] ? p[0] : p[2]) >= DEVRE.favori : Math.max(p[0], p[2]) >= DEVRE.favori; },
     bekleyen: kod => Object.values(d.s).some(x => x.genis && !x.bitti && String(x.kod) === String(kod)),
     // devre arasında ve 1-2 farklı mı (istatistik çekmeye değer mi)
-    bak: (m, id, f) => +f.AC === 38 && !d.s[id] && [1, 2].includes(Math.abs((+f.AG || 0) - (+f.AH || 0))),
+    bak: (m, id, f) => +f.AC === 38 && !d.s[id] && [1, 2].includes(Math.abs((+f.AG || 0) - (+f.AH || 0))) && !!oranOlas(oran(m)),
     async devre(m, id, f, st, genis) {
       const sk = [+f.AG || 0, +f.AH || 0], k = devreKarar(oran(m), sk, st); if (!k) return;
       const kayit = d.s[id] = { t: now, sk, g: k.g, p: k.p, tur: k.tur, kod: m.kod, ...(genis ? { genis: 1 } : {}) };
       if (k.gonder) {
         const [b, t] = yuzde(k.p, k.n), on = k.g === 0 ? '2' : '1', don = k.g === 0 ? '2/1' : '1/2';
         const gc = k.tur === 'güçlü', geri = k.g === 0 ? m.ev : m.dep, ist = [k.xg && `xG ${k.xg[0].toFixed(2)} - ${k.xg[1].toFixed(2)}`, st && st.sut && `Şut ${st.sut.join('-')}${st.isb ? ` (isabetli ${st.isb.join('-')})` : ''}`].filter(Boolean).join(' | ');
-        const [kay, o] = oranK(m);
+        const bm = b365(m), o = oran(m), id2 = devreIdeal(o, bm.kapanisAltUst || bm.acilisAltUst, sk, k.g), yz = x => '%' + Math.round(x * 100);
+        if (id2 && id2.ideal) kayit.ideal = id2.ideal;
+        const cift = id2 ? [id2.kg != null && ['KG Var', id2.kg], [`${id2.cizgi} Üst`, id2.ust]].filter(Boolean).sort((a, b) => b[1] - a[1]).map(([a, x]) => `${a} ${yz(x)}`).join(' · ') : '';
+        const idY = cift ? `${id2.ideal ? '⭐ İdeal:' : '⚽'} ${cift}\n` : '';
         kayit.msg = await gonderTablolu(`🧪 TEST · ${gc ? '🔥 GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? '🔄 GERİ DÖNÜŞ ADAYI' : '🔄 DEVRE ARASI ALARMI'}\n⚽ ${m.ev} - ${m.dep}\n🏆 ${m.lig || ''}\n⏱ İY ${sk[0]}-${sk[1]} · ${gc ? 'net favori geride' : k.tur === 'favori' ? 'favori geride' : 'dengeli maç, gerideki baskılı'}${k.n === 2 ? ' (2 gol)' : ''}: ${geri}\n` +
-          (ist ? ist + '\n' : '') + `🎯 ${don} ihtimali %${t} · ${on}/X ihtimali %${b}\n\n📊 PreCision-X`,
-          { kay, o: o.map(Number), iy: sk, gun: istTarih(now) }, { baslik: gc ? 'GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? 'GERİ DÖNÜŞ ADAYI' : 'DEVRE ARASI ALARMI', mac: [m.ev, m.dep], geri, skor: sk.join('-'), alt: `${m.lig || ''} · ${o.map(x => (+x).toFixed(2)).join('  ')}` });
+          (ist ? ist + '\n' : '') + `🎯 ${don} ihtimali %${t} · ${on}/X ihtimali %${b}\n${idY}\n📊 PreCision-X`,
+          { kay: 'b', o: o.map(Number), iy: sk, gun: istTarih(now) }, { baslik: gc ? 'GÜÇLÜ GERİ DÖNÜŞ' : k.tur === 'favori' ? 'GERİ DÖNÜŞ ADAYI' : 'DEVRE ARASI ALARMI', mac: [m.ev, m.dep], geri, skor: sk.join('-'), alt: `${m.lig || ''} · ${o.map(x => (+x).toFixed(2)).join('  ')}` });
         kayit.gitti = 1;
       }
       kaydet(); if (k.gonder) fs.writeFileSync('/tmp/px_sinyal', '1');
-      log({ olay: 'devre', id, kod: m.kod, mac: `${m.ev} - ${m.dep}`, lig: m.lig, sk, g: k.g, p: k.p, tur: k.tur, xg: k.xg, st, gitti: !!kayit.gitti, neden: k.neden, t: now });
+      log({ olay: 'devre', id, kod: m.kod, mac: `${m.ev} - ${m.dep}`, lig: m.lig, sk, g: k.g, p: k.p, tur: k.tur, ideal: kayit.ideal || null, xg: k.xg, st, gitti: !!kayit.gitti, neden: k.neden, t: now });
     },
     async bitti(m, id, f) {
       const k = d.s[id]; if (!k || k.bitti) return; const uz = (f.AC === '10' || f.AC === '11') && f.BA != null && f.BC != null; // uzatma / penaltı: 90 dakika skoru
       const ms = uz ? [+f.BA + +f.BC, +f.BB + +f.BD] : [+f.AG || 0, +f.AH || 0], fark = k.g === 0 ? ms[0] - ms[1] : ms[1] - ms[0];
       k.bitti = now; k.ms = ms; kaydet();
       const on = k.g === 0 ? '2' : '1', son = fark > 0 ? (k.g === 0 ? '2/1' : '1/2') : fark === 0 ? on + '/X' : on + '/' + on;
-      if (k.gitti) await gonder(`${fark >= 0 ? '✅ TUTTU · ' + son : '❌ Olmadı · ' + son} · MS ${ms[0]}-${ms[1]}\n${m.ev} - ${m.dep}`, k.msg);
-      log({ olay: 'sonuc', id, kod: m.kod, sk: k.sk, ms, son, gitti: !!k.gitti, t: now });
+      if (k.gitti) await gonder(`${fark >= 0 ? '✅ TUTTU · ' + son : '❌ Olmadı · ' + son} · MS ${ms[0]}-${ms[1]}\n${k.ideal ? `⭐ İdeal ${k.ideal} ${idealTuttu(k.ideal, ms) ? '✅' : '❌'}\n` : ''}${m.ev} - ${m.dep}`, k.msg);
+      log({ olay: 'sonuc', id, kod: m.kod, sk: k.sk, ms, son, ideal: k.ideal ? [k.ideal, idealTuttu(k.ideal, ms)] : null, gitti: !!k.gitti, t: now });
     },
     kapat() { let v = 0; for (const [k, x] of Object.entries(d.s)) if (now - x.t > 2 * 864e5) { delete d.s[k]; v = 1; } if (v) kaydet(); },
   };
