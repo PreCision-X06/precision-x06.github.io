@@ -37,6 +37,8 @@ export function karar(dk, sk, st) {
 const dakika = (f, now) => Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
 const turu = f => { const g = (+f.AG || 0) + (+f.AH || 0); return g === 0 ? 'A' : g === 1 ? 'B' : null; };
 // Maç şu an bir sinyalin dakika/skor penceresinde mi (istatistik çekmeye değer mi)
+// İlk yarı gol sinyali bu günlerde kapalı (İstanbul günü; gece 00:00'da kendiliğinden açılır). Devre arası alarmı (devre.mjs) etkilenmez
+const ILK_YARI_KAPALI = ['2026-12-26'];
 export function pencerede(f, now) {
   const e = ESIK[turu(f)], dk = dakika(f, now);
   return !!e && +f.AC === 12 && dk >= e.dkMin && dk <= e.dkMax;
@@ -108,6 +110,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
       const hedef = kr.tur === 'A' ? 'İY 0.5 Üst' : 'İY 1.5 Üst';
       const text = `🧪 TEST · ${baslik}\n⚽ ${m.ev} - ${m.dep}\n🏆 ${m.lig || ''}\n⏱ ${dk}' · ${sk[0]}-${sk[1]}\n` +
         `xG ${v.xg.toFixed(2)} | Şut ${v.sut} (isabetli ${v.isb}) | Büyük fırsat ${v.bf} | Korner ${v.krn}\n🎯 ${hedef}\n\n📊 PreCision-X`;
+      if (ILK_YARI_KAPALI.includes(new Date(now + 3 * 3600e3).toISOString().slice(0, 10))) return; // yeni sinyal yok; gitmiş sinyalin sonucu yine yazılır
       const msg = await gonder(text);
       const kayit = d.s[id] = k || { l: [], son: sk, ilk: now };
       kayit.l.push({ tur: kr.tur, dk, sk, v, msg, t: now });
