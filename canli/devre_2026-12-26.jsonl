@@ -34,3 +34,12 @@
 {"olay":"sonuc","id":"CpC83nUr","kod":"3407302","sk":[0,1],"ms":[0,2],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
 {"olay":"sonuc","id":"pCPF1Qbe","kod":"3407305","sk":[0,1],"ms":[0,4],"son":"2/2","ideal":null,"gitti":false,"t":1798304141187}
 {"olay":"sonuc","id":"fP7eE3r1","kod":"3407306","sk":[1,0],"ms":[1,0],"son":"1/1","ideal":null,"gitti":false,"t":1798304141187}
+{"olay":"sonuc","id":"8KZkaRLh","kod":"3407081","sk":[0,1],"ms":[1,1],"son":"2/X","ideal":["KG Var",true],"gitti":true,"t":1798304322693}
+{"olay":"sonuc","id":"v9grbyXN","kod":"3407299","sk":[2,1],"ms":[2,3],"son":"1/2","ideal":["3.5 Üst",true],"gitti":true,"t":1798304322693}
+{"olay":"sonuc","id":"4jJVr1K7","kod":"3407164","sk":[0,1],"ms":[0,1],"son":"2/2","ideal":null,"gitti":true,"t":1798304322693}
+{"olay":"sonuc","id":"0fAfaM4l","kod":"3407167","sk":[2,1],"ms":[2,3],"son":"1/2","ideal":["3.5 Üst",true],"gitti":true,"t":1798304322693}
+{"olay":"sonuc","id":"lSCVMBcC","kod":"3407269","sk":[0,2],"ms":[1,2],"son":"2/2","ideal":null,"gitti":false,"t":1798304322693}
+{"olay":"sonuc","id":"2mY4qCVG","kod":"3407275","sk":[3,1],"ms":[4,4],"son":"1/X","ideal":null,"gitti":false,"t":1798304322693}
+{"olay":"sonuc","id":"dhGwLkSO","kod":"3407276","sk":[1,0],"ms":[2,2],"son":"1/X","ideal":null,"gitti":false,"t":1798304322693}
+{"olay":"sonuc","id":"2LsNImGF","kod":"3407277","sk":[2,0],"ms":[5,0],"son":"1/1","ideal":null,"gitti":false,"t":1798304322693}
+{"olay":"sonuc","id":"OAdTd6gd","kod":"3407282","sk":[0,1],"ms":[1,1],"son":"2/X","ideal":["KG Var",true],"gitti":true,"t":1798304322693}
