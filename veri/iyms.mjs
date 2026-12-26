@@ -36,3 +36,18 @@ export function iymsCalis(kok, j, now = Date.now()) {
   if (degisti) yaz('iyms_acik.json', D);
   return { acik: Object.keys(D.m).length, yeni, skor };
 }
+// Sürpriz pazarı açık mı (1/2, 2/1 = pazar 5'in 3. ve 7. seçeneği; 6+ = toplam gol pazarının son seçeneği). Bir kez açıldıysa açık sayılır (maça yakın askıya alınabilir).
+// kv/nesine_acik.json: { z, m: { kod: { ko, iy, tg, d4 } } }
+export function pazarCalis(kok, j, now = Date.now()) {
+  const f = path.join(kok, 'kv', 'nesine_acik.json'); let D = { m: {} }; try { D = JSON.parse(fs.readFileSync(f, 'utf8')); } catch { }
+  const EA = j?.sg?.EA; if (!Array.isArray(EA) || !EA.length) return { bulten: 0 };
+  for (const e of EA) {
+    if (e.TYPE !== 1 || !e.ESD) continue; const q = D.m[String(e.C)] ||= {}; q.ko = +e.ESD;
+    const p = dokuzlu(e.MA)['5']; if (p && p[2] > 1 && p[6] > 1) q.iy = 1;
+    const d4 = {}; for (const m of e.MA || []) if ((m.OCA || []).length === 4) d4[m.MTID] = m.OCA.map(x => [x.N, +x.O]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    if (Object.keys(d4).length) q.d4 = d4;
+  }
+  for (const [k, q] of Object.entries(D.m)) if (now - q.ko > 2 * 864e5) delete D.m[k];
+  D.z = now; fs.writeFileSync(f + '.yeni', JSON.stringify(D)); fs.renameSync(f + '.yeni', f);
+  const v = Object.values(D.m); return { mac: v.length, iy: v.filter(x => x.iy).length };
+}
