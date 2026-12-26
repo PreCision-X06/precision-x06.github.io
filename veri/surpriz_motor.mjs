@@ -1,4 +1,4 @@
-// İkiz maç tabloları (sunucu): Bet365 açılışta V3 Plus, kapanışta V3; iddaa ikisinde de V3, Betfair açılışta V3 Plus (kendi arşivleriyle).
+// İkiz maç tabloları (sunucu): Bet365 açılışta V3 Plus, kapanışta V3; iddaa ikisinde de V3, Betfair açılışta V3 Plus, Crown ikisinde de V3 (kendi arşivleriyle).
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -17,12 +17,13 @@ export async function tablolar(kok, isler) {
     if(fj.length){const src=buroYukle.toString().replace('return{D:D_','return{RAW:{A,ia},D:D_');if(!src.includes('RAW:'))throw new Error('buroYukle değişmiş');
       const R=await eval('('+src+')')('f'),{A,ia}=R.RAW,lo=i=>{const u=A[9][i]/100,a=A[10][i]/100;return u>1.01&&a>1.01?lgt(guc2(u,a)[0]):NaN};
       F0=R.D;F0._lg25=Float64Array.from(ia,lo);if(F0._lg25.length!==F0.n)throw new Error('Betfair arşivi uyuşmuyor')}
-    __is=__is.filter(x=>x.kay!=='f');
+    const cj=__is.filter(x=>x.kay==='c');__is=__is.filter(x=>x.kay!=='f'&&x.kay!=='c');
     const sakla=(x,X,L)=>{const S=X.S,iy={},ms={};
       const r=L.map(i=>{const a=S[4*i]+'-'+S[4*i+1],b=S[4*i+2]+'-'+S[4*i+3];iy[a]=(iy[a]||0)+1;ms[b]=(ms[b]||0)+1;return[String(X.team[i]),a,b,HF_AD[hfNo(S,i)],S[4*i+2]+S[4*i+3]>=6?1:0]});
       const s=o=>Object.entries(o).sort((p,q)=>q[1]-p[1]).slice(0,5);
       out[x.id]={r,iy:s(iy),ms:s(ms)}};
     for(const x of fj){const c=v3PlusHesapla(F0,...x.o,x.au);if(c)sakla(x,F0,c.liste)}
+    if(cj.length){const R=await buroYukle('c');for(const x of cj){const X=x.faz==='kp'?R.D2:R.D,c=v4Hesapla(X,...x.o);if(c)sakla(x,X,c.liste)}} // Crown: V3, kendi arşivi (2.5 oranı yok)
     if(__is.some(x=>!id(x)&&x.faz==='ac')){await v25Yukle();await ligYukle()}
     if(__is.some(x=>!id(x)&&x.faz==='kp'))K0=await loadDB(DB2,DN2,N2);
     const hav={},havuz=x=>{const a=(x.kay||'b')+x.faz+x.gun;if(!hav[a]){const ek=(id(x)?__eki:__ek).filter(r=>r[0]<x.gun);hav[a]=x.faz==='ac'?ekle(id(x)?I0:D0,ek,8):ekle(id(x)?IK:K0,ek,11)}return hav[a]}; // maçın kendi günü arşive girmez
