@@ -1,3 +1,0 @@
-import fs from 'node:fs';import{tablolar}from'../veri/surpriz_motor.mjs';
-const G=JSON.parse(fs.readFileSync('veri-dal/kv/gun_2026-12-26.json')).m,L=[];for(const[k,m]of Object.entries(G))if(/^(WS Wand|Club Brugge|Cardiff|Celtic|Kilmarnock|Luton|Boreham|Gateshead|East Kil|Dumbarton)/.test(m.h)&&m.cr){L.push({id:'a'+m.h,kay:'c',faz:'ac',o:m.cr.ac,gun:'2026-12-26'});const p=m.cr.kp||m.cr.gu;if(p)L.push({id:'k'+m.h,kay:'c',faz:'kp',o:p,gun:'2026-12-26'})}
-const t0=Date.now(),T=await tablolar('veri-dal',L);for(const[k,t]of Object.entries(T))console.log(k,t.r.length,'6+',t.r.filter(x=>x[4]).length,'ters',t.r.filter(x=>x[3]==='1/2'||x[3]==='2/1').length);console.log('sn',(Date.now()-t0)/1000,'istenen',L.length);
