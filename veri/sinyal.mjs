@@ -8,6 +8,8 @@
 // Eşikler ilk 68 maçlık ön bakışla seçildi; henüz kanıtlanmış değil — bu hafta test.
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { onemliMac } from './onemli.mjs';
 import { kutla } from './yilbasi.mjs';
 
@@ -32,6 +34,28 @@ export function karar(dk, sk, st) {
   if (gol === 0 && dk >= ESIK.A.dkMin && dk <= ESIK.A.dkMax && ok(ESIK.A)) return { tur: 'A', v };
   if (gol === 1 && dk >= ESIK.B.dkMin && dk <= ESIK.B.dkMax && ok(ESIK.B)) return { tur: 'B', v };
   return null;
+}
+
+// Baskı (kart için, sinyal kararını etkilemez): son ~6 dakikada eklenen şut, isabetli şut, büyük fırsat, korner ve xG'nin iki takım arasındaki payı
+const AGIR = { sut: 1, isb: 2, bf: 3, krn: 0.5, xg: 4 }, sayi = (st, k, z) => { const v = st && st[k]; return Array.isArray(v) ? +v[z] || 0 : 0; };
+const ekl = (a, b, k, z) => Math.max(0, sayi(b, k, z) - sayi(a, k, z)), puan = (a, b, z) => Object.keys(AGIR).reduce((t, k) => t + AGIR[k] * ekl(a, b, k, z), 0);
+// gec: aynı maçın önceki kayıtları [{dk, st}], sıralı
+export function baskiKarti(m, tur, dk, sk, st, gec) {
+  const h = [...gec.filter(x => x.dk < dk && x.st), { dk, st }], on = h.slice(0, -1).filter(x => dk - x.dk >= 5 && dk - x.dk <= 9).pop();
+  let q = on || null, p = [0, 1].map(z => puan(q && q.st, st, z)); if (!(p[0] + p[1] > 0)) { q = null; p = [0, 1].map(z => puan(null, st, z)); }
+  if (!(p[0] + p[1] > 0)) return null;
+  const pay = Math.round(100 * p[0] / (p[0] + p[1])), sat = (ad, k) => [ad, [0, 1].map(z => k === 'xg' ? sayi(st, k, z).toFixed(2) : sayi(st, k, z)), q && k !== 'xg' ? [0, 1].map(z => ekl(q.st, st, k, z)) : null];
+  return { baslik: tur === 'A' ? 'İY gol alarmı' : '2. gol alarmı', dk, lig: String(m.lig || '').replace(' - ', ' · '), sk, tk: [m.ev, m.dep], pay: [pay, 100 - pay], pen: q ? dk - q.dk : 0,
+    akis: h.map((x, i) => [x.dk, r2(puan(i ? h[i - 1].st : null, x.st, 0)), r2(puan(i ? h[i - 1].st : null, x.st, 1))]).slice(-14),
+    satir: [sat('Büyük fırsat', 'bf'), sat('İsabetli şut', 'isb'), sat('Şut', 'sut'), sat('Gol beklentisi (xG)', 'xg')], hedef: tur === 'A' ? 'İY 0.5 Üst' : 'İY 1.5 Üst' };
+}
+async function kartCiz(g) {
+  const j = `/tmp/px_baski_${process.pid}.json`, p = j.replace('.json', '.png');
+  try {
+    fs.writeFileSync(j, JSON.stringify(g));
+    await new Promise((ok, no) => execFile('python3', [path.join(path.dirname(fileURLToPath(import.meta.url)), 'baski_gorsel.py'), j, p], { timeout: 12e3 }, e => e ? no(e) : ok()));
+    return fs.readFileSync(p);
+  } finally { fs.rmSync(j, { force: true }); fs.rmSync(p, { force: true }); }
 }
 
 const dakika = (f, now) => Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
@@ -64,6 +88,22 @@ export function sinyalBaslat(kok, now = Date.now()) {
       const j = await r.json(); return j.ok ? j.result.message_id : (console.error('telegram:', j.description), null);
     } catch (e) { console.error('telegram hatası', e.message); return null; }
   }
+
+  // alarm kart olarak gider; kart çizilemezse yazı olarak
+  async function gonderKart(text, kisa, kart) {
+    if (tg && kart) {
+      let g = null; try { const v = kart(); if (v) g = await kartCiz(v); } catch (e) { console.error('baskı kartı atlandı', e.message); }
+      if (g) try {
+        const fd = new FormData(); fd.append('chat_id', tg.c); if (tg.k) fd.append('message_thread_id', tg.k); fd.append('caption', kutla(kisa)); fd.append('photo', new Blob([g], { type: 'image/png' }), 'alarm.png');
+        const j = await (await fetch(`https://api.telegram.org/bot${tg.t}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(15e3) })).json();
+        if (j.ok) return j.result.message_id; console.error('telegram:', j.description);
+      } catch (e) { console.error('telegram hatası', e.message); if (e.name === 'TimeoutError') return null; } // zaman aşımında mesaj gitmiş olabilir, ikinci kez atılmaz
+    }
+    return gonder(text);
+  }
+  const gecmis = (id, f) => {
+    try { return fs.readFileSync(path.join(dir, istTarih(now) + '.jsonl'), 'utf8').split('\n').filter(l => l.includes(`"${id}"`)).map(l => JSON.parse(l)).filter(x => x.id === id && x.ac === 12 && x.t < now).map(x => ({ dk: dakika(f, x.t), st: x.st })); } catch { return []; }
+  };
 
   return {
     verildi: (id, f) => !!d.s[id] && d.s[id].l.some(s => s.tur === turu(f)),
@@ -111,7 +151,8 @@ export function sinyalBaslat(kok, now = Date.now()) {
       const text = `🧪 TEST · ${baslik}\n⚽ ${m.ev} - ${m.dep}\n🏆 ${m.lig || ''}\n⏱ ${dk}' · ${sk[0]}-${sk[1]}\n` +
         `xG ${v.xg.toFixed(2)} | Şut ${v.sut} (isabetli ${v.isb}) | Büyük fırsat ${v.bf} | Korner ${v.krn}\n🎯 ${hedef}\n\n📊 PreCision-X`;
       if (ILK_YARI_KAPALI.includes(new Date(now + 3 * 3600e3).toISOString().slice(0, 10))) return; // yeni sinyal yok; gitmiş sinyalin sonucu yine yazılır
-      const msg = await gonder(text);
+      const kisa = `🧪 TEST · ${baslik}\n⚽ ${m.ev} - ${m.dep}\n⏱ ${dk}' · ${sk[0]}-${sk[1]}\n🎯 ${hedef}\n\n📊 PreCision-X`;
+      const msg = await gonderKart(text, kisa, () => baskiKarti(m, kr.tur, dk, sk, st, gecmis(id, f)));
       const kayit = d.s[id] = k || { l: [], son: sk, ilk: now };
       kayit.l.push({ tur: kr.tur, dk, sk, v, msg, t: now });
       kaydet(); // hemen yaz: tur yarıda kesilirse aynı sinyal ikinci kez gitmesin
