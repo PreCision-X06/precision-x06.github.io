@@ -19,6 +19,7 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=6000
         run: |
           pip install -q cryptography
-          node test/plus.mjs veri-dal
+          node test/plus.mjs veri-dal p,c,f
+          node test/plus.mjs veri-dal i
           mkdir -p /tmp/bos; ls -l buro_w.bin; (cd arsiv && python buro_kur.py w ../buro_w.bin --ek /tmp/bos --kv ../veri-dal/kv); ls -l buro_w.bin
-          node test/plus.mjs veri-dal w | head -6
+          node test/plus.mjs veri-dal w
