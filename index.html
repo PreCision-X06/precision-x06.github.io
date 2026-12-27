@@ -74,6 +74,7 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .ag{margin:0;padding:8px 4px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
 .kb.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 #defterBtn{margin-right:4px;color:var(--acc2)!important;text-decoration:none}
+#tgTer.hide{display:none!important}.tt-g{display:flex;flex-wrap:wrap;gap:8px}.tt-g button,.yeni .tt-g button{width:auto;margin:0;padding:10px 13px;font-size:14px;font-weight:600;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:10px}.tt-g button.on,.yeni .tt-g button.on{background:var(--acc);color:#fff;border-color:var(--acc)}.tt-b{margin:14px 0 6px;font-size:13px;color:var(--mut)}.tt-on{white-space:pre-line;margin-top:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
 .dsecler{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .dben{display:flex;align-items:center;gap:6px;margin:6px 0 8px;font-size:14px}.dben span{flex:1;white-space:nowrap;padding-left:4px}.dben input{width:84px!important;flex:none;font-size:15px!important;padding:8px!important;text-align:center;margin:0!important}
 .dsec{display:flex;align-items:center;gap:8px;text-align:left;font-size:14px;color:var(--fg);margin:0;padding:8px;border:1px solid var(--line);border-radius:9px;background:#121316}
@@ -180,7 +181,7 @@ html.yeni{padding:0;--bg:#f1f2f4;--card:#fff;--line:#e3e6ea;--fg:#1f2329;--mut:#
 /* kartlar ve düğmeler */
 .yeni .card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:none;padding:16px;margin:0 0 14px}
 .yeni button,.yeni .btn{letter-spacing:0}
-.yeni #go,.yeni #tgGonder,.yeni #gbtn,.yeni #alDurdur{background:var(--acc);color:#fff;border-radius:11px}
+.yeni #go,.yeni #tgGonder,.yeni #tgTerGit,.yeni #gbtn,.yeni #alDurdur{background:var(--acc);color:#fff;border-radius:11px}
 .yeni input[type=text],.yeni input[type=password],.yeni input[type=search],.yeni select{background:#f7f8f9!important;color:var(--fg)!important;border:1px solid #d5d9de!important;border-radius:11px!important}
 .yeni ::placeholder{color:#7b838d}
 .yeni .rd-ttl{color:var(--fg);font-size:16px;font-weight:700;letter-spacing:-.2px;margin-bottom:10px}
@@ -269,6 +270,13 @@ html.yeni{padding:0;--bg:#f1f2f4;--card:#fff;--line:#e3e6ea;--fg:#1f2329;--mut:#
 </div></div>
 <div id="alCal" class="hide" style="position:fixed;inset:0;z-index:100;background:#000d;display:flex;align-items:center;justify-content:center;padding:16px">
 <div class="card" style="max-width:460px;width:100%;text-align:center"><div class="rd-ttl" style="font-size:1.3em">🔔 ORAN GELDİ!</div><div id="alCalYazi" style="margin:12px 0;font-size:1.1em;line-height:1.6"></div><button id="alDurdur" style="width:100%">✋ Alarmı durdur</button></div></div>
+<div id="tgTer" class="hide" style="position:fixed;inset:0;z-index:99;background:#000c;display:flex;align-items:center;justify-content:center;padding:16px 12px;overflow:auto">
+<div class="card" style="max-width:520px;width:100%;max-height:100%;overflow:auto;margin:0"><div class="rd-ttl" style="font-size:16px">🎯 Tercihlerini işaretle</div>
+<div id="tgTerSec" class="tt-g"></div>
+<div class="tt-b">✍️ Kendi yazın</div><input id="tgTerYaz" type="text" maxlength="120" autocomplete="off" placeholder="ör. MS 4-2 / 2-4" style="font-size:16px;text-align:left;padding:10px">
+<div id="tgTerDes"><div class="tt-b">🤝 Destekleyen büro</div><div id="tgTerBuro" class="tt-g"></div></div>
+<div id="tgTerOn" class="tt-on"></div>
+<button id="tgTerGit">📤 Gruba gönder</button><button class="link" id="tgTerKapat" style="font-size:14px;padding:10px;text-align:center;width:100%">Vazgeç</button></div></div>
 <div id="tgPanel" class="hide" style="position:fixed;inset:0;z-index:99;background:#000c;display:flex;align-items:flex-start;justify-content:center;padding:24px 12px;overflow:auto">
 <div class="card" style="max-width:520px;width:100%"><div class="rd-ttl">📤 Telegram yönetici ayarı</div>
 <div class="mut" style="margin-bottom:8px">Bu bilgiler yalnızca bu cihazın tarayıcısında saklanır; siteye ya da GitHub'a gitmez.</div>
@@ -1728,12 +1736,31 @@ async function tgYakala0(out){
       x.drawImage(yb.ust,0,0,W,uh);if(ah)x.drawImage(yb.alt,0,c.height-ah,W,ah);c.toBlob(ok,'image/jpeg',0.92)})));
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle=zemin;x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
-function tgSecim(){ // defter kartında işaretlenen seçimler → Telegram yazısının altına
-  const L=[...document.querySelectorAll('#dkart input[type=checkbox]:checked')].map(x=>{const t=(x.closest('label')||x).textContent.replace(/\s+/g,' ').trim();return'✅ '+t.replace(/ %(\d+)$/,' (%$1)')});
-  const b=benSkor();if(b.iy.length)L.push('✍️ İY skor tahminim: '+b.iy.join(' / '));if(b.ms.length)L.push('✍️ MS skor tahminim: '+b.ms.join(' / '));
-  return L.length?'\n\n🎯 Seçimlerim:\n'+L.join('\n'):''}
+// Gönder'e basınca açılan tercih penceresi: seçilenler Sürpriz Listesi biçiminde "🎯 6+ GOL  +  1/2 · 2/1" satırı olur
+const TT=[['alti','6+ GOL'],['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['ms35','3.5 ÜST'],['ms25','2.5 ÜST'],['kg','KG VAR'],['iy05','İY 0.5 ÜST'],['iy15','İY 1.5 ÜST'],['y2g','2Y GOL'],['y2g2','2Y 2+ GOL'],['ms1','MS 1'],['msx','MS X'],['ms2','MS 2']],
+  TT_BSK=[['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['tx1','X/1'],['tx2','X/2'],['ms1','MS 1'],['ms2','MS 2']],TT_EK={b:'Bet365 de',i:'iddaa da',f:'Betfair de',w:'Bwin de',p:'Pinnacle da',c:'Crown da'};
+function ttYazi(sec,yaz,buro){ // sec: Set(anahtar), yaz: serbest metin, buro: [anahtar]
+  const L=MODE===9?TT_BSK:TT,ad=k=>L.find(x=>x[0]===k)[1],var_=L.map(x=>x[0]).filter(k=>sec.has(k)),P=[],bitti=new Set();
+  for(const k of var_){if(bitti.has(k))continue;const g=[['t12','t21'],['t1x','t2x'],['tx1','tx2']].find(g=>g.includes(k))||[k],v=g.filter(x=>sec.has(x));v.forEach(x=>bitti.add(x));P.push(v.map(ad).join(' · '))}
+  const ana=P.join('  +  '),y=yaz.replace(/\s+/g,' ').trim();
+  const d=ana&&buro.length?'\n🤝 '+buro.map((k,i)=>i===buro.length-1?TT_EK[k]:TT_EK[k].split(' ')[0]).join(' + ')+' destekliyor: '+ana:'';
+  return(ana?'\n🎯 '+ana:'')+(y?'\n✍️ '+y:'')+d}
+function tgTercih(){return new Promise(ok=>{
+  const L=MODE===5?[]:MODE===9?TT_BSK:TT,sec=new Set(),buro=new Set(),kay=KAYNAK==='i'&&MODE===3?'b':KAYNAK,ek=[];
+  document.querySelectorAll('#dkart input[type=checkbox]:checked').forEach(x=>{if(L.some(l=>l[0]===x.value))sec.add(x.value);else ek.push((x.closest('label')||x).textContent.replace(/\s+/g,' ').trim())});
+  const bs=benSkor();if(bs.iy.length)ek.push('İY '+bs.iy.join(' / '));if(bs.ms.length)ek.push('MS '+bs.ms.join(' / '));
+  const yaz=$('#tgTerYaz'),pen=$('#tgTer'),liste=()=>Object.keys(TT_EK).filter(k=>buro.has(k));yaz.value=ek.join(' · ');
+  const on=()=>{$('#tgTerOn').textContent=ttYazi(sec,yaz.value,liste()).trim()||'Tercih seçmedin, yalnız analiz gider.'};
+  const ciz=(kutu,D,S)=>{kutu.innerHTML=D.map(([k,ad])=>`<button type="button" data-k="${k}" aria-pressed="${S.has(k)}" class="${S.has(k)?'on':''}">${ad}</button>`).join('');
+    kutu.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.k,v=!S.has(k);v?S.add(k):S.delete(k);b.classList.toggle('on',v);b.setAttribute('aria-pressed',v);on()})};
+  ciz($('#tgTerSec'),L,sec);ciz($('#tgTerBuro'),Object.keys(TT_EK).filter(k=>k!==kay).map(k=>[k,TT_EK[k].split(' ')[0]]),buro);
+  $('#tgTerDes').classList.toggle('hide',MODE===5||MODE===9);yaz.oninput=on;on();
+  const son=v=>{pen.classList.add('hide');ok(v)};
+  $('#tgTerGit').onclick=()=>son(ttYazi(sec,yaz.value,liste()));$('#tgTerKapat').onclick=()=>son(null);pen.onclick=e=>{if(e.target===pen)son(null)};
+  pen.classList.remove('hide')})}
 async function tgGonder(){
-  const a=tgOku();if(!a)return;const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
+  const a=tgOku();if(!a)return;const ter=MODE===4?'':await tgTercih();if(ter===null)return; // Radar bir maç değil liste gönderir
+  const b=$('#tgGonder'),eski=b.textContent;b.disabled=true;b.textContent='Resim hazırlanıyor…';
   const out=$('#out'),kagitti=out.classList.contains('kagit');
   try{await tgYukleH2C();let bloblar=[];
     const bs=MODE===9?BSK_SON:null;bloblar=await tgYakala(out); // Radar'da yalnız seçili liste gider
@@ -1741,8 +1768,8 @@ async function tgGonder(){
     const sm=MACLAR.find(x=>mkey(x)===SECKEY),iy=$('#iy').value.trim();
     const tgBas=MODE===7?'⚽ GOL MOTORU':MODE===5?'🚩 KORNER ANALİZİ':MODE===3?`🌊 ORAN AKIŞI · ${OA_GORUS==='x'?'Prx':'Panorama'}`:MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?`🔵 KAPANIŞ ANALİZİ${KP_GORUS==='c'?' · Chrono-X':''}`:`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · Klasik Analiz':AC_GORUS==='p'?' · V3 Plus':''}`,kay=KAYNAK==='i'&&MODE!==3?'İddaa':KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK];
     const RD_IK={t21:'🔄',t12:'🔃',alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥',ortak:'🎯',chrono:'⏱️',secki:'💎'};
-    const yazi0=MODE===4?`${tgBas} · ${RD_SEKME==='ortak'?'Ortak kesişim':kay}\n${RD_IK[RD_SEKME]||''} ${RD_AD[RD_SEKME]}${RD_SEKME==='ortak'?'':' listesi · açılış oranlarıyla'}\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${tgSecim()}\n\n📊 PreCision-X · Oran Hafızası`;
-    const yaziT=bs?`🏀 BASKETBOL ANALİZİ · ${bs.buro}\n⛹️ ${bs.ev} - ${bs.dep}\n🏆 ${bs.lig}${bs.z?' · '+bs.z:''}\n\n📊 PreCision-X · Oran Hafızası`:yazi0;
+    const yazi0=MODE===4?`${tgBas} · ${RD_SEKME==='ortak'?'Ortak kesişim':kay}\n${RD_IK[RD_SEKME]||''} ${RD_AD[RD_SEKME]}${RD_SEKME==='ortak'?'':' listesi · açılış oranlarıyla'}\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${ter}\n\n📊 PreCision-X · Oran Hafızası`;
+    const yaziT=bs?`🏀 BASKETBOL ANALİZİ · ${bs.buro}\n⛹️ ${bs.ev} - ${bs.dep}\n🏆 ${bs.lig}${bs.z?' · '+bs.z:''}${ter}\n\n📊 PreCision-X · Oran Hafızası`:yazi0;
     const yazi=document.documentElement.classList.contains('yl')?yaziT+'\n🎄 '+(Date.now()<Date.parse('2027-01-01T00:00:00+03:00')?'Mutlu yıllar!':'Hoş geldin 2027!'):yaziT;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
     if(bloblar.length===1){fd.append('photo',bloblar[0],'analiz.jpg');fd.append('caption',yazi);await tgPost(a.t,'sendPhoto',fd)}
