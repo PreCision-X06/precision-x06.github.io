@@ -1,4 +1,4 @@
-name: Prx butun burolar testi (ayri dal, siteye dokunmaz)
+name: Kapanis 2.5 testi (ayri dal, siteye dokunmaz)
 on:
   push:
     branches: [v3plus-test]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        t: [i 0 1, b 0 1, f 0 1, c 0 1, p 0 2, p 1 2, w 0 4, w 1 4, w 2 4, w 3 4, h 0 6, h 1 6, h 2 6, h 3 6, h 4 6, h 5 6]
+        t: [i 0 1, b 0 1, f 0 1, c 0 1, p 0 2, p 1 2, w 0 5, w 1 5, w 2 5, w 3 5, w 4 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -21,4 +21,4 @@ jobs:
       - env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
           NODE_OPTIONS: --max-old-space-size=6000
-        run: node test/prx2.mjs veri-dal ${{ matrix.t }}
+        run: node test/prx3.mjs veri-dal ${{ matrix.t }}
