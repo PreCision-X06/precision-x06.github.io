@@ -1,4 +1,0 @@
-import fs from 'fs';import {gunSayfasi} from '../veri/titan.mjs';
-const now=Date.now(),L=new Map(),o=[];for(let k=0;k<=2;k++){const d=new Date(now+8*3600e3+k*864e5),y=d.getUTCFullYear(),a=d.getUTCMonth()+1,g=d.getUTCDate();const r=await fetch(`https://bf.titan007.com/football/Next_${y}${String(a).padStart(2,'0')}${String(g).padStart(2,'0')}.htm`,{headers:{'user-agent':'Mozilla/5.0'}});const t=await r.text();const n=gunSayfasi(t,y,a,g);for(const x of n)L.set(x.id,x);o.push([r.status,n.length])}
-let T=0,V=0,yok=[];for(const g of['2026-12-27','2026-12-28']){try{for(const [k,m] of Object.entries(JSON.parse(fs.readFileSync(`veri-dal/kv/gun_${g}.json`)).m))if(m.tt&&m.ko>now){T++;if(L.has(m.tt))V++;else yok.push([k,m.s])}}catch{}}
-fs.writeFileSync('test_sonuc/pn3.txt',JSON.stringify({o,T,V,yok}));
