@@ -260,7 +260,7 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
         if (f.AG != null && f.AH != null && f.BC != null && f.BD != null && !GM[f.AA]) GM[f.AA] = [+f.AD * 1000, f.PX, f.PY, +f.AG, +f.AH, +f.AG - +f.BC, +f.AH - +f.BD, f.AE || '', f.AF || ''];
       }
       L.sort((a, b) => b[0] - a[0]);
-      x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now; x.g = 1; x.gm = [...new Set(L.map(r => r[1]))].slice(0, 14);
+      x.mac = L.slice(0, KOR_SON).map(r => r[1]); x.z = now; x.g = 1; x.gm = [...new Set(L.map(r => r[1]))].slice(0, 20);
       for (const [ko, mid, h, a] of L.slice(0, KOR_SON)) if (!M[mid]) M[mid] = [ko, h, a, 'bekle'];
     }
     // 2) eksik maç istatistikleri: takım takım (yakın maçın takımı önce)
@@ -289,11 +289,12 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
   // eski maç kayıtlarını buda (60 gün)
   for (const [k, v] of Object.entries(M)) if (now - v[0] > 400 * 864e5) delete M[k];
   // Gol Motoru: iki takımın son 10 maçı [zaman(sn), ev mi, MS attığı, MS yediği, İY attığı, İY yediği, rakip]
-  const form = (id, ko) => { const x = T[id]; if (!x || !x.gm) return null;
-    return [...new Set(x.gm)].map(mid => GM[mid]).filter(v => v && v[0] < (ko || now) - 2 * 3600e3).sort((a, b) => b[0] - a[0]).slice(0, 10).map(v => { const ev = v[1] === id;
+  //  ee / dd: ondan önceki 5 maç (adı yok), sitede gösterilmez
+  const form = (id, ko, bas = 0, son = 10) => { const x = T[id]; if (!x || !x.gm) return null;
+    return [...new Set(x.gm)].map(mid => GM[mid]).filter(v => v && v[0] < (ko || now) - 2 * 3600e3).sort((a, b) => b[0] - a[0]).slice(bas, son).map(v => { const ev = v[1] === id;
       return [Math.round(v[0] / 1000), ev ? 1 : 0, ev ? v[3] : v[4], ev ? v[4] : v[3], ev ? v[5] : v[6], ev ? v[6] : v[5], ev ? v[8] : v[7]]; }); };
   const gol = {};
-  for (const m of maclar) { const e = form(m.fsT[0], m.ko), d = form(m.fsT[2], m.ko); if (e && d && e.length >= 3 && d.length >= 3) gol[m.h + '|' + m.a] = { e, d }; }
+  for (const m of maclar) { const e = form(m.fsT[0], m.ko), d = form(m.fsT[2], m.ko); if (e && d && e.length >= 3 && d.length >= 3) gol[m.h + '|' + m.a] = { e, d, ee: form(m.fsT[0], m.ko, 10, 15).map(z => z.slice(0, 6)), dd: form(m.fsT[2], m.ko, 10, 15).map(z => z.slice(0, 6)) }; }
   for (const [k, v] of Object.entries(GM)) if (now - v[0] > 400 * 864e5) delete GM[k];
   yaz('kor_takim.json', T); yaz('kor_mac.json', M); yaz('kor_gol.json', GM);
   fs.writeFileSync(path.join(pub, 'gol_gun.json'), JSON.stringify({ z: now, mac: gol }));
