@@ -6,6 +6,8 @@ import json, os, re, sys, time, datetime, requests
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'betfair-ham'
 DK = float(sys.argv[2]) if len(sys.argv) > 2 else 50
+# 3. değer 'bw' ise aynı tarama Bwin (id 2, DE) için yapılır: 1X2 + 2.5 Alt/Üst + KG geçmişi
+BK, BUROID, GEO = ('bw', 2, 'DE') if len(sys.argv) > 3 and sys.argv[3] == 'bw' else ('bf', 429, 'GB')
 BITIS = time.time() + DK * 60
 os.makedirs(os.path.join(OUT, 'ham'), exist_ok=True)
 H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Referer': 'https://www.flashscore.com/'}
@@ -137,8 +139,8 @@ def isle(yol, b, sid, sad):
     for m in sorted(maclar(b, sid), key=lambda m: -m['ko']):  # yeni maçlar önce
         if time.time() > BITIS: json.dump(eski, open(dosya, 'w'), ensure_ascii=False); return False
         if m['id'] in eski['satir'] or m['id'] in yok: continue
-        j = al(f'https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId={m["id"]}&projectId=2&geoIpCode=GB&geoIpSubdivisionCode=GB1', H, True)
-        bf = oran(j, 429, m['jh'], m['ja']) if j else None
+        j = al(f'https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId={m["id"]}&projectId=2&geoIpCode={GEO}&geoIpSubdivisionCode={GEO}1', H, True)
+        bf = oran(j, BUROID, m['jh'], m['ja']) if j else None
         if not bf:
             yok.add(m['id']); eski['yok'] = sorted(yok)
             if len(yok) >= 15 and not eski['satir']:  # bu sezonda Betfair yok → ligin daha eski sezonlarına inme
@@ -146,7 +148,7 @@ def isle(yol, b, sid, sad):
             continue
         d = datetime.datetime.utcfromtimestamp(m['ko'] + 3 * 3600)
         eski['satir'][m['id']] = {'t': d.strftime('%Y-%m-%d'), 's': d.strftime('%H:%M'), 'c': b['ulke'], 'l': b['ad'], 'h': m['h'], 'a': m['a'],
-                                  'iy': m['iy'], 'ms': m['ms'], 'bf': bf, 'b365': oran(j, 16, m['jh'], m['ja'])}
+                                  'iy': m['iy'], 'ms': m['ms'], BK: bf, 'b365': oran(j, 16, m['jh'], m['ja'])}
         if len(eski['satir']) % 50 == 0: json.dump(eski, open(dosya, 'w'), ensure_ascii=False)
     json.dump(eski, open(dosya, 'w'), ensure_ascii=False)
     durum['bitti'][anahtar] = len(eski['satir']); kaydet()
