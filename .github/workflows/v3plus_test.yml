@@ -1,4 +1,4 @@
-name: V3 Plus testi (ayri dal, siteye dokunmaz)
+name: Prx gecmis testi (ayri dal, siteye dokunmaz)
 on:
   push:
     branches: [v3plus-test]
@@ -7,7 +7,9 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 38
+    strategy:
+      matrix: {p: [0,1,2,3,4,5,6,7,8,9]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -17,6 +19,4 @@ jobs:
       - env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
           NODE_OPTIONS: --max-old-space-size=6000
-        run: |
-          pip install -q cryptography
-          node test/plus.mjs veri-dal i
+        run: node test/prx_test.mjs veri-dal ${{ matrix.p }} 10
