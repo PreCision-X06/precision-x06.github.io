@@ -51,6 +51,23 @@ export function oranAyristir(txt) {
   return { ev: v('hometeam'), dep: v('guestteam'), lig: v('matchname'), o };
 }
 
+// Alt/Üst: m.titan007.com (Crown 3, Pinnacle 47). Ana çizgi 2.5 değilse adil toplam gol beklentisi üzerinden 2.5'e çevrilir (marj korunur)
+const poi = l => { const p = [Math.exp(-l)]; for (let k = 1; k < 16; k++) p.push(p[k - 1] * l / k); return p; };
+const ustPay = (l, L) => { // Asya çizgisinde adil üst olasılığı (iadeler çıkarılmış)
+  const p = poi(l), bir = h => { let k = 0, y = 0; p.forEach((v, g) => { if (g > h) k += v; else if (g < h) y += v; }); return [k, y]; };
+  const [a, b] = L * 2 % 1 ? [bir(L - 0.25), bir(L + 0.25)] : [bir(L), bir(L)]; const k = a[0] + b[0], y = a[1] + b[1]; return k / (k + y); };
+export function ou25(u, L, a) { // u, a: Hong Kong oranı (kâr) → ondalık [üst, alt] 2.5
+  u = +u + 1; a = +a + 1; L = +L; if (!(u > 1.05 && a > 1.05 && u < 20 && a < 20 && L >= 1 && L <= 6)) return null;
+  if (L === 2.5) return [+u.toFixed(2), +a.toFixed(2)];
+  const M = 1 / u + 1 / a, h = 1 / u / M; let lo = 0.2, hi = 9; for (let k = 0; k < 40; k++) { const c = (lo + hi) / 2; if (ustPay(c, L) < h) lo = c; else hi = c; }
+  const q = ustPay((lo + hi) / 2, 2.5), r = [+(1 / (q * M)).toFixed(2), +(1 / ((1 - q) * M)).toFixed(2)]; return r.every(x => x > 1.01 && x < 60) ? r : null; }
+export function ouAyristir(txt) {
+  let j; try { j = JSON.parse(txt); } catch { return {}; } const o = {};
+  for (const c of j.companies || []) { const k = { 3: 'cr', 47: 'pn' }[c.companyId]; if (!k) continue;
+    const sec = (x, y, z) => { const D = (c.details || []).filter(d => d[y] > 0).sort((p, q) => Math.abs(p[y] - 2.5) - Math.abs(q[y] - 2.5) || p.num - q.num)[0]; return D ? ou25(D[x], D[y], D[z]) : null; };
+    o[k] = { ac: sec('firstHomeOdds', 'firstDrawOdds', 'firstAwayOdds'), gu: sec('homeOdds', 'drawOdds', 'awayOdds') }; }
+  return o; }
+
 export async function titanCalis(kok, now = Date.now(), al = fetch) {
   const kv = path.join(kok, 'kv'), pub = path.join(kok, 'public');
   const oku = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(kv, f), 'utf8')); } catch { return d; } };
@@ -69,7 +86,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
   };
   const sorun = e => { hata = String(e.message || e); if (e.kod === 403 || e.kod === 429) { durum.yavasBitis = now + 2 * 3600e3; hata += ' (yavaş mod 2 saat)'; } };
   const js = id => getir(`https://1x2d.titan007.com/${id}.js`, `https://1x2.titan007.com/oddslist/${id}.htm`);
-  const ozet = { eslenen: 0, pn: 0, cr: 0, kapanis: 0 };
+  const ozet = { eslenen: 0, pn: 0, cr: 0, kapanis: 0, au: 0 }; let ouHata = null;
   try {
     // 1) Titan maç listesi (30 dk'da bir)
     if (now - durum.z > (yavas ? 90 : 30) * DK || durum.v2 !== 3) {
@@ -95,7 +112,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
       ms.sort((x, y) => ((x.ko - now <= 10.5 * DK && x.ko > now) ? 0 : 1) - ((y.ko - now <= 10.5 * DK && y.ko > now) ? 0 : 1) || x.ko - y.ko);
       try { for (const m of ms) {
         // kilit: maç başladıysa son oran kapanış
-        if (m.kilit) { for (const [k] of BURO) if (m[k] && m[k].gu && !m[k].kp) { m[k].kp = m[k].gu; m[k].kZ = m.ko; degisti = true; } continue; }
+        if (m.kilit) { for (const [k] of BURO) if (m[k] && m[k].gu && !m[k].kp) { m[k].kp = m[k].gu; m[k].kpAU = m[k].guAU || null; m[k].kZ = m.ko; degisti = true; } continue; }
         if (m.ko <= now) continue;
         // 2) eşleme: aynı başlama saati (±15 dk) + İngilizce ad benzerliği (Flashscore adları)
         if (!m.tt && m.ttYokZ !== durum.z) m.ttYok = 0; // liste yenilenince yeniden dene
@@ -118,8 +135,9 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
         const kalan = m.ko - now, eksik = BURO.some(([k]) => !(m[k] && m[k].ac));
         const kapanis = (kalan <= 10.5 * DK && now - (m.ttGuZ || 0) > 4 * DK) || (kalan <= 24 * 60 * DK && now - (m.ttGuZ || 0) >= 30 * DK);
         const acilis = eksik && now - (m.ttDen || 0) > (yavas ? 120 : 60) * DK;
-        if (!kapanis && !acilis) continue;
-        const p = oranAyristir(await js(m.tt)); m.ttDen = now; degisti = true;
+        const ouGerek = !m.ouZ && BURO.some(([k]) => m[k] && m[k].ac);
+        if (!kapanis && !acilis && !ouGerek) continue;
+        const p = kapanis || acilis ? oranAyristir(await js(m.tt)) : { o: {} }; if (kapanis || acilis) m.ttDen = now; degisti = true;
         if (kapanis) m.ttGuZ = now;
         for (const [k] of BURO) {
           const x = p.o[k]; if (!x) continue;
@@ -127,6 +145,12 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
           if (x.ac && !b.ac) { b.ac = x.ac; ozet[k]++; }
           if (kapanis && x.gu) { if (String(b.gu) !== String(x.gu)) b.guZ = now; b.gu = x.gu; ozet.kapanis++; }
         }
+        // 2.5 Alt/Üst: açılış bulunana kadar saatte bir; güncel oran 2 saatte bir ve son 10 dk'da
+        const ouEk = BURO.some(([k]) => m[k] && m[k].ac && !m[k].acAU);
+        if (now - (m.ouZ || 0) > (ouEk ? 60 : 120) * DK || (kalan <= 10.5 * DK && now - (m.ouZ || 0) > 4 * DK)) try {
+          const q = ouAyristir(await getir(`https://m.titan007.com/HandicapDataInterface.ashx?scheid=${m.tt}&type=1&oddskind=1&isHalf=0`, `https://m.titan007.com/overunder/${m.tt}.htm`)); m.ouZ = now;
+          for (const [k] of BURO) if (q[k] && m[k]) { if (q[k].ac && !m[k].acAU) { m[k].acAU = q[k].ac; ozet.au++; } if (q[k].gu) m[k].guAU = q[k].gu; }
+        } catch (e) { if (/tur sınırı/.test(e.message)) throw e; m.ouZ = now; ouHata = String(e.message || e); }
       }
       } finally { if (degisti) yaz(`gun_${t}.json`, g); }
       ozet.eslenen += ms.filter(m => m.tt).length;
@@ -136,6 +160,6 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
   for (const [k, v] of Object.entries(durum.ad)) if (now - v[2] > 3 * 864e5) delete durum.ad[k];
   if (hata) { durum.log.unshift(istTarih(now) + ' ' + hata); durum.log.length = Math.min(durum.log.length, 30); }
   yaz('tt_durum.json', durum);
-  fs.writeFileSync(path.join(pub, 'titan_durum.json'), JSON.stringify({ kaynak: 'Titan007 (Pinnacle, Crown)', z: now, liste: durum.liste.length, istek, ...ozet, yavas: yavas ? 1 : 0, kayit: durum.log.slice(0, 10) }));
+  fs.writeFileSync(path.join(pub, 'titan_durum.json'), JSON.stringify({ kaynak: 'Titan007 (Pinnacle, Crown)', z: now, liste: durum.liste.length, istek, ...ozet, ouHata, yavas: yavas ? 1 : 0, kayit: durum.log.slice(0, 10) }));
   return { istek, ...ozet, hata };
 }
