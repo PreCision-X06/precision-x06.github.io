@@ -57,7 +57,10 @@ export function benzer(a, b) {
   return Math.max(dice, ortak ? 0.75 : 0);
 }
 
+// Maçkolik'in kısalttığı adlar (iki takımın adı birden kısaysa benzerlik yetmiyordu: Man. United - Not. Forest)
+const KISA = { 'Man. United': 'Manchester Utd', 'Man. Utd': 'Manchester Utd', 'Man. City': 'Manchester City', 'Not. Forest': 'Nottingham' };
 export function esle(m, adaylar, kullanilan) {
+  m = { ...m, h: KISA[m.h] || m.h, a: KISA[m.a] || m.a };
   const c = adaylar.filter(e => Math.abs(e.ko - m.ko) <= 20 * DK && !kullanilan.has(e.id))
     .map(e => ({ e, p: benzer(m.h, e.ev) + benzer(m.a, e.dep), t: Math.max(benzer(m.h, e.ev), benzer(m.a, e.dep)) }))
     .sort((x, y) => y.p - x.p);
