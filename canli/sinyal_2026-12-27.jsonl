@@ -6,3 +6,4 @@
 {"olay":"sinyal","id":"rqRmLUiC","kod":"3409859","mac":"KRC Genk - Lommel SK","lig":"Belçika - 1. Lig A","tur":"B","dk":25,"sk":[1,0],"v":{"xg":1.07,"sut":7,"isb":2,"bf":1,"krn":5},"gonderildi":true,"t":1798385066332}
 {"olay":"sonuc","id":"rqRmLUiC","kod":"3409859","tur":"B","ok":false,"iy":[0,0],"t":1798386836825}
 {"olay":"sinyal","id":"hrlWUR74","kod":"3409896","mac":"Sampdoria - Hellas Verona","lig":"İtalya - Serie B","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.6,"sut":5,"isb":3,"bf":1,"krn":2},"gonderildi":true,"t":1798397360733}
+{"olay":"gol","id":"hrlWUR74","kod":"3409896","tur":"A","dk":47,"sk":[1,0],"t":1798398981071}
