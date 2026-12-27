@@ -1,0 +1,24 @@
+name: V3 Plus testi (ayri dal, siteye dokunmaz)
+on:
+  push:
+    branches: [v3plus-test]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - env:
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
+          NODE_OPTIONS: --max-old-space-size=6000
+        run: |
+          pip install -q cryptography
+          node test/plus.mjs veri-dal
+          mkdir -p /tmp/bos; ls -l buro_w.bin; (cd arsiv && python buro_kur.py w ../buro_w.bin --ek /tmp/bos --kv ../veri-dal/kv); ls -l buro_w.bin
+          node test/plus.mjs veri-dal w | head -6
