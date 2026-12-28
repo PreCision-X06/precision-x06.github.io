@@ -1,3 +1,4 @@
 {"olay":"devre","id":"n5B9Egr1","kod":"3409923","mac":"S. Farense - Portimonense","lig":"Portekiz - 2. Lig","sk":[0,1],"g":0,"p":0.4,"tur":"dengeli","ideal":null,"xg":null,"st":{"top":[52,48],"sut":[5,8],"isb":[2,1],"krn":[2,0],"sk":[1,0],"isz":[3,5],"blk":[0,2]},"gitti":false,"neden":"xG yok","t":1798406426959}
 {"olay":"sonuc","id":"n5B9Egr1","kod":"3409923","sk":[0,1],"ms":[1,1],"son":"2/X","ideal":null,"gitti":false,"t":1798410506254}
 {"olay":"devre","id":"04aRgYaC","kod":"3411873","mac":"Sydney - Macarthur","lig":"Avustralya - A Lig","sk":[0,1],"g":0,"p":0.525,"tur":"dengeli","ideal":"KG Var","xg":[0.6,0.24],"st":{"xg":[0.6,0.24],"top":[55,45],"sut":[12,3],"isb":[3,0],"bf":[0,0],"krn":[6,2],"xgot":[0.52,0],"isz":[3,2],"blk":[6,1],"sic":[6,1],"dir":[0,0],"cs":[16,9],"kur":[0,3]},"gitti":true,"neden":"","t":1798448286223}
+{"olay":"sonuc","id":"04aRgYaC","kod":"3411873","sk":[0,1],"ms":[1,1],"son":"2/X","ideal":["KG Var",true],"gitti":true,"t":1798451646753}
