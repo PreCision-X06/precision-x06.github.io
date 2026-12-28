@@ -2,7 +2,7 @@
 // Kapsam (21.12.2026): Avrupa (UEFA) ülkelerinin 1. ve 2. ligleri + UEFA kulüp turnuvaları. Ülke kupaları dışarıda (23.12.2026).
 // Kadın / genç (U19, U21, U23, Primavera...) / özel bahis ligleri dışarıda.
 // Lig eklemek: EKLE listesine bültendeki tam adı yaz. Çıkarmak: CIKAR listesine yaz.
-export const EKLE = ['İngiltere - 1. Lig'];
+export const EKLE = ['İngiltere - 1. Lig', 'Avustralya - A Lig'];
 export const CIKAR = [];
 // Tek maç eklemek (ligi kapsamda olmasa da): bültendeki maç kodu
 export const EKLE_MAC = [];
