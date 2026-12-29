@@ -13,3 +13,5 @@
 {"olay":"sinyal","id":"OSNsr4qR","kod":"3414417","mac":"Bromley - Oxford","lig":"İngiltere - 1. Lig","tur":"A","dk":29,"sk":[0,0],"v":{"xg":0.23,"sut":5,"isb":0,"bf":2,"krn":3},"gonderildi":true,"t":1798575210200}
 {"olay":"sinyal","id":"YLFTYa6D","kod":"3414410","mac":"Plymouth - MK Dons","lig":"İngiltere - 1. Lig","tur":"A","dk":31,"sk":[0,0],"v":{"xg":0.77,"sut":6,"isb":3,"bf":1,"krn":4},"gonderildi":true,"t":1798575330594}
 {"olay":"gol","id":"K2FAZlsI","kod":"3414406","tur":"A","dk":34,"sk":[1,0],"t":1798575510481}
+{"olay":"gol","id":"YLFTYa6D","kod":"3414410","tur":"A","dk":34,"sk":[0,1],"t":1798575510481}
+{"olay":"gol","id":"OSNsr4qR","kod":"3414417","tur":"A","dk":34,"sk":[0,1],"t":1798575510481}
