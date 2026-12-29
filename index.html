@@ -599,7 +599,7 @@ const PAZAR=[ // [anahtar, ad, olay(iyEv,iyDep,msEv,msDep), canlıda mı, maç �
   ['ms1','MS 1',(a,b,c,d)=>c>d,1,1],['msx','MS X',(a,b,c,d)=>c===d,1,1],['ms2','MS 2',(a,b,c,d)=>c<d,1,1],
   ['kg','KG Var',(a,b,c,d)=>c>0&&d>0,1,1],['iy05','İY 0.5 Üst',(a,b)=>a+b>=1,0,1],['iy15','İY 1.5 Üst',(a,b)=>a+b>=2,0,1],
   ['y2g','2Y gol olur',(a,b,c,d)=>c+d-a-b>=1,1,0],['y2g2','2Y 2+ gol',(a,b,c,d)=>c+d-a-b>=2,1,0],
-  ['kg2y','🥅 İki yarıda KG var',(a,b,c,d)=>a>0&&b>0&&c>a&&d>b,0,1],['ust2y','🚀 İki yarıda 1.5 üst',(a,b,c,d)=>a+b>=2&&c+d-a-b>=2,0,1],
+  ['kg2y','🥅 İki yarıda KG var',(a,b,c,d)=>a>0&&b>0&&c>a&&d>b,0,1],['ust2y','🎯 İki yarıda 1.5 üst',(a,b,c,d)=>a+b>=2&&c+d-a-b>=2,0,1],
   ['ms25','2.5 Üst',(a,b,c,d)=>c+d>=3,1,1],['ms35','3.5 Üst',(a,b,c,d)=>c+d>=4,1,1],['alti','6+ Gol',(a,b,c,d)=>c+d>=6,1,1],
   ['t21','İY/MS 2/1',(a,b,c,d)=>a<b&&c>d,1,1],['t12','İY/MS 1/2',(a,b,c,d)=>a>b&&c<d,1,1],
   ['t1x','İY/MS 1/X',(a,b,c,d)=>a>b&&c===d,1,1],['t2x','İY/MS 2/X',(a,b,c,d)=>a<b&&c===d,1,1]];
@@ -1821,10 +1821,10 @@ async function tgYakala0(out){
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle=zemin;x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
 // Gönder'e basınca açılan tercih penceresi: seçilenler Sürpriz Listesi biçiminde "🎯 6+ GOL  +  1/2 · 2/1" satırı olur
-const TT=[['alti','6+ GOL'],['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['ms35','3.5 ÜST'],['ms25','2.5 ÜST'],['kg','KG VAR'],['kg2y','🥅 İKİ YARIDA KG'],['ust2y','🚀 İKİ YARIDA 1.5 ÜST'],['iy05','İY 0.5 ÜST'],['iy15','İY 1.5 ÜST'],['y2g','2Y GOL'],['y2g2','2Y 2+ GOL'],['ms1','MS 1'],['msx','MS X'],['ms2','MS 2']],
+const TT=[['alti','6+ GOL'],['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['ms35','3.5 ÜST'],['ms25','2.5 ÜST'],['kg','KG VAR'],['kg2y','🥅 İKİ YARIDA KG'],['ust2y','🎯 İKİ YARIDA 1.5 ÜST'],['iy05','İY 0.5 ÜST'],['iy15','İY 1.5 ÜST'],['y2g','2Y GOL'],['y2g2','2Y 2+ GOL'],['ms1','MS 1'],['msx','MS X'],['ms2','MS 2']],
   TT_BSK=[['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['tx1','X/1'],['tx2','X/2'],['ms1','MS 1'],['ms2','MS 2']],TT_EK={b:'Bet365 de',i:'iddaa da',f:'Betfair de',w:'Bwin de',p:'Pinnacle da',c:'Crown da'};
 function ttYazi(sec,yaz,buro){ // sec: Set(anahtar), yaz: serbest metin, buro: [anahtar]
-  const L=MODE===9?TT_BSK:TT,ad=k=>L.find(x=>x[0]===k)[1],var_=L.map(x=>x[0]).filter(k=>sec.has(k)),P=[],bitti=new Set();
+  const L=MODE===9?TT_BSK:TT,ad=k=>L.find(x=>x[0]===k)[1].replace('🎯 ',''),var_=L.map(x=>x[0]).filter(k=>sec.has(k)),P=[],bitti=new Set();
   for(const k of var_){if(bitti.has(k))continue;const g=[['t12','t21'],['t1x','t2x'],['tx1','tx2']].find(g=>g.includes(k))||[k],v=g.filter(x=>sec.has(x));v.forEach(x=>bitti.add(x));P.push(v.map(ad).join(' · '))}
   const ana=P.join('  +  '),y=yaz.replace(/\s+/g,' ').trim();
   const d=ana&&buro.length?'\n🤝 '+buro.map((k,i)=>i===buro.length-1?TT_EK[k]:TT_EK[k].split(' ')[0]).join(' + ')+' destekliyor: '+ana:'';
@@ -1861,9 +1861,9 @@ async function kisaResim(R,sec,m){
   yz(kis(m?m.ev+' - '+m.dep:'Oranlar: '+orn,BB,E-M),M,y,BB);y+=62;yz(kis(m?[m.ulke,m.lig,m.saat].filter(Boolean).join(' · '):'',K,E-M),M,y,K,'#444');y+=52;cift(y);y+=26;
   yz(`İKİZ MAÇLAR (en benzer ${R.length})`,M,y,B);y+=58;const C=ikiVar?[500,615,730]:[560,680,800],O=ikiVar?[557,672,800]:[620,740,910],y0=y;
   yz('Ev sahibi',M+12,y,N);['İY','MS','İY/MS'].forEach((t,i)=>orta(t,O[i],y,N));y+=52;kut(M,y,E-M,3);y+=8;
-  for(const r of R){const o=isaret(r),f=o?B:N;if(o)kut(M,y,E-M,56,'#ffe3c4');yz(kis(r.ad,f,C[0]-M-24),M+12,y+10,f);[r.iy,r.ms,r.h].forEach((t,i)=>orta(t,O[i],y+10,f));iki(r).forEach((k,i)=>yz(k==='kg2y'?'🥅':'🚀',868+i*48,y+12,K));
+  for(const r of R){const o=isaret(r),f=o?B:N;if(o)kut(M,y,E-M,56,'#ffe3c4');yz(kis(r.ad,f,C[0]-M-24),M+12,y+10,f);[r.iy,r.ms,r.h].forEach((t,i)=>orta(t,O[i],y+10,f));iki(r).forEach((k,i)=>yz(k==='kg2y'?'🥅':'🎯',868+i*48,y+12,K));
     if(o){if(alev){const w=alev.width*40/alev.height;x.drawImage(alev,E-14-w,y+8,w,40)}else yz('🔥',E-56,y+10,N)}y+=60}
-  C.forEach(X=>kut(X-1,y0-6,3,y-y0+6));if(ikiVar){yz('🥅 iki yarıda KG   🚀 iki yarıda 1.5 üst',M+12,y+10,K,'#444');y+=46}y+=12;cift(y);y+=28;
+  C.forEach(X=>kut(X-1,y0-6,3,y-y0+6));if(ikiVar){yz('🥅 iki yarıda KG   🎯 iki yarıda 1.5 üst',M+12,y+10,K,'#444');y+=46}y+=12;cift(y);y+=28;
   [[M,'İY skor olasılığı',iy],[558,'MS skor olasılığı',ms]].forEach(([X,ad,L])=>{yz(ad,X,y,K,'#444');L.forEach(([s,n],i)=>{const Y=y+50+56*i,t=n+' maç',z=` (%${Math.round(100*n/R.length)})`,e=X+462,w=en(z,K);yz(s,X,Y,N);yz(z,e-w,Y+5,K,'#666');yz(t,e-w-en(t,B),Y,B)})});
   y+=50+56*Math.max(iy.length,ms.length)+10;cift(y);y+=24;orta('PreCision-X · Oran Hafızası',W/2,y,K,'#9a4a1c');
   if(ust)x.drawImage(ust,0,0);if(alt)x.drawImage(alt,0,H);
@@ -2144,11 +2144,11 @@ $('#cikis').addEventListener('click',()=>{try{localStorage.removeItem('pxk')}cat
 
 </script>
 <script data-g>
-/* ---------- 🥅 iki yarıda KG · 🚀 iki yarıda 1.5 üst: ikiz maç tablolarına emoji ve altına özet ---------- */
+/* ---------- 🥅 iki yarıda KG · 🎯 iki yarıda 1.5 üst: ikiz maç tablolarına emoji ve altına özet ---------- */
 (()=>{const isle=t=>{if(t.dataset.iki)return;const h=[...t.querySelectorAll('th')].map(x=>x.textContent.trim()),i=h.indexOf('İY'),m=h.indexOf('MS'),z=h.indexOf('İY/MS');if(h[0]!=='Ev sahibi'||i<0||m<0||z<0)return;t.dataset.iki='1';const n={kg2y:0,ust2y:0};let top=0;
     for(const r of t.rows){const c=r.cells;if(c.length<=z||c[0].tagName==='TH')continue;const a=skorAyir(c[i].textContent),b=skorAyir(c[m].textContent);if(!a||!b)continue;top++;const v=IKI_YARI.filter(k=>PZ[k][2](...a,...b));v.forEach(k=>n[k]++);
-      if(v.length){const s=document.createElement('span');s.className='iki';s.textContent=' '+v.map(k=>k==='kg2y'?'🥅':'🚀').join('');c[z].append(s)}}
-    if(top){const d=document.createElement('div');d.className='mut iki-oz';d.textContent=`🥅 İki yarıda KG: ${n.kg2y}/${top} · 🚀 İki yarıda 1.5 üst: ${n.ust2y}/${top}`;t.after(d)}};
+      if(v.length){const s=document.createElement('span');s.className='iki';s.textContent=' '+v.map(k=>k==='kg2y'?'🥅':'🎯').join('');c[z].append(s)}}
+    if(top){const d=document.createElement('div');d.className='mut iki-oz';d.textContent=`🥅 İki yarıda KG: ${n.kg2y}/${top} · 🎯 İki yarıda 1.5 üst: ${n.ust2y}/${top}`;t.after(d)}};
   const o=$('#out');new MutationObserver(()=>o.querySelectorAll('table:not([data-iki])').forEach(isle)).observe(o,{childList:true,subtree:true})})();
 /* ---------- Yeni görünümün menüsü ve yılbaşı yazısı (data-g: sunucudaki tablo motoru bu bloğu çalıştırmaz) ---------- */
 (()=>{const T=[...document.querySelectorAll('.tabs .tab')],alt=$('#altMenu'),dig=$('#dig'),an=$('#anSec'),GR={analiz:[0,6,1],surpriz:[8],canli:[2],basket:[9]},AD={3:'Oran Akışı',4:'Radar',5:'Korner',7:'Gol Motoru',10:'Yakın Maçlar',2:'Canlı analiz'};let sonAn=0;
