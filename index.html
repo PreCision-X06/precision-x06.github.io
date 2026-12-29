@@ -201,6 +201,7 @@ html.yeni{padding:0;--bg:#f1f2f4;--card:#fff;--line:#e3e6ea;--fg:#1f2329;--mut:#
 .yeni .sr-t.mut,.yeni .sr-t.ok{background:none;color:var(--mut);padding:3px 6px 3px 0;font-weight:500}
 .yeni .sr-k{font-variant-numeric:tabular-nums}.yeni .sr-d{margin:0 0 4px 56px}.yeni .sr-d[open]{margin-left:0}.yeni .sr-d summary{font-size:13px}
 .yeni .sr-tb .on{background:#f3e3d7}
+.iki{white-space:nowrap}.iki-oz{margin:8px 0 2px}
 .yeni .tab{background:var(--cip);color:var(--mut);border:0;border-radius:10px;padding:10px 4px;font-size:13.5px;font-weight:500}
 .yeni .tab.on{background:var(--sec);color:var(--fg);font-weight:600}
 .yeni .dsec,.yeni .yld{background:#f7f8f9}.yeni .yld.on{border-color:var(--acc)}
@@ -598,10 +599,11 @@ const PAZAR=[ // [anahtar, ad, olay(iyEv,iyDep,msEv,msDep), canlıda mı, maç �
   ['ms1','MS 1',(a,b,c,d)=>c>d,1,1],['msx','MS X',(a,b,c,d)=>c===d,1,1],['ms2','MS 2',(a,b,c,d)=>c<d,1,1],
   ['kg','KG Var',(a,b,c,d)=>c>0&&d>0,1,1],['iy05','İY 0.5 Üst',(a,b)=>a+b>=1,0,1],['iy15','İY 1.5 Üst',(a,b)=>a+b>=2,0,1],
   ['y2g','2Y gol olur',(a,b,c,d)=>c+d-a-b>=1,1,0],['y2g2','2Y 2+ gol',(a,b,c,d)=>c+d-a-b>=2,1,0],
+  ['kg2y','🥅 İki yarıda KG var',(a,b,c,d)=>a>0&&b>0&&c>a&&d>b,0,1],['ust2y','🚀 İki yarıda 1.5 üst',(a,b,c,d)=>a+b>=2&&c+d-a-b>=2,0,1],
   ['ms25','2.5 Üst',(a,b,c,d)=>c+d>=3,1,1],['ms35','3.5 Üst',(a,b,c,d)=>c+d>=4,1,1],['alti','6+ Gol',(a,b,c,d)=>c+d>=6,1,1],
   ['t21','İY/MS 2/1',(a,b,c,d)=>a<b&&c>d,1,1],['t12','İY/MS 1/2',(a,b,c,d)=>a>b&&c<d,1,1],
   ['t1x','İY/MS 1/X',(a,b,c,d)=>a>b&&c===d,1,1],['t2x','İY/MS 2/X',(a,b,c,d)=>a<b&&c===d,1,1]];
-const PZ=Object.fromEntries(PAZAR.map(p=>[p[0],p]));
+const PZ=Object.fromEntries(PAZAR.map(p=>[p[0],p])),IKI_YARI=['kg2y','ust2y'];
 const SEKME_AD=['Açılış','Kapanış','Canlı','Oran Akışı','Günün Radarı','Korner'],KAYNAK_AD={b:'Bet365',w:'Bwin',f:'Betfair',p:'Pinnacle',c:'Crown',i:'İddaa'};
 function defterOku(){try{return JSON.parse(localStorage.getItem(DEFTER_ANAHTAR)||'[]')}catch(_){return[]}}
 function defterYaz(L){try{localStorage.setItem(DEFTER_ANAHTAR,JSON.stringify(L))}catch(_){alert('Not defteri kaydedilemedi (tarayıcı depolaması kapalı olabilir).')}defterSayac()}
@@ -611,7 +613,7 @@ let SON_BAGLAM=null;
 function defterKarti(baglam){
   if(!globalThis.SON)return'';SON_BAGLAM={...baglam,tahmin:globalThis.SON};
   const canli=!!baglam.canli,liste=PAZAR.filter(p=>canli?p[3]:p[4]);
-  const secim=liste.filter(p=>globalThis.SON.oran[p[0]]!=null).map(p=>`<label class="dsec"><input type="checkbox" value="${p[0]}"><span>${p[1]} <small>%${Math.round(globalThis.SON.oran[p[0]]*100)}</small></span></label>`).join('')
+  const secim=liste.filter(p=>globalThis.SON.oran[p[0]]!=null||IKI_YARI.includes(p[0])).map(p=>`<label class="dsec"><input type="checkbox" value="${p[0]}"><span>${p[1]}${globalThis.SON.oran[p[0]]==null?'':` <small>%${Math.round(globalThis.SON.oran[p[0]]*100)}</small>`}</span></label>`).join('')
     +`<label class="dsec"><input type="checkbox" value="iyskor" ${canli?'disabled':''}><span>İY skor ${esc(globalThis.SON.iyTop[0]||'-')}</span></label>`
     +`<label class="dsec"><input type="checkbox" value="msskor"><span>MS skor ${esc(globalThis.SON.msTop[0]||'-')}</span></label>`;
   const ad=baglam.mac?`${baglam.mac.saat} ${baglam.mac.ev} - ${baglam.mac.dep}`:'';
@@ -652,7 +654,7 @@ function degerlendir(k){
   for(const p of PAZAR){if(!(canli?p[3]:p[4])||k.tahmin.oran[p[0]]==null)continue;const olay=!!p[2](a,b,c,d),pr=k.tahmin.oran[p[0]];P[p[0]]={olay,p:pr,sistem:(pr>=0.5)===olay}}
   const iyS=a+'-'+b,msS=c+'-'+d;
   return{P,iyS,msS,iy1:k.tahmin.iyTop[0]===iyS,iy3:k.tahmin.iyTop.includes(iyS),ms1:k.tahmin.msTop[0]===msS,ms3:k.tahmin.msTop.includes(msS),
-    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:s==='iyben'?skorListe((k.kendi||{}).iy).includes(iyS):s==='msben'?skorListe((k.kendi||{}).ms).includes(msS):P[s]?P[s].olay:false])}}
+    secim:k.secimler.map(s=>[s,s==='iyskor'?k.tahmin.iyTop[0]===iyS:s==='msskor'?k.tahmin.msTop[0]===msS:s==='iyben'?skorListe((k.kendi||{}).iy).includes(iyS):s==='msben'?skorListe((k.kendi||{}).ms).includes(msS):P[s]?P[s].olay:IKI_YARI.includes(s)&&!!PZ[s][2](a,b,c,d)])}}
 let DFILTRE={k:'',m:''};
 function defterAc(){$('#main').classList.add('hide');$('#defter').classList.remove('hide');defterCiz();scrollTo(0,0)}
 function defterKapat(){$('#defter').classList.add('hide');$('#main').classList.remove('hide')}
@@ -1819,7 +1821,7 @@ async function tgYakala0(out){
     return await Promise.all(P.map(([y0,y1])=>new Promise(ok=>{const c=document.createElement('canvas');c.width=cv.width;c.height=y1-y0;const x=c.getContext('2d');x.fillStyle=zemin;x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,y0,cv.width,y1-y0,0,0,cv.width,y1-y0);c.toBlob(ok,'image/jpeg',0.92)})));
   }finally{out.classList.remove('tg-yakala')}}
 // Gönder'e basınca açılan tercih penceresi: seçilenler Sürpriz Listesi biçiminde "🎯 6+ GOL  +  1/2 · 2/1" satırı olur
-const TT=[['alti','6+ GOL'],['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['ms35','3.5 ÜST'],['ms25','2.5 ÜST'],['kg','KG VAR'],['iy05','İY 0.5 ÜST'],['iy15','İY 1.5 ÜST'],['y2g','2Y GOL'],['y2g2','2Y 2+ GOL'],['ms1','MS 1'],['msx','MS X'],['ms2','MS 2']],
+const TT=[['alti','6+ GOL'],['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['ms35','3.5 ÜST'],['ms25','2.5 ÜST'],['kg','KG VAR'],['kg2y','🥅 İKİ YARIDA KG'],['ust2y','🚀 İKİ YARIDA 1.5 ÜST'],['iy05','İY 0.5 ÜST'],['iy15','İY 1.5 ÜST'],['y2g','2Y GOL'],['y2g2','2Y 2+ GOL'],['ms1','MS 1'],['msx','MS X'],['ms2','MS 2']],
   TT_BSK=[['t12','1/2'],['t21','2/1'],['t1x','1/X'],['t2x','2/X'],['tx1','X/1'],['tx2','X/2'],['ms1','MS 1'],['ms2','MS 2']],TT_EK={b:'Bet365 de',i:'iddaa da',f:'Betfair de',w:'Bwin de',p:'Pinnacle da',c:'Crown da'};
 function ttYazi(sec,yaz,buro){ // sec: Set(anahtar), yaz: serbest metin, buro: [anahtar]
   const L=MODE===9?TT_BSK:TT,ad=k=>L.find(x=>x[0]===k)[1],var_=L.map(x=>x[0]).filter(k=>sec.has(k)),P=[],bitti=new Set();
@@ -1847,9 +1849,9 @@ function kisaSatir(out){for(const t of out.querySelectorAll('table')){const h=[.
 async function kisaResim(R,sec,m){
   const al=u=>new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=u}),yb=document.documentElement.classList.contains('yl');
   const[alev,ust,alt]=await Promise.all([al('veri/alev.png'),yb?al('veri/yb_ust.png'):null,yb?al(Date.now()<Date.parse('2027-01-01T00:00:00+03:00')?'veri/yb_alt1.png':'veri/yb_alt2.png'):null]);
-  const SUR=['alti','t12','t21','t1x','t2x'],sc=SUR.filter(k=>sec.has(k)),IS=sc.length?sc:SUR.slice(0,3),isaret=r=>IS.some(k=>PZ[k][2](...r.s));
+  const SUR=['alti','t12','t21','t1x','t2x','kg2y','ust2y'],iki=r=>IKI_YARI.filter(k=>PZ[k][2](...r.s)),ikiVar=R.some(r=>iki(r).length),sc=SUR.filter(k=>sec.has(k)),IS=sc.length?sc:SUR.slice(0,3),isaret=r=>IS.some(k=>PZ[k][2](...r.s));
   const say=k=>{const c={};R.forEach(r=>c[r[k]]=(c[r[k]]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5)},iy=say('iy'),ms=say('ms');
-  const W=1080,M=60,E=W-M,ub=ust?50:0,H=ub+45+56+62+52+26+58+60+60*R.length+12+28+50+56*Math.max(iy.length,ms.length)+10+24+60,c=document.createElement('canvas');c.width=W;c.height=H+(alt?alt.height:0);
+  const W=1080,M=60,E=W-M,ub=ust?50:0,H=ub+45+56+62+52+26+58+60+60*R.length+12+(ikiVar?46:0)+28+50+56*Math.max(iy.length,ms.length)+10+24+60,c=document.createElement('canvas');c.width=W;c.height=H+(alt?alt.height:0);
   const x=c.getContext('2d'),F='"DejaVu Sans Mono","Roboto Mono","Droid Sans Mono",monospace',N='34px '+F,B='bold 34px '+F,K='28px '+F,BB='bold 42px '+F;
   x.textBaseline='top';x.fillStyle='#fffdf8';x.fillRect(0,0,W,c.height);
   const en=(t,f)=>{x.font=f;return x.measureText(t).width},yz=(t,X,Y,f,r='#111')=>{x.font=f;x.fillStyle=r;x.fillText(t,X,Y)},orta=(t,X,Y,f,r)=>yz(t,X-en(t,f)/2,Y,f,r),kis=(t,f,w)=>{while(t&&en(t,f)>w)t=t.slice(0,-1);return t},kut=(X,Y,w,h,r='#111')=>{x.fillStyle=r;x.fillRect(X,Y,w,h)},cift=Y=>{kut(M,Y,E-M,2);kut(M,Y+6,E-M,2)};
@@ -1857,11 +1859,11 @@ async function kisaResim(R,sec,m){
   yz(['AÇILIŞ','KAPANIŞ','CANLI'+(iyc?' · İY '+iyc:''),'ORAN AKIŞI'][MODE]+' · '+kay,M,y,B,'#9a4a1c');y+=56;
   const orn=MODE===3?(OA_SON?fmt(OA_SON.k):''):$('#q').value.trim();
   yz(kis(m?m.ev+' - '+m.dep:'Oranlar: '+orn,BB,E-M),M,y,BB);y+=62;yz(kis(m?[m.ulke,m.lig,m.saat].filter(Boolean).join(' · '):'',K,E-M),M,y,K,'#444');y+=52;cift(y);y+=26;
-  yz(`İKİZ MAÇLAR (en benzer ${R.length})`,M,y,B);y+=58;const C=[560,680,800],O=[620,740,910],y0=y;
+  yz(`İKİZ MAÇLAR (en benzer ${R.length})`,M,y,B);y+=58;const C=ikiVar?[500,615,730]:[560,680,800],O=ikiVar?[557,672,800]:[620,740,910],y0=y;
   yz('Ev sahibi',M+12,y,N);['İY','MS','İY/MS'].forEach((t,i)=>orta(t,O[i],y,N));y+=52;kut(M,y,E-M,3);y+=8;
-  for(const r of R){const o=isaret(r),f=o?B:N;if(o)kut(M,y,E-M,56,'#ffe3c4');yz(kis(r.ad,f,C[0]-M-24),M+12,y+10,f);[r.iy,r.ms,r.h].forEach((t,i)=>orta(t,O[i],y+10,f));
+  for(const r of R){const o=isaret(r),f=o?B:N;if(o)kut(M,y,E-M,56,'#ffe3c4');yz(kis(r.ad,f,C[0]-M-24),M+12,y+10,f);[r.iy,r.ms,r.h].forEach((t,i)=>orta(t,O[i],y+10,f));iki(r).forEach((k,i)=>yz(k==='kg2y'?'🥅':'🚀',868+i*48,y+12,K));
     if(o){if(alev){const w=alev.width*40/alev.height;x.drawImage(alev,E-14-w,y+8,w,40)}else yz('🔥',E-56,y+10,N)}y+=60}
-  C.forEach(X=>kut(X-1,y0-6,3,y-y0+6));y+=12;cift(y);y+=28;
+  C.forEach(X=>kut(X-1,y0-6,3,y-y0+6));if(ikiVar){yz('🥅 iki yarıda KG   🚀 iki yarıda 1.5 üst',M+12,y+10,K,'#444');y+=46}y+=12;cift(y);y+=28;
   [[M,'İY skor olasılığı',iy],[558,'MS skor olasılığı',ms]].forEach(([X,ad,L])=>{yz(ad,X,y,K,'#444');L.forEach(([s,n],i)=>{const Y=y+50+56*i,t=n+' maç',z=` (%${Math.round(100*n/R.length)})`,e=X+462,w=en(z,K);yz(s,X,Y,N);yz(z,e-w,Y+5,K,'#666');yz(t,e-w-en(t,B),Y,B)})});
   y+=50+56*Math.max(iy.length,ms.length)+10;cift(y);y+=24;orta('PreCision-X · Oran Hafızası',W/2,y,K,'#9a4a1c');
   if(ust)x.drawImage(ust,0,0);if(alt)x.drawImage(alt,0,H);
@@ -1902,7 +1904,7 @@ async function yakinCiz(){const out=$('#out'),a=tgOku();if(!a)return;let J=null,
   const GL=J.gol,gs=m=>`<div class="sr"><span class="sr-s">${esc(m.s)}</span><span class="sr-m"><b>${esc(m.h)} - ${esc(m.a)}</b><small>${esc(m.e)}</small></span><span class="sr-k">${m.ms?`<b class="${m.c.length?'rd-ok':'rd-no'}">${esc(m.ms)}</b><br><small class="mut">İY ${esc(m.iy)}</small>`:m.ko<Date.now()?'<small class="mut">● oynanıyor</small>':''}</span></div>`;
   const gk=GL?`<div class="card"><div class="rd-ttl">${esc(GL.bas)}</div><div class="mut" style="margin-bottom:6px">${esc(GL.ac)}</div>${(GL.g[bugun]||[]).map(gs).join('')||'<div class="mut">Bugün listede maç yok.</div>'}<div class="mut" style="margin-top:8px"><b>${esc(GL.oz)}</b></div>${Object.keys(GL.g).filter(d=>d<bugun).sort().reverse().map(d=>`<details class="sr-d"><summary>${gt(d)}</summary>${GL.g[d].map(gs).join('')}</details>`).join('')}</div>`:'';
   const L=(J.gunler||{})[bugun]||[],es=Object.keys(J.gunler||{}).filter(d=>d<bugun).sort().reverse();
-  const bol=HR=>{if(!HR)return'';const hb=HR.g[bugun]||[];return`<div class="card"><div class="rd-ttl">${esc(HR.bas)} · ${hb.length} maç</div><div class="mut" style="margin-bottom:6px">${esc(HR.ac)}</div>${hb.map(m=>satir(m,m.ko>Date.now())).join('')||'<div class="mut">Şu an uyan maç yok.</div>'}<div class="mut" style="margin-top:8px"><b>${esc(HR.oz)}</b></div>${Object.keys(HR.g).filter(d=>d<bugun&&HR.g[d].length).sort().reverse().map(d=>`<details class="sr-d"><summary>${gt(d)} · ${HR.g[d].length} maç</summary>${HR.g[d].map(m=>satir(m,0)).join('')}</details>`).join('')}</div>`},hk=bol(J.don)+bol(J.zir)+bol(J.har)+bol(J.bx);
+  const bol=HR=>{if(!HR)return'';const hb=HR.g[bugun]||[];return`<div class="card"><div class="rd-ttl">${esc(HR.bas)} · ${hb.length} maç</div><div class="mut" style="margin-bottom:6px">${esc(HR.ac)}</div>${hb.map(m=>satir(m,m.ko>Date.now())).join('')||'<div class="mut">Şu an uyan maç yok.</div>'}<div class="mut" style="margin-top:8px"><b>${esc(HR.oz)}</b></div>${Object.keys(HR.g).filter(d=>d<bugun&&HR.g[d].length).sort().reverse().map(d=>`<details class="sr-d"><summary>${gt(d)} · ${HR.g[d].length} maç</summary>${HR.g[d].map(m=>satir(m,0)).join('')}</details>`).join('')}</div>`},hk=bol(J.don)+bol(J.ig)+bol(J.ik)+bol(J.zir)+bol(J.har)+bol(J.bx);
   out.innerHTML=hk+`<div class="card"><div class="rd-ttl">📝 Yakın Maçlar · ${gt(bugun)} · ${L.length} maç</div><div class="mut" style="margin-bottom:6px">Yalnız sen görüyorsun. Analiz et, beğendiğini "Telegram grubuna gönder" ile gruba at.</div>${L.length?L.map(m=>satir(m,1)).join(''):'<div class="mut">Bugün için henüz yakın maç yok.</div>'}</div>`+gk+es.map(d=>{const G=J.gunler[d],b=G.filter(m=>m.ms);return G.length?`<div class="card"><div class="rd-ttl">${gt(d)} · ${b.length} maçın ${b.filter(m=>m.c.length).length} tanesinde 6+ ya da dönüş geldi</div>${G.map(m=>satir(m,0)).join('')}</div>`:''}).join('');
   out.querySelectorAll('.yak-ac').forEach(x=>x.onclick=()=>{const b=x.dataset.b,k=x.dataset.k;document.querySelector('.tab-v3').click();document.querySelector('.kb[data-k="'+b+'"]').click();const g=document.querySelector('.ag[data-g="'+(b==='b'?'p':'h')+'"]');if(g)g.click();
     if(!MACLAR.some(m=>mkey(m)===k)){$('#out').innerHTML=WARN('📝 Bu maç şu an sitenin '+(b==='b'?'Bet365':'iddaa')+' bülteninde açık değil.');return}
@@ -2142,6 +2144,12 @@ $('#cikis').addEventListener('click',()=>{try{localStorage.removeItem('pxk')}cat
 
 </script>
 <script data-g>
+/* ---------- 🥅 iki yarıda KG · 🚀 iki yarıda 1.5 üst: ikiz maç tablolarına emoji ve altına özet ---------- */
+(()=>{const isle=t=>{if(t.dataset.iki)return;const h=[...t.querySelectorAll('th')].map(x=>x.textContent.trim()),i=h.indexOf('İY'),m=h.indexOf('MS'),z=h.indexOf('İY/MS');if(h[0]!=='Ev sahibi'||i<0||m<0||z<0)return;t.dataset.iki='1';const n={kg2y:0,ust2y:0};let top=0;
+    for(const r of t.rows){const c=r.cells;if(c.length<=z||c[0].tagName==='TH')continue;const a=skorAyir(c[i].textContent),b=skorAyir(c[m].textContent);if(!a||!b)continue;top++;const v=IKI_YARI.filter(k=>PZ[k][2](...a,...b));v.forEach(k=>n[k]++);
+      if(v.length){const s=document.createElement('span');s.className='iki';s.textContent=' '+v.map(k=>k==='kg2y'?'🥅':'🚀').join('');c[z].append(s)}}
+    if(top){const d=document.createElement('div');d.className='mut iki-oz';d.textContent=`🥅 İki yarıda KG: ${n.kg2y}/${top} · 🚀 İki yarıda 1.5 üst: ${n.ust2y}/${top}`;t.after(d)}};
+  const o=$('#out');new MutationObserver(()=>o.querySelectorAll('table:not([data-iki])').forEach(isle)).observe(o,{childList:true,subtree:true})})();
 /* ---------- Yeni görünümün menüsü ve yılbaşı yazısı (data-g: sunucudaki tablo motoru bu bloğu çalıştırmaz) ---------- */
 (()=>{const T=[...document.querySelectorAll('.tabs .tab')],alt=$('#altMenu'),dig=$('#dig'),an=$('#anSec'),GR={analiz:[0,6,1],surpriz:[8],canli:[2],basket:[9]},AD={3:'Oran Akışı',4:'Radar',5:'Korner',7:'Gol Motoru',10:'Yakın Maçlar',2:'Canlı analiz'};let sonAn=0;
   const digAc=a=>{dig.classList.toggle('acik',a);alt.querySelector('[data-a=diger]').setAttribute('aria-expanded',a);esle()};
