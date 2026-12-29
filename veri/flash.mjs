@@ -143,10 +143,11 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
     const kullanilan = new Set(ms.map(m => m.fs).filter(Boolean));
     const byId = new Map(feed.e.map(e => [e.id, e]));
     for (const m of ms) if (m.fs && !m.fsT && byId.get(m.fs)) { const x = byId.get(m.fs); m.fsT = [x.th || null, x.wu || null, x.ta || null, x.wv || null]; degisti = true; }
+    for (const m of ms) { const x = m.fs && byId.get(m.fs); if (x && x.lig && m.fsL !== x.lig) { m.fsL = x.lig; degisti = true; } } // Flashscore lig adı: site lig filtresi (Bet365/Bwin/Betfair arşiv dili)
     for (const m of esiz) {
       const k = m.h + '|' + m.a;
       const e = elleEs[k] ? (byId.get(elleEs[k]) || { id: elleEs[k] }) : esle(m, feed.e, kullanilan);
-      if (e) { m.fs = e.id; m.fsH = e.jh || null; m.fsA = e.ja || null; m.fsAd = (e.ev || '') + ' - ' + (e.dep || ''); m.fsT = [e.th || null, e.wu || null, e.ta || null, e.wv || null]; kullanilan.add(e.id); degisti = true; }
+      if (e) { m.fs = e.id; m.fsL = e.lig || null; m.fsH = e.jh || null; m.fsA = e.ja || null; m.fsAd = (e.ev || '') + ' - ' + (e.dep || ''); m.fsT = [e.th || null, e.wu || null, e.ta || null, e.wv || null]; kullanilan.add(e.id); degisti = true; }
       else if (m.fs && !m.fsT && byId.get(m.fs)) { const x = byId.get(m.fs); m.fsT = [x.th || null, x.wu || null, x.ta || null, x.wv || null]; degisti = true; }
     }
 

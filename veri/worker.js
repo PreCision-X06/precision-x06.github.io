@@ -407,7 +407,7 @@ const buroAlan = (m, b, kz) => b ? { acilis: b.ac || null, kapanis: m.kilit ? (b
   acilisKG: b.acKG || null, kapanisKG: m.kilit ? (b.kpKG || null) : (b.guKG || null) } : null;
 function gunListesi(g, now) {
   return Object.values(g.m).filter(m => !m.iptal && (g.tarih < '2026-12-17' || m.ac || (m.bw && m.bw.ac) || (m.bf && m.bf.ac) || (m.pn && m.pn.ac) || (m.cr && m.cr.ac))).sort((a, b) => a.ko - b.ko || a.l.localeCompare(b.l)).map(m => ({
-    saat: m.s, ulke: m.c, lig: m.l, ev: m.h, dep: m.a, hazirlik: m.hz || 0, fs: m.fsAd || null,
+    saat: m.s, ulke: m.c, lig: m.l, ev: m.h, dep: m.a, hazirlik: m.hz || 0, fs: m.fsAd || null, ligFs: m.fsL || null, ligTt: m.ttL || null, // lig adı kaynak dilinde (site lig filtresi)
     durum: m.bitti ? 'bitti' : now >= m.ko ? 'basladi' : 'bekliyor',
     acilis: m.ac, kapanis: m.kilit ? m.kp : m.gu, kapanisKilitli: m.kilit ? 1 : 0,
     kapanisSaat: m.kilit ? istSaat(m.kZ || m.ko) : m.guZ ? istSaat(m.guZ) : null, kontrolSaat: !m.kilit && m.fsGuZ ? istSaat(m.fsGuZ) : null,

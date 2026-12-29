@@ -137,7 +137,7 @@ export async function titanCalis(kok, now = Date.now(), al = fetch) {
         const acilis = eksik && now - (m.ttDen || 0) > (yavas ? 120 : 60) * DK;
         const ouGerek = !m.ouZ && BURO.some(([k]) => m[k] && m[k].ac);
         if (!kapanis && !acilis && !ouGerek) continue;
-        const p = kapanis || acilis ? oranAyristir(await js(m.tt)) : { o: {} }; if (kapanis || acilis) m.ttDen = now; degisti = true;
+        const p = kapanis || acilis ? oranAyristir(await js(m.tt)) : { o: {} }; if (kapanis || acilis) m.ttDen = now; if (p.lig) m.ttL = p.lig; degisti = true;
         if (kapanis) m.ttGuZ = now;
         for (const [k] of BURO) {
           const x = p.o[k]; if (!x) continue;

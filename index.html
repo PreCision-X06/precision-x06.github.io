@@ -1329,8 +1329,21 @@ ${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan').repla
 /* ---------- 🏟️ Lig filtresi (Açılış · Bet365 · V2 ve V3) ---------- */
 let LIG=null,LIG_YUK=null,LIG_MOD='g',LIG_EL='',LIG_EL_KEY='';try{LIG_MOD=localStorage.getItem('px_lig')==='l'?'l':'g'}catch(_){}
 const LIG_DOSYA='lig.bin?v=1',LIG_MIN=50,LIG_KUCUK=1000;
-const LIG_ES={'Argentina | Liga Profesional':['Argentina | Torneo Betano'],'Argentina | Torneo Betano':['Argentina | Liga Profesional']};
-const ligGrup=lk=>[lk,...(LIG_ES[lk]||[])];
+/* 29.12.2026: bülten Türkçe (Nesine/Maçkolik), arşivler ise her büronun kendi dilinde. Maçın ligi seçili büronun arşiv diline çevrilir:
+   Bet365 · Bwin · Betfair → Flashscore adı ("England | Championship") · Pinnacle · Crown → Titan adı ("England Championship").
+   Sıra: 1) maçla gelen kaynak lig adı (ligFs / ligTt) 2) lig_harita.json 3) iki takımın o arşivde oynadığı ortak lig. Menüde arşivin kendi adları görünür. */
+const LIG_ES=[['ARGENTINA | Liga Profesional','ARGENTINA | Torneo Betano'],['FRANCE | Ligue 3','FRANCE | National']];
+let HARITA=null,HARITA_YUK=null;
+const haritaYukle=()=>HARITA?Promise.resolve(HARITA):HARITA_YUK||(HARITA_YUK=fetch('lig_harita.json?v=1').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>HARITA=j).catch(()=>({tr:{},tt:{}})).finally(()=>{HARITA_YUK=null}));
+const ligTaban=l=>l.split(' - ')[0].trim().replace(/\s+(?:(?:Red|White)\s+)?Group(?:\s+.*)?$/,'').replace(/\.+$/,'').trim();
+const fsAnahtar=(c,l)=>c.trim().toUpperCase()+' | '+ligTaban(l),titanMi=()=>KAYNAK==='p'||KAYNAK==='c';
+const ligGrup=lk=>{const g=(titanMi()?Object.values((HARITA||{tt:{}}).tt).find(a=>a[0]===lk):0)||LIG_ES.find(a=>a.includes(lk));return g?[lk,...g.filter(x=>x!==lk)]:[lk]};
+// Arşivdeki lig adı → [grup anahtarı, görünen ad]. Aşama/grup ekleri birleşir; sonradan Türkçe adla eklenen maçlar da arşiv diline çevrilir
+function ligAnahtar(ad){if(!ad)return['',''];const i=ad.indexOf(' | '),c=i<0?'':ad.slice(0,i).trim(),l=i<0?ad:ad.slice(i+3),H=HARITA||{tr:{},tt:{}};
+  if(!c){const t=l.replace(/^\s*\|\s*/,'').trim();return[t,t]}
+  const tr=H.tr[c+'|'+l],k=tr&&tr.length===1?tr[0]:fsAnahtar(c,l);
+  if(titanMi()){const t=(H.tt[k]||[])[0];return t?[t,t]:[k,c+' | '+ligTaban(l)]}
+  return[k,tr?'':c+' | '+ligTaban(l)]}
 async function ligYukle(){if(LIG)return LIG;if(LIG_YUK)return LIG_YUK;return LIG_YUK=(async()=>{
   const r=await fetch(LIG_DOSYA);if(!r.ok)throw new Error('Lig arşivi alınamadı ('+r.status+')');
   const u=await coz(new Uint8Array(await r.arrayBuffer()));
@@ -1342,38 +1355,60 @@ const ligAktif=()=>MODE===0&&KAYNAK!=='i'&&LIG_MOD==='l';
 function ligDizi(X){if(X.ligDizi)return X.ligDizi;const a=new Array(X.n).fill('');
   for(let i=0;i<N&&i<X.n;i++){const j=LIG.idx[i];if(j!==65535)a[i]=LIG.ad[j]}
   const e=X.ekLk||[];for(let j=0;j<e.length&&N+j<X.n;j++)a[N+j]=e[j];return X.ligDizi=a}
-function ligSayim(X){if(X.ligSay)return X.ligSay;const c=new Map();for(const l of ligDizi(X))if(l)c.set(l,(c.get(l)||0)+1);return X.ligSay=c}
-function altKume(X,lk){X.alt=X.alt||new Map();if(X.alt.has(lk))return X.alt.get(lk);
-  const L=ligDizi(X),G=new Set(ligGrup(lk)),ix=[];for(let i=0;i<X.n;i++)if(G.has(L[i]))ix.push(i);const m=ix.length;
+function ligKod(X){if(X.ligKod&&X.ligKod.h===HARITA)return X.ligKod;const L=ligDizi(X),M=new Map(),k=new Array(X.n),ad=new Map(),say=new Map();
+  for(let i=0;i<X.n;i++){let v=M.get(L[i]);if(!v)M.set(L[i],v=ligAnahtar(L[i]));k[i]=v[0];if(v[0]){say.set(v[0],(say.get(v[0])||0)+1);if(v[1]&&!ad.has(v[0]))ad.set(v[0],v[1])}}
+  X.alt=null;return X.ligKod={k,ad,say,h:HARITA}}
+const ligSayim=X=>ligKod(X).say,ligAd=(X,lk)=>ligKod(X).ad.get(lk)||lk.replace(/^[^|]+(?= \| )/,c=>c.toLowerCase().replace(/(^|[ -])[a-z]/g,x=>x.toUpperCase()).replace(/ (And|Of|The)\b/g,x=>x.toLowerCase()).replace(/^Usa$/,'USA'));
+function altKume(X,lk){const im=String(lk);X.alt=X.alt||new Map();if(X.alt.has(im))return X.alt.get(im);
+  const L=ligKod(X).k,G=new Set(Array.isArray(lk)?lk:ligGrup(lk)),ix=[];for(let i=0;i<X.n;i++)if(G.has(L[i]))ix.push(i);const m=ix.length;
   const f=(A,T)=>{const a=new T(m);for(let j=0;j<m;j++)a[j]=A[ix[j]];return a},S=new Int8Array(4*m);
   for(let j=0;j<m;j++)for(let q=0;q<4;q++)S[4*j+q]=X.S[4*ix[j]+q];
   const Y={n:m,O:X.O.map(A=>f(A,Float32Array)),P:X.P.map(A=>f(A,Float32Array)),S,team:ix.map(i=>X.team[i]),W:f(X.W,Float32Array),dt:f(X.dt,Uint16Array),useT:X.useT,
-    havuzK:Math.max(100,Math.min(V4.HAVUZ_K,Math.round(m*0.05))),lig:lk,ix,ana:X};
-  X.alt.set(lk,Y);return Y}
-function macLigi(){const m=MACLAR.find(x=>mkey(x)===SECKEY);return m&&m.lig?(m.ulke?m.ulke+' | ':'')+m.lig:''}
-const ligSecili=()=>(LIG_EL&&LIG_EL_KEY===SECKEY)?LIG_EL:macLigi();
+    havuzK:Math.max(100,Math.min(V4.HAVUZ_K,Math.round(m*0.05))),lig:im,ix,ana:X};
+  X.alt.set(im,Y);return Y}
+const ligTur=t=>[/kad[ıi]n|women|wsl|femen|\(k\)/i,/\bU-?\d\d\b|genç|youth|primavera|rezerv|reserve/i,/kupa|\bcup\b|copa|coppa|coupe|beker|pokal|taça|trophy|shield/i,HAZIRLIK_RE].map(r=>r.test(t)?1:0).join('');
+const tkNorm=t=>araNorm(t||'').replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w&&!/^(fc|fk|sk|cf|ac|afc|sc|cd|sv|if|bk|as|ss|us|ud|nk|utd|united|club|de|the)$/.test(w)).join(' ');
+// Ad bulunamazsa: iki takımın da bu sezon (son 160 gün) bu arşivde ev sahibi olduğu ortak lig (kupa ve hazırlıkta kullanılmaz)
+function ligTakimdan(X,m){const tur=ligTur((m.lig||'')+' '+(m.ligFs||''));if(tur[2]==='1'||tur[3]==='1')return[];
+  const K=ligKod(X);if(!X.tkN){const M=new Map();X.tkN=X.team.map(t=>{let v=M.get(t);if(v===undefined)M.set(t,v=tkNorm(t));return v})}
+  const fs=String(m.fs||'').split(' - '),ad=[[m.ev,fs[0]],[m.dep,fs.length===2?fs[1]:'']].map(a=>new Set(a.map(tkNorm).filter(Boolean)));
+  let son=0;for(let i=0;i<X.n;i++)if(X.dt[i]>son)son=X.dt[i];const C=[new Map(),new Map()];
+  for(let i=0;i<X.n;i++){if(X.dt[i]<son-160||!K.k[i])continue;for(const q of[0,1])if(ad[q].has(X.tkN[i]))C[q].set(K.k[i],(C[q].get(K.k[i])||0)+1)}
+  const S=[...C[0]].filter(([l,c])=>c>=3&&(C[1].get(l)||0)>=3&&ligTur(ligAd(X,l))===tur).sort((a,b)=>Math.min(b[1],C[1].get(b[0]))-Math.min(a[1],C[1].get(a[0])));
+  return S.length?[S[0][0]]:[]}
+// Seçili maçın, seçili büronun arşivindeki lig(ler)i
+function macLigi(X){const m=MACLAR.find(x=>mkey(x)===SECKEY);if(!m||!m.lig)return[];
+  const H=HARITA||{tr:{},tt:{}},say=ligSayim(X),bul=a=>[...new Set(a.flatMap(ligGrup))].filter(l=>say.has(l)),fi=String(m.ligFs||'').indexOf(': ');
+  const F=fi>0?[fsAnahtar(m.ligFs.slice(0,fi),m.ligFs.slice(fi+2))]:H.tr[(m.ulke||'')+'|'+m.lig]||[fsAnahtar(m.ulke||'',m.lig)];
+  const top=a=>a.reduce((t,l)=>t+say.get(l),0);let r;
+  if(titanMi()){r=bul([...(m.ligTt?[m.ligTt]:[]),...F.flatMap(k=>H.tt[k]||[k])])}else r=bul(F);
+  if(top(r)<LIG_MIN){const t=ligTakimdan(X,m);if(t.length&&top(t)>top(r)){r=[...new Set([...t,...r])];r.tk=1}}
+  return r}
+const ligElle=()=>!!LIG_EL&&LIG_EL_KEY===SECKEY,macVar=()=>MACLAR.find(x=>mkey(x)===SECKEY);
+const ligSecili=X=>ligElle()?ligGrup(LIG_EL).filter(l=>ligSayim(X).has(l)):macLigi(X);
 async function ligHazirla(X){
-  await ligYukle();const say=ligSayim(X),lk=ligSecili();menuDoldur(X);
-  if(!lk)return{hata:'🏟️ Lig modu açık: önce bültenden bir maç seç ya da üstteki menüden bir lig seç. Tüm arşivde aramak için 🌍 Genel\'e bas.'};
-  const m=ligGrup(lk).reduce((t,l)=>t+(say.get(l)||0),0),es=(LIG_ES[lk]||[]).map(l=>l.split(' | ')[1]);
-  if(m<LIG_MIN)return{hata:`🏟️ <b>${esc(lk)}</b> arşivde ${m?'sadece '+m:'hiç'} maç ${m?'var':'yok'}. Lig analizi için en az ${LIG_MIN} maç gerekiyor. 🌍 Genel'e geç ya da menüden başka bir lig seç.`};
-  const Y=altKume(X,lk);
-  const kart=`<div class="card"><div class="mut">🏟️ Lig filtresi: <b>${esc(lk)}</b> · arşivde ${m.toLocaleString('tr-TR')} maç${es.length?' (eski adıyla '+esc(es.join(', '))+' dahil)':''}${LIG_EL&&LIG_EL_KEY===SECKEY?' (menüden seçildi)':''}</div>
+  await Promise.all([ligYukle(),haritaYukle()]);const say=ligSayim(X),L=ligSecili(X),sm=macVar(),br=KAYNAK_AD[KAYNAK];menuDoldur(X);
+  if(!L.length){if(!sm||!sm.lig)return{hata:'🏟️ Lig modu açık: önce bültenden bir maç seç ya da üstteki menüden bir lig seç. Tüm arşivde aramak için 🌍 Genel\'e bas.'};
+    return{hata:`🏟️ <b>${esc((sm.ulke?sm.ulke+' · ':'')+sm.lig)}</b> ${esc(br)} arşivinde bulunamadı. Üstteki menüden ${esc(br)} arşivindeki adıyla ligi seç ya da 🌍 Genel'e geç.`}}
+  const lk=ligAd(X,L[0]),m=L.reduce((t,l)=>t+say.get(l),0),es=L.slice(1).map(l=>ligAd(X,l));
+  if(m<LIG_MIN)return{hata:`🏟️ <b>${esc(lk)}</b> ${esc(br)} arşivinde sadece ${m} maç var. Lig analizi için en az ${LIG_MIN} maç gerekiyor. 🌍 Genel'e geç ya da menüden başka bir lig seç.`};
+  const Y=altKume(X,L);
+  const kart=`<div class="card"><div class="mut">🏟️ Lig filtresi: <b>${esc(lk)}</b> · ${esc(br)} arşivinde ${m.toLocaleString('tr-TR')} maç${es.length?' ('+esc(es.join(', '))+' dahil)':''}${ligElle()?' (menüden seçildi)':L.tk?' · lig, takımların bu sezonki maçlarından bulundu; yanlışsa menüden değiştir':''}</div>
 ${m<LIG_KUCUK?`<div class="warn" style="margin-top:6px">⚠️ Lig havuzu küçük (${m.toLocaleString('tr-TR')} maç): benzer oranlı maç az olabilir, güven aralıkları geniş çıkar. Rastgele maç eklenmez.</div>`:''}
 ${AC_GORUS==='b'?'':`<div class="mut" style="margin-top:4px">V3'te benzerlik genişliği bu lige göre ayarlandı (en yakın ~${Y.havuzK} maç). Sürpriz radarındaki "Genel" sütunu bu ligin ortalamasıdır.</div>`}</div>`;
   return{X:Y,lk,kart}}
-function menuDoldur(X){const sel=$('#ligMenu');if(!LIG||!sel)return;const say=ligSayim(X||D),ml=macLigi();
-  const L=[...say.entries()].filter(([,c])=>c>=LIG_MIN).sort((a,b)=>a[0].localeCompare(b[0],'tr'));
-  const imza=L.length+'|'+ml;if(sel.dataset.imza!==imza){sel.dataset.imza=imza;
-    sel.innerHTML=`<option value="">🔄 Maçın ligi${ml?': '+esc(ml)+' ('+(say.get(ml)||0)+')':' (otomatik)'}</option>`+L.map(([l,c])=>`<option value="${esc(l)}">${esc(l)} (${c.toLocaleString('tr-TR')})</option>`).join('')}
-  sel.value=(LIG_EL&&LIG_EL_KEY===SECKEY)?LIG_EL:''}
+function menuDoldur(X){const sel=$('#ligMenu');X=X||D;if(!LIG||!sel||!X||KAYNAK==='i'||AKTIF!==KAYNAK)return;const K=ligKod(X),say=K.say,ML=macLigi(X),ml=ML.length?ligAd(X,ML[0]):'',sm=macVar();
+  const L=[...say.entries()].filter(([,c])=>c>=LIG_MIN).map(([k,c])=>[k,c,ligAd(X,k)]).sort((a,b)=>a[2].localeCompare(b[2],'tr'));
+  const imza=KAYNAK+'|'+X.n+'|'+L.length+'|'+SECKEY+'|'+ML;if(sel.dataset.imza!==imza){sel.dataset.imza=imza;
+    sel.innerHTML=`<option value="">🔄 Maçın ligi${ml?': '+esc(ml)+' ('+ML.reduce((t,l)=>t+say.get(l),0).toLocaleString('tr-TR')+')':sm&&sm.lig?': '+esc(sm.lig)+' · bu arşivde yok, listeden seç':' (otomatik)'}</option>`+L.map(([k,c,a])=>`<option value="${esc(k)}">${esc(a)} (${c.toLocaleString('tr-TR')})</option>`).join('')}
+  sel.value=ligElle()?LIG_EL:''}
 function ligGorunum(){const g=MODE===0&&KAYNAK!=='i';$('#ligSec').classList.toggle('hide',!g);$('#ligMenu').classList.toggle('hide',!(g&&LIG_MOD==='l'));
   document.querySelectorAll('.lg').forEach(x=>x.classList.toggle('on',x.dataset.l===LIG_MOD));
-  if(g&&LIG_MOD==='l'&&D)ligYukle().then(()=>menuDoldur(D)).catch(()=>{})}
+  if(g&&LIG_MOD==='l'&&D)Promise.all([ligYukle(),haritaYukle()]).then(()=>menuDoldur(D)).catch(()=>{})}
 document.querySelectorAll('.lg').forEach(b=>b.addEventListener('click',()=>{LIG_MOD=b.dataset.l;try{localStorage.setItem('px_lig',LIG_MOD)}catch(_){}ligGorunum();if($('#q').value.trim())run()}));
 $('#ligMenu').addEventListener('change',e=>{LIG_EL=e.target.value;LIG_EL_KEY=SECKEY;if($('#q').value.trim())run()});
 document.querySelectorAll('.tab,.kb').forEach(b=>b.addEventListener('click',ligGorunum));
-$('#mac').addEventListener('change',()=>{LIG_EL='';menuDoldur(D)});
+$('#mac').addEventListener('change',()=>{LIG_EL='';menuDoldur(D)});document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{LIG_EL=''}));
 ligGorunum();
 const agCiz=()=>{if(MODE===0&&!V3SEKME)AC_GORUS='b';else if(MODE===0&&AC_GORUS==='b')AC_GORUS=V3_SON;if(MODE===0&&V3SEKME)V3_SON=AC_GORUS;const g=MODE===1?KP_GORUS:AC_GORUS;
   document.querySelectorAll('.ag').forEach(x=>{const d=x.dataset.g;x.classList.toggle('on',d===g);x.classList.toggle('hide',MODE===1?d==='b':V3SEKME?d==='b':d!=='b')});q25Goster()};agCiz();
