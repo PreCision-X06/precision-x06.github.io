@@ -161,7 +161,7 @@ export async function mackolikCalis(kok, now = Date.now()) {
       m.ko = ko; m.s = istSaat(ko); m.st = d; if (x.iddaaCode) m.iddaa = x.iddaaCode;
       if (d === 'iptal') { m.iptal = 1; continue; } else delete m.iptal;
       if (!m.kilit && now >= ko) { m.kilit = 1; m.kp = m.gu || null; m.kZ = m.guZ || null; }
-      if (d === 'oynaniyor') { if (iyS) m.iy = iyS; if (msS) m.ms = msS; }
+      if (d === 'oynaniyor') { if (iyS) m.iy = iyS; if (msS) m.ms = msS; const dk = String(x.statusBoxContent ?? '').trim(); if (dk && dk.length <= 7) { m.dk = dk; m.dkz = now; } }
       if (d === 'bitti' && msS) { m.iy = iyS; m.ms = msS; m.bitti = 1; if (supheli) m.supheli = supheli; }
     }
     if (!sadeceSkor) yaz(`gun_${t}.json`, g);
