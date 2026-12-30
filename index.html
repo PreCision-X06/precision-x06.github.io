@@ -2008,7 +2008,7 @@ async function kornerCalis(){
   const o=mo.acilis.map(Number),iv=o.map(x=>1/x),sm=iv[0]+iv[1]+iv[2],[ph,pd,pa]=iv.map(x=>x/sm);
   let lo=0,var25=0;const au=(mo.acilisAltUst||[]).map(Number);if(au.length===2&&au.every(v=>v>1)){const u=1/au[0]/(1/au[0]+1/au[1]);lo=Math.log(u/(1-u));var25=1}
   const[ae,se]=te,[ad,sd]=td,lgm=te.lgm||(K.lig[se[0]]+K.lig[sd[0]])/2,cl=x=>Math.log(Math.max(0.5,x));
-  const x=[cl(se[1]),cl(se[2]),cl(sd[1]),cl(sd[2]),Math.log(ph/pa),pd,Math.log(lgm),lo,var25];
+  const x=[cl(se[1]),cl(se[2]),cl(sd[1]),cl(sd[2]),Math.log(ph/pa),pd,Math.log(lgm),lo,1]; // 2.5 oranı yoksa %50 sayılır; eski 0 işareti kornerı çok şişiriyordu
   const lin=b=>Math.exp(b[0]+x.reduce((t,v,i)=>t+b[i+1]*v,0)),mh=lin(K.model.ev),ma=lin(K.model.dep),mt=mh+ma;
   const PT=nbDag(mt,K.model.fi),PH=nbDag(mh,K.model.fiEv),PA=nbDag(ma,K.model.fiDep),PB=nbDag(lgm,K.model.fi);
   KOR_SON={t:mt,h:mh,a:ma};
@@ -2291,7 +2291,7 @@ setInterval(()=>{if(MODE===11&&!document.hidden&&BUL.d===bulGun(0)&&!(document.a
   function kart(c){
     const ilk=c.firstElementChild;if(ilk&&ilk.classList.contains('mut')&&!ilk.dataset.rp){const t=ilk.textContent.trim();let m,ad,n='';
       if(/havuz paneli|istatistik paneli/.test(t)){ad='Olasılıklar';m=t.match(/~?([\d.]+) (?:benzer maç|maçlık)/);n=m?m[1]+' benzer maçtan':''}else{const k=t.search(/ · | \(/);ad=k>0?t.slice(0,k):t;n=k>0?t.slice(k).replace(/^ · |^ \(/,'').replace(/ \(/g,', ').replace(/\)/g,'').trim():'';const sm=MACLAR.find(x=>mkey(x)===SECKEY);if(sm)n=n.replace(sm.ev+' - '+sm.dep,'').replace(/ · $/,'').trim();if(n.length>36)n='';if(/^LİG \/ EV SAHİBİ/.test(ad))ad='İkiz maçlar'}
-      if(ad.length<60){c.insertBefore(el('div','rp-e rp-h',`<span>${esc(cumle(ad))}</span><small>${esc(n)}</small>`),ilk);ilk.classList.add('rp-x')}}
+      if(ad.length<60){ilk.after(el('div','rp-e rp-h',`<span>${esc(cumle(ad))}</span><small>${esc(n)}</small>`));ilk.classList.add('rp-x')}}
     const G=[...c.querySelectorAll('.g div')].filter(d=>d.children.length>=2&&d.firstElementChild.tagName==='SPAN'&&d.querySelector(':scope>b'));
     const bul=a=>G.find(d=>d.firstElementChild.textContent.trim()===a),U=['MS1','MSX','MS2'].map(bul);
     if(U.every(Boolean)){const v=U.map(d=>yz(d.querySelector('b').textContent)),en=v.indexOf(Math.max(...v)),e=el('div','rp-e rp-3',v.map((x,i)=>`<span class="${i===en?'f':''}" style="--y:${x}"><small>MS ${'1X2'[i]}</small><b>%${x}</b></span>`).join(''));U[0].parentNode.before(e);U.forEach(d=>d.classList.add('rp-x'));
