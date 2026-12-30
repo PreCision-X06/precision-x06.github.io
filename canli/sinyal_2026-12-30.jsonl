@@ -7,3 +7,5 @@
 {"olay":"sinyal","id":"QRlLUOSs","kod":"3416412","mac":"Crystal Palace - Bournemouth","lig":"İngiltere - Premier Lig","tur":"A","dk":29,"sk":[0,0],"v":{"xg":0.47,"sut":7,"isb":3,"bf":1,"krn":3},"gonderildi":true,"t":1798660716994}
 {"olay":"sinyal","id":"tYBAev4D","kod":"3416314","mac":"Dundee Utd - Celtic","lig":"İskoçya - Premiership","tur":"A","dk":24,"sk":[0,0],"v":{"xg":0.61,"sut":5,"isb":3,"bf":1,"krn":1},"gonderildi":true,"t":1798661316677}
 {"olay":"sinyal","id":"Y782c0Z0","kod":"3416316","mac":"Aberdeen - Motherwell","lig":"İskoçya - Premiership","tur":"B","dk":24,"sk":[0,1],"v":{"xg":1.63,"sut":12,"isb":3,"bf":1,"krn":4},"gonderildi":true,"t":1798661316677}
+{"olay":"gol","id":"tYBAev4D","kod":"3416314","tur":"A","dk":26,"sk":[0,1],"t":1798661406613}
+{"olay":"gol","id":"Y782c0Z0","kod":"3416316","tur":"B","dk":26,"sk":[1,1],"t":1798661406613}
