@@ -2140,7 +2140,7 @@ $('#cikis').addEventListener('click',()=>{try{localStorage.removeItem('pxk')}cat
 </script>
 <script data-g>
 /* ---------- 🥅 iki yarıda KG · 🎯 iki yarıda 1.5 üst: ikiz maç tablolarına emoji ve altına özet ---------- */
-(()=>{const isle=t=>{if(t.dataset.iki)return;const h=[...t.querySelectorAll('th')].map(x=>x.textContent.trim()),i=h.indexOf('İY'),m=h.indexOf('MS'),z=h.indexOf('İY/MS');if(h[0]!=='Ev sahibi'||i<0||m<0||z<0)return;t.dataset.iki='1';const n={kg2y:0,ust2y:0};let top=0;
+(()=>{const isle=t=>{if(t.dataset.iki)return;const h=[...t.querySelectorAll('th')].map(x=>x.textContent.trim()),i=h.indexOf('İY'),m=h.indexOf('MS'),z=h.findIndex(x=>x==='İY/MS'||x==='HT/FT');if(h[0]!=='Ev sahibi'||i<0||m<0||z<0)return;t.dataset.iki='1';const n={kg2y:0,ust2y:0};let top=0;
     for(const r of t.rows){const c=r.cells;if(c.length<=z||c[0].tagName==='TH')continue;const a=skorAyir(c[i].textContent),b=skorAyir(c[m].textContent);if(!a||!b)continue;top++;const v=IKI_YARI.filter(k=>PZ[k][2](...a,...b));v.forEach(k=>n[k]++);
       if(v.length){const s=document.createElement('span');s.className='iki';s.textContent=' '+v.map(k=>k==='kg2y'?'🥅':'🎯').join('');c[z].append(s)}}
     if(top){const d=document.createElement('div');d.className='mut iki-oz';d.textContent=`🥅 İki yarıda KG: ${n.kg2y}/${top} · 🎯 İki yarıda 1.5 üst: ${n.ust2y}/${top}`;t.after(d)}};
