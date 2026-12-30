@@ -543,6 +543,8 @@ function lambdaCoz(p1,p2){let x=[Math.log(1.35),Math.log(1.10)];
     x=[Math.max(Math.log(0.05),Math.min(Math.log(8),x[0]+d0)),Math.max(Math.log(0.05),Math.min(Math.log(8),x[1]+d1))]}
   return[Math.exp(x[0]),Math.exp(x[1])]}
 // ---- çekirdek hesap (Python hesapla). canli=[ev,dep] verilirse sadece o İY skoruyla biten maçlar.
+// en ağır k aday (ağırlık azalan, eşitlikte sıra no); bütün arşivi sıralamadan, aynı sonuç
+function enAgir(w,k){const t=-kKucuk(w.map(x=>-x),k),r=[];for(let j=0;j<w.length;j++)if(w[j]>=t)r.push(j);return r.sort((a,b)=>w[b]-w[a]).slice(0,k)}
 function v4Hesapla(X,o1,ox,o2,canli){
   const H=v4Hazirla(X),S=X.S,n=X.n,[p1,pX,p2]=guc(o1,ox,o2),q1=Math.log(p1/pX),q2=Math.log(p2/pX);
   const idx=[];for(let i=0;i<n;i++){if(!H.gecerli[i])continue;if(canli&&(S[4*i]!==canli[0]||S[4*i+1]!==canli[1]))continue;idx.push(i)}
@@ -556,7 +558,7 @@ function v4Hesapla(X,o1,ox,o2,canli){
   if(!(sw>0))return null;const ne=sw*sw/sq,oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/sw);const genel={};OLAYLAR.forEach((ad,q)=>genel[ad]=G[q]);
   const[lh,la]=lambdaCoz(p1,p2);
   // liste: en ağır 400 aday → ağırlık, sonra zaman (yeni), sonra sıra no; ilk 20
-  const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
+  const ust=Math.min(m,V4.LISTE_K*20),sira=enAgir(w,ust);
   sira.sort((a,b)=>(w[b]-w[a])||(H.z[idx[b]]-H.z[idx[a]])||(idx[b]-idx[a]));
   const liste=tekil(X,sira.map(j=>idx[j]),V4.LISTE_K);
   return{oran,genel,ne,liste,probs:[p1,pX,p2],lambda:[lh,la],m,marj:1/o1+1/ox+1/o2-1,sigma}}
@@ -564,6 +566,7 @@ function v4Hesapla(X,o1,ox,o2,canli){
 function v4Panel(X,o,etiket,canli,rHazir){
   const r=arguments.length>4?rHazir:v4Hesapla(X,o[0],o[1],o[2],canli);
   if(!r)return`<div class="card warn">${canli?`Bu oranlara yakın, İY ${canli[0]}-${canli[1]} ile biten yeterli maç yok.`:'Bu oranlara yakın geçmiş maç bulunamadı.'}</div>`;
+  if(r.LX)X=r.LX; // V3 Plus: ikiz listesi 2.5'i bilinen alt arşivden
   const{oran:O,ne}=r,[p1,pX,p2]=r.probs,[lh,la]=r.lambda,S=X.S;
   const sat=(ad,k)=>`<div><span>${ad}</span>${pct(O[k]*ne,ne,r.genel&&r.genel[k])}</div>`;
   const ustGrid=canli
@@ -903,16 +906,16 @@ function v3PlusHesapla(X,o1,ox,o2,au){
   for(let j=0;j<m;j++){const x=Math.exp(-d2[j]/s2)*H.z[idx[j]];w[j]=x;if(!(x>0))continue;sw+=x;sq+=x*x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}
   if(!(sw>0))return null;const ne=sw*sw/sq,oran={},genel={};OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=H.genel[q]});
   const[lh,la]=lambdaCoz(p1,p2);
-  const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
+  const ust=Math.min(m,V4.LISTE_K*20),sira=enAgir(w,ust);
   sira.sort((a,b)=>(w[b]-w[a])||(H.z[idx[b]]-H.z[idx[a]])||(idx[b]-idx[a]));
   const liste=tekil(X,sira.map(j=>idx[j]),V4.LISTE_K);
   return{oran,genel,ne,liste,probs:[p1,pX,p2],lambda:[lh,la],m,marj:1/o1+1/ox+1/o2-1,sigma}}
-/* 27.12.2026: V3 Plus bütün bürolarda, her büro YALNIZ kendi arşivi ve kendi 2.5 oranıyla.
-   A) 2.5'i bilinen geçmiş maç >= P25_MIN (Bet365, Betfair): ikizler 1X2 + 2.5'e göre seçilir (v3PlusHesapla).
-   B) Daha azsa (iddaa, Bwin, Pinnacle, Crown; geçmiş 2.5'ler toplanıyor): V3 havuzunun gol dağılımı büronun bugünkü 2.5 oranına
-      doğru %60 kaydırılır. Test (14.000 maç, V3'e karşı ilk %5 isabeti): Bwin 6+ %21.0→%24.9, İY 1.5 %53→%61; Crown 6+ %18.4→%21.4, İY 1.5 %48→%55.
-      Az maçla A yöntemi V3'ten kötü çıktığı için eşik 40 bin. */
-const P25_MIN=40000,P25_EGIM=0.6;
+/* V3 Plus bütün bürolarda, açılış ve kapanışta; her büro YALNIZ kendi arşivi ve kendi 2.5 oranıyla. 30.12.2026 düzeni:
+   Yüzdeler: V3 havuzunun (büronun tüm arşivi) gol dağılımı bugünkü 2.5 oranına doğru %60 kaydırılır (v3EgimHesapla).
+   İkiz listesi: 2.5'i bilinen geçmiş maç >= P25_LISTE ise 1X2 + 2.5'e göre seçilir (v3PlusHesapla), değilse 1X2'ye göre.
+   Test (büro başına ~3.500 maç, ilk %10 isabeti, yalnız ikizlerden → kaydırılmış): Crown açılış 6+ %20.9→%25.4, İY 1.5 %51→%58, 3.5 Üst %54→%58;
+   Pinnacle ve Betfair'de eşit. İkiz listesinin isabeti iki seçimde de eşit (23 bin maçla da: 6+ ayırma gücü açılış .589→.593, kapanış .576→.582). Bet365 açılış eski yöntemde (geniş 2.5 arşivi, daha önce sınandı). */
+const P25_MIN=40000,P25_LISTE=20000,P25_EGIM=0.6; // P25_MIN: yalnız 2.5'li maçlarla çalışan motorlar (İdeal, Prx) · P25_LISTE: V3 Plus ikiz listesi
 const say25=X=>{const A=X.ana||X;if(A._n25==null){const L=lg25(A);let c=0;for(let i=0;i<L.length;i++)if(L[i]===L[i])c++;A._n25=c}return A._n25};
 function egimBul(C,au){const pay=t=>{let u=0,v=0;for(let g=0;g<16;g++){const e=C[g]*Math.exp(t*g);v+=e;if(g>2)u+=e}return u/v},p0=pay(0);if(!(p0>0&&p0<1))return null;
   const L0=lgt(p0),hed=1/(1+Math.exp(-(L0+P25_EGIM*(lgt(guc2(au[0],au[1])[0])-L0))));let lo=-1.5,hi=1.5;for(let k=0;k<40;k++){const t=(lo+hi)/2;if(pay(t)<hed)lo=t;else hi=t}
@@ -924,20 +927,29 @@ function v3EgimHesapla(X,o1,ox,o2,au){
   const E=egimBul(C,au);if(!E)return r;const e=new Uint8Array(OLN),T=new Float64Array(OLN);let sw=0;
   for(let j=0;j<I.length;j++){const i=I[j],w=W[j]*E[Math.min(15,S[4*i+2]+S[4*i+3])];sw+=w;olayDoldur(S,i,e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=w}
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/sw);return{...r,oran,egim:1}}
-// Kapanış: kapanış 1X2 havuzu, kapanış 2.5'e göre düzeltilir (B). 27.12.2026 testi (Betfair, 6.000 maç, ilk %5 isabeti): V3'e karşı 6+ %23.7→%29.0, İY 1.5 %51→%62, 2.5 Üst %73→%78; ikizleri de 2.5'e göre seçmek ek kazanç getirmedi
-async function v3PlusSonuc(X,t,au){if(MODE===1)return v3EgimHesapla(X,t[0],t[1],t[2],au);const A=X.ana||X;if(A.n-(A.ekAU||[]).length===N&&!A.au25)await v25Yukle();
-  return say25(X)>=P25_MIN?v3PlusHesapla(X,t[0],t[1],t[2],au):v3EgimHesapla(X,t[0],t[1],t[2],au)}
+// Bet365 kapanış 2.5'i ana arşivde yok: 1X2 + 2.5 kapanışı bilinen Bet365 maçları ayrı dosyada (her gece GitHub'da kurulur). Yoksa liste 1X2'ye göre kalır
+let B25=null,B25_YUK=null;
+const b25Yukle=()=>B25?Promise.resolve(B25):B25_YUK||(B25_YUK=buroYukle('b25').then(R=>B25=R.D2).catch(()=>null).finally(()=>{B25_YUK=null}));
+async function v3PlusSonuc(X,t,au){const A=X.ana||X;
+  if(MODE!==1&&A.n-(A.ekAU||[]).length===N&&!A.au25){await v25Yukle();if(say25(X)>=P25_MIN)return v3PlusHesapla(X,t[0],t[1],t[2],au)}
+  const r=v3EgimHesapla(X,t[0],t[1],t[2],au);if(!r)return r;
+  const K=MODE===1&&KAYNAK==='b'?await b25Yukle():X;if(!K)return r;
+  r.n25=say25(K);if(r.n25<P25_LISTE)return r;
+  const q=v3PlusHesapla(K,t[0],t[1],t[2],au);return q&&q.liste.length>=10?{...r,liste:q.liste,LX:K,m25:q.m}:r}
+const v3PlusNot=(r,kp)=>{const br=KAYNAK_AD[KAYNAK],o=kp?'kapanış':'açılış',n=x=>x.toLocaleString('tr-TR');
+  return r.egim?`Yüzdeler ${br} arşivinden, ${kp?'şimdiki':'bugünkü'} 2.5 oranına göre düzeltilir. ${r.m25?`İkiz maçlar ${o} 1X2 ve ${o} 2.5 oranına birlikte bakılarak seçilir (2.5 oranı bilinen ${n(r.m25)} maç).`:`İkiz maç listesi ${o} 1X2 oranına göredir${r.n25!=null&&r.n25<P25_LISTE&&!(kp&&KAYNAK==='b')?`; ${br} geçmiş 2.5 oranları toplanıyor (${n(r.n25)} / ${n(P25_LISTE)}), dolunca ikizler de 2.5'e göre seçilir`:''}.`}`
+    :`İkiz maçlar 1X2 ile birlikte 2.5 açılış oranına göre seçilir (2.5 açılışı bilinen ${n(r.m)} maç).`};
 async function v3PlusPanel(X,t,ad){
   const v3=()=>v4Panel(X,t,ad+' · v68 V3');
   const au=au25();
   if(MODE===1){if(!au)return WARN('➕ Bu maçta şimdiki 2.5 Alt/Üst oranı yok. Kutuya yazarsan V3 Plus çalışır: Üst Alt → 1.85 1.95 · Aşağıda v68 V3 sonucu.')+v3();
     const r=await v3PlusSonuc(X,t,au);if(!r)return v3();
-    return`<div class="card"><div class="mut">➕ V3 PLUS · kapanış 1X2 + kapanış 2.5 Alt/Üst</div><div style="margin-top:6px">2.5 Üst <b>${au[0].toFixed(2)}</b> · Alt <b>${au[1].toFixed(2)}</b> → piyasa 2.5 Üst %${(guc2(au[0],au[1])[0]*100).toFixed(0)}</div><div class="mut" style="margin-top:4px">İkiz maçlar kapanış 1X2 oranına göre seçilir, yüzdeler şimdiki 2.5 oranına göre düzeltilir. Testte gol pazarlarında ve 6+ golde V3'ten daha isabetli; 2/1 ve 1/2'de V3 ile aynı.</div></div>`+v4Panel(X,t,ad+' · V3 Plus',null,r)}
+    return`<div class="card"><div class="mut">➕ V3 PLUS · kapanış 1X2 + kapanış 2.5 Alt/Üst</div><div style="margin-top:6px">2.5 Üst <b>${au[0].toFixed(2)}</b> · Alt <b>${au[1].toFixed(2)}</b> → piyasa 2.5 Üst %${(guc2(au[0],au[1])[0]*100).toFixed(0)}</div><div class="mut" style="margin-top:4px">${v3PlusNot(r,1)} Testte gol pazarlarında ve 6+ golde V3'ten daha isabetli; 2/1 ve 1/2'de V3 ile aynı.</div></div>`+v4Panel(X,t,ad+' · V3 Plus',null,r)}
   if(!au)return WARN('➕ V3 Plus için 2.5 Alt/Üst açılış oranı gerekli. Kutuya yaz: Üst Alt → 1.85 1.95 · Bu maçta yoksa aşağıdaki v68 V3 sonucu geçerli.')+v3();
   const r=await v3PlusSonuc(X,t,au);
   if(!r)return WARN('➕ Bu oranlara yakın, 2.5 açılışı bilinen yeterli maç yok. Aşağıda v68 V3 sonucu.')+v3();
   return`<div class="card"><div class="mut">➕ V3 PLUS · 1X2 + 2.5 Alt/Üst açılış</div><div style="margin-top:6px">2.5 Üst <b>${au[0].toFixed(2)}</b> · Alt <b>${au[1].toFixed(2)}</b> → piyasa 2.5 Üst %${(guc2(au[0],au[1])[0]*100).toFixed(0)}</div>
-<div class="mut" style="margin-top:4px">${r.egim?`Yüzdeler ${KAYNAK_AD[KAYNAK]} arşivinden, bugünkü 2.5 oranına göre düzeltilir. İkiz maç listesi 1X2'ye göredir. ${KAYNAK_AD[KAYNAK]} geçmiş 2.5 oranları toplanıyor (${say25(X).toLocaleString('tr-TR')} / ${P25_MIN.toLocaleString('tr-TR')}); dolunca ikizler de 2.5'e göre seçilir.`:`İkiz maçlar 1X2 ile birlikte 2.5 açılış oranına göre seçilir (2.5 açılışı bilinen ${r.m.toLocaleString('tr-TR')} maç).`} Testte 6+ gol ve gol pazarlarında V3'ten daha isabetli; 2/1 ve 1/2'de V3 ile aynı.</div></div>`+v4Panel(X,t,ad+' · V3 Plus',null,r)}
+<div class="mut" style="margin-top:4px">${v3PlusNot(r,0)} Testte 6+ gol ve gol pazarlarında V3'ten daha isabetli; 2/1 ve 1/2'de V3 ile aynı.</div></div>`+v4Panel(X,t,ad+' · V3 Plus',null,r)}
 
 /* ---------- ⚽ Gol Motoru: V3 Plus arşiv ikizlerinden gol dağılımı + Flashscore güncel form (bilgi) ----------
    Tahmin: 1X2 + 2.5 açılışına en benzer Bet365 arşiv maçlarının (V3 Plus çekirdeği) gol dağılımı, arşiv geneline m=30 yumuşatılmış.
@@ -1100,7 +1112,7 @@ function oaHesapla(X,o,k,au,eg,egW=PRX_HAREKET){ // au verilirse Prx: açılış
     if(E){T.fill(0);HF.fill(0);sw=0;for(let j=0;j<m;j++){if(!(w[j]>0))continue;const x=w[j]*E[gl(j)];sw+=x;HF[hfNo(S,idx[j])]+=x;olayDoldur(S,idx[j],e);for(let q=0;q<OLN;q++)if(e[q])T[q]+=x}}}
   OLAYLAR.forEach((ad,q)=>{oran[ad]=T[q]/sw;genel[ad]=X.genel[q]});
   const[lh,la]=lambdaCoz(pk[0],pk[2]);
-  const ust=Math.min(m,V4.LISTE_K*20),sira=Array.from({length:m},(_,j)=>j).sort((a,b)=>w[b]-w[a]).slice(0,ust);
+  const ust=Math.min(m,V4.LISTE_K*20),sira=enAgir(w,ust);
   sira.sort((a,b)=>(w[b]-w[a])||(X.z[idx[b]]-X.z[idx[a]])||(idx[b]-idx[a]));
   return{iyms:Array.from(HF,v=>v/sw),oran,genel,ne,liste:tekil(X,sira.map(j=>idx[j]),V4.LISTE_K),probs:pk,lambda:[lh,la],m,marj:1/k[0]+1/k[1]+1/k[2]-1}}
 
@@ -2093,12 +2105,12 @@ async function basketCiz(){const out=$('#out');BSK_SON=null;tgDugme();if(!BSK)ou
   else if($('#bskEv')){$('#bskEv').onchange=ev=>S.ev[S.sek]=ev.target.value;$('#bskDep').onchange=ev=>S.dep[S.sek]=ev.target.value;$('#bskGo').onclick=()=>{S.c=$('#bskC').value.trim();S.h=$('#bskH').value.trim();ciz()}}}
 
 /* ---------- 🏦 Büro arşivleri (Bwin, Betfair): her büro kendi arşiviyle analiz edilir ---------- */
-const BURO_DOSYA={w:'buro_w.bin',f:'buro_f.bin',p:'buro_p.bin',c:'buro_c.bin'},ARS={};let AKTIF='b';
+const BURO_DOSYA={w:'buro_w.bin',f:'buro_f.bin',p:'buro_p.bin',c:'buro_c.bin',b25:'buro_b25.bin'},ARS={};let AKTIF='b';
 function dbKur(ix,A,S0,dt0,tm0,TEAM,lg0,LIGAD,k0){const n=ix.length,O=[0,1,2].map(()=>new Float32Array(n)),P=[0,1,2].map(()=>new Float32Array(n)),S=new Int8Array(4*n),W=new Float32Array(n),dt=new Uint16Array(n),team=new Array(n),ligDizi=new Array(n);
   let tmin=1e9,tmax=0;for(const i of ix){const t=dt0[i];if(t){if(t<tmin)tmin=t;if(t>tmax)tmax=t}}const span=Math.max(1,tmax-tmin);
   ix.forEach((i,j)=>{const a=A[k0][i]/100,b=A[k0+1][i]/100,c=A[k0+2][i]/100;O[0][j]=a;O[1][j]=b;O[2][j]=c;const x=1/a,y=1/b,z=1/c,m=x+y+z;P[0][j]=x/m;P[1][j]=y/m;P[2][j]=z/m;
     for(let q=0;q<4;q++)S[4*j+q]=S0[4*i+q];dt[j]=dt0[i];W[j]=dt0[i]?0.5+(dt0[i]-tmin)/span:1;team[j]=TEAM[tm0[i]];ligDizi[j]=LIGAD[lg0[i]]||''});
-  const R={n,O,P,S,team,W,dt,useT:true,ligDizi};if(k0===0&&A.length>10)R.au25={u:Uint16Array.from(ix,i=>A[9][i]),a:Uint16Array.from(ix,i=>A[10][i])};return R}
+  const R={n,O,P,S,team,W,dt,useT:true,ligDizi};if(A.length>12){const q=k0===3?11:9;R.au25={u:Uint16Array.from(ix,i=>A[q][i]),a:Uint16Array.from(ix,i=>A[q+1][i])}}return R}
 async function buroYukle(k){
   const r=await fetch(BURO_DOSYA[k]+'?v='+Math.floor(Date.now()/36e5));if(!r.ok)throw new Error(KAYNAK_AD[k]+' arşivi henüz hazır değil');
   const u=await coz(new Uint8Array(await r.arrayBuffer()));
