@@ -61,12 +61,13 @@ jobs:
           CD=/tmp/px_canli_veri; mkdir -p $CD/kv $CD/canli
           cp veri-dal/kv/canli_durum.json veri-dal/kv/sinyal_durum.json veri-dal/kv/devre_durum.json $CD/kv/ 2>/dev/null || true
           cp veri-dal/canli/*.jsonl $CD/canli/ 2>/dev/null || true
-          rm -f /tmp/px_dur
+          rm -f /tmp/px_dur /tmp/px_pencere
           (
             while [ ! -f /tmp/px_dur ]; do
               B=$SECONDS
               timeout 100 node veri/canli_tur.mjs veri-dal $CD || true
-              K=$((30 - (SECONDS - B))); [ $K -lt 5 ] && K=5
+              P=30; [ -f /tmp/px_pencere ] && P=15  # sinyal dakikasinda mac varken daha sik
+              K=$((P - (SECONDS - B))); [ $K -lt 5 ] && K=5
               sleep $K
             done
           ) &

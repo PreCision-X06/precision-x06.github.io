@@ -61,7 +61,7 @@ function ligFiltresi() {
   } catch (e) { console.error('canlı: lig filtresi okunamadı', e.message); return () => false; }
 }
 
-const BAYRAK = '/tmp/px_canli';
+const BAYRAK = '/tmp/px_canli', PENCERE = '/tmp/px_pencere'; // PENCERE: sinyal dakikasında maç ya da golü beklenen sinyal var, veri.yml döngüsü 30 yerine 15 sn'de bir çağırır
 // kok: bültenin okunduğu veri dalı · yaz: durum ve kayıtların yazıldığı klasör (verilmezse kok)
 export async function canliCalis(kok, yaz = kok) {
   const now = Date.now(), kv = path.join(yaz, 'kv'), dir = path.join(yaz, 'canli');
@@ -78,6 +78,7 @@ export async function canliCalis(kok, yaz = kok) {
   const genis = [...oku('iddaa_dun.json'), ...oku('iddaa_bugun.json')].filter(m => m.ko && !onemliMac(m) && genisLig(m.lig) && m.ko <= now - 40 * DK && m.ko >= now - 4 * 3600e3
     && (dv.bekleyen(m.kod) || (m.ko >= now - 80 * DK && dv.guclu(m))));
   if (!adaylar.length && !genis.length) { fs.rmSync(BAYRAK, { force: true }); return ozet; }
+  if (now < (d.blok || 0) || !adaylar.length) fs.rmSync(PENCERE, { force: true });
   if (now < (d.blok || 0)) return { ...ozet, atlandi: 'Flashscore sınırı, bekleniyor' };
   const tam = now - d.son >= ARALIK;
   const sig = sinyalBaslat(yaz, now); // 🚨 İY gol sinyali (TEST)
@@ -116,6 +117,7 @@ export async function canliCalis(kok, yaz = kok) {
   }
   isler.sort((a, b) => b.p - a.p); // sinyal penceresindeki maçlar önce: sinyal diğerlerini beklemesin
   ozet.canli = isler.filter(x => x.f.AB === '2').length;
+  if (isler.some(x => x.p) || sig.bekleyen()) fs.writeFileSync(PENCERE, '1'); else fs.rmSync(PENCERE, { force: true });
   for (const { m, id, f, p } of isler) {
     try {
       if (!tam) {

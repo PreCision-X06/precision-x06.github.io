@@ -139,7 +139,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
           const g = await gonder(`✅ TUTTU · GOL ${dk > 45 ? '45+' : dk + "'"} · ${sk[0]}-${sk[1]}\n${m.ev} - ${m.dep}`, s.msg);
           if (tg && !g) continue; // gönderilemedi: sonraki turda yeniden denenir, olmazsa devrede yazılır
           s.gol = { dk, sk }; kaydet(); fs.writeFileSync('/tmp/px_sinyal', '1');
-          log({ olay: 'gol', id, kod: m.kod, tur: s.tur, dk, sk, t: now });
+          log({ olay: 'gol', id, kod: m.kod, tur: s.tur, dk, sk, t: now, gt: Date.now() });
         }
       }
       if (!st) return; // istatistik çekilmedi (hızlı tur)
@@ -157,7 +157,7 @@ export function sinyalBaslat(kok, now = Date.now()) {
       kayit.l.push({ tur: kr.tur, dk, sk, v, msg, t: now });
       kaydet(); // hemen yaz: tur yarıda kesilirse aynı sinyal ikinci kez gitmesin
       fs.writeFileSync('/tmp/px_sinyal', '1');
-      log({ olay: 'sinyal', id, kod: m.kod, mac: `${m.ev} - ${m.dep}`, lig: m.lig, tur: kr.tur, dk, sk, v, gonderildi: !!msg, t: now });
+      log({ olay: 'sinyal', id, kod: m.kod, mac: `${m.ev} - ${m.dep}`, lig: m.lig, tur: kr.tur, dk, sk, v, gonderildi: !!msg, t: now, gt: Date.now() });
       ozet.yeni++;
     },
     // canlı listesinde görünmeyen ama sinyali olan maçlar (bitti / HT verisi kaçtıysa) için son skorla kapanış
