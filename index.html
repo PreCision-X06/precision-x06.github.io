@@ -1282,30 +1282,31 @@ function v2Filtre(o1,ox,o2){ // dinamik_filtre_hesapla
   let fh,fa;if(evFav){fh=ana;fa=o2>3.0?o2*0.10:o2*0.08}else{fa=ana;fh=o1>3.0?o1*0.10:o1*0.08}
   const fd=ox<=3.40?ox*0.08:ox*0.12,r=x=>Math.round(x*100)/100;
   return[r(fh),r(fd),r(fa)]}
+// 30.12.2026: Klasik Analiz bandı olasılık uzayında (oran bandındaki 1.45/1.46 ve 3.40/3.41 sıçramaları yok); havuz HEDEF_K'nın altındaysa x1.5 genişler.
+// Yüzdeler en yakın 200 maça kadar (genis), tablo en yakın 20 maç (liste). Chrono-X ikizleri v2Filtre'yi kullanmaya devam eder.
+const V2_BANT=0.03,V2_MAKS_K=200,V2_LISTE_K=20;
 function v2Hesapla(X,o1,ox,o2){
-  const[fh0,fd0,fa0]=v2Filtre(o1,ox,o2),n=X.n;
+  const n=X.n;
   if(!X.O2||X.O2[0].length!==n)X.O2=X.O.map(A=>Float64Array.from(A,v=>Math.round(v*100)/100)); // CSV'deki 2 haneli oranla aynı (float32 sınır hatası olmasın)
-  const O=X.O2;
-  let carpan=1,gen=0,idx=[];
-  while(gen<=V2.MAKS_GENISLETME){const fh=fh0*carpan,fd=fd0*carpan,fa=fa0*carpan;idx=[];
-    for(let i=0;i<n;i++){const a=O[0][i],b=O[1][i],c=O[2][i];
-      if(a>=o1-fh&&a<=o1+fh&&b>=ox-fd&&b<=ox+fd&&c>=o2-fa&&c<=o2+fa)idx.push(i)}
-    if(idx.length>=V2.MIN_ORNEKLEM||gen===V2.MAKS_GENISLETME)break;carpan*=1.5;gen++}
-  if(!idx.length)return{bant:[fh0,fd0,fa0],carpan,gen,havuz:0,liste:[]};
-  const t=1/o1+1/ox+1/o2,q1=1/o1/t,qx=1/ox/t,q2=1/o2/t;
-  const M=idx.map(i=>{const r1=1/O[0][i],rx=1/O[1][i],r2=1/O[2][i],m=r1+rx+r2,d=(r1/m-q1)**2+(rx/m-qx)**2+(r2/m-q2)**2;
-    return[d/(X.W[i]||1),i]});
+  const O=X.O2,t=1/o1+1/ox+1/o2,q1=1/o1/t,qx=1/ox/t,q2=1/o2/t,probs=[q1,qx,q2],enGenis=V2_BANT*1.5**V2.MAKS_GENISLETME,A=[];
+  for(let i=0;i<n;i++){const a=O[0][i],b=O[1][i],c=O[2][i];if(!(a>1&&b>1&&c>1))continue;
+    const m=1/a+1/b+1/c,x=1/a/m-q1,y=1/b/m-qx,z=1/c/m-q2,u=Math.max(Math.abs(x),Math.abs(y),Math.abs(z));
+    if(u<=enGenis)A.push([(x*x+y*y+z*z)/(X.W[i]||1),i,u])}
+  let carpan=1,gen=0,M;
+  for(;;){M=A.filter(r=>r[2]<=V2_BANT*carpan);if(M.length>=V2.HEDEF_K||gen===V2.MAKS_GENISLETME)break;carpan*=1.5;gen++}
+  const havuz=M.length;if(!havuz)return{bant:V2_BANT*carpan,carpan,gen,havuz,liste:[],genis:[],probs};
   M.sort((a,b)=>a[0]-b[0]||X.dt[b[1]]-X.dt[a[1]]||b[1]-a[1]); // eşit mesafede yeni maç önce
-  const havuz=M.length;let k=havuz<V2.HEDEF_K?havuz:V2.HEDEF_K;if(havuz>=V2.HEDEF_K*3)k=Math.min(havuz,20);
-  return{bant:[fh0,fd0,fa0],carpan,gen,havuz,liste:tekil(X,M.map(x=>x[1]),k),probs:[q1,qx,q2]}}
+  const k=Math.min(havuz,Math.max(V2.HEDEF_K,Math.min(V2_MAKS_K,Math.floor(havuz/2)))),genis=tekil(X,M.map(r=>r[1]),k);
+  return{bant:V2_BANT*carpan,carpan,gen,havuz,genis,liste:genis.slice(0,V2_LISTE_K),probs}}
 function v2GenelHF(X){if(X.genelHF)return X.genelHF;const G=new Float64Array(9);let c=0;
   for(let i=0;i<X.n;i++){if(!(X.O[0][i]>1))continue;G[hfNo(X.S,i)]++;c++}return X.genelHF=Array.from(G,v=>v/(c||1))}
 function v2Panel(X,o,etiket){
-  const r=v2Hesapla(X,o[0],o[1],o[2]),S=X.S,[fh,fd,fa]=r.bant;
-  const bantNot=`Ön-filtre bandı: 1 ±${fh.toFixed(2)} · X ±${fd.toFixed(2)} · 2 ±${fa.toFixed(2)}`;
-  if(!r.liste.length){globalThis.SON=null;return`<div class="card warn">${bantNot}<br>Bu oran bandına uygun geçmiş maç bulunamadı (genişletme sonrası bile).</div>`}
-  const L=r.liste,n=L.length,e=new Uint8Array(OLN),T=new Float64Array(OLN),HF=new Float64Array(9),iyL=[],msL=[];
-  for(const i of L){olayDoldur(S,i,e);for(let q=0;q<OLN;q++)T[q]+=e[q];HF[hfNo(S,i)]++;iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
+  const r=v2Hesapla(X,o[0],o[1],o[2]),S=X.S;
+  const bantNot=`Benzerlik bandı: her sonuç için ±${(r.bant*100).toFixed(1)} puan`;
+  if(!r.liste.length){globalThis.SON=null;return`<div class="card warn">${bantNot}<br>Bu oranlara benzer geçmiş maç bulunamadı (genişletme sonrası bile).</div>`}
+  const L=r.liste,nl=L.length,n=r.genis.length,e=new Uint8Array(OLN),T=new Float64Array(OLN),HF=new Float64Array(9),iyL=[],msL=[];
+  for(const i of r.genis){olayDoldur(S,i,e);for(let q=0;q<OLN;q++)T[q]+=e[q];HF[hfNo(S,i)]++}
+  for(const i of L){iyL.push(S[4*i]+'-'+S[4*i+1]);msL.push(S[4*i+2]+'-'+S[4*i+3])}
   globalThis.TBL=Array.from(L,i=>[S[4*i],S[4*i+1],S[4*i+2],S[4*i+3]]);
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
   const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
@@ -1314,17 +1315,17 @@ function v2Panel(X,o,etiket){
   let satirlar='';
   for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6;
     satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,17)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':''}</td></tr>`}
-  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/n*100)})</small></b></div>`).join('');
+  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
   const[p1,pX,p2]=r.probs;
   return`<div class="card"><div class="mut">🎯 ${etiket} · v68 V2 · ${n} maçlık istatistik paneli (havuz: ${r.havuz.toLocaleString('tr-TR')} maç)</div>
 <div class="mut">Piyasa (arındırılmış) → 1: %${(p1*100).toFixed(0)} X: %${(pX*100).toFixed(0)} 2: %${(p2*100).toFixed(0)} · ${bantNot}</div>
 ${r.gen>0?`<div class="warn" style="margin-top:6px">⚙️ Örneklem azdı, bant x${r.carpan.toFixed(1)} genişletildi (${r.havuz} maç bulundu).</div>`:''}
-${X.lig&&r.havuz<20?`<div class="warn" style="margin-top:6px">⚠️ Lig havuzu küçük: bu oran bandında bu ligden sadece ${r.havuz} maç var. Rastgele maçla tamamlanmadı.</div>`:''}
-${n<V2.MIN_ORNEKLEM?`<div class="warn" style="margin-top:6px">⚠️ Sadece ${n} maç bulundu — istatistikler güvenilir olmayabilir (güven aralığına dikkat).</div>`:''}
+${X.lig&&r.havuz<20?`<div class="warn" style="margin-top:6px">⚠️ Lig havuzu küçük: bu oranlara benzer, bu ligden sadece ${r.havuz} maç var. Rastgele maçla tamamlanmadı.</div>`:''}
+${n<V2.MIN_ORNEKLEM?`<div class="warn" style="margin-top:6px">⚠️ Sadece ${n} maç bulundu — istatistikler güvenilir olmayabilir.</div>`:''}
 <div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
-<div class="mut" style="margin-top:6px">%yüzde (ham %) · arşiv genel oranıyla yumuşatıldı · bant içindeki en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı)</div></div>
+<div class="mut" style="margin-top:6px">%yüzde (ham %) · arşiv genel oranıyla yumuşatıldı · en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı) · tablo ve skor trendi en yakın ${nl} maç</div></div>
 ${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan').replace('<div class="card"','<div class="card tg-gizle"')}
-<div class="card"><div class="mut">LİG / EV SAHİBİ (en yakın ${n})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>HT/FT</th></tr>${satirlar}</table></div>
+<div class="card"><div class="mut">LİG / EV SAHİBİ (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>HT/FT</th></tr>${satirlar}</table></div>
 <div class="card"><div class="g">${col('📊 İY skor trendi',skorK(iyL))}${col('📊 MS skor trendi',skorK(msL))}</div></div>`}
 
 /* ---------- 🏟️ Lig filtresi (Açılış · Bet365 · V2 ve V3) ---------- */
