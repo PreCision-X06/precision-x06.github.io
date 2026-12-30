@@ -1311,7 +1311,8 @@ function v2Panel(X,o,etiket){
   const oran={};OLAYLAR.forEach((ad,q)=>oran[ad]=T[q]/n);
   const say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
   globalThis.SON={oran,genel:{},ne:n,probs:r.probs,katlar:{},iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),canli:null};
-  const sat=(ad,key)=>`<div><span>${ad}</span>${pct(oran[key]*n,n,genelOlay(X)[key])}</div>`;
+  // 30.12.2026: MS1/X/2 piyasa olasılığına doğru yumuşatılır; arşiv geneli net favoriyi düşük gösteriyordu (gerçek 960 maçta <1.50 favoriler 7.9 puan düşük → 1.7). Goller arşiv genelinde kaldı.
+  const on={...genelOlay(X),ms1:r.probs[0],msx:r.probs[1],ms2:r.probs[2]},sat=(ad,key)=>`<div><span>${ad}</span>${pct(oran[key]*n,n,on[key])}</div>`;
   let satirlar='';
   for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6;
     satirlar+=`<tr class="${ates?'hot':''}"><td>${esc(X.team[i]).slice(0,17)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':''}</td></tr>`}
@@ -1323,7 +1324,7 @@ ${r.gen>0?`<div class="warn" style="margin-top:6px">⚙️ Örneklem azdı, bant
 ${X.lig&&r.havuz<20?`<div class="warn" style="margin-top:6px">⚠️ Lig havuzu küçük: bu oranlara benzer, bu ligden sadece ${r.havuz} maç var. Rastgele maçla tamamlanmadı.</div>`:''}
 ${n<V2.MIN_ORNEKLEM?`<div class="warn" style="margin-top:6px">⚠️ Sadece ${n} maç bulundu — istatistikler güvenilir olmayabilir.</div>`:''}
 <div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
-<div class="mut" style="margin-top:6px">%yüzde (ham %) · arşiv genel oranıyla yumuşatıldı · en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı) · tablo ve skor trendi en yakın ${nl} maç</div></div>
+<div class="mut" style="margin-top:6px">%yüzde (ham %) · MS1/X/2 piyasa olasılığına, goller arşiv geneline doğru yumuşatıldı · en yakın ${n} maçtan (olasılık uzayı + zaman ağırlığı) · tablo ve skor trendi en yakın ${nl} maç</div></div>
 ${iymsKart(Array.from(HF,v=>v/n),v2GenelHF(X),n,'v68 V2 · '+n+' maçtan').replace('<div class="card"','<div class="card tg-gizle"')}
 <div class="card"><div class="mut">LİG / EV SAHİBİ (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>HT/FT</th></tr>${satirlar}</table></div>
 <div class="card"><div class="g">${col('📊 İY skor trendi',skorK(iyL))}${col('📊 MS skor trendi',skorK(msL))}</div></div>`}
