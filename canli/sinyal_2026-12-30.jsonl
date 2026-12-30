@@ -22,3 +22,4 @@
 {"olay":"sinyal","id":"2kB3CsDD","kod":"3416408","mac":"Aston Villa - Liverpool","lig":"İngiltere - Premier Lig","tur":"A","dk":25,"sk":[0,0],"v":{"xg":0.59,"sut":8,"isb":3,"bf":1,"krn":2},"gonderildi":true,"t":1798663146797}
 {"olay":"sinyal","id":"KStVnOlQ","kod":"3416410","mac":"Ipswich Town - Chelsea","lig":"İngiltere - Premier Lig","tur":"A","dk":25,"sk":[0,0],"v":{"xg":0.35,"sut":6,"isb":3,"bf":0,"krn":1},"gonderildi":true,"t":1798663146797}
 {"olay":"gol","id":"2kB3CsDD","kod":"3416408","tur":"A","dk":25,"sk":[1,0],"t":1798663176902}
+{"olay":"sinyal","id":"2kB3CsDD","kod":"3416408","mac":"Aston Villa - Liverpool","lig":"İngiltere - Premier Lig","tur":"B","dk":29,"sk":[1,0],"v":{"xg":1.54,"sut":10,"isb":5,"bf":2,"krn":2},"gonderildi":true,"t":1798663386886}
