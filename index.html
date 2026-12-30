@@ -1846,22 +1846,30 @@ async function kisaResim(R,sec,m){
   const[alev,ust,alt]=await Promise.all([al('veri/alev.png'),yb?al('veri/yb_ust.png'):null,yb?al(Date.now()<Date.parse('2027-01-01T00:00:00+03:00')?'veri/yb_alt1.png':'veri/yb_alt2.png'):null]);
   const SUR=['alti','t12','t21','t1x','t2x','kg2y','ust2y'],iki=r=>IKI_YARI.filter(k=>PZ[k][2](...r.s)),ikiVar=R.some(r=>iki(r).length),sc=SUR.filter(k=>sec.has(k)),IS=sc.length?sc:SUR.slice(0,3),isaret=r=>IS.some(k=>PZ[k][2](...r.s));
   const say=k=>{const c={};R.forEach(r=>c[r[k]]=(c[r[k]]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5)},iy=say('iy'),ms=say('ms');
-  const W=1080,M=60,E=W-M,ub=ust?50:0,H=ub+45+56+62+52+26+58+60+60*R.length+12+(ikiVar?46:0)+28+50+56*Math.max(iy.length,ms.length)+10+24+60,c=document.createElement('canvas');c.width=W;c.height=H+(alt?alt.height:0);
-  const x=c.getContext('2d'),F='"DejaVu Sans Mono","Roboto Mono","Droid Sans Mono",monospace',N='34px '+F,B='bold 34px '+F,K='28px '+F,BB='bold 42px '+F;
-  x.textBaseline='top';x.fillStyle='#fffdf8';x.fillRect(0,0,W,c.height);
-  const en=(t,f)=>{x.font=f;return x.measureText(t).width},yz=(t,X,Y,f,r='#111')=>{x.font=f;x.fillStyle=r;x.fillText(t,X,Y)},orta=(t,X,Y,f,r)=>yz(t,X-en(t,f)/2,Y,f,r),kis=(t,f,w)=>{while(t&&en(t,f)>w)t=t.slice(0,-1);return t},kut=(X,Y,w,h,r='#111')=>{x.fillStyle=r;x.fillRect(X,Y,w,h)},cift=Y=>{kut(M,Y,E-M,2);kut(M,Y+6,E-M,2)};
-  let y=ub+45;const kay=KAYNAK_AD[KAYNAK],iyc=$('#iy').value.trim();
-  yz(['AÇILIŞ','KAPANIŞ','CANLI'+(iyc?' · İY '+iyc:''),'ORAN AKIŞI'][MODE]+' · '+kay,M,y,B,'#9a4a1c');y+=56;
-  const orn=MODE===3?(OA_SON?fmt(OA_SON.k):''):$('#q').value.trim();
-  yz(kis(m?m.ev+' - '+m.dep:'Oranlar: '+orn,BB,E-M),M,y,BB);y+=62;yz(kis(m?[m.ulke,m.lig,m.saat].filter(Boolean).join(' · '):'',K,E-M),M,y,K,'#444');y+=52;cift(y);y+=26;
-  yz(`İKİZ MAÇLAR (en benzer ${R.length})`,M,y,B);y+=58;const C=ikiVar?[500,615,730]:[560,680,800],O=ikiVar?[557,672,800]:[620,740,910],y0=y;
-  yz('Ev sahibi',M+12,y,N);['İY','MS','İY/MS'].forEach((t,i)=>orta(t,O[i],y,N));y+=52;kut(M,y,E-M,3);y+=8;
-  for(const r of R){const o=isaret(r),f=o?B:N;if(o)kut(M,y,E-M,56,'#ffe3c4');yz(kis(r.ad,f,C[0]-M-24),M+12,y+10,f);[r.iy,r.ms,r.h].forEach((t,i)=>orta(t,O[i],y+10,f));iki(r).forEach((k,i)=>yz(k==='kg2y'?'🥅':'🎯',868+i*48,y+12,K));
-    if(o){if(alev){const w=alev.width*40/alev.height;x.drawImage(alev,E-14-w,y+8,w,40)}else yz('🔥',E-56,y+10,N)}y+=60}
-  C.forEach(X=>kut(X-1,y0-6,3,y-y0+6));if(ikiVar){yz('🥅 iki yarıda KG   🎯 iki yarıda 1.5 üst',M+12,y+10,K,'#444');y+=46}y+=12;cift(y);y+=28;
-  [[M,'İY skor olasılığı',iy],[558,'MS skor olasılığı',ms]].forEach(([X,ad,L])=>{yz(ad,X,y,K,'#444');L.forEach(([s,n],i)=>{const Y=y+50+56*i,t=n+' maç',z=` (%${Math.round(100*n/R.length)})`,e=X+462,w=en(z,K);yz(s,X,Y,N);yz(z,e-w,Y+5,K,'#666');yz(t,e-w-en(t,B),Y,B)})});
-  y+=50+56*Math.max(iy.length,ms.length)+10;cift(y);y+=24;orta('PreCision-X · Oran Hafızası',W/2,y,K,'#9a4a1c');
-  if(ust)x.drawImage(ust,0,0);if(alt)x.drawImage(alt,0,H);
+  // görünüm sitedeki maç raporuyla aynı (Klasik renkler); içerik: ikiz maç tablosu + İY/MS skor olasılığı
+  try{await Promise.all([400,500,600,700].map(w=>document.fonts.load(w+' 34px Inter','İğş1')))}catch(_){}
+  const W=1080,M=52,E=W-M,SY=62,ub=ust?44:0,BH=ub+206,H=BH+44+58+56+SY*R.length+(ikiVar?62:18)+44+58+72*Math.max(iy.length,ms.length)+84,c=document.createElement('canvas');c.width=W;c.height=H+(alt?alt.height-20:0);
+  const x=c.getContext('2d'),F=(w,n)=>`${w} ${n}px Inter,"Roboto","Noto Sans",sans-serif`,YZ='#1b1f25',MU='#5f6771',CZ='#e4e7ea',BA='#a86235';
+  x.textBaseline='alphabetic';x.fillStyle='#fff';x.fillRect(0,0,W,c.height);
+  const en=(t,f)=>{x.font=f;return x.measureText(t).width},yz=(t,X,Y,f,r=YZ)=>{x.font=f;x.fillStyle=r;x.fillText(t,X,Y)},orta=(t,X,Y,f,r)=>yz(t,X-en(t,f)/2,Y,f,r),sag=(t,X,Y,f,r)=>yz(t,X-en(t,f),Y,f,r),kis=(t,f,w)=>{if(en(t,f)<=w)return t;while(t&&en(t+'…',f)>w)t=t.slice(0,-1);return t.trim()+'…'};
+  const kut=(X,Y,w,h,q,r)=>{x.beginPath();x.roundRect?x.roundRect(X,Y,w,h,q):x.rect(X,Y,w,h);if(r){x.fillStyle=r;x.fill()}},cizgi=Y=>{x.fillStyle=CZ;x.fillRect(M,Y,E-M,2)};
+  const kay=KAYNAK_AD[KAYNAK],iyc=$('#iy').value.trim(),orn=MODE===3?(OA_SON?fmt(OA_SON.k):''):$('#q').value.trim();
+  x.fillStyle='#22262c';x.fillRect(0,0,W,BH);if(ust)x.drawImage(ust,0,0);
+  yz([['Açılış','Kapanış','Canlı','Oran Akışı'][MODE],kay,MODE===2&&iyc?'İY '+iyc:''].filter(Boolean).join(', '),M,ub+62,F(500,30),'#e0a273');
+  let bf=54;const bt=m?m.ev+' - '+m.dep:'Oranlar: '+orn;while(bf>40&&en(bt,F(700,bf))>E-M)bf-=2;yz(kis(bt,F(700,bf),E-M),M,ub+122,F(700,bf),'#fff');
+  yz(kis(m?[m.saat,m.ulke,m.lig].filter(Boolean).join(', '):'',F(400,30),E-M),M,ub+170,F(400,30),'#b9bec6');
+  let y=BH+44+38;yz('İkiz maçlar',M,y,F(700,40));sag('en benzer '+R.length,E,y,F(400,28),MU);y+=58;
+  const O=[612,728,858],IK=918;yz('Ev sahibi',M+12,y,F(400,28),MU);['İY','MS','İY/MS'].forEach((t,i)=>orta(t,O[i],y,F(400,28),MU));y+=18;cizgi(y);y+=2;
+  for(const r of R){const o=isaret(r),al=r.s[2]+r.s[3]>=6,dn=r.h==='1/2'||r.h==='2/1',bx=r.h==='1/X'||r.h==='2/X',tb=y+41,f=F(o?600:400,32);
+    if(o)kut(M,y,E-M,SY-2,12,'#f6ebe4');yz(kis(r.ad,f,O[0]-60-M-14),M+(o?16:12),tb,f);orta(r.iy,O[0],tb,F(o?600:400,32));
+    if(al)kut(O[1]-46,y+8,92,SY-18,10,'#1f7046');orta(r.ms,O[1],tb,F(al?700:o?600:400,32),al?'#fff':YZ);
+    if(dn)kut(O[2]-46,y+8,92,SY-18,10,BA);else if(bx){kut(O[2]-46,y+8,92,SY-18,10);x.strokeStyle=MU;x.lineWidth=2.5;x.stroke()}orta(r.h,O[2],tb,F(700,32),dn?'#fff':YZ);
+    let X=IK;if(o){if(alev){const w=alev.width*36/alev.height;x.drawImage(alev,X,y+12,w,36)}else yz('🔥',X,tb,F(400,30));X+=34}iki(r).forEach(k=>{yz(k==='kg2y'?'🥅':'🎯',X,tb-1,F(400,28));X+=37});
+    y+=SY-2;cizgi(y);y+=2}
+  if(ikiVar){y+=44;yz('🥅 İki yarıda KG: '+R.filter(r=>iki(r).includes('kg2y')).length+'/'+R.length+'    🎯 İki yarıda 1.5 üst: '+R.filter(r=>iki(r).includes('ust2y')).length+'/'+R.length,M+4,y,F(400,28),MU);y+=18}else y+=18;
+  y+=44+22;[[M,'İY skor olasılığı',iy],[M+508,'MS skor olasılığı',ms]].forEach(([X,ad,L])=>{yz(ad,X,y,F(700,34));L.forEach(([s,n],i)=>{const Y=y+58+72*i,p=Math.round(100*n/R.length),z=`(%${p})`,e=X+468;yz(s,X,Y,F(400,32));sag(z,e,Y,F(400,27),MU);sag(n+' maç',e-en(z,F(400,27))-10,Y,F(700,32));x.fillStyle='#eceef1';x.fillRect(X,Y+14,468,8);x.fillStyle=BA;x.fillRect(X,Y+14,468*p/100,8)})});
+  y+=58+72*Math.max(iy.length,ms.length)+16;orta('PreCision-X · Oran Hafızası',W/2,y,F(500,28),'#8f4f27');
+  if(alt)x.drawImage(alt,0,c.height-alt.height);
   return await new Promise(ok=>c.toBlob(ok,'image/png'))}
 async function tgGonder(){
   const a=tgOku();if(!a)return;const T0=MODE===4?{y:'',sec:new Set()}:await tgTercih();if(!T0)return;const ter=T0.y; // Radar bir maç değil liste gönderir
