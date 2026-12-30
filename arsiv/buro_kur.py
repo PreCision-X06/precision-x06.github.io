@@ -3,6 +3,7 @@
 # Kullanım:
 #   python buro_kur.py w buro_w.bin --csv bwin_acilis.csv bwin_kapanis.csv
 #   python buro_kur.py f buro_f.bin --ham betfair-ham/ham [--kv veri-dal/kv]
+#   python buro_kur.py b25 buro_b25.bin --ham betfair-ham/ham        (Bet365: yalnız 1X2 + 2.5 kapanışı bilinen maçlar; V3 Plus kapanış ikizleri)
 #   python buro_kur.py w buro_w.bin --ek bwin-ham/ham [--kv veri-dal/kv]   (mevcut .bin korunur, üstüne eklenir)
 import sys, os, re, json, csv, zlib, base64, struct, datetime, glob, functools, unicodedata, difflib, collections
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -43,11 +44,11 @@ def csv_oku(acilis, kapanis):
                 d[alan] = [r['ft_1_odd'], r['ft_x_odd'], r['ft_2_odd']]
     return list(satir.values())
 
-def ham_oku(klasor):
+def ham_oku(klasor, buro=None):
     out = []
     for yol in sorted(glob.glob(os.path.join(klasor, '*.json'))):
         for r in json.load(open(yol, encoding='utf-8'))['satir'].values():
-            b = r.get('bf') or r.get('bw')
+            b = r.get(buro) if buro else r.get('bf') or r.get('bw')
             if not b: continue
             out.append({'t': r['t'], 'c': r['c'], 'l': r['l'], 'h': r['h'], 'a': r['a'], 'iy': r['iy'], 'ms': r['ms'],
                                      'ac': b.get('ac'), 'kp': b.get('kp'), 'acAU': b.get('acAU'), 'kpAU': b.get('kpAU'), 'acKG': b.get('acKG'), 'kpKG': b.get('kpKG')})
@@ -154,6 +155,7 @@ if __name__ == '__main__':
     if sys.argv[3] == '--csv': satir = csv_oku(sys.argv[4], sys.argv[5]); gol = False
     elif sys.argv[3] == '--ek':
         gol = True; satir = bin_oku(cikti, veri_anahtari()); n0 = len(satir); birlestir(satir, ham_oku(sys.argv[4]))
+    elif kod == 'b25': satir = [r for r in tekillestir(ham_oku(sys.argv[4], 'b365')) if dortlu(r.get('kp')) and dortlu(r.get('kpAU'))]; gol = True
     else: satir = tekillestir(ham_oku(sys.argv[4])); gol = True
     if '--kv' in sys.argv: birlestir(satir, kv_oku(sys.argv[sys.argv.index('--kv') + 1], {'w': 'bwin', 'f': 'betfair'}[kod]))
     veri, n = kur(satir, gol, sys.argv[3] == '--csv')
