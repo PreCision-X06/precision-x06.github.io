@@ -1,7 +1,7 @@
 name: Iddaa kapanis 2.5 arsivi
 
 # Tek istek = bir gunun butun iddaa maclari (MS 1/X/2 + 2.5 Alt/Ust + IY/MS).
-# Ham veri iddaa25-ham dalina yazilir; sitedeki analiz arsivlerine DOKUNMAZ.
+# Ham veri iddaa25-ham dalina yazilir; her cekimden sonra iddaa25_kur.yml siteye buro_i25.bin kurar (yalniz V3 Plus iddaa kapanis ikizleri okur).
 # Once 5 gunluk deneme: basarili olursa DENEME_OK yazilir, gece isi ancak ondan sonra tam ceker.
 on:
   workflow_dispatch:
