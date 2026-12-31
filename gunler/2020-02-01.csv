@@ -1,0 +1,249 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2020-02-01,14:00,Türkiye,Süper Lig,Antalyaspor,Konyaspor,0,0,0,0,1.9,2.8,3.1,X/X,1.95,1.52,16153,3272882
+2020-02-01,17:00,Türkiye,Süper Lig,Çaykur Rizespor,Beşiktaş,1,1,1,2,2.8,3.05,1.95,X/2,1.58,1.85,16232,3272883
+2020-02-01,20:00,Türkiye,Süper Lig,Trabzonspor,Fenerbahçe,2,1,2,1,2.45,3.1,2.15,1/1,1.52,1.95,16266,3272880
+2020-02-01,14:00,Türkiye,TFF 1. Lig,Keçiörengücü,Adana Demirspor,0,0,1,3,2.5,2.55,2.2,X/2,2.0,1.45,16654,3273207
+2020-02-01,16:30,Türkiye,TFF 1. Lig,Boluspor,Erzurumspor FK,1,1,1,1,3.3,2.7,1.75,X/X,2.0,1.45,16760,3273204
+2020-02-01,19:00,Türkiye,TFF 1. Lig,Menemen FK,Fatih Karagümrük,0,0,0,1,2.3,2.75,2.25,X/2,1.7,1.65,16575,3273209
+2020-02-01,15:30,İngiltere,Premier Lig,Leicester City,Chelsea,0,0,2,2,2.25,3.0,2.4,X/X,1.62,1.8,13566,3213065
+2020-02-01,18:00,İngiltere,Premier Lig,Liverpool,Southampton,0,0,4,0,1.25,4.1,6.5,X/1,1.42,2.2,13463,3213066
+2020-02-01,18:00,İngiltere,Premier Lig,Watford,Everton,2,2,2,3,2.65,2.85,2.1,X/2,1.85,1.62,13485,3213070
+2020-02-01,18:00,İngiltere,Premier Lig,West Ham United,Brighton & Hove Albion,2,0,3,3,2.2,2.9,2.5,1/X,1.7,1.7,13498,3213071
+2020-02-01,18:00,İngiltere,Premier Lig,Crystal Palace,Sheffield United,0,0,0,1,2.65,2.55,2.3,X/2,2.3,1.35,13595,3213064
+2020-02-01,18:00,İngiltere,Premier Lig,Newcastle United,Norwich City,0,0,0,0,1.95,2.85,2.9,X/X,1.85,1.6,13651,3213068
+2020-02-01,18:00,İngiltere,Premier Lig,Bournemouth,Aston Villa,2,0,2,1,1.9,2.9,3.05,1/1,1.8,1.62,13685,3213062
+2020-02-01,20:30,İngiltere,Premier Lig,Manchester United,Wolverhampton,0,0,0,0,1.9,2.85,3.1,X/X,1.95,1.52,13688,3213067
+2020-02-01,15:00,İspanya,LaLiga,Granada,Espanyol,1,1,2,1,2.3,2.4,2.5,X/1,2.35,1.3,14153,3235547
+2020-02-01,18:00,İspanya,LaLiga,Real Madrid,Atletico Madrid,0,0,1,0,1.62,2.7,3.9,X/1,2.1,1.38,14155,3235550
+2020-02-01,20:30,İspanya,LaLiga,Mallorca,Valladolid,0,0,0,1,2.0,2.55,2.75,X/2,2.05,1.4,14199,3235549
+2020-02-01,23:00,İspanya,LaLiga,Valencia,Celta Vigo,0,0,1,0,1.6,2.85,3.65,X/1,1.75,1.58,14107,3235552
+2020-02-01,17:00,İtalya,Serie A,Bologna,Brescia,1,1,2,1,1.45,3.25,4.0,X/1,1.45,1.95,27979,3279155
+2020-02-01,20:00,İtalya,Serie A,Cagliari,Parma,1,1,2,2,1.55,3.0,3.6,X/X,1.58,1.8,28068,3279156
+2020-02-01,22:45,İtalya,Serie A,Sassuolo,Roma,3,0,4,2,3.45,3.2,1.55,1/1,1.42,2.05,27945,3279161
+2020-02-01,19:30,Fransa,Ligue 1,PSG,Montpellier,3,0,5,0,1.05,4.9,11.0,1/1,1.22,2.7,4660,3215271
+2020-02-01,22:00,Fransa,Ligue 1,Amiens SC,Toulouse,0,0,0,0,1.8,2.65,3.15,X/X,1.9,1.48,4580,3215274
+2020-02-01,22:00,Fransa,Ligue 1,Angers,Reims,1,1,1,4,1.7,2.55,3.75,X/2,2.3,1.3,4611,3215272
+2020-02-01,22:00,Fransa,Ligue 1,RC Strasbourg,Lille,1,0,1,2,2.2,2.5,2.5,1/2,2.15,1.38,4654,3215273
+2020-02-01,22:00,Fransa,Ligue 1,Dijon,Brest,2,0,3,0,1.8,2.9,2.85,1/1,1.6,1.75,4712,3215269
+2020-02-01,22:00,Fransa,Ligue 1,Nimes,Monaco,1,1,3,1,3.15,3.15,1.62,X/1,1.48,1.9,4807,3215270
+2020-02-01,17:30,Almanya,Bundesliga,Mainz 05,Bayern Münih,1,3,1,3,8.5,5.1,1.06,2/2,1.12,3.2,13796,3225764
+2020-02-01,17:30,Almanya,Bundesliga,Borussia Dortmund,Union Berlin,2,0,5,0,1.15,4.3,6.5,1/1,1.25,2.55,13821,3225759
+2020-02-01,17:30,Almanya,Bundesliga,Augsburg,Werder Bremen,0,1,2,1,1.85,3.0,2.65,2/1,1.42,2.0,13905,3225765
+2020-02-01,17:30,Almanya,Bundesliga,Fortuna Düsseldorf,Eintracht Frankfurt,0,0,1,1,2.8,3.0,1.8,X/X,1.52,1.85,13921,3225762
+2020-02-01,17:30,Almanya,Bundesliga,Hoffenheim,Bayer Leverkusen,1,1,2,1,2.55,3.25,1.85,X/1,1.28,2.4,14053,3225761
+2020-02-01,20:30,Almanya,Bundesliga,RB Leipzig,Mönchengladbach,0,2,2,2,1.38,3.5,4.0,2/X,1.3,2.3,13957,3225760
+2020-02-01,20:30,Hollanda,Eredivisie,ADO Den Haag,Vitesse,0,0,0,0,3.0,3.1,1.7,X/X,1.5,1.9,26937,3216217
+2020-02-01,21:45,Hollanda,Eredivisie,Twente,Sparta Rotterdam,0,0,2,0,1.95,2.85,2.55,X/1,1.62,1.7,26740,3216219
+2020-02-01,21:45,Hollanda,Eredivisie,Feyenoord,Emmen,1,0,3,0,1.2,4.25,6.0,1/1,1.25,2.5,26822,3216218
+2020-02-01,22:45,Hollanda,Eredivisie,PEC Zwolle,Groningen,1,0,1,0,2.15,2.8,2.35,1/1,1.7,1.65,26887,3216220
+2020-02-01,00:15,Portekiz,Premier Lig,Rio Ave,Famalicao,0,2,2,2,1.7,2.9,3.2,2/X,1.67,1.65,10111,3267872
+2020-02-01,18:30,Portekiz,Premier Lig,Portimonense,Tondela,0,1,0,1,1.8,2.7,3.1,2/2,1.85,1.5,10119,3267880
+2020-02-01,21:00,Portekiz,Premier Lig,Vitoria Setubal,Porto,0,2,0,4,5.75,3.2,1.3,2/2,1.75,1.6,10115,3267876
+2020-02-01,15:25,Suudi Arabistan,Pro Lig,Al Adalah,Al Ahli Jeddah,1,1,1,1,3.75,3.4,1.45,X/X,1.35,2.15,53717,3352600
+2020-02-01,18:15,Suudi Arabistan,Pro Lig,Al Shabab Riyadh,Al Fateh,0,1,2,1,1.5,3.0,4.0,2/1,1.67,1.65,53714,3352601
+2020-02-01,20:15,Suudi Arabistan,Pro Lig,Al Fayha,Al Faisaly,1,1,2,1,2.65,2.8,1.95,X/1,1.62,1.7,53720,3352602
+2020-02-01,20:00,Belçika,Pro Lig,Genk,Sporting Charleroi,1,0,1,0,1.9,2.8,2.7,1/1,1.7,1.75,26266,3234054
+2020-02-01,22:00,Belçika,Pro Lig,KV Oostende,St. Truidense,0,0,1,0,2.0,2.9,2.45,X/1,1.55,2.0,26231,3234057
+2020-02-01,22:00,Belçika,Pro Lig,AS Eupen,Cercle Brugge,1,0,1,0,2.25,2.75,2.25,1/1,1.75,1.7,26259,3234056
+2020-02-01,22:30,Belçika,Pro Lig,Mechelen,Gent,0,1,0,3,2.95,3.1,1.7,2/2,1.55,1.95,26327,3234059
+2020-02-01,15:30,İngiltere,Championship,Hull City,Brentford,1,2,1,5,3.75,3.0,1.55,2/2,1.7,1.65,25300,3219097
+2020-02-01,18:00,İngiltere,Championship,Charlton Athletic,Barnsley,2,0,2,1,2.25,2.85,2.15,1/1,1.55,1.8,25215,3219094
+2020-02-01,18:00,İngiltere,Championship,Birmingham,Nottingham Forest,1,1,2,1,2.25,2.65,2.35,X/1,1.85,1.5,25259,3219092
+2020-02-01,18:00,İngiltere,Championship,Middlesbrough,Blackburn Rovers,0,0,1,1,2.05,2.7,2.55,X/X,1.8,1.55,25363,3219099
+2020-02-01,18:00,İngiltere,Championship,Preston North End,Swansea City,1,1,1,1,1.75,2.85,3.0,X/X,1.7,1.65,25391,3219100
+2020-02-01,18:00,İngiltere,Championship,Fulham,Huddersfield Town,3,2,3,2,1.45,3.1,4.4,1/1,1.7,1.65,25454,3219096
+2020-02-01,18:00,İngiltere,Championship,Leeds United,Wigan Athletic,0,0,0,1,1.2,3.75,6.25,X/2,1.45,1.95,25463,3219098
+2020-02-01,18:00,İngiltere,Championship,Queens Park Rangers,Bristol City,0,1,0,1,1.75,3.0,2.85,2/2,1.45,1.95,25521,3219101
+2020-02-01,18:00,İngiltere,Championship,West Bromwich,Luton Town,1,0,2,0,1.25,3.75,5.75,1/1,1.4,2.1,25548,3219103
+2020-02-01,18:00,İngiltere,Championship,Sheffield Wednesday,Millwall,0,0,0,0,1.95,2.55,2.9,X/X,2.05,1.4,25593,3219102
+2020-02-01,18:00,İspanya,2.Lig,Extremadura UD,Lugo,1,0,1,0,1.62,2.6,3.9,1/1,2.1,1.4,22768,3236886
+2020-02-01,20:15,İspanya,2.Lig,Deportivo La Coruna,Las Palmas,1,0,2,1,2.0,2.45,2.9,1/1,2.15,1.35,22700,3236884
+2020-02-01,20:15,İspanya,2.Lig,Ponferradina,Huesca,2,0,3,1,2.2,2.5,2.5,1/1,2.0,1.4,22845,3236890
+2020-02-01,23:00,İspanya,2.Lig,Elche,Malaga,1,0,2,0,2.1,2.35,2.85,1/1,2.25,1.3,22941,3236885
+2020-02-01,17:00,İtalya,Serie B,Spezia,Pordenone Calcio,0,0,1,0,1.85,2.6,3.0,X/1,1.9,1.45,23648,3294076
+2020-02-01,17:00,İtalya,Serie B,Trapani,Cittadella,0,1,0,3,2.05,2.6,2.7,2/2,1.85,1.5,23739,3294071
+2020-02-01,17:00,İtalya,Serie B,Frosinone,Virtus Entella,0,0,1,0,1.5,2.85,4.5,X/1,1.95,1.45,23740,3294079
+2020-02-01,17:00,İtalya,Serie B,Livorno,Ascoli,0,1,0,3,2.0,2.65,2.7,2/2,1.8,1.55,23770,3294070
+2020-02-01,20:00,İtalya,Serie B,Empoli,Crotone,2,1,3,1,2.05,2.6,2.65,1/1,1.65,1.7,23731,3294073
+2020-02-01,17:30,Fransa,Ligue 2,Sochaux,Lorient,0,2,0,4,2.85,2.5,2.0,2/2,2.2,1.35,25750,3216941
+2020-02-01,15:00,Almanya,2. Bundesliga,Hannover 96,Wehen Wiesbaden,0,1,2,2,1.5,3.1,4.0,2/X,1.55,1.8,971,3226065
+2020-02-01,15:00,Almanya,2. Bundesliga,St. Pauli,Stuttgart,0,0,1,1,2.95,2.95,1.75,X/X,1.5,1.85,975,3226069
+2020-02-01,15:00,Almanya,2. Bundesliga,Karlsruher SC,Holstein Kiel,0,2,0,2,2.6,2.9,1.9,2/2,1.55,1.85,979,3226073
+2020-02-01,18:00,İskoçya,Premiership,Rangers,Aberdeen,0,0,0,0,1.2,3.75,6.75,X/X,1.5,1.85,41161,3221707
+2020-02-01,18:00,İskoçya,Premiership,St. Johnstone,Hearts,1,2,3,3,2.4,2.6,2.25,2/X,2.0,1.45,41171,3221708
+2020-02-01,18:00,İskoçya,Premiership,Kilmarnock,Ross County,0,1,3,1,1.6,2.85,3.75,2/1,1.85,1.5,41184,3221705
+2020-02-01,18:00,İskoçya,Premiership,Livingston,Motherwell,0,0,1,0,2.0,2.65,2.65,X/1,1.85,1.5,41186,3221706
+2020-02-01,18:00,İskoçya,Premiership,Hibernian,St. Mirren,2,2,2,2,1.6,2.95,3.6,X/X,1.75,1.6,41215,3221704
+2020-02-01,18:15,Yunanistan,Süper Lig,OFI,AE Larissa,0,0,0,0,1.55,2.85,4.0,X/X,1.9,1.5,41052,3235256
+2020-02-01,18:15,Yunanistan,Süper Lig,Volos NFC,Lamia,0,0,1,0,2.0,2.5,2.85,X/1,2.25,1.35,41081,3235254
+2020-02-01,20:30,Yunanistan,Süper Lig,Olympiakos,Xanthi,2,0,3,1,1.05,4.75,12.5,1/1,1.3,2.35,41066,3235255
+2020-02-01,21:00,İsviçre,Süper Lig,Luzern,Young Boys,0,0,2,0,3.6,3.2,1.5,X/1,1.45,2.0,52835,3218570
+2020-02-01,21:00,İsviçre,Süper Lig,Lugano,Neuchatel Xamax,1,1,1,1,1.55,3.0,3.6,X/X,1.67,1.65,52836,3218569
+2020-02-01,14:00,Romanya,1.Lig,Academica Clinceni,Voluntari,1,1,1,2,2.15,2.7,2.45,X/2,1.75,1.55,12141,3233841
+2020-02-01,16:00,Romanya,1.Lig,Hermannstadt,Sepsi,0,1,2,2,2.2,2.4,2.6,2/X,2.35,1.3,12158,3233845
+2020-02-01,21:00,Romanya,1.Lig,Dinamo Bucarest,Astra Giurgiu,0,0,2,0,2.0,2.7,2.65,X/1,1.8,1.55,12053,3233842
+2020-02-01,09:00,Avustralya,A-Lig,Newcastle Jets,Western United,0,0,0,0,1.65,3.1,3.1,X/X,1.45,1.95,52656,3304100
+2020-02-01,11:30,Avustralya,A-Lig,Adelaide United,Melbourne City,3,1,3,1,2.2,3.0,2.15,1/1,1.4,2.0,52658,3304101
+2020-02-01,13:45,Avustralya,A-Lig,Perth Glory,Melbourne Victory,1,1,2,2,1.7,2.95,3.0,X/X,1.6,1.75,52676,3304102
+2020-02-01,13:30,Türkiye,2.Lig Kırmızı Grup,Ankara Demirspor,Uşak Spor A.Ş.,1,0,2,0,1.15,3.75,6.5,1/1,1.4,1.7,47325,3281149
+2020-02-01,13:30,Türkiye,2.Lig Kırmızı Grup,Eyüpspor,Kardemir Karabükspor,1,1,2,1,1.05,4.5,8.5,X/1,1.4,1.7,47431,3281154
+2020-02-01,13:30,Türkiye,3.Lig 1.Grup,Bucaspor 1928 ,Erzincanspor,1,0,3,3,2.15,2.45,2.35,1/X,1.7,1.4,46109,3281445
+2020-02-01,13:30,Türkiye,3.Lig 1.Grup,Silivrispor,68 Aksaray Belediyespor,0,0,1,1,2.7,2.6,1.85,X/X,1.65,1.45,46141,3281448
+2020-02-01,13:30,Türkiye,3.Lig 1.Grup,Çankaya SK,Şile Yıldızspor,1,1,2,2,1.62,2.65,3.3,X/X,1.75,1.35,46152,3281449
+2020-02-01,13:30,Türkiye,3.Lig 2.Grup,Turgutluspor,Kocaelispor,0,0,2,0,3.2,2.95,1.55,X/1,1.5,1.6,47458,3281730
+2020-02-01,16:00,CAF Şampiyonlar Ligi,Grup A,TP Mazembe,ZESCO United,1,1,3,1,1.35,3.3,5.25,X/1,1.7,1.62,52884,3334346
+2020-02-01,16:00,CAF Şampiyonlar Ligi,Grup A,1 De Agosto,Zamalek,0,0,0,0,2.0,2.6,2.75,X/X,2.0,1.45,52887,3334347
+2020-02-01,22:00,CAF Şampiyonlar Ligi,Grup B,Etoile Du Sahel,Platinum,0,0,2,0,1.08,4.25,12.5,X/1,1.45,1.95,52888,3334358
+2020-02-01,22:00,CAF Şampiyonlar Ligi,Grup B,Al Hilal Omdurman,Al Ahly,0,0,1,1,2.95,2.25,2.15,X/X,2.65,1.2,52889,3334359
+2020-02-01,16:00,CAF Şampiyonlar Ligi,Grup C,Mamelodi Sundowns,Wydad Casablanca,1,0,1,0,1.95,2.6,2.85,1/1,1.95,1.45,52895,3334371
+2020-02-01,16:00,CAF Şampiyonlar Ligi,Grup C,USM Alger,Petro De Luanda,1,0,2,2,1.4,3.0,4.75,1/X,2.0,1.4,52897,3334370
+2020-02-01,19:00,CAF Şampiyonlar Ligi,Grup D,Raja Casablanca,Vita Club,1,0,1,0,1.35,3.1,5.75,1/1,1.85,1.55,52900,3334382
+2020-02-01,19:00,CAF Şampiyonlar Ligi,Grup D,JS Kabylie,ES Tunis,0,0,1,0,2.0,2.5,2.8,X/1,2.15,1.35,52905,3334383
+2020-02-01,22:30,Brezilya,Paulista A1,Oeste,Ferroviaria,1,2,1,5,2.4,2.55,2.3,2/2,2.0,1.4,53004,3355351
+2020-02-01,04:00,Meksika,Liga MX Clausura,Atletico San Luis,Guadalajara,0,2,2,2,2.15,2.6,2.5,2/X,2.0,1.45,52646,3350459
+2020-02-01,06:00,Meksika,Liga MX Clausura,Atlas,Tijuana,1,0,2,1,2.2,2.6,2.45,1/1,1.95,1.45,52649,3350461
+2020-02-01,14:00,Azerbaycan,Premier Lig,Zira,Sabah,1,0,2,0,1.9,2.7,2.8,1/1,1.9,1.5,52770,3326536
+2020-02-01,16:30,Azerbaycan,Premier Lig,Neftçi PFK,Sumqayıt,0,1,1,1,1.25,3.4,6.25,2/X,1.75,1.6,52771,3326535
+2020-02-01,18:00,İngiltere,1.Lig,Bolton Wanderers,Tranmere Rovers,1,0,2,0,2.25,2.7,2.25,1/1,1.75,1.6,13062,3219657
+2020-02-01,18:00,İngiltere,1.Lig,Bristol Rovers,Coventry,1,2,1,2,3.5,2.8,1.65,2/2,1.9,1.5,13115,3219658
+2020-02-01,18:00,İngiltere,1.Lig,Rotherham United,Burton Albion,1,1,3,2,1.55,3.1,3.6,X/1,1.6,1.75,13119,3219666
+2020-02-01,18:00,İngiltere,1.Lig,Milton Keynes Dons,Wycombe Wanderers,0,0,2,0,2.0,2.7,2.65,X/1,1.75,1.6,13248,3219662
+2020-02-01,18:00,İngiltere,1.Lig,Accrington Stanley,AFC Wimbledon,2,0,2,1,1.45,3.2,4.0,1/1,1.6,1.7,13275,3219656
+2020-02-01,18:00,İngiltere,1.Lig,Fleetwood Town,Doncaster Rovers,1,0,2,1,2.0,2.65,2.7,1/1,1.9,1.5,13279,3219659
+2020-02-01,18:00,İngiltere,1.Lig,Southend United,Lincoln City,0,0,2,1,3.6,2.95,1.6,X/1,1.75,1.6,13280,3219667
+2020-02-01,18:00,İngiltere,1.Lig,Rochdale,Shrewsbury,0,0,1,0,2.4,2.65,2.2,X/1,1.85,1.55,13333,3219665
+2020-02-01,18:00,İngiltere,1.Lig,Portsmouth,Sunderland,1,0,2,0,2.05,2.6,2.65,1/1,1.95,1.45,13393,3219664
+2020-02-01,18:00,İngiltere,1.Lig,Oxford United,Blackpool,2,1,2,1,1.65,2.9,3.4,1/1,1.75,1.6,13394,3219663
+2020-02-01,18:00,İngiltere,1.Lig,Ipswich Town,Peterborough United,0,2,1,4,2.0,2.75,2.55,2/2,1.75,1.6,13426,3219661
+2020-02-01,14:00,Portekiz,2.Lig,Farense,Estoril,0,1,0,2,1.8,2.65,3.1,2/2,1.95,1.45,52984,3294385
+2020-02-01,18:00,Portekiz,2.Lig,Mafra,Chaves,1,0,1,0,2.4,2.65,2.2,1/1,1.85,1.5,52979,3294384
+2020-02-01,20:15,Portekiz,2.Lig,Penafiel,Casa Pia,1,1,1,1,1.45,3.0,4.25,X/X,1.75,1.55,52976,3294392
+2020-02-01,16:00,Almanya,3. Lig,Meppen,Chemnitzer FC,1,0,1,2,1.55,3.2,3.4,1/2,1.45,2.0,1269,3234934
+2020-02-01,16:00,Almanya,3. Lig,Unterhaching,Uerdingen,1,0,1,0,1.75,2.8,3.2,1/1,1.75,1.6,1270,3234935
+2020-02-01,16:00,Almanya,3. Lig,Ingolstadt,Kaiserslautern,0,0,2,1,1.95,2.9,2.55,X/1,1.55,1.8,1272,3234937
+2020-02-01,16:00,Almanya,3. Lig,Preussen Münster,MSV Duisburg,1,2,1,4,2.85,2.95,1.8,2/2,1.55,1.8,1273,3234938
+2020-02-01,16:00,Almanya,3. Lig,Braunschweig,Carl Zeiss Jena,0,1,1,1,1.55,3.1,3.6,2/X,1.55,1.8,1274,3234939
+2020-02-01,16:00,Almanya,3. Lig,Bayern München II,Hansa Rostock,1,0,1,0,2.0,2.9,2.45,1/1,1.5,1.9,1278,3234943
+2020-02-01,22:45,İtalya,Serie C Grup A,Monza,Lecco,3,0,4,0,1.2,3.5,7.0,1/1,1.7,1.62,38156,3305012
+2020-02-01,22:45,İtalya,Serie C Grup B,Imolese,Ravenna,0,1,1,1,1.95,2.55,2.85,2/X,2.1,1.4,38219,3305396
+2020-02-01,22:45,İtalya,Serie C Grup C,Paganese,Cavese,0,0,0,0,2.2,2.6,2.4,X/X,1.9,1.5,38686,3305770
+2020-02-01,22:00,Fransa,Ligue 3,Pau,Beziers,1,0,7,0,1.7,2.65,3.4,1/1,2.0,1.45,40845,3272396
+2020-02-01,17:00,Hırvatistan,1.HNL,Lokomotiva Zagreb,Rijeka,1,0,2,1,2.65,2.95,1.9,1/1,1.55,1.8,26459,3214629
+2020-02-01,19:30,Hırvatistan,1.HNL,Slaven Belupo,Dinamo Zagreb,0,1,0,2,7.25,3.5,1.2,2/2,1.7,1.6,26346,3214630
+2020-02-01,17:00,Fas,Botola Pro,Olympique Khouribga,Moghreb Tetouan,1,2,2,2,2.2,2.25,2.85,2/X,2.7,1.2,57000,3307257
+2020-02-01,21:00,Fas,Botola Pro,Difaa El Jadida,Youssoufia Berrechid,1,0,2,1,1.9,2.5,3.1,1/1,2.2,1.35,56999,3307262
+2020-02-01,20:15,Galler,Lig Kupası Final,Connahs Quay,STM Sports,2,0,3,0,1.02,5.25,12.0,1/1,1.12,3.2,52833,3343384
+2020-02-01,19:00,Macaristan,NB I,Diosgyor,Kaposvari Rakoczi,2,0,2,0,1.4,3.3,4.4,1/1,1.62,1.7,52802,3267146
+2020-02-01,19:00,Macaristan,NB I,Budapest Honved,Mezokövesd-Zsory,1,1,1,2,2.15,2.6,2.55,X/2,1.95,1.45,52803,3267144
+2020-02-01,19:00,Macaristan,NB I,Kisvarda,Ferencvaros,1,1,1,2,4.5,3.1,1.45,X/2,1.8,1.55,52804,3267143
+2020-02-01,19:00,Macaristan,NB I,Paksi SE,Zalaegerszegi TE,1,0,2,0,2.1,2.8,2.4,1/1,1.65,1.67,52805,3267147
+2020-02-01,19:00,Macaristan,NB I,Puskas FC,Debrecen,0,0,0,0,1.8,2.95,2.8,X/X,1.55,1.8,52806,3267148
+2020-02-01,21:30,Macaristan,NB I,Ujpest,MOL Fehervar,0,0,0,1,2.5,2.7,2.1,X/2,1.75,1.6,52846,3267145
+2020-02-01,17:00,Cezayir,1.Lig,AS Ain Mlila,MC Alger,0,0,1,0,2.25,2.45,2.5,X/1,2.15,1.35,52793,3348581
+2020-02-01,18:00,Cezayir,1.Lig,CS Constantine,JS Saoura,0,2,2,2,1.6,2.65,4.0,2/X,2.2,1.35,52795,3348580
+2020-02-01,19:45,Cezayir,1.Lig,ASO Chlef,MC Magra,0,0,0,0,1.45,2.8,5.25,X/X,2.3,1.3,52796,3348577
+2020-02-01,20:45,Cezayir,1.Lig,USM Bel Abbes,MC Oran,1,1,1,2,1.75,2.55,3.4,X/2,2.1,1.35,52797,3348579
+2020-02-01,16:15,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Nasr,Ajman,0,1,0,1,1.35,3.4,4.75,2/2,1.6,1.75,56087,3362108
+2020-02-01,16:15,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Baniyas SC,Al Dhafra,1,0,1,0,1.85,2.8,2.8,1/1,1.7,1.62,56090,3362107
+2020-02-01,19:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Ain,Al Wasl Dubai,2,0,5,0,1.45,3.4,3.6,1/1,1.3,2.3,56085,3362109
+2020-02-01,16:35,Katar,Yıldızlar Ligi,Al Sadd,Al Sailiya,1,0,3,0,1.15,4.5,6.5,1/1,1.18,2.85,52769,3348534
+2020-02-01,18:45,Katar,Yıldızlar Ligi,Al Rayyan,Al Duhail SC,0,0,1,0,3.4,3.4,1.5,X/1,1.35,2.15,52808,3348535
+2020-02-01,18:00,İngiltere,2.Lig,Cambridge United,Colchester,0,0,2,1,2.9,2.7,1.9,X/1,1.9,1.5,36438,3220208
+2020-02-01,18:00,İngiltere,2.Lig,Port Vale,Salford City,0,0,1,1,2.4,2.7,2.15,X/X,1.75,1.6,36464,3220216
+2020-02-01,18:00,İngiltere,2.Lig,Cheltenham Town,Morecambe,2,0,2,1,1.55,2.95,3.9,1/1,1.7,1.6,36489,3220209
+2020-02-01,18:00,İngiltere,2.Lig,Macclesfield Town,Northampton Town,0,0,0,1,2.7,2.7,1.95,X/2,1.8,1.55,36527,3220212
+2020-02-01,18:00,İngiltere,2.Lig,Crawley Town,Scunthorpe United,3,0,3,1,2.0,2.85,2.5,1/1,1.6,1.75,36571,3220210
+2020-02-01,18:00,İngiltere,2.Lig,Stevenage,Leyton Orient,0,1,0,3,2.25,2.7,2.3,2/2,1.8,1.55,36582,3220217
+2020-02-01,18:00,İngiltere,2.Lig,Mansfield Town,Carlisle United,0,0,2,2,1.62,2.9,3.5,X/X,1.67,1.67,36600,3220213
+2020-02-01,18:00,İngiltere,2.Lig,Grimsby Town,Forest Green Rovers,1,1,2,2,2.55,2.6,2.1,X/X,1.9,1.45,36613,3220211
+2020-02-01,18:00,İngiltere,2.Lig,Plymouth Argyle,Newport County,1,0,1,0,1.75,2.8,3.1,1/1,1.7,1.65,36652,3220215
+2020-02-01,18:00,İngiltere,2.Lig,Swindon Town,Exeter City,2,1,2,1,1.8,2.8,3.0,1/1,1.8,1.55,36700,3220218
+2020-02-01,18:00,İngiltere,2.Lig,Walsall,Crewe Alexandra,1,0,1,2,2.65,2.9,1.9,1/2,1.55,1.8,36752,3220219
+2020-02-01,18:30,İngiltere,2.Lig,Oldham Athletic,Bradford City,3,0,3,0,2.2,2.6,2.45,1/1,1.95,1.45,36750,3220214
+2020-02-01,19:30,İsviçre,Challenge Lig,Wil 1900,Stade Ouchy,0,1,1,2,2.2,2.8,2.25,2/2,1.6,1.75,52816,3223939
+2020-02-01,02:00,Peru,Premier Lig Apertura,Melgar,Universitario,1,1,1,2,1.45,3.1,4.4,X/2,1.7,1.62,55735,3354366
+2020-02-01,04:30,Peru,Premier Lig Apertura,Alianza Lima,Alianza Universidad,1,1,2,3,1.4,3.2,4.6,X/2,1.6,1.75,55742,3354370
+2020-02-01,23:00,Peru,Premier Lig Apertura,UTC Cajamarca,Sporting Cristal,2,1,2,1,2.0,2.8,2.55,1/1,1.7,1.65,55736,3354368
+2020-02-01,03:00,Şili,Premier Lig,Union La Calera,Union Espanola,1,0,1,0,1.95,2.75,2.65,1/1,1.7,1.62,54273,3362205
+2020-02-01,18:00,Şili,Premier Lig,Universidad Concepcion,Santiago Wanderers,0,1,0,2,2.0,2.7,2.65,2/2,1.8,1.55,54262,3362206
+2020-02-01,23:30,Şili,Premier Lig,Universidad Chile,Curico Unido,2,1,5,1,1.5,3.2,3.75,1/1,1.5,1.85,54257,3362208
+2020-02-01,23:30,Şili,Premier Lig,Palestino,Huachipato,1,0,1,0,1.67,3.0,3.1,1/1,1.55,1.85,54268,3362207
+2020-02-01,18:00,İskoçya,Championship,Greenock Morton,Dundee FC,1,1,1,1,2.6,2.8,1.95,X/X,1.7,1.62,25911,3221137
+2020-02-01,18:00,İskoçya,Championship,Queen Of The South,Dunfermline Athletic,1,2,2,3,2.55,2.65,2.05,2/2,1.9,1.5,25916,3221139
+2020-02-01,18:00,İskoçya,Championship,Dundee United,Arbroath,0,1,0,1,1.35,3.2,5.0,2/2,1.7,1.65,25917,3221135
+2020-02-01,18:00,İskoçya,Championship,Inverness CT,Alloa Athletic,0,1,1,1,1.25,3.75,5.75,2/X,1.4,2.05,25993,3221136
+2020-02-01,00:00,Paraguay,Profesyonel Lig Apertura,Sportivo Luqueno,Guairena,0,1,1,1,2.25,2.7,2.3,2/X,1.8,1.55,52823,3346471
+2020-02-01,02:15,Paraguay,Profesyonel Lig Apertura,Cerro Porteno,Sol De America,1,0,4,1,1.45,3.1,4.25,1/1,1.65,1.67,52819,3346470
+2020-02-01,16:30,Kuzey İrlanda,Kupa 6.Tur,Knockbreda,Ballinamallard United,0,1,2,5,4.25,3.6,1.35,2/2,1.3,2.35,53122,3357496
+2020-02-01,16:30,Kuzey İrlanda,Kupa 6.Tur,Queens University,Glentoran FC,2,2,2,3,5.0,4.0,1.25,X/2,1.3,2.35,53125,3357497
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Cliftonville,Rathfriland Rangers,1,0,3,1,1.02,5.75,10.0,1/1,1.1,3.4,53119,3357493
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Warrenpoint Town,Ballymena United,0,0,1,2,2.9,3.1,1.75,X/2,1.45,2.0,53120,3357498
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Coleraine FC,Banbridge Town,1,0,3,0,1.02,5.25,12.0,1/1,1.15,3.0,53121,3357494
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Dungannon Swifts,Newry City AFC,1,1,2,2,1.6,3.2,3.25,X/X,1.45,2.0,53123,3357495
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Carrick Rangers,Crusaders FC,1,3,1,5,5.25,3.75,1.25,2/2,1.35,2.15,53124,3357492
+2020-02-01,18:00,Kuzey İrlanda,Kupa 6.Tur,Ballyclare Comrades,Larne FC,0,0,0,0,7.0,4.4,1.15,X/X,1.4,2.05,53126,3357491
+2020-02-01,16:30,Güney Afrika,PSL,Golden Arrows,SuperSport United,0,0,1,0,2.55,2.55,2.15,X/1,2.1,1.45,18822,3266577
+2020-02-01,19:00,Güney Afrika,PSL,Chippa United,Orlando Pirates,1,2,1,2,3.75,2.75,1.6,2/2,2.05,1.45,18823,3266578
+2020-02-01,21:15,Güney Afrika,PSL,Highlands Park,Baroka,0,0,1,0,1.75,2.65,3.4,X/1,2.2,1.4,18761,3266580
+2020-02-01,04:00,Meksika,Ascenso MX Clausura,Mineros de Zacatecas,Venados,1,0,4,0,1.5,2.85,4.4,1/1,2.0,1.45,54738,3361830
+2020-02-01,04:00,Meksika,Ascenso MX Clausura,Atlante,Dorados De Sinaloa,0,0,2,1,1.5,2.85,4.4,X/1,2.0,1.4,54739,3361829
+2020-02-01,03:10,Arjantin,Süper Lig,Huracan,Gimnasia La Plata,1,1,1,1,2.65,2.45,2.15,X/X,2.4,1.35,19333,3271044
+2020-02-01,23:35,Arjantin,Süper Lig,Independiente,Rosario Central,3,0,5,0,1.6,2.75,3.75,1/1,2.05,1.5,19361,3271047
+2020-02-01,18:00,İngiltere,Ulusal Lig,Wrexham,Dagenham & Redbridge,0,0,0,0,1.85,2.75,2.95,X/X,1.8,1.55,36892,3236108
+2020-02-01,18:00,İngiltere,Ulusal Lig,Eastleigh,Woking,2,0,2,0,2.0,2.8,2.5,1/1,1.67,1.65,36894,3236102
+2020-02-01,18:00,İngiltere,Ulusal Lig,Barrow,Torquay United,0,0,2,1,1.35,3.5,4.4,X/1,1.45,1.95,36945,3236101
+2020-02-01,18:00,İngiltere,Ulusal Lig,Stockport County,Dover Athletic,0,0,0,2,1.9,2.8,2.75,X/2,1.67,1.65,36973,3236107
+2020-02-01,18:00,İngiltere,Ulusal Lig,Yeovil,Chorley,0,1,1,1,1.3,3.4,5.25,2/X,1.6,1.75,36988,3236109
+2020-02-01,18:00,İngiltere,Ulusal Lig,Halifax Town,Bromley,2,1,2,1,2.4,2.75,2.15,1/1,1.65,1.67,37006,3236104
+2020-02-01,18:00,İngiltere,Ulusal Lig,Solihull Moors,Maidenhead United,0,0,0,2,1.4,3.1,4.75,X/2,1.8,1.55,37024,3236106
+2020-02-01,18:00,İngiltere,Ulusal Lig,Aldershot Town,Harrogate Town,1,0,1,1,2.8,2.8,1.85,1/X,1.75,1.6,37045,3236099
+2020-02-01,18:00,İngiltere,Ulusal Lig,AFC Fylde,Boreham Wood,1,1,1,2,2.2,2.85,2.25,X/2,1.7,1.65,37055,3236098
+2020-02-01,18:00,İngiltere,Ulusal Lig,Barnet,Hartlepool United,0,0,2,1,2.05,2.7,2.55,X/1,1.75,1.6,37063,3236100
+2020-02-01,18:00,İngiltere,Ulusal Lig,Ebbsfleet United,Sutton United,1,0,1,1,3.0,2.75,1.8,1/X,1.85,1.5,37069,3236103
+2020-02-01,20:20,İngiltere,Ulusal Lig,Notts County,Chesterfield,0,0,3,0,1.75,2.8,3.1,X/1,1.75,1.55,36944,3236105
+2020-02-01,16:00,Almanya,Bölgesel Lig Batı,Alemannia Aachen,Borussia Dortmund II,2,2,3,3,1.8,3.0,2.8,X/X,1.5,1.9,52759,3265406
+2020-02-01,16:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Essen,Rödinghausen,0,1,0,2,1.8,2.9,2.95,2/2,1.65,1.7,52763,3265403
+2020-02-01,16:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,Homberg,1,1,3,1,1.6,3.0,3.4,X/1,1.62,1.7,52764,3265405
+2020-02-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Lokomotive Leipzig,Viktoria Berlin,0,0,0,0,1.6,2.9,3.75,X/X,1.85,1.5,51129,3271311
+2020-02-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Altglienicke,Optik Rathenow,2,0,3,0,1.2,3.75,6.0,1/1,1.4,2.05,52919,3271315
+2020-02-01,18:00,İskoçya,1.Lig,East Fife,Dumbarton,2,1,4,2,1.5,3.25,3.75,1/1,1.5,1.9,52781,3221316
+2020-02-01,18:00,İskoçya,1.Lig,Stranraer,Falkirk,0,1,1,1,6.25,3.75,1.2,2/X,1.5,1.9,52782,3221319
+2020-02-01,18:00,İskoçya,1.Lig,Airdrieonians,Raith Rovers,0,1,0,1,2.2,2.9,2.25,2/2,1.55,1.8,52783,3221315
+2020-02-01,18:00,İskoçya,1.Lig,Montrose,Peterhead,3,1,4,3,1.65,3.1,3.1,1/1,1.55,1.8,52784,3221318
+2020-02-01,18:00,İskoçya,1.Lig,Forfar Athletic,Clyde,1,0,2,1,2.95,3.1,1.7,1/1,1.5,1.85,52785,3221317
+2020-02-01,18:00,İskoçya,2.Lig,Annan Athletic,Stenhousemuir,0,3,0,3,1.9,3.1,2.45,2/2,1.45,2.0,52786,3221496
+2020-02-01,18:00,İskoçya,2.Lig,Brechin City,Elgin City,1,0,1,2,3.5,3.5,1.5,1/2,1.35,2.15,52787,3221497
+2020-02-01,18:00,İskoçya,2.Lig,Queens Park,Cowdenbeath,1,0,1,0,1.85,2.7,3.0,1/1,1.85,1.5,52788,3221499
+2020-02-01,18:00,İskoçya,2.Lig,Edinburgh City,Stirling Albion,0,0,0,1,1.65,2.85,3.4,X/2,1.7,1.6,52789,3221498
+2020-02-01,18:00,İskoçya,2.Lig,Albion Rovers,Cove Rangers,0,1,2,2,6.25,4.25,1.18,2/X,1.25,2.45,52790,3221495
+2020-02-01,22:00,Bolivya,Premier Lig Apertura,Always Ready,The Strongest,2,0,4,1,1.95,3.2,2.35,1/1,1.25,2.5,58766,3361877
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Spennymoor Town,0,2,1,2,3.5,3.1,1.55,2/2,1.5,1.85,37395,3309715
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Farsley AFC,0,1,0,1,1.3,3.4,5.5,2/2,1.67,1.65,37398,3309712
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Blyth Spartans,Boston United,0,0,0,1,4.4,3.3,1.4,X/2,1.55,1.8,37399,3309711
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Telford United,Altrincham,1,0,2,2,2.8,2.9,1.8,1/X,1.62,1.7,37417,3309709
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Hereford FC,1,0,2,0,1.75,2.9,2.95,1/1,1.6,1.75,37421,3309710
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Bradford Park Avenue,1,1,3,3,1.45,3.2,4.0,X/X,1.5,1.85,37467,3309718
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Gateshead,Leamington,3,1,4,2,1.55,3.0,3.6,1/1,1.65,1.7,37468,3309714
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Darlington 1883,Guiseley,0,1,0,3,1.9,2.7,2.85,2/2,1.7,1.65,37532,3309713
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Kings Lynn Town,Kidderminster Harriers,0,2,0,2,1.7,2.95,3.0,2/2,1.62,1.7,37550,3309717
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,York City,Chester,3,1,4,2,1.85,2.7,2.85,1/1,1.85,1.5,37643,3309719
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Kettering Town,Curzon Ashton,0,0,0,0,1.62,3.0,3.3,X/X,1.6,1.75,37647,3309716
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Dulwich Hamlet,Chelmsford City,2,1,5,3,2.1,2.8,2.4,1/1,1.6,1.7,37684,3310180
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Hampton & Richmond,Hungerford Town,3,1,7,1,1.5,3.2,3.9,1/1,1.6,1.75,37717,3310182
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Dorking Wanderers,Bath City,0,0,0,0,2.0,2.85,2.5,X/X,1.55,1.8,37751,3310179
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Concord Rangers,Havant & Waterlooville,0,0,0,0,2.75,2.95,1.8,X/X,1.5,1.9,37806,3310178
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,Oxford City,0,1,0,1,1.45,3.25,3.9,2/2,1.45,1.95,37819,3310183
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Weymouth,0,0,1,1,3.25,3.0,1.65,X/X,1.55,1.8,37858,3310176
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Welling United,0,1,1,2,1.95,2.9,2.55,2/2,1.55,1.8,37890,3310184
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Hemel Hempstead Town,1,1,1,1,2.05,2.8,2.45,X/X,1.62,1.7,37918,3310181
+2020-02-01,18:00,İngiltere,Ulusal Lig N / S Güney,Chippenham Town,Dartford,1,5,1,5,2.7,2.85,1.9,2/2,1.6,1.75,37919,3310177
+2020-02-01,14:00,Finlandiya,Suomen Kupası Grup A,Inter Turku,Honka,1,0,1,0,2.15,2.6,2.5,1/1,1.85,1.5,52677,3339301
+2020-02-01,14:30,Finlandiya,Suomen Kupası Grup A,HIFK Helsinki,HJK Helsinki,0,2,1,2,4.0,3.0,1.5,2/2,1.67,1.67,52678,3339302
+2020-02-01,15:00,Finlandiya,Suomen Kupası Grup B,SJK Seinajoki,Haka,1,2,1,3,1.75,2.9,3.0,2/2,1.65,1.7,52680,3339317
+2020-02-01,15:30,Finlandiya,Suomen Kupası Grup B,Ilves Tampere,RoPS,2,0,3,1,1.5,3.0,3.9,1/1,1.62,1.7,52695,3339318
+2020-02-01,18:00,İspanya,2.Lig B Grup 2,Real Sociedad II,Izarra,2,0,3,1,1.45,3.1,4.25,1/1,1.67,1.65,41524,3303107
+2020-02-01,18:30,İspanya,2.Lig B Grup 2,Osasuna II,Amorebieta,1,1,3,2,2.1,2.6,2.6,X/1,2.0,1.45,41657,3303100
+2020-02-01,19:00,İspanya,2.Lig B Grup 2,Salamanca,Athletic Bilbao II,1,1,1,1,2.45,2.7,2.1,X/X,1.75,1.6,41739,3303102
+2020-02-01,19:00,İspanya,2.Lig B Grup 3,Villarreal II,UE Llagostera,2,0,4,1,1.4,2.95,5.0,1/1,1.9,1.45,41944,3303481
+2020-02-01,21:00,İspanya,2.Lig B Grup 3,Espanyol II,Lleida Esportiu,0,1,2,2,1.85,2.55,3.2,2/X,2.0,1.4,41897,3303486
+2020-02-01,04:01,Yeni Zelanda,Premiership,Wellington Phoenix Res,Team Wellington,0,0,0,1,4.0,3.9,1.35,X/2,1.25,2.55,52648,3329568

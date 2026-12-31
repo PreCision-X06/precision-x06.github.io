@@ -1,0 +1,332 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2019-09-01,19:15,Türkiye,Süper Lig,Gençlerbirliği,Başakşehir FK,1,0,1,2,2.7,2.95,2.05,1/2,1.7,1.7,18120,3272597
+2019-09-01,19:15,Türkiye,Süper Lig,Sivasspor,Gaziantep FK,0,1,1,1,1.65,3.2,3.65,2/X,1.65,1.8,18121,3272599
+2019-09-01,21:45,Türkiye,Süper Lig,Fenerbahçe,Trabzonspor,1,1,1,1,1.5,3.65,3.85,X/X,1.35,2.35,18122,3272600
+2019-09-01,21:45,Türkiye,Süper Lig,Yeni Malatyaspor,Alanyaspor,0,3,2,3,2.9,3.0,1.9,2/2,1.65,1.75,18123,3272601
+2019-09-01,19:15,Türkiye,TFF 1. Lig,Fatih Karagümrük,Menemen FK,0,0,1,1,1.65,3.2,3.65,X/X,1.65,1.75,12526,3273083
+2019-09-01,19:15,Türkiye,TFF 1. Lig,Giresunspor,Hatayspor,1,0,2,2,2.95,3.2,1.8,1/X,1.65,1.8,12534,3273077
+2019-09-01,21:45,Türkiye,TFF 1. Lig,Eskişehirspor,Bursaspor,0,0,0,2,2.3,3.0,2.3,X/2,1.65,1.8,12530,3273079
+2019-09-01,21:45,Türkiye,TFF 1. Lig,Adana Demirspor,Keçiörengücü,0,0,0,0,1.58,3.4,3.75,X/X,1.65,1.8,12535,3273081
+2019-09-01,16:00,İngiltere,Premier Lig,Everton,Wolverhampton,2,1,3,2,1.85,2.8,3.35,1/1,2.0,1.5,8022,3212856
+2019-09-01,18:30,İngiltere,Premier Lig,Arsenal,Tottenham,1,2,2,2,2.25,3.1,2.3,2/X,1.42,2.2,8080,3212852
+2019-09-01,18:00,İspanya,LaLiga,Valencia,Mallorca,1,0,2,0,1.3,3.65,6.25,1/1,1.7,1.75,8077,3235362
+2019-09-01,20:00,İspanya,LaLiga,Espanyol,Granada,0,1,0,3,1.8,2.75,3.6,2/2,2.05,1.48,9147,3235357
+2019-09-01,20:00,İspanya,LaLiga,Atletico Madrid,Eibar,1,2,3,2,1.3,3.55,7.0,2/1,1.85,1.58,9148,3235355
+2019-09-01,22:00,İspanya,LaLiga,Villarreal,Real Madrid,1,1,2,2,3.1,3.45,1.7,X/X,1.3,2.5,8189,3235363
+2019-09-01,19:00,İtalya,Serie A,Lazio,Roma,0,1,1,1,1.8,3.1,3.05,2/X,1.45,2.1,8109,3278959
+2019-09-01,21:45,İtalya,Serie A,Udinese,Parma,1,1,1,3,1.75,3.0,3.45,X/2,1.8,1.65,8182,3278963
+2019-09-01,21:45,İtalya,Serie A,Genoa,Fiorentina,1,0,2,1,2.4,2.95,2.25,1/1,1.58,1.85,8184,3278957
+2019-09-01,21:45,İtalya,Serie A,Cagliari,Inter,0,1,1,2,4.5,3.35,1.48,2/2,1.65,1.8,8185,3278956
+2019-09-01,21:45,İtalya,Serie A,Lecce,Hellas Verona,0,0,0,1,1.85,2.95,3.15,X/2,1.75,1.65,8186,3278960
+2019-09-01,21:45,İtalya,Serie A,Atalanta,Torino,1,1,2,3,1.45,3.5,4.5,X/2,1.55,1.9,8187,3278954
+2019-09-01,21:45,İtalya,Serie A,Sassuolo,Sampdoria,3,0,4,1,1.95,3.05,2.75,1/1,1.58,1.9,8188,3278962
+2019-09-01,16:00,Fransa,Ligue 1,Rennes,Nice,1,0,1,2,1.6,3.05,4.1,1/2,1.85,1.58,4727,3215090
+2019-09-01,16:00,Fransa,Ligue 1,Reims,Lille,0,0,2,0,2.55,2.6,2.35,X/1,2.25,1.38,4760,3215089
+2019-09-01,18:00,Fransa,Ligue 1,RC Strasbourg,Monaco,1,2,2,2,2.2,2.8,2.6,2/X,1.85,1.58,4670,3215096
+2019-09-01,22:00,Fransa,Ligue 1,Marsilya,Saint-Etienne,1,0,1,0,1.65,3.1,3.6,1/1,1.7,1.7,4810,3215093
+2019-09-01,16:30,Almanya,Bundesliga,Werder Bremen,Augsburg,2,1,3,2,1.42,3.6,4.6,1/1,1.38,2.25,8043,3225611
+2019-09-01,19:00,Almanya,Bundesliga,Eintracht Frankfurt,Fortuna Düsseldorf,0,1,2,1,1.45,3.55,4.2,2/1,1.42,2.2,8097,3225610
+2019-09-01,13:15,Hollanda,Eredivisie,Twente,Utrecht,1,0,3,1,3.9,3.5,1.5,1/1,1.45,2.1,7971,3216077
+2019-09-01,15:30,Hollanda,Eredivisie,Sparta Rotterdam,Ajax,0,2,1,4,6.5,5.0,1.18,2/2,1.18,3.1,8008,3216078
+2019-09-01,17:45,Hollanda,Eredivisie,Willem II,Feyenoord,0,0,0,1,3.6,3.4,1.6,X/2,1.45,2.05,8007,3216079
+2019-09-01,17:45,Hollanda,Eredivisie,Vitesse,AZ Alkmaar,1,1,2,1,2.45,3.1,2.1,X/1,1.5,2.0,8073,3216080
+2019-09-01,21:00,Hollanda,Eredivisie,RKC Waalwijk,PSV Eindhoven,1,0,1,3,7.0,4.6,1.2,1/2,1.3,2.55,7658,3216074
+2019-09-01,18:00,Portekiz,Premier Lig,Tondela,Santa Clara,0,0,0,0,2.35,2.65,2.55,X/X,2.05,1.45,8129,3267743
+2019-09-01,20:30,Portekiz,Premier Lig,Porto,Vitoria Guimaraes,1,0,3,0,1.25,4.0,6.25,1/1,1.45,2.1,8127,3267744
+2019-09-01,23:00,Portekiz,Premier Lig,Sporting Braga,Benfica,0,1,0,4,3.3,3.25,1.7,2/2,1.55,1.95,8133,3267742
+2019-09-01,15:30,Belçika,Pro Lig,Club Brugge,Genk,1,0,1,1,1.45,3.6,4.25,1/X,1.45,2.15,8006,3233913
+2019-09-01,19:00,Belçika,Pro Lig,Anderlecht,Standard Liege,1,0,1,0,2.1,3.1,2.5,1/1,1.5,2.0,8096,3233914
+2019-09-01,21:00,Belçika,Pro Lig,Gent,Cercle Brugge,3,1,3,2,1.2,4.5,6.75,1/1,1.35,2.45,7544,3233911
+2019-09-01,21:00,Belçika,Pro Lig,SV Zulte Waregem,Royal Antwerp,2,0,2,0,2.4,3.2,2.15,1/1,1.5,2.05,8161,3233915
+2019-09-01,19:00,İspanya,2.Lig,Sporting Gijon,Albacete,0,0,2,0,1.6,2.95,4.4,X/1,2.0,1.5,12278,3236639
+2019-09-01,19:00,İspanya,2.Lig,Lugo,Alcorcon,1,2,2,4,2.45,2.6,2.45,2/2,2.2,1.4,12283,3236635
+2019-09-01,19:00,İspanya,2.Lig,Rayo Vallecano,Deportivo La Coruna,2,1,3,1,1.7,3.0,3.6,1/1,1.85,1.6,12311,3236638
+2019-09-01,20:00,İspanya,2.Lig,Girona,Malaga,1,0,1,0,1.75,2.75,3.9,1/1,2.2,1.4,12301,3236633
+2019-09-01,21:00,İspanya,2.Lig,Ponferradina,Tenerife,1,0,4,0,2.2,2.7,2.7,1/1,2.0,1.5,12316,3236637
+2019-09-01,22:00,İspanya,2.Lig,Cadiz,Extremadura UD,1,0,2,1,1.55,2.9,4.6,1/1,2.2,1.4,12276,3236631
+2019-09-01,19:00,İtalya,Serie B,Pescara,Pordenone Calcio,1,2,4,2,2.2,2.8,2.55,2/1,1.85,1.6,11637,3293878
+2019-09-01,19:00,İtalya,Serie B,Juve Stabia,Pisa,0,1,0,2,1.95,2.7,3.2,2/2,2.1,1.45,11639,3293875
+2019-09-01,22:00,İtalya,Serie B,Frosinone,Ascoli,0,1,2,1,1.5,3.0,5.0,2/1,1.75,1.7,11632,3293879
+2019-09-01,14:30,Almanya,2. Bundesliga,Hamburg,Hannover 96,1,0,3,0,1.55,3.3,3.9,1/1,1.55,1.85,18139,3225932
+2019-09-01,14:30,Almanya,2. Bundesliga,Osnabrück,Karlsruher SC,1,0,3,0,2.3,2.95,2.35,1/1,1.65,1.75,18146,3225937
+2019-09-01,14:30,Almanya,2. Bundesliga,Holstein Kiel,Erzgebirge Aue,0,0,1,1,1.45,3.6,4.25,X/X,1.4,2.15,18147,3225933
+2019-09-01,15:30,Hollanda,Eerste Divisie,MVV Maastricht,Roda,0,0,1,0,1.8,3.2,3.1,X/1,1.55,1.9,8009,3216381
+2019-09-01,14:00,İskoçya,Premiership,Rangers,Celtic,0,1,0,2,2.0,2.9,2.75,2/2,1.75,1.7,7425,3221587
+2019-09-01,18:00,Avusturya,Bundesliga,Austria Wien,Rapid Wien,1,1,1,3,2.45,3.25,2.1,X/2,1.4,2.25,8069,3222040
+2019-09-01,18:00,Avusturya,Bundesliga,St. Polten,Hartberg,0,2,1,3,2.0,3.2,2.65,2/2,1.5,2.0,8070,3222041
+2019-09-01,18:00,Avusturya,Bundesliga,Rheindorf Altach,Sturm Graz,0,1,1,2,2.45,2.9,2.2,2/2,1.7,1.7,8071,3222042
+2019-09-01,13:00,Danimarka,Süperlig,AGF Aarhus,Esbjerg,1,0,1,0,1.6,3.1,4.0,1/1,1.8,1.65,7992,3210485
+2019-09-01,15:00,Danimarka,Süperlig,AC Horsens,Lyngby,0,1,2,1,2.05,2.9,2.7,2/1,1.75,1.65,7993,3210483
+2019-09-01,15:00,Danimarka,Süperlig,Randers FC,Silkeborg IF,1,0,2,0,1.6,3.5,3.6,1/1,1.4,2.15,7994,3210481
+2019-09-01,17:00,Danimarka,Süperlig,Aalborg,Kopenhag,1,0,1,0,2.2,2.95,2.45,1/1,1.65,1.75,7997,3210480
+2019-09-01,19:00,Danimarka,Süperlig,Midtjylland,Brondby,1,0,1,0,1.55,3.5,3.6,1/1,1.4,2.15,7996,3210479
+2019-09-01,19:00,Yunanistan,Süper Lig,PAOK,Panionios,1,0,2,1,1.08,4.75,15.0,1/1,1.55,1.95,8102,3235116
+2019-09-01,19:15,Yunanistan,Süper Lig,AE Larissa,Olympiakos,0,1,0,1,7.0,3.6,1.25,2/2,1.8,1.65,8098,3235111
+2019-09-01,20:00,Yunanistan,Süper Lig,Lamia,Atromitos,1,1,2,2,2.7,2.55,2.3,X/X,2.3,1.35,8101,3235117
+2019-09-01,21:30,Yunanistan,Süper Lig,Asteras Tripolis,AEK Atina,1,1,2,3,2.85,2.65,2.1,X/2,2.15,1.4,8103,3235112
+2019-09-01,16:00,İsveç,Allsvenskan,GIF Sundsvall,Göteborg,0,1,0,2,3.2,3.0,1.8,2/2,1.7,1.7,8028,3156157
+2019-09-01,16:00,İsveç,Allsvenskan,AIK,Djurgarden,1,0,1,0,2.5,2.55,2.45,1/1,2.3,1.35,8029,3156160
+2019-09-01,16:00,İsveç,Allsvenskan,Kalmar,Malmö FF,0,2,0,5,3.75,2.9,1.7,2/2,2.0,1.5,8030,3156158
+2019-09-01,18:30,İsveç,Allsvenskan,Norrköping,Hammarby,1,0,2,0,2.05,3.1,2.55,1/1,1.5,2.0,8088,3156156
+2019-09-01,18:30,İsveç,Allsvenskan,Hacken,Falkenbergs FF,2,1,4,1,1.3,4.0,5.5,1/1,1.4,2.25,8089,3156159
+2019-09-01,16:00,Polonya,Ekstraklasa,Slask Wroclaw,Pogon Szczecin,1,1,1,1,1.95,2.85,3.1,X/X,1.95,1.55,7555,3209854
+2019-09-01,18:30,Polonya,Ekstraklasa,Lech Poznan,Cracovia Krakow,0,1,1,2,1.7,3.1,3.3,2/2,1.6,1.85,7552,3209851
+2019-09-01,21:00,Polonya,Ekstraklasa,Legia Varşova,Rakow Czestochowa,2,0,3,1,1.55,3.25,4.0,1/1,1.65,1.8,7557,3209852
+2019-09-01,17:00,Finlandiya,Veikkausliiga,FC Lahti,IFK Mariehamn,0,0,0,1,2.9,2.9,1.95,X/2,1.8,1.65,8081,3160976
+2019-09-01,18:30,Finlandiya,Veikkausliiga,HJK Helsinki,RoPS,1,1,2,2,1.3,3.6,6.25,X/X,1.7,1.7,8082,3160975
+2019-09-01,17:00,İsviçre,Süper Lig,Basel,Lugano,1,0,2,1,1.4,3.6,4.5,1/1,1.45,2.05,9136,3218500
+2019-09-01,17:00,İsviçre,Süper Lig,Thun,Sion,0,1,0,1,2.3,3.1,2.3,2/2,1.55,1.9,9137,3218502
+2019-09-01,17:00,İsviçre,Süper Lig,Luzern,Young Boys,1,2,2,2,4.25,3.6,1.45,2/X,1.4,2.15,9138,3218501
+2019-09-01,14:00,Rusya,Premier Lig,Ural,Krasnodar,1,2,2,4,3.0,3.0,1.85,2/2,1.65,1.8,398,3210252
+2019-09-01,16:30,Rusya,Premier Lig,Arsenal Tula,CSKA Moskova,1,1,1,2,3.75,2.85,1.7,X/2,2.0,1.5,399,3210249
+2019-09-01,19:00,Rusya,Premier Lig,Spartak Moskova,Zenit St. Petersburg,0,1,0,1,2.9,2.95,1.95,2/2,1.7,1.7,400,3210245
+2019-09-01,17:30,Çek Cumhuriyeti,Czech Liga,Ceske Budejovice,FC Fastav Zlin,1,0,2,0,2.15,2.9,2.55,1/1,1.7,1.7,7604,3218275
+2019-09-01,17:30,Çek Cumhuriyeti,Czech Liga,Teplice,Karvina,0,0,0,0,1.7,3.0,3.6,X/X,1.8,1.6,7606,3218272
+2019-09-01,17:30,Çek Cumhuriyeti,Czech Liga,Opava,Slavia Prag,0,1,1,1,9.0,4.75,1.15,2/X,1.4,2.25,7608,3218270
+2019-09-01,17:30,Çek Cumhuriyeti,Czech Liga,Jablonec,Banik Ostrava,2,0,2,1,1.65,3.0,3.6,1/1,1.8,1.65,7610,3218274
+2019-09-01,20:00,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Sigma Olomouc,1,2,3,3,1.12,4.6,10.0,2/X,1.5,2.0,7605,3218268
+2019-09-01,19:00,Norveç,Eliteserien,Ranheim,Kristiansund BK,0,0,1,2,2.05,2.95,2.7,X/2,1.7,1.7,8110,3146321
+2019-09-01,19:00,Norveç,Eliteserien,Tromsö,Haugesund,1,0,2,2,2.3,2.95,2.35,1/X,1.65,1.8,8111,3146324
+2019-09-01,19:00,Norveç,Eliteserien,Lilleström,Brann,1,2,1,3,2.5,2.8,2.25,2/2,1.9,1.55,8112,3146325
+2019-09-01,19:00,Norveç,Eliteserien,Mjondalen,Molde,0,1,1,3,2.7,3.1,2.0,2/2,1.55,1.9,8113,3146327
+2019-09-01,19:00,Norveç,Eliteserien,Sarpsborg 08,Viking,1,0,2,2,1.6,3.4,3.75,1/X,1.45,2.05,8114,3146322
+2019-09-01,21:00,Norveç,Eliteserien,Valerenga,Rosenborg,0,0,1,1,3.1,3.1,1.8,X/X,1.55,1.85,8170,3146320
+2019-09-01,17:00,Ukrayna,Premier Lig,Olimpik Donetsk,Shakhtar Donetsk,0,2,0,4,10.0,5.0,1.12,2/2,1.3,2.4,12642,3220927
+2019-09-01,19:30,Ukrayna,Premier Lig,Zorya Luhansk,Dynamo Kiev,1,2,2,2,4.5,3.3,1.5,2/X,1.7,1.7,12637,3220926
+2019-09-01,18:00,Romanya,1.Lig,Hermannstadt,Chindia Targoviste,1,0,2,1,1.6,3.0,4.0,1/1,1.9,1.55,12123,3233740
+2019-09-01,21:00,Romanya,1.Lig,FCSB,Viitorul Constanta,1,1,2,1,2.3,3.0,2.3,X/1,1.6,1.85,12159,3233739
+2019-09-01,16:00,Türkiye,2.Lig Kırmızı Grup,Bayburt Özel İdare Spor,Elazığspor,2,0,3,1,1.9,3.1,2.85,1/1,1.6,1.85,12566,3279978
+2019-09-01,16:30,Türkiye,2.Lig Kırmızı Grup,Ankara Demirspor,Bodrum FK,2,0,3,2,2.65,3.0,2.05,1/1,1.65,1.75,12559,3279984
+2019-09-01,17:00,Türkiye,2.Lig Kırmızı Grup,Uşak Spor A.Ş.,Kahramanmaraşspor,1,0,1,0,1.7,3.1,3.4,1/1,1.7,1.75,12569,3279985
+2019-09-01,20:00,Türkiye,2.Lig Kırmızı Grup,Sakaryaspor,Ergene Velimeşe,1,1,2,3,1.6,3.4,3.75,X/2,1.6,1.85,12571,3279986
+2019-09-01,16:30,Türkiye,2.Lig Beyaz Grup,Başkent Şafak FK,Şanlıurfaspor,1,0,2,0,1.6,3.25,3.9,1/1,1.65,1.75,12558,3279974
+2019-09-01,17:00,Türkiye,2.Lig Beyaz Grup,Pendikspor,Sarıyer,0,0,0,1,2.25,2.9,2.4,X/2,1.7,1.7,12545,3279975
+2019-09-01,17:00,Türkiye,2.Lig Beyaz Grup,Kırklarelispor,İnegölspor,1,1,1,1,2.05,3.1,2.6,X/X,1.65,1.8,12549,3279969
+2019-09-01,20:00,Türkiye,2.Lig Beyaz Grup,Afyonspor Kulübü,Hacettepe Spor,1,1,4,1,1.45,3.6,4.5,X/1,1.55,1.9,12541,3279971
+2019-09-01,20:00,Türkiye,2.Lig Beyaz Grup,Tarsus İdman Yurdu,1461 Trabzon FK,1,0,1,3,1.7,3.25,3.3,1/2,1.55,1.85,12557,3279973
+2019-09-01,16:00,Türkiye,3.Lig 1.Grup,Karaköprü Belediyespor,Şile Yıldızspor,1,0,2,1,1.65,3.2,3.6,1/1,1.65,1.75,12593,3279988
+2019-09-01,16:30,Türkiye,3.Lig 1.Grup,Düzcespor,Kızılcabölükspor,0,0,1,0,2.95,3.0,1.9,X/1,1.7,1.7,12585,3279995
+2019-09-01,13:00,Güney Kore,K Lig 1,Gangwon,Gyeongnam FC,0,0,2,0,1.9,3.2,2.8,X/1,1.45,2.05,7966,3164531
+2019-09-01,13:00,Güney Kore,K Lig 1,Gimcheon Sangmu,Daegu,1,0,1,1,3.0,2.85,1.95,1/X,1.85,1.6,7967,3164533
+2019-09-01,13:00,Güney Kore,K Lig 1,FC Seoul,Jeonbuk Motors,0,2,0,2,4.0,3.5,1.5,2/2,1.45,2.05,7968,3164534
+2019-09-01,13:00,Güney Kore,K Lig 1,Incheon United,Ulsan Hyundai,0,1,3,3,3.6,3.25,1.6,2/X,1.55,1.9,7969,3164532
+2019-09-01,12:00,Japonya,J1 Lig,Shimizu S-Pulse,Kashima Antlers,0,2,0,4,2.65,2.95,2.05,2/2,1.7,1.75,7129,3165015
+2019-09-01,12:00,Japonya,J1 Lig,Cerezo Osaka,Kawasaki Frontale,1,1,2,1,2.75,2.75,2.1,X/1,1.95,1.5,7977,3165022
+2019-09-01,13:00,Japonya,J1 Lig,Shonan Bellmare,Urawa Red Diamonds,0,1,1,1,2.6,3.0,2.1,2/X,1.65,1.8,7190,3165017
+2019-09-01,03:00,ABD,MLS,FC Dallas,FC Cincinnati,1,0,3,1,1.35,3.9,4.75,1/1,1.35,2.4,7885,3309283
+2019-09-01,03:30,ABD,MLS,Sporting Kansas City,Houston Dynamo,1,0,1,0,1.45,3.6,4.0,1/1,1.35,2.3,7890,3309284
+2019-09-01,01:00,Brezilya,Serie A,Atletico Paranaense,Ceara,1,0,1,0,1.35,3.4,6.0,1/1,1.85,1.6,7743,3170262
+2019-09-01,01:00,Brezilya,Serie A,Chapecoense,Santos,0,1,0,1,3.5,2.95,1.75,2/2,1.9,1.55,7748,3170260
+2019-09-01,03:00,Brezilya,Serie A,Internacional,Botafogo,1,0,3,2,1.45,3.1,5.5,1/1,2.15,1.45,7751,3170253
+2019-09-01,22:00,Brezilya,Serie A,Flamengo,Palmeiras,2,0,3,0,2.0,2.7,3.1,1/1,2.15,1.45,7745,3170258
+2019-09-01,01:00,Meksika,Liga MX Apertura,Necaxa,Tijuana,1,2,3,2,1.8,3.0,3.1,2/1,1.7,1.7,7841,3224086
+2019-09-01,03:00,Meksika,Liga MX Apertura,Tigres UANL,Leon,0,1,1,1,1.9,3.0,2.9,2/X,1.65,1.75,7883,3224087
+2019-09-01,03:00,Meksika,Liga MX Apertura,Pachuca,Atletico San Luis,0,0,0,2,1.65,3.1,3.6,X/2,1.7,1.7,7884,3224088
+2019-09-01,05:05,Meksika,Liga MX Apertura,Cruz Azul,Guadalajara,1,1,1,1,1.8,2.9,3.4,X/X,1.9,1.55,7896,3224089
+2019-09-01,20:00,Meksika,Liga MX Apertura,Pumas UNAM,Toluca,0,0,2,1,1.75,3.0,3.4,X/1,1.75,1.65,9134,3224090
+2019-09-01,18:00,Azerbaycan,Premier Lig,Neftçi PFK,Sumqayıt,0,1,2,1,1.3,3.6,6.75,2/1,1.8,1.65,17341,3286669
+2019-09-01,20:00,Azerbaycan,Premier Lig,Sabail,Karabağ,0,2,0,4,9.0,4.0,1.2,2/2,1.7,1.7,17338,3286670
+2019-09-01,13:00,Kadınlar Avrupa Şampiyonası,Eleme Turu Grup 7,Kazakistan (K),Sırbistan (K),0,0,0,3,9.0,4.4,1.18,X/2,1.55,1.9,14898,3308336
+2019-09-01,13:15,Portekiz,2.Lig,Estoril,Varzim,0,1,3,1,1.75,2.9,3.6,2/1,1.9,1.55,12010,3294253
+2019-09-01,18:00,Portekiz,2.Lig,UD Oliveirense,Farense,0,0,0,1,2.5,2.8,2.25,X/2,1.85,1.6,12011,3294255
+2019-09-01,18:00,Portekiz,2.Lig,Mafra,Academica,0,0,1,0,2.2,2.75,2.55,X/1,1.9,1.55,12016,3294254
+2019-09-01,20:15,Portekiz,2.Lig,Academico Viseu,Sporting Covilha,1,1,1,3,2.2,2.65,2.7,X/2,2.2,1.4,12004,3294257
+2019-09-01,20:15,Portekiz,2.Lig,Chaves,Penafiel,1,0,2,1,1.65,3.1,3.75,1/1,1.75,1.65,12009,3294256
+2019-09-01,14:00,Almanya,3. Lig,Kaiserslautern,Waldhof Mannheim,1,1,1,1,1.9,3.1,2.85,X/X,1.55,1.9,1195,3234787
+2019-09-01,15:00,Almanya,3. Lig,Uerdingen,Braunschweig,0,0,1,2,3.1,3.1,1.8,X/2,1.55,1.9,1197,3234785
+2019-09-01,16:00,İtalya,Serie C Grup A,Gozzano,Como,0,0,0,2,2.25,2.7,2.6,X/2,2.05,1.45,11653,3304791
+2019-09-01,16:00,İtalya,Serie C Grup A,Carrarese,Alessandria,1,1,1,1,1.8,2.95,3.25,X/X,1.8,1.65,11655,3304790
+2019-09-01,16:00,İtalya,Serie C Grup A,Olbia 1905,GIANA Erminio,0,1,2,1,1.95,2.8,3.1,2/1,1.95,1.55,11659,3304793
+2019-09-01,16:00,İtalya,Serie C Grup A,Pergolettese,Pistoiese,0,0,0,2,2.15,2.7,2.75,X/2,2.05,1.45,11664,3304794
+2019-09-01,16:00,İtalya,Serie C Grup A,Renate,Pontedera,2,0,4,0,2.0,2.6,3.2,1/1,2.35,1.35,11670,3304795
+2019-09-01,16:00,İtalya,Serie C Grup A,Juventus II,Robur Siena,0,2,2,3,2.25,2.7,2.6,2/2,2.05,1.45,11673,3304792
+2019-09-01,18:30,İtalya,Serie C Grup A,AlbinoLeffe,Pro Patria,1,1,1,1,2.0,2.65,3.1,X/X,2.2,1.4,11660,3304796
+2019-09-01,18:30,İtalya,Serie C Grup A,Monza,Novara,1,0,2,0,1.45,3.1,5.25,1/1,2.0,1.5,11665,3304798
+2019-09-01,18:30,İtalya,Serie C Grup A,Lecco,Pro Vercelli,0,0,2,0,2.2,2.7,2.7,X/1,2.05,1.5,11666,3304797
+2019-09-01,16:00,İtalya,Serie C Grup B,Padova Calcio,Fano,0,0,6,1,1.18,4.0,9.5,X/1,1.7,1.75,11675,3305172
+2019-09-01,16:00,İtalya,Serie C Grup B,Gubbio,Virtus Verona,0,1,2,2,1.95,2.75,3.1,2/X,2.05,1.5,11677,3305171
+2019-09-01,16:00,İtalya,Serie C Grup B,FeralpiSalo,Rimini,1,1,2,2,1.6,2.95,4.25,X/X,2.0,1.5,11686,3305170
+2019-09-01,16:00,İtalya,Serie C Grup B,Südtirol,Carpi,0,1,2,3,1.9,2.8,3.1,2/2,1.95,1.5,11700,3305173
+2019-09-01,18:30,İtalya,Serie C Grup B,Sambenedettese,Triestina,0,0,0,0,2.75,2.7,2.15,X/X,2.0,1.5,11678,3305177
+2019-09-01,18:30,İtalya,Serie C Grup B,Ravenna,Reggiana,0,0,1,2,2.5,2.65,2.35,X/2,2.05,1.45,11679,3305176
+2019-09-01,18:30,İtalya,Serie C Grup B,Vicenza,Fermana,1,1,3,1,1.45,3.1,5.75,X/1,2.2,1.4,11680,3305175
+2019-09-01,18:30,İtalya,Serie C Grup B,Imolese,Arzignano Valchiampo,0,0,0,0,1.65,3.0,3.9,X/X,1.85,1.55,11682,3305174
+2019-09-01,16:00,İtalya,Serie C Grup C,Ternana,Rossoblu Potenza,0,0,1,0,1.65,2.9,3.9,X/1,2.0,1.5,11709,3305552
+2019-09-01,16:00,İtalya,Serie C Grup C,Picerno,FC Rieti,0,0,2,1,2.1,2.7,2.8,X/1,2.05,1.5,11716,3305550
+2019-09-01,18:30,İtalya,Serie C Grup C,Catania,Virtus Francavilla,1,1,2,1,1.5,3.2,4.6,X/1,1.85,1.6,11703,3305556
+2019-09-01,18:30,İtalya,Serie C Grup C,Casertana,Rende,1,0,2,0,1.65,2.95,4.0,1/1,2.0,1.5,11705,3305555
+2019-09-01,18:30,İtalya,Serie C Grup C,Bisceglie,Catanzaro,1,0,1,1,3.4,2.85,1.8,1/X,2.05,1.5,11708,3305554
+2019-09-01,18:30,İtalya,Serie C Grup C,Reggina,Cavese,3,1,5,1,1.5,3.1,4.6,1/1,2.0,1.5,11710,3305557
+2019-09-01,18:30,İtalya,Serie C Grup C,Vibonese,Avellino,0,0,0,1,2.1,2.75,2.75,X/2,1.9,1.55,11721,3305558
+2019-09-01,18:30,İtalya,Serie C Grup C,FC Bari 1908,Viterbese Castrense,0,1,1,3,1.35,3.6,6.0,2/2,1.75,1.65,11728,3305553
+2019-09-01,16:00,İsveç,Superettan,Jönköpings Södra,Örgryte,2,2,5,2,1.9,2.8,3.2,X/1,2.0,1.5,9113,3155913
+2019-09-01,18:30,İsveç,Superettan,Dalkurd,Norrby IF,0,1,3,1,2.0,3.0,2.7,2/1,1.6,1.85,8090,3155918
+2019-09-01,18:30,İsveç,Superettan,Trelleborgs FF,Vasteras SK FK,2,0,2,1,2.1,3.0,2.6,1/1,1.6,1.85,8091,3155914
+2019-09-01,14:45,Danimarka,1.Lig,Roskilde,FC Fredericia,1,1,1,2,3.2,3.3,1.7,X/2,1.4,2.15,8019,3220739
+2019-09-01,19:00,Danimarka,1.Lig,Vendsyssel FF,Hvidovre,1,0,1,0,1.8,3.1,3.2,1/1,1.65,1.75,8021,3220740
+2019-09-01,19:00,Hırvatistan,1.HNL,NK Varazdin,HNK Gorica,1,1,1,3,3.0,3.0,1.85,X/2,1.65,1.75,7489,3214565
+2019-09-01,21:00,Hırvatistan,1.HNL,Rijeka,Inter Zapresic,1,1,1,1,1.25,4.25,6.25,X/X,1.4,2.15,7485,3214562
+2019-09-01,16:00,Norveç,1.Lig,Sandefjord,Sandnes Ulf,2,0,3,1,1.35,3.75,5.0,1/1,1.45,2.1,8122,3153435
+2019-09-01,18:00,Norveç,1.Lig,Tromsdalen,HamKam,0,1,2,5,2.5,3.1,2.1,2/2,1.55,1.9,8124,3153434
+2019-09-01,19:00,Norveç,1.Lig,Raufoss,Nest-Sotra,0,1,2,1,2.35,3.1,2.2,2/1,1.5,2.0,8117,3153433
+2019-09-01,19:00,Norveç,1.Lig,Aalesund,Jerv,0,0,4,0,1.3,4.0,5.25,X/1,1.4,2.15,8118,3153438
+2019-09-01,19:00,Norveç,1.Lig,Notodden,KFUM Oslo,1,0,1,1,3.75,3.6,1.5,1/X,1.4,2.25,8119,3153431
+2019-09-01,19:00,Norveç,1.Lig,Ullensaker / Kisa,Strommen,1,1,2,2,1.85,3.2,2.9,X/X,1.45,2.1,8123,3153436
+2019-09-01,19:00,Macaristan,NB I,Ferencvaros,Diosgyor,1,0,1,0,1.2,4.4,7.0,1/1,1.4,2.2,7400,3267065
+2019-09-01,19:00,Slovakya,Süper Lig,Dunajska Streda,Slovan Bratislava,2,1,5,2,2.4,3.0,2.2,1/1,1.55,1.9,12246,3217674
+2019-09-01,20:00,Slovakya,Süper Lig,Trencin,Nitra,2,0,2,2,1.18,4.4,8.25,1/X,1.45,2.1,12259,3217673
+2019-09-01,16:00,Polonya,1.Lig,Miedz Legnica,Wigry Suwalki,0,0,2,1,1.4,3.4,5.0,X/1,1.7,1.7,8027,3224248
+2019-09-01,18:00,Polonya,1.Lig,GKS Belchatow,Chrobry Glogow,0,0,1,2,1.75,2.95,3.4,X/2,1.85,1.55,7268,3224252
+2019-09-01,20:00,Polonya,1.Lig,Puszcza Niepolomice,Stal Mielec,0,1,0,1,3.1,2.85,1.9,2/2,1.95,1.55,7269,3224249
+2019-09-01,16:00,Belarus,Premier Lig,Neman Grodno,Dinamo Minsk,0,0,0,1,3.2,2.85,1.85,X/2,1.95,1.55,11196,3170000
+2019-09-01,17:45,Belarus,Premier Lig,Energetik-BGU Minsk,Shakhtyor Soligorsk,1,2,1,2,9.0,4.75,1.15,2/2,1.35,2.4,11191,3169997
+2019-09-01,19:45,Belarus,Premier Lig,FC Minsk,BATE Borisov,3,0,3,2,5.25,3.6,1.35,1/1,1.55,1.9,11194,3170003
+2019-09-01,23:00,Cezayir,1.Lig,USM Alger,AS Ain Mlila,1,1,3,2,1.4,3.4,5.0,X/1,1.7,1.75,14567,3286030
+2019-09-01,21:00,Mısır,Kupa Yarı Final,Zamalek,Al Ittihad Sakandary,0,0,0,0,1.35,3.5,5.75,X/X,1.75,1.65,20366,3310516
+2019-09-01,17:00,İsviçre,Challenge Lig,Vaduz,Grasshoppers,1,1,2,2,2.7,3.2,1.95,X/X,1.5,2.0,12511,3223865
+2019-09-01,16:30,Norveç,2.Lig Grup 1,Kvik Halden,Stjordals-Blink,0,1,1,1,2.1,3.1,2.5,2/X,1.5,1.95,7407,3166171
+2019-09-01,17:00,Norveç,2.Lig Grup 1,Hodd,Vidar,3,0,3,1,1.45,3.75,4.25,1/1,1.35,2.35,7405,3166172
+2019-09-01,17:00,Norveç,2.Lig Grup 1,Nardo,Sola,1,2,1,4,1.5,3.6,4.0,2/2,1.4,2.15,7406,3166173
+2019-09-01,19:00,Norveç,2.Lig Grup 1,Bryne,Arendal,1,1,2,1,2.35,3.1,2.2,X/1,1.5,2.05,8115,3166174
+2019-09-01,14:00,Norveç,2.Lig Grup 2,Sotra SK,Alta,0,1,2,3,1.55,3.6,3.6,2/2,1.35,2.3,7422,3166353
+2019-09-01,16:00,Norveç,2.Lig Grup 2,Mjolner,Senja Silsand,0,0,0,1,1.7,3.3,3.3,X/2,1.45,2.05,7419,3166354
+2019-09-01,17:00,Norveç,2.Lig Grup 2,Asker,Fram Larvik,0,0,0,2,1.6,3.4,3.4,X/2,1.4,2.15,7424,3166355
+2019-09-01,00:00,Kolombiya,Primera A Clausura,Union Magdalena,Cucuta Deportivo,0,1,1,2,1.95,2.65,3.2,2/2,2.2,1.4,11360,3160429
+2019-09-01,01:00,Kolombiya,Primera A Clausura,Once Caldas,America de Cali,1,0,2,1,1.95,2.65,3.3,1/1,2.3,1.35,11322,3160424
+2019-09-01,02:00,Kolombiya,Primera A Clausura,Jaguares De Cordoba,Patriotas Boyaca,1,0,1,1,2.1,2.6,3.0,1/X,2.35,1.35,11347,3160426
+2019-09-01,04:00,Kolombiya,Primera A Clausura,Envigado,Aguilas Doradas,3,2,3,3,2.0,2.55,3.2,1/X,2.4,1.3,11375,3160423
+2019-09-01,01:45,Peru,Premier Lig Clausura,Academia Cantolao,Sport Boys,1,1,1,2,2.0,2.95,2.75,X/2,1.75,1.7,11951,3166846
+2019-09-01,04:00,Peru,Premier Lig Clausura,Universitario,Melgar,1,0,2,1,2.5,2.9,2.2,1/1,1.7,1.75,11927,3166845
+2019-09-01,21:15,Peru,Premier Lig Clausura,Molinos El Pirata,Carlos Manucci Trujillo,0,0,0,0,1.9,2.95,2.95,X/X,1.75,1.7,11931,3166844
+2019-09-01,18:00,Tunus,1.Lig,Etoile Du Sahel,Monastir,0,0,0,0,1.6,2.9,4.25,X/X,2.1,1.45,18174,3304694
+2019-09-01,03:00,Şili,Premier Lig,Audax Italiano,Union Espanola,0,0,3,2,1.9,2.95,2.95,X/1,1.75,1.7,7881,3309248
+2019-09-01,19:30,Şili,Premier Lig,Universidad Concepcion,Palestino,0,0,0,0,2.45,2.9,2.2,X/X,1.75,1.65,9152,3309249
+2019-09-01,22:00,Şili,Premier Lig,Antofagasta,Universidad Catolica,1,1,1,2,2.65,3.0,2.0,X/2,1.6,1.8,8181,3309250
+2019-09-01,18:00,Çek Cumhuriyeti,FNL,Varnsdorf,Usti Nad Labem,0,2,0,3,2.3,2.85,2.4,2/2,1.75,1.7,7495,3223412
+2019-09-01,17:00,Arjantin,Ulusal Primera Lig,Guillermo Brown,Temperley,0,0,0,1,2.2,2.35,3.15,X/2,2.7,1.2,19137,3290071
+2019-09-01,20:30,Arjantin,Ulusal Primera Lig,Estudiantes Rio Cuarto,Independiente Rivadavia,0,1,3,1,2.1,2.6,2.95,2/1,2.15,1.35,19135,3290073
+2019-09-01,21:00,Uruguay,Premier Lig Intermediate Turu Grup 1,Nacional de Football,CA Penarol,2,0,3,0,2.2,2.8,2.55,1/1,1.95,1.55,12651,3218680
+2019-09-01,21:00,Uruguay,Premier Lig Intermediate Turu Grup 1,Danubio,CA River Plate,0,0,0,1,2.4,2.9,2.25,X/2,1.7,1.7,12658,3218679
+2019-09-01,11:30,Avusturya,1.Lig,Austria Lustenau,Floridsdorfer AC,1,1,1,2,1.4,3.75,5.0,X/2,1.45,2.05,4874,3221807
+2019-09-01,01:00,Brezilya,Serie B,America Mineiro,Operario PR,0,0,0,0,1.6,2.8,4.6,X/X,2.35,1.35,6806,3170670
+2019-09-01,01:00,Brezilya,Serie B,RB Bragantino,Gremio Esportivo Brasil,1,1,2,1,1.25,3.75,8.0,X/1,1.9,1.55,6809,3170664
+2019-09-01,19:00,Slovenya,1.SNL,Celje,Rudar Velenje,2,0,3,0,1.35,4.0,4.75,1/1,1.25,2.6,7505,3225059
+2019-09-01,21:10,Slovenya,1.SNL,Domzale,Maribor,0,1,0,1,2.7,3.2,1.95,2/2,1.5,2.0,7501,3225061
+2019-09-01,14:05,Polonya,2.Lig,Resovia Rzeszow,Olimpia Elblag,0,1,0,1,1.65,2.95,3.9,2/2,1.95,1.55,11962,3224551
+2019-09-01,18:00,Polonya,2.Lig,Elana Torun,Legionovia Legionowo,0,1,4,1,1.5,3.25,4.25,2/1,1.65,1.75,11954,3310336
+2019-09-01,18:00,Polonya,2.Lig,Gryf Wejherowo,Bytovia Bytow,0,1,1,1,2.9,3.1,1.9,2/X,1.7,1.75,11974,3224553
+2019-09-01,17:35,Arjantin,Prim B Metro Apertura,Defensores Unidos,Los Andes,0,0,1,1,2.4,2.45,2.7,X/X,2.45,1.25,18563,3306035
+2019-09-01,18:00,Arjantin,Prim B Metro Apertura,Argentino Quilmes,JJ Urquiza,0,0,0,0,2.4,2.45,2.7,X/X,2.4,1.28,18557,3306034
+2019-09-01,20:00,Arjantin,Prim B Metro Apertura,UAI Urquiza,San Telmo,1,0,1,0,2.4,2.45,2.7,1/1,2.5,1.25,18561,3284706
+2019-09-01,20:00,Arjantin,Prim B Metro Apertura,Almirante Brown,Tristan Suarez,0,0,0,0,2.15,2.6,2.9,X/X,2.25,1.32,18562,3284703
+2019-09-01,20:00,Arjantin,Prim B Metro Apertura,Talleres Remedios,Flandria,0,0,1,1,2.9,2.65,2.1,X/X,2.1,1.38,18565,3284705
+2019-09-01,01:00,Paraguay,Profesyonel Lig Clausura,Deportivo Santani,Nacional Asuncion,1,0,3,1,2.5,2.65,2.35,1/1,2.1,1.45,11914,3160136
+2019-09-01,23:00,Paraguay,Profesyonel Lig Clausura,Sportivo San Lorenzo,Sol De America,1,1,1,2,2.55,3.0,2.1,X/2,1.6,1.8,11901,3145707
+2019-09-01,12:00,Japonya,J2 Lig,Machida Zelvia,JEF United,1,1,1,1,2.25,3.0,2.35,X/X,1.6,1.8,11743,3165381
+2019-09-01,12:00,Japonya,J2 Lig,Tochigi SC,Mito HollyHock,0,2,0,3,4.6,2.8,1.6,2/2,2.35,1.35,11772,3165380
+2019-09-01,13:00,Japonya,J2 Lig,Renofa Yamaguchi,Fagiano Okayama,0,1,1,2,2.4,2.95,2.25,2/2,1.65,1.75,11734,3165382
+2019-09-01,02:00,Meksika,Ascenso MX Apertura,Loros Universidad,Cimarrones de Sonora,1,0,1,1,2.4,2.75,2.4,1/X,1.9,1.55,7840,3267650
+2019-09-01,03:00,Meksika,Ascenso MX Apertura,Atletico Zacatepec,Atlante,1,1,1,1,2.0,2.95,2.8,X/X,1.7,1.75,7882,3267651
+2019-09-01,20:00,Meksika,Ascenso MX Apertura,Celaya,Correcaminos UAT,0,0,0,0,2.0,2.75,2.95,X/X,2.0,1.5,9144,3267653
+2019-09-01,12:30,Singapur,Premier Lig,Balestier Khalsa,DPMM FC,1,2,1,4,3.9,3.5,1.5,2/2,1.45,2.1,7961,3161616
+2019-09-01,12:30,Singapur,Premier Lig,Hougang United,Lion City Sailors FC,0,0,2,0,2.05,3.2,2.5,X/1,1.45,2.05,7962,3161615
+2019-09-01,09:30,Hong Kong,Premier Lig,Lee Man,Pegasus FC,2,1,4,2,2.7,3.25,1.9,1/1,1.4,2.15,20426,3308110
+2019-09-01,11:30,Endonezya,Süper Lig,Semen Padang,Barito Putera,0,1,2,3,2.2,2.85,2.55,2/2,1.8,1.65,6303,3196162
+2019-09-01,11:30,Endonezya,Süper Lig,Persija Jakarta,Badak Lampung,0,1,0,1,1.5,3.5,4.0,2/2,1.5,2.05,9132,3196169
+2019-09-01,14:30,Endonezya,Süper Lig,TIRA Persikabo,Borneo FC,0,1,2,2,1.55,3.5,3.75,2/X,1.45,2.15,6269,3196161
+2019-09-01,16:30,Endonezya,Süper Lig,Madura United,Kalteng Putra,0,0,2,1,1.35,3.75,5.25,X/1,1.5,2.05,6292,3196163
+2019-09-01,13:00,Güney Kore,K Lig 2,Suwon City,Jeonnam Dragons,0,1,2,2,2.05,2.95,2.75,2/X,1.7,1.7,12266,3164693
+2019-09-01,13:00,Güney Kore,K Lig 2,Ansan Greeners,Gwangju,0,1,2,1,2.6,2.75,2.25,2/1,2.0,1.5,12269,3164694
+2019-09-01,13:00,Güney Kore,K Lig 2,Asan Mugunghwa,Bucheon 1995,1,0,2,3,2.05,2.9,2.75,1/2,1.75,1.65,12272,3164692
+2019-09-01,02:00,Arjantin,Süper Lig,Racing Club,Godoy Cruz,3,1,3,1,1.4,3.4,5.5,1/1,1.85,1.6,11168,3270890
+2019-09-01,17:00,Arjantin,Süper Lig,Colon,Rosario Central,1,1,1,1,2.5,2.5,2.5,X/X,2.4,1.35,11153,3270895
+2019-09-01,17:00,Arjantin,Süper Lig,Atletico Tucuman,Arsenal Sarandi,1,0,1,0,2.05,2.8,2.8,1/1,1.95,1.55,11156,3270898
+2019-09-01,19:15,Arjantin,Süper Lig,Talleres Cordoba,Atletico Aldosivi,2,1,2,1,1.6,2.85,4.6,1/1,2.25,1.4,11147,3270896
+2019-09-01,19:15,Arjantin,Süper Lig,Newells Old Boys,Huracan,2,1,4,1,1.55,2.9,4.5,1/1,2.15,1.45,11180,3270894
+2019-09-01,23:00,Arjantin,Süper Lig,River Plate,Boca Juniors,0,0,0,0,1.65,2.95,4.0,X/X,2.0,1.5,11179,3270887
+2019-09-01,19:00,İzlanda,Urvalsdeild,İB Vestmannaeyjar,Valur,1,1,2,1,5.0,3.9,1.35,X/1,1.4,2.2,8105,3157297
+2019-09-01,19:00,İzlanda,Urvalsdeild,HK Kopavogur,Vikingur R.,0,1,1,3,2.5,3.1,2.1,2/2,1.55,1.9,8106,3157299
+2019-09-01,20:00,İzlanda,Urvalsdeild,KR Reykjavik,İA Akranes,1,0,2,0,1.5,3.4,4.25,1/1,1.55,1.9,8107,3157298
+2019-09-01,22:15,İzlanda,Urvalsdeild,Breidablik,Fylkir,3,0,4,3,1.35,4.0,5.0,1/1,1.3,2.45,8192,3157300
+2019-09-01,15:00,Almanya,Bölgesel Lig Kuzey,Holstein Kiel II,Drochtersen / Assel,2,0,3,0,1.8,3.25,3.0,1/1,1.5,2.05,7999,3268916
+2019-09-01,15:00,Almanya,Bölgesel Lig Kuzey,St. Pauli II,Jeddeloh,0,0,0,0,1.65,3.5,3.3,X/X,1.35,2.3,8000,3268917
+2019-09-01,15:30,Almanya,Bölgesel Lig Kuzey,Wolfsburg II,Hannover 96 II,0,1,0,3,1.2,4.25,6.75,2/2,1.4,2.2,7127,3268912
+2019-09-01,16:00,Almanya,Bölgesel Lig Kuzey,LSK Hansa,Havelse,0,0,5,1,2.2,3.1,2.35,X/1,1.55,1.9,8023,3268918
+2019-09-01,16:00,Almanya,Bölgesel Lig Kuzey,HSC Hannover,Lübeck,0,0,1,2,5.5,3.9,1.3,X/2,1.5,2.0,8024,3268920
+2019-09-01,16:00,Almanya,Bölgesel Lig Kuzey,VfB Oldenburg,Hamburg II,2,0,3,2,2.2,3.0,2.4,1/1,1.6,1.85,8025,3268919
+2019-09-01,15:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Oberhausen,Rot-Weiss Essen,0,0,0,3,2.7,3.1,2.0,X/2,1.6,1.85,7178,3265248
+2019-09-01,15:00,Almanya,Bölgesel Lig Batı,Borussia Dortmund II,Fortuna Düsseldorf II,2,0,4,2,1.35,3.75,5.0,1/1,1.45,2.1,8001,3265253
+2019-09-01,15:00,Almanya,Bölgesel Lig Güney Batı,TuS RW Koblenz,Freiburg II,0,0,0,1,3.5,3.2,1.65,X/2,1.6,1.85,8002,3265602
+2019-09-01,14:30,Almanya,Bölgesel Lig Kuzey Doğu,Wacker Nordhausen,Altglienicke,2,0,2,0,1.5,3.6,3.9,1/1,1.35,2.3,11492,3271201
+2019-09-01,14:30,Almanya,Bölgesel Lig Kuzey Doğu,Meuselwitz,Lokomotive Leipzig,0,0,0,1,2.65,3.0,2.0,X/2,1.6,1.85,11495,3271196
+2019-09-01,14:30,Almanya,Bölgesel Lig Kuzey Doğu,Berliner AK 07,Rot-Weiss Erfurt,1,0,1,1,1.7,3.3,3.25,1/X,1.5,2.05,11509,3271195
+2019-09-01,14:30,Almanya,Bölgesel Lig Kuzey Doğu,Chemie Leipzig,Lichtenberg,1,0,2,0,1.9,2.9,3.0,1/1,1.8,1.6,11510,3271200
+2019-09-01,14:30,Almanya,Bölgesel Lig Kuzey Doğu,BFC Dynamo,Hertha Berlin II,0,2,1,3,4.5,3.75,1.4,2/2,1.45,2.1,11514,3271194
+2019-09-01,22:00,Ekvador,Pro Lig,Olmedo,Delfin,1,1,2,2,2.45,2.85,2.3,X/X,1.85,1.6,8163,3163237
+2019-09-01,14:00,İsveç,1.Lig Güney,Lindome GIF,FC Trollhattan,0,0,0,0,2.3,3.0,2.3,X/X,1.65,1.75,7979,3154336
+2019-09-01,17:00,İsveç,1.Lig Güney,Landskrona,Atvidaberg,1,0,1,0,1.25,4.0,6.25,1/1,1.5,2.0,9114,3154340
+2019-09-01,17:00,İsveç,1.Lig Güney,Torns,Lunds BK,0,2,2,3,1.95,3.0,2.75,2/2,1.65,1.8,9115,3154335
+2019-09-01,17:00,İsveç,1.Lig Güney,Ljungskile,Oskarshamns AIK,3,0,9,0,1.35,3.9,5.25,1/1,1.4,2.2,9116,3154339
+2019-09-01,18:00,İsveç,1.Lig Güney,Skövde AIK,Kristianstads FF,2,0,4,0,1.4,3.6,5.0,1/1,1.5,1.95,8078,3154337
+2019-09-01,15:00,İsveç,1.Lig Kuzey,Bodens BK,Akropolis IF,0,2,0,2,5.25,4.25,1.3,2/2,1.3,2.5,8004,3154580
+2019-09-01,16:00,İsveç,1.Lig Kuzey,Vasalund IF,Umea FF,3,0,5,0,1.35,4.0,4.75,1/1,1.3,2.45,9118,3154577
+2019-09-01,17:00,İsveç,1.Lig Kuzey,Nyköpings BIS,Sollen Utd,0,0,0,0,2.2,3.1,2.4,X/X,1.5,2.0,9117,3154576
+2019-09-01,17:00,İsveç,1.Lig Kuzey,Linköping City,Carlstad United BK,1,0,1,0,1.6,3.4,3.5,1/1,1.45,2.1,9119,3154579
+2019-09-01,12:30,İspanya,2.Lig B Grup 1,Getafe II,Las Rozas,0,0,0,0,1.65,2.9,4.0,X/X,2.05,1.45,12326,3302513
+2019-09-01,13:00,İspanya,2.Lig B Grup 1,Real Oviedo II,Langreo,1,0,2,1,1.85,2.85,3.3,1/1,1.95,1.5,12330,3302517
+2019-09-01,13:00,İspanya,2.Lig B Grup 1,Atletico Madrid II,Pena Deportiva,1,2,1,3,1.25,3.75,7.25,2/2,1.75,1.7,12335,3302511
+2019-09-01,13:00,İspanya,2.Lig B Grup 1,Sporting Gijon II,SS Reyes,2,0,5,0,2.2,2.6,2.8,1/1,2.2,1.4,12336,3302514
+2019-09-01,13:00,İspanya,2.Lig B Grup 1,UD Ibiza,Rayo Majadahonda,0,0,2,0,2.0,2.7,3.0,X/1,2.05,1.45,12337,3302515
+2019-09-01,13:00,İspanya,2.Lig B Grup 1,Atletico Baleares,Las Palmas II,0,0,1,0,1.5,2.9,5.25,X/1,2.35,1.35,14845,3302516
+2019-09-01,19:00,İspanya,2.Lig B Grup 1,Coruxo,CF Internacional,0,1,0,2,1.8,2.8,3.5,2/2,2.05,1.45,12341,3302518
+2019-09-01,18:30,Fas,Kupa Son 16 Turu,Olympique Dcheira,Olympique Khouribga,0,1,1,1,2.7,2.65,2.2,2/X,2.1,1.45,19657,3308636
+2019-09-01,18:30,Fas,Kupa Son 16 Turu,Tihad Casablanca,Kawkab Marrakech,1,1,1,1,3.25,2.75,1.9,X/X,2.1,1.45,19661,3308632
+2019-09-01,18:30,Fas,Kupa Son 16 Turu,Racing De Casablanca,Raja Beni Mellal,1,0,1,1,2.55,2.65,2.3,1/X,2.15,1.45,19663,3308637
+2019-09-01,18:30,Fas,Kupa Son 16 Turu,Chabab Rif Hoceima,Ittihad Tanger,0,2,1,3,3.2,2.7,1.95,2/2,2.0,1.5,19664,3308629
+2019-09-01,18:30,Fas,Kupa Son 16 Turu,Union de Touarga,Wydad Fes,1,2,2,2,3.1,2.85,1.9,2/X,2.05,1.45,19665,3308628
+2019-09-01,21:00,Fas,Kupa Son 16 Turu,FUS Rabat,Mouloudia Oujda,0,0,1,0,2.05,2.6,3.0,X/1,2.25,1.4,19658,3308625
+2019-09-01,23:00,Fas,Kupa Son 16 Turu,Moghreb Tetouan,Chabab Mohammedia,1,0,1,0,1.2,3.9,8.25,1/1,1.75,1.7,19696,3308627
+2019-09-01,16:00,Güney Afrika,8 Kupası Yarı Final,SuperSport United,Mamelodi Sundowns,1,1,1,1,2.55,2.55,2.4,X/X,2.3,1.35,16772,3308741
+2019-09-01,00:30,Bolivya,Premier Lig Clausura,Wilstermann,Nacional Potosi,0,0,1,1,1.45,3.6,4.4,X/X,1.45,2.05,8532,3270641
+2019-09-01,03:00,Bolivya,Premier Lig Clausura,Oriente Petrolero,Sport Boys Warnes,1,1,3,2,1.55,3.4,3.75,X/1,1.5,1.95,8524,3270640
+2019-09-01,02:30,ABD,USL,Loudoun United,North Carolina,2,0,4,0,3.9,3.6,1.5,1/1,1.4,2.2,7869,3179182
+2019-09-01,02:30,ABD,USL,Tampa Bay Rowdies,Nashville,0,1,1,2,1.85,3.0,3.2,2/2,1.75,1.65,7870,3179183
+2019-09-01,03:00,ABD,USL,Colorado Springs,Phoenix Rising,0,3,0,3,4.4,3.9,1.4,2/2,1.3,2.4,7886,3179184
+2019-09-01,03:30,ABD,USL,FC Tulsa,Fresno FC,1,1,2,1,4.0,3.4,1.5,X/1,1.5,2.0,7891,3179185
+2019-09-01,05:00,ABD,USL,Reno 1868,Portland Timbers II,0,2,1,3,1.45,3.75,4.0,2/2,1.3,2.5,7898,3179187
+2019-09-01,05:00,ABD,USL,Ventura County,Sacramento Republic,1,0,1,0,2.3,3.2,2.2,1/1,1.45,2.1,7899,3179186
+2019-09-01,14:00,Danimarka,2.Lig Grup 1,Avarta,Frem,0,0,0,0,2.25,2.9,2.45,X/X,1.75,1.65,7974,3282731
+2019-09-01,14:00,Danimarka,2.Lig Grup 1,Holbaek,FA 2000,2,0,4,0,1.8,3.3,2.95,1/1,1.4,2.2,7975,3282732
+2019-09-01,14:00,Danimarka,2.Lig Grup 2,Thisted,Dalum,2,0,3,1,1.6,3.4,3.5,1/1,1.4,2.15,7976,3282863
+2019-09-01,16:00,Danimarka,2.Lig Grup 2,AB Gladsaxe,Naesby,2,0,2,0,1.6,3.4,3.5,1/1,1.4,2.15,8015,3282864
+2019-09-01,00:30,Şili,Primera B,Cobreloa,Melipilla,0,0,0,1,1.45,3.3,5.0,X/2,1.8,1.65,11226,3274575
+2019-09-01,01:00,Şili,Primera B,Deportes Santa Cruz,Magallanes,1,0,3,0,1.85,2.9,3.2,1/1,1.85,1.6,11218,3274576
+2019-09-01,22:00,Şili,Primera B,Deportes Temuco,Santiago Morning,0,0,0,0,1.55,3.1,4.5,X/X,1.95,1.55,11236,3274577
+2019-09-01,23:00,Şili,Primera B,CSD Rangers,La Serena,0,0,0,0,2.45,2.8,2.3,X/X,1.85,1.55,11222,3274574
+2019-09-01,23:00,Şili,Primera B,Deportes Valdivia,Santiago Wanderers,0,1,0,1,2.85,2.95,1.95,2/2,1.75,1.7,11233,3274578
+2019-09-01,18:30,Finlandiya,Kakkonen Grup B,Tampere United,FC Jazz,3,2,3,4,2.35,3.3,2.1,1/2,1.4,2.2,8083,3193737
+2019-09-01,18:30,Finlandiya,Kakkonen Grup C,JS Hercules,VIFK Vaasa,1,1,1,1,1.5,3.75,3.9,X/X,1.3,2.45,8084,3193868
+2019-09-01,18:30,Finlandiya,Kakkonen Grup C,PK-37,KuFu-98,1,1,1,2,3.0,3.5,1.75,X/2,1.3,2.45,8085,3193866
+2019-09-01,18:30,Finlandiya,Kakkonen Grup C,VPS Vaasa II,OLS,0,0,1,2,4.6,4.0,1.35,X/2,1.25,2.75,8086,3193867
+2019-09-01,12:30,İspanya,2.Lig B Grup 2,Osasuna II,Real Valladolid II,1,0,1,0,2.75,2.8,2.1,1/1,1.9,1.55,12378,3302892
+2019-09-01,18:00,İspanya,2.Lig B Grup 2,Burgos,Deportivo Alaves II,0,0,1,1,1.5,3.1,5.0,X/X,2.0,1.5,12352,3302896
+2019-09-01,19:00,İspanya,2.Lig B Grup 2,Real Union,Cultural Leonesa,1,0,1,1,3.1,2.8,1.9,1/X,2.0,1.5,12356,3302897
+2019-09-01,19:30,İspanya,2.Lig B Grup 2,Guijuelo,Barakaldo,0,2,1,2,1.85,2.75,3.4,2/2,2.1,1.45,12368,3302891
+2019-09-01,19:30,İspanya,2.Lig B Grup 2,Izarra,SD Leioa,0,0,2,0,2.25,2.55,2.75,X/1,2.35,1.35,12373,3302898
+2019-09-01,20:00,İspanya,2.Lig B Grup 2,UD Logrones,Haro Deportivo,0,1,0,1,1.3,3.9,5.75,2/2,1.55,1.9,12375,3302890
+2019-09-01,13:00,İspanya,2.Lig B Grup 3,FC Andorra,Badalona,0,0,2,0,2.7,2.55,2.3,X/1,2.35,1.35,12381,3303274
+2019-09-01,13:00,İspanya,2.Lig B Grup 3,Ebro,Espanyol II,0,0,0,0,2.4,2.55,2.55,X/X,2.35,1.35,12397,3303275
+2019-09-01,19:30,İspanya,2.Lig B Grup 3,Orihuela,AE Prat,1,0,1,1,1.85,2.65,3.6,1/X,2.35,1.35,12400,3303273
+2019-09-01,20:00,İspanya,2.Lig B Grup 3,Barcelona II,Gimnastic Tarragona,1,1,2,2,1.75,2.8,3.6,X/X,2.05,1.45,12396,3303278
+2019-09-01,20:00,İspanya,2.Lig B Grup 3,Levante II,Sabadell,1,1,1,2,2.3,2.7,2.5,X/2,2.05,1.45,12399,3303271
+2019-09-01,20:00,İspanya,2.Lig B Grup 3,Lleida Esportiu,La Nucia,0,2,0,2,1.6,2.75,4.6,2/2,2.35,1.35,12401,3303276
+2019-09-01,20:30,İspanya,2.Lig B Grup 3,CD Castellon,Valencia II,1,1,2,2,1.7,2.95,3.6,X/X,1.85,1.6,12385,3303277
+2019-09-01,20:45,İspanya,2.Lig B Grup 3,Hercules,Villarreal II,1,1,1,2,1.85,2.65,3.6,X/2,2.35,1.35,12393,3303272
+2019-09-01,12:00,İspanya,2.Lig B Grup 4,Marbella,CP Villarrobledo,1,0,2,1,1.3,3.5,6.5,1/1,1.85,1.6,12437,3303651
+2019-09-01,12:30,İspanya,2.Lig B Grup 4,Granada II,San Fernando,0,0,0,0,2.75,2.55,2.25,X/X,2.3,1.35,12424,3303656
+2019-09-01,19:30,İspanya,2.Lig B Grup 4,Real Murcia,Algeciras,1,1,1,1,1.85,2.65,3.6,X/X,2.35,1.35,12416,3303654
+2019-09-01,19:30,İspanya,2.Lig B Grup 4,Yeclano,Cadiz II,0,1,2,1,2.1,2.55,3.0,2/1,2.4,1.35,12420,3303657
+2019-09-01,20:00,İspanya,2.Lig B Grup 4,Linense,UCAM Murcia,1,0,1,0,2.25,2.55,2.75,1/1,2.35,1.35,12417,3303650
+2019-09-01,20:00,İspanya,2.Lig B Grup 4,Atletico Sanluqueno,Merida AD,0,0,3,0,2.2,2.55,2.8,X/1,2.35,1.35,12418,3303658
+2019-09-01,20:30,İspanya,2.Lig B Grup 4,Don Benito,Cartagena,1,1,1,2,3.1,2.65,2.0,X/2,2.25,1.4,12439,3303649
+2019-09-01,21:00,İspanya,2.Lig B Grup 4,Recreativo Huelva,Talavera CF,0,1,3,1,1.7,2.85,3.9,2/1,2.1,1.45,12422,3303652
