@@ -1,0 +1,581 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2024-09-21,17:00,Türkiye,Süper Lig,Konyaspor,Sivasspor,0,0,0,0,1.68,3.03,3.77,X/X,1.89,1.51,1770164,4125416
+2024-09-21,20:00,Türkiye,Süper Lig,Fenerbahçe,Galatasaray,0,2,1,3,1.98,3.03,2.8,2/2,1.52,1.88,1770401,4125412
+2024-09-21,16:00,Türkiye,TFF 1. Lig,Pendikspor,Gençlerbirliği,0,0,0,1,1.57,3.31,3.99,X/2,1.76,1.6,1770530,4136451
+2024-09-21,19:00,Türkiye,TFF 1. Lig,MKE Ankaragücü,Sakaryaspor,1,1,2,1,1.41,3.59,4.93,X/1,1.66,1.71,1770790,4136449
+2024-09-21,19:00,Türkiye,TFF 1. Lig,Amed SK,Boluspor,0,0,1,1,1.5,3.3,4.58,X/X,1.9,1.5,1771045,4136455
+2024-09-21,14:30,İngiltere,Premier Lig,West Ham United,Chelsea,0,2,0,3,3.01,3.45,1.76,2/2,1.35,2.21,1767796,4109513
+2024-09-21,17:00,İngiltere,Premier Lig,Leicester City,Everton,0,1,1,1,1.86,3.06,3.06,2/X,1.56,1.82,1767750,4109508
+2024-09-21,17:00,İngiltere,Premier Lig,Fulham,Newcastle United,2,0,3,1,2.53,3.06,2.13,1/1,1.47,1.95,1767819,4109507
+2024-09-21,17:00,İngiltere,Premier Lig,Aston Villa,Wolverhampton,0,1,3,1,1.42,3.73,4.56,2/1,1.43,2.02,1767940,4109504
+2024-09-21,17:00,İngiltere,Premier Lig,Liverpool,Bournemouth,3,0,3,0,1.11,5.79,8.28,1/1,1.17,3.0,1768093,4109509
+2024-09-21,17:00,İngiltere,Premier Lig,Southampton,Ipswich Town,1,0,1,1,2.15,3.02,2.53,1/X,1.59,1.78,1768234,4109511
+2024-09-21,17:00,İngiltere,Premier Lig,Tottenham,Brentford,2,1,3,1,1.3,4.39,5.15,1/1,1.25,2.57,1768280,4109512
+2024-09-21,19:30,İngiltere,Premier Lig,Crystal Palace,Manchester United,0,0,0,0,2.5,3.14,2.12,X/X,1.47,1.97,1769004,4109506
+2024-09-21,15:00,İspanya,LaLiga,Valladolid,Real Sociedad,0,0,0,0,3.53,2.66,1.88,X/X,2.27,1.34,1770761,4111097
+2024-09-21,17:15,İspanya,LaLiga,Osasuna,Las Palmas,1,1,2,1,1.65,3.14,3.79,X/1,1.79,1.58,1770220,4111098
+2024-09-21,19:30,İspanya,LaLiga,Valencia,Girona,0,0,2,0,2.18,2.76,2.71,X/1,2.04,1.43,1770901,4111096
+2024-09-21,16:00,İtalya,Serie A,Venezia,Genoa,0,0,2,0,2.53,2.76,2.31,X/1,1.95,1.48,1770655,4122603
+2024-09-21,19:00,İtalya,Serie A,Juventus,Napoli,0,0,0,0,2.17,2.79,2.69,X/X,2.03,1.43,1770567,4122599
+2024-09-21,21:45,İtalya,Serie A,Lecce,Parma,1,0,2,2,1.83,3.1,3.11,1/X,1.65,1.71,1770926,4122600
+2024-09-21,18:00,Fransa,Ligue 1,Lille,RC Strasbourg,2,2,3,3,1.38,3.78,4.94,X/X,1.53,1.85,1770683,4115431
+2024-09-21,20:00,Fransa,Ligue 1,Rennes,Lens,1,0,1,1,2.09,3.05,2.6,1/X,1.68,1.67,1770251,4115432
+2024-09-21,22:00,Fransa,Ligue 1,Reims,PSG,1,0,1,1,5.98,4.51,1.25,1/X,1.32,2.31,1770667,4115427
+2024-09-21,16:30,Almanya,Bundesliga,Union Berlin,Hoffenheim,2,0,2,1,1.59,3.48,3.6,1/1,1.41,2.09,1767721,4121376
+2024-09-21,16:30,Almanya,Bundesliga,Bochum,Holstein Kiel,2,1,2,2,1.59,3.46,3.64,1/X,1.31,2.34,1767896,4121377
+2024-09-21,16:30,Almanya,Bundesliga,Heidenheim,Freiburg,0,0,0,3,2.82,3.07,1.96,X/2,1.58,1.79,1767922,4121373
+2024-09-21,16:30,Almanya,Bundesliga,Werder Bremen,Bayern Münih,0,2,0,5,7.08,5.21,1.17,2/2,1.2,2.79,1768311,4121374
+2024-09-21,19:30,Almanya,Bundesliga,Eintracht Frankfurt,Mönchengladbach,1,0,2,0,1.53,3.74,3.71,1/1,1.26,2.52,1768825,4121372
+2024-09-21,17:30,Hollanda,Eredivisie,Utrecht,Willem II,2,2,3,2,1.45,3.49,4.65,X/1,1.6,1.77,1768853,4111572
+2024-09-21,19:45,Hollanda,Eredivisie,RKC Waalwijk,Sparta Rotterdam,0,1,1,2,3.6,3.49,1.59,2/2,1.43,2.04,1768488,4111573
+2024-09-21,21:00,Hollanda,Eredivisie,Go Ahead Eagles,Ajax,0,0,1,1,3.7,3.51,1.58,X/X,1.42,2.05,1768912,4111574
+2024-09-21,22:00,Hollanda,Eredivisie,NEC Nijmegen,Heracles,1,2,1,2,1.46,3.63,4.37,2/2,1.47,1.96,1768874,4111575
+2024-09-21,17:30,Portekiz,Premier Lig,Rio Ave,Estoril,1,0,2,2,1.7,3.02,3.67,1/X,1.99,1.45,1770218,4126677
+2024-09-21,17:30,Portekiz,Premier Lig,Santa Clara,Estrela,0,0,1,0,1.51,3.17,4.64,X/1,1.97,1.47,1770637,4126682
+2024-09-21,20:00,Portekiz,Premier Lig,Vitoria Guimaraes,Porto,0,0,0,3,3.68,2.94,1.73,X/2,1.93,1.49,1770841,4126683
+2024-09-21,22:30,Portekiz,Premier Lig,Moreirense,Famalicao,0,0,0,0,2.52,2.6,2.44,X/X,2.33,1.31,1770436,4126678
+2024-09-21,18:30,Suudi Arabistan,Pro Lig,Al Shabab Riyadh,Al Taawon,1,0,1,0,1.76,2.88,3.2,1/1,1.87,1.44,1765476,4138456
+2024-09-21,18:35,Suudi Arabistan,Pro Lig,Al Raed,Al Riyadh,0,0,1,2,1.79,2.88,3.12,X/2,1.85,1.46,1765550,4138448
+2024-09-21,21:00,Suudi Arabistan,Pro Lig,Al Hilal Riyadh,Al Ittihad-Jeddah,3,0,3,1,1.39,4.13,3.79,1/1,1.15,2.79,1806410,4138454
+2024-09-21,17:00,Belçika,Pro Lig,Beerschot VA,St. Truidense,0,1,0,3,2.27,2.98,2.41,2/2,1.67,1.68,1766598,4104983
+2024-09-21,19:15,Belçika,Pro Lig,Westerlo,Royal Antwerp,1,1,1,2,2.75,3.32,1.9,X/2,1.43,2.02,1766501,4104986
+2024-09-21,21:45,Belçika,Pro Lig,Anderlecht,Sporting Charleroi,0,0,0,0,1.99,3.12,2.71,X/X,1.59,1.78,1766493,4104980
+2024-09-21,14:30,İngiltere,Championship,Norwich City,Watford,2,1,4,1,1.85,3.28,2.95,1/1,1.53,1.87,1768245,4117224
+2024-09-21,14:30,İngiltere,Championship,Sunderland,Middlesbrough,1,0,1,0,2.32,3.03,2.32,1/1,1.68,1.68,1768276,4117229
+2024-09-21,14:30,İngiltere,Championship,Queens Park Rangers,Millwall,1,1,1,1,2.08,2.89,2.73,X/X,2.04,1.43,1768380,4117226
+2024-09-21,17:00,İngiltere,Championship,Sheffield United,Derby County,0,0,1,0,1.54,3.38,4.07,X/1,1.66,1.7,1767777,4117227
+2024-09-21,17:00,İngiltere,Championship,Luton Town,Sheffield Wednesday,0,0,2,1,1.73,3.13,3.42,X/1,1.68,1.67,1767787,4117223
+2024-09-21,17:00,İngiltere,Championship,Cardiff City,Leeds United,0,1,0,2,4.62,3.4,1.47,2/2,1.78,1.58,1768034,4117221
+2024-09-21,17:00,İngiltere,Championship,Coventry,Swansea City,1,2,1,2,1.67,3.33,3.42,2/2,1.42,2.06,1768064,4117222
+2024-09-21,17:00,İngiltere,Championship,Bristol City,Oxford United,0,1,2,1,1.57,3.31,3.99,2/1,1.61,1.75,1768204,4117219
+2024-09-21,17:00,İngiltere,Championship,West Bromwich,Plymouth Argyle,0,0,1,0,1.23,4.49,6.45,X/1,1.33,2.28,1768299,4117230
+2024-09-21,17:00,İngiltere,Championship,Burnley,Portsmouth,0,1,2,1,1.32,3.9,5.73,2/1,1.53,1.86,1768367,4117220
+2024-09-21,17:15,İspanya,2.Lig,Racing Ferrol,Albacete,0,0,1,4,2.17,2.7,2.78,X/2,2.16,1.37,1770690,4119137
+2024-09-21,19:30,İspanya,2.Lig,Eldense,Real Oviedo,1,1,1,1,2.55,2.55,2.46,X/X,2.35,1.31,1770274,4119135
+2024-09-21,19:30,İspanya,2.Lig,Deportivo La Coruna,Burgos,0,0,0,2,1.76,3.13,3.3,X/2,1.68,1.68,1770839,4119138
+2024-09-21,22:00,İspanya,2.Lig,Real Zaragoza,Levante,1,1,2,1,2.04,2.88,2.84,X/1,1.82,1.56,1770921,4119141
+2024-09-21,16:00,İtalya,Serie B,Pisa,Brescia,1,0,2,1,1.73,2.95,3.64,1/1,1.9,1.5,1768631,4125952
+2024-09-21,16:00,İtalya,Serie B,Cosenza Calcio,Sassuolo,0,0,0,1,2.47,2.85,2.3,X/2,1.84,1.54,1768724,4125947
+2024-09-21,16:00,İtalya,Serie B,Palermo,Cesena,0,0,0,0,2.24,2.9,2.49,X/X,1.74,1.63,1768810,4125951
+2024-09-21,16:00,İtalya,Serie B,Sampdoria,Südtirol,1,0,1,0,1.76,2.85,3.68,1/1,2.12,1.39,1768888,4125954
+2024-09-21,16:00,İtalya,Serie B,Reggiana,Salernitana,0,0,0,0,2.06,2.84,2.82,X/X,1.83,1.55,1769005,4125953
+2024-09-21,19:00,İtalya,Serie B,Modena,Juve Stabia,2,0,3,0,1.66,2.86,4.21,1/1,2.24,1.34,1768621,4125950
+2024-09-21,15:30,Fransa,Ligue 2,Metz,Lorient,1,0,1,1,2.23,2.99,2.46,1/X,1.76,1.6,1768653,4169891
+2024-09-21,14:00,Almanya,2. Bundesliga,Braunschweig,Greuther Fürth,1,0,2,0,1.9,3.26,2.79,1/1,1.42,2.05,1767908,4121701
+2024-09-21,14:00,Almanya,2. Bundesliga,Nürnberg,Hertha Berlin,0,1,0,2,2.71,3.3,1.93,2/2,1.38,2.14,1768327,4121698
+2024-09-21,14:00,Almanya,2. Bundesliga,Fortuna Düsseldorf,Köln,1,1,2,2,2.68,3.27,1.96,X/X,1.4,2.1,1768350,4121694
+2024-09-21,21:30,Almanya,2. Bundesliga,Kaiserslautern,Hamburg,1,0,2,2,2.77,3.35,1.89,1/X,1.35,2.22,1768617,4121699
+2024-09-21,17:30,Hollanda,Eerste Divisie,Roda,MVV Maastricht,0,0,1,0,1.56,3.43,3.41,X/1,1.28,2.24,1768879,4111899
+2024-09-21,19:45,Hollanda,Eerste Divisie,Vitesse,Ajax II,1,2,2,2,1.65,3.35,3.1,2/X,1.27,2.27,1768837,4111900
+2024-09-21,17:00,İskoçya,Premiership,St. Mirren,Hearts,2,1,2,1,2.47,2.92,2.25,1/1,1.79,1.58,1820124,4118570
+2024-09-21,17:00,İskoçya,Premiership,Ross County,St. Johnstone,1,1,3,3,1.67,3.09,3.72,X/X,1.9,1.5,1820125,4118569
+2024-09-21,18:00,Avusturya,Bundesliga,Rheindorf Altach,Blau-Weiss Linz,0,0,0,1,2.04,2.9,2.82,X/2,1.79,1.58,1768455,4117067
+2024-09-21,18:00,Avusturya,Bundesliga,LASK Linz,Grazer AK,2,1,4,2,1.55,3.48,3.86,1/1,1.46,1.97,1768596,4117063
+2024-09-21,18:00,Avusturya,Bundesliga,Austria Klagenfurt,Hartberg,0,1,2,2,2.54,3.21,2.06,2/X,1.5,1.92,1768921,4117065
+2024-09-21,17:00,Yunanistan,Süper Lig,Volos NFC,PAOK,0,1,1,4,7.08,4.1,1.19,2/2,1.58,1.68,1770663,4131121
+2024-09-21,20:00,Yunanistan,Süper Lig,Aris Saloniki,Olympiakos,2,0,2,1,4.65,3.26,1.42,1/1,1.68,1.59,1770253,4131119
+2024-09-21,20:30,Yunanistan,Süper Lig,Panaitolikos,Asteras Tripolis,1,1,1,1,2.62,2.65,2.15,X/X,1.95,1.4,1770344,4131124
+2024-09-21,16:00,İsveç,Allsvenskan,Kalmar,AIK,0,0,0,1,3.68,3.04,1.69,X/2,1.9,1.5,1767763,4050368
+2024-09-21,18:30,İsveç,Allsvenskan,Brommapojkarna,Mjallby,0,0,0,0,2.12,3.21,2.46,X/X,1.45,1.99,1768916,4050370
+2024-09-21,13:15,Polonya,Ekstraklasa,Puszcza Niepolomice,Cracovia Krakow,1,1,1,2,2.94,2.98,1.83,X/2,1.69,1.58,1768649,4106284
+2024-09-21,15:45,Polonya,Ekstraklasa,Jagiellonia Bialystok,Lechia Gdansk,1,1,3,2,1.57,3.38,3.41,X/1,1.28,2.26,1768609,4106281
+2024-09-21,18:30,Polonya,Ekstraklasa,Widzew Lodz,Piast Gliwice,1,0,1,0,2.42,2.8,2.19,1/1,1.77,1.51,1768676,4106288
+2024-09-21,21:15,Polonya,Ekstraklasa,Gornik Zabrze,Katowice,1,0,3,0,2.13,2.86,2.46,1/1,1.63,1.63,1768599,4106280
+2024-09-21,19:00,İsviçre,Süper Lig,Grasshoppers,Servette,1,2,2,2,2.73,3.12,1.98,2/X,1.64,1.73,1769060,4112251
+2024-09-21,19:00,İsviçre,Süper Lig,St. Gallen,Luzern,2,0,2,3,1.72,3.39,3.19,1/2,1.35,2.23,1769064,4112252
+2024-09-21,21:30,İsviçre,Süper Lig,Basel,Zürich,0,1,0,2,1.88,3.18,2.92,2/2,1.59,1.77,1768950,4112253
+2024-09-21,21:45,İrlanda,Premier Lig,Sligo Rovers,Dundalk,0,1,0,1,1.79,3.12,2.87,2/2,1.55,1.72,1768524,4046536
+2024-09-21,14:00,Rusya,Premier Lig,Akron,Krasnodar,0,2,2,5,4.33,3.47,1.49,2/2,1.59,1.78,1767906,4113414
+2024-09-21,16:30,Rusya,Premier Lig,Zenit St. Petersburg,Fakel,0,1,3,1,1.06,5.62,14.85,2/1,1.67,1.68,1768247,4113408
+2024-09-21,19:00,Rusya,Premier Lig,Rubin Kazan,CSKA Moskova,0,1,1,1,2.88,2.96,1.98,2/X,1.9,1.5,1768831,4113412
+2024-09-21,19:30,İskoçya,Lig Kupası Çeyrek Final,Rangers,Dundee FC,1,0,3,0,1.07,6.21,10.7,1/1,1.22,2.71,1777765,4196947
+2024-09-21,19:30,İskoçya,Lig Kupası Çeyrek Final,Aberdeen,Spartans,2,0,4,0,1.05,8.31,17.8,1/1,1.23,2.63,1777771,4196946
+2024-09-21,14:30,Çek Cumhuriyeti,Czech Liga,Hradec Kralove,Slovacko,1,0,3,0,2.08,2.66,2.72,1/1,2.04,1.36,1769083,4113899
+2024-09-21,17:00,Çek Cumhuriyeti,Czech Liga,Karvina,Jablonec,1,0,1,0,2.13,2.8,2.51,1/1,1.63,1.63,1768652,4113901
+2024-09-21,17:00,Çek Cumhuriyeti,Czech Liga,Teplice,Banik Ostrava,1,1,2,3,3.21,3.11,1.69,X/2,1.51,1.77,1768951,4113897
+2024-09-21,20:00,Çek Cumhuriyeti,Czech Liga,Slavia Prag,Viktoria Plzen,3,0,3,0,1.3,3.69,5.49,1/1,1.57,1.7,1768719,4113896
+2024-09-21,17:00,Norveç,Eliteserien,Stromsgodset,Sarpsborg 08,2,1,2,1,1.74,3.45,3.09,1/1,1.31,2.34,1770118,4051892
+2024-09-21,19:00,Norveç,Eliteserien,HamKam,Lilleström,4,0,5,0,2.05,3.1,2.63,1/1,1.53,1.86,1770082,4051889
+2024-09-21,13:00,Ukrayna,Premier Lig,Chornomorets Odessa,Karpaty Lviv,0,0,0,1,3.32,2.77,1.77,X/2,2.08,1.34,1768315,4174659
+2024-09-21,15:30,Ukrayna,Premier Lig,Oleksandria,Livyi Bereh,0,0,2,0,1.26,3.59,6.38,X/1,1.85,1.46,1768271,4174654
+2024-09-21,18:00,Ukrayna,Premier Lig,Dynamo Kiev,Rukh Vynnyky,0,0,0,0,1.09,5.03,9.47,X/X,1.42,1.92,1767799,4174656
+2024-09-21,18:30,Romanya,1.Lig,Hermannstadt,CFR Cluj,0,0,0,0,3.28,2.95,1.72,X/X,1.78,1.51,1768564,4123135
+2024-09-21,21:30,Romanya,1.Lig,FCSB,Petrolul 52,1,0,1,1,1.27,3.7,5.91,1/X,1.69,1.58,1768573,4123133
+2024-09-21,19:00,Sırbistan,Süper Lig,Backa Topola,Novi Pazar,0,0,5,2,1.33,3.75,4.84,X/1,1.46,1.84,1768660,4105783
+2024-09-21,19:00,Sırbistan,Süper Lig,Cukaricki Stankom,Jedinstvo Ub,0,1,2,1,1.06,5.48,10.75,2/1,1.37,2.03,1769035,4105782
+2024-09-21,21:00,Sırbistan,Süper Lig,Napredak Krusevac,Mladost Lucani,1,2,1,2,2.27,2.72,2.4,2/2,1.89,1.44,1768763,4105785
+2024-09-21,12:30,Avustralya,FFA Kupası Yarı Final,Melbourne Victory,Adelaide United,0,0,1,0,1.46,3.84,4.04,X/1,1.34,2.25,1818540,4197038
+2024-09-21,16:30,Türkiye,2.Lig Kırmızı Grup,Nazilli Belediyespor,Menemen FK,0,2,1,4,7.25,4.41,1.16,2/2,1.54,1.74,1770162,4142689
+2024-09-21,16:30,Türkiye,2.Lig Kırmızı Grup,Beyoğlu Yeniçarşıspor,Ankara Demirspor,0,0,0,1,1.91,2.79,2.91,X/2,1.99,1.38,1770368,4142686
+2024-09-21,16:30,Türkiye,2.Lig Kırmızı Grup,Bucaspor 1928 ,Diyarbekir Spor,1,1,3,1,1.13,4.37,8.78,X/1,1.65,1.61,1770518,4142690
+2024-09-21,16:00,Türkiye,2.Lig Beyaz Grup,Kepezspor FAŞ,Afyonspor Kulübü,1,0,6,0,1.36,3.66,4.65,1/1,1.47,1.84,1770524,4142383
+2024-09-21,16:00,Türkiye,2.Lig Beyaz Grup,Sincan Belediye Ankaraspor,1461 Trabzon FK,0,1,1,2,2.62,2.68,2.13,2/2,2.07,1.35,1770957,4142382
+2024-09-21,16:30,Türkiye,2.Lig Beyaz Grup,İnegölspor,İskenderunspor A.Ş.,1,0,1,1,2.33,2.81,2.27,1/X,1.98,1.38,1770689,4142386
+2024-09-21,19:00,Türkiye,3.Lig 1.Grup,Bornova 1877,Artvin Hopaspor,2,0,6,2,1.4,3.33,4.71,1/1,1.76,1.52,1770071,4142984
+2024-09-21,10:30,Güney Kore,K Lig 1,Suwon City,Gimcheon Sangmu,1,2,2,4,2.22,2.98,2.27,2/2,1.52,1.76,1767824,4060537
+2024-09-21,13:00,Güney Kore,K Lig 1,Daegu,FC Seoul,0,0,1,1,2.4,2.92,2.14,X/X,1.62,1.64,1767706,4060538
+2024-09-21,13:00,Çin Halk Cumhuriyeti,Süper Lig,Changchun YaTai,Shanghai Port,1,3,3,4,9.77,6.57,1.06,2/2,1.07,3.41,1768105,4068069
+2024-09-21,14:35,Çin Halk Cumhuriyeti,Süper Lig,Henan Jianye,Chengdu Rongcheng,1,0,2,0,4.61,3.59,1.37,1/1,1.51,1.78,1767724,4068071
+2024-09-21,14:35,Çin Halk Cumhuriyeti,Süper Lig,Shandong Taishan,Wuhan Three Towns,0,0,0,0,2.4,3.06,2.07,X/X,1.47,1.84,1768256,4068070
+2024-09-21,15:00,Çin Halk Cumhuriyeti,Süper Lig,Shanghai Shenhua,Tianjin Teda,0,1,2,1,1.06,6.16,11.0,2/1,1.21,2.48,1767992,4068072
+2024-09-21,12:00,Japonya,J1 Lig,Kashima Antlers,Kashiwa Reysol,0,0,0,0,2.24,3.06,2.39,X/X,1.69,1.66,1767711,4061079
+2024-09-21,13:00,Japonya,J1 Lig,Machida Zelvia,Consadole Sapporo,0,0,0,0,1.44,3.69,4.45,X/X,1.52,1.88,1767718,4061082
+2024-09-21,13:00,Japonya,J1 Lig,Jubilo Iwata,Avispa Fukuoka,0,0,0,0,2.62,2.56,2.39,X/X,2.58,1.25,1768037,4061085
+2024-09-21,13:00,Japonya,J1 Lig,Urawa Red Diamonds,FC Tokyo,0,2,0,2,1.71,3.22,3.4,2/2,1.61,1.75,1768066,4061080
+2024-09-21,21:00,ABD,MLS,New York City FC,Inter Miami,0,0,1,1,1.82,3.43,2.6,X/X,1.21,2.49,1768999,4060263
+2024-09-21,23:00,ABD,MLS,Charlotte,New England Revolution,1,0,4,0,1.51,3.48,3.58,1/1,1.39,1.98,1768486,4060264
+2024-09-21,22:00,Brezilya,Serie A,Vitoria,Juventude,1,0,1,0,1.71,2.85,3.46,1/1,1.89,1.44,1770376,4080626
+2024-09-21,22:00,Brezilya,Serie A,Corinthians,Atletico Goianiense,1,0,3,0,1.37,3.33,5.21,1/1,1.82,1.48,1770651,4080629
+2024-09-21,02:00,Arjantin,Premier Lig 2. Aşama,Union Santa Fe,Godoy Cruz,1,1,3,1,1.55,2.78,4.58,X/1,2.34,1.25,1770945,4047601
+2024-09-21,22:00,Arjantin,Premier Lig 2. Aşama,Boca Juniors,River Plate,0,1,0,1,2.34,2.42,2.6,2/2,2.36,1.25,1770687,4047607
+2024-09-21,13:00,Portekiz,Kupa 2.Tur,Vianense,Portimonense,0,0,1,3,5.82,4.05,1.24,X/2,1.45,1.87,1808930,4197042
+2024-09-21,13:00,Portekiz,Kupa 2.Tur,Anadia,CD Rabo De Peixe,2,0,3,0,1.17,3.95,8.4,1/1,1.39,1.97,1808956,4197041
+2024-09-21,16:00,Portekiz,Kupa 2.Tur,Pevidem,Maritimo,0,0,1,1,6.6,4.13,1.2,X/X,1.48,1.83,1808940,4163968
+2024-09-21,17:00,Portekiz,Kupa 2.Tur,CD Montijo,Mafra,0,0,1,2,12.6,6.32,1.05,X/2,1.25,2.34,1808976,4163970
+2024-09-21,18:00,Portekiz,Kupa 2.Tur,Tirsense,Vieira SC,2,0,2,0,1.29,4.38,4.57,1/1,1.51,1.77,1808950,4197044
+2024-09-21,18:15,Portekiz,Kupa 2.Tur,Camacha,Uniao De Leiria,0,1,0,2,6.83,4.23,1.19,2/2,1.47,1.83,1808951,4163969
+2024-09-21,21:30,Portekiz,Kupa 2.Tur,Academica,Torreense,0,0,0,0,3.21,2.97,1.74,X/X,1.78,1.51,1808985,4197045
+2024-09-21,04:00,Meksika,Liga MX Apertura,Puebla,Pachuca,1,2,1,2,3.9,3.46,1.47,2/2,1.51,1.78,1768310,4105622
+2024-09-21,04:00,Meksika,Liga MX Apertura,Atlas,Queretaro,0,1,0,1,1.42,3.23,4.74,2/2,1.83,1.47,1768357,4105621
+2024-09-21,17:00,Azerbaycan,Premier Lig,Turan Tovuz,Araz Nahçıvan,0,1,1,2,1.56,2.98,4.06,2/2,2.06,1.35,1766788,4138012
+2024-09-21,19:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,Orlando Pirates,Galaxy FC,0,0,1,0,1.05,5.32,12.15,X/1,1.52,1.76,1798680,4192839
+2024-09-21,22:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,Raja Casablanca,Samatex,1,0,2,0,1.11,4.59,9.52,1/1,1.47,1.83,1798667,4192844
+2024-09-21,22:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,MC Alger,Monastir,0,0,2,0,1.41,3.21,4.92,X/1,1.98,1.38,1798718,4192843
+2024-09-21,20:00,CAF Konfederasyon Kupası,2.Ön Eleme Turu,CS Constantine,Nsoatreman,1,0,1,0,1.37,3.26,5.34,1/1,1.99,1.38,1798655,4192870
+2024-09-21,20:30,CAF Konfederasyon Kupası,2.Ön Eleme Turu,CS Sfaxien,Rukinzo,0,0,1,0,1.1,5.44,17.3,X/1,1.66,1.6,1798656,4192871
+2024-09-21,14:30,İngiltere,1.Lig,Exeter City,Stevenage,1,0,2,0,2.27,2.85,2.31,1/1,1.81,1.49,1768372,4117821
+2024-09-21,14:30,İngiltere,1.Lig,Lincoln City,Wigan Athletic,0,0,0,0,1.77,2.93,3.11,X/X,1.84,1.46,1768378,4117823
+2024-09-21,17:00,İngiltere,1.Lig,Bolton Wanderers,Reading,4,1,5,2,1.61,3.1,3.55,1/1,1.51,1.77,1767754,4117818
+2024-09-21,17:00,İngiltere,1.Lig,Burton Albion,Barnsley,0,1,1,2,3.58,3.24,1.57,2/2,1.38,1.99,1767810,4117819
+2024-09-21,17:00,İngiltere,1.Lig,Mansfield Town,Shrewsbury,0,1,2,1,1.5,3.25,4.03,2/1,1.5,1.79,1767831,4117824
+2024-09-21,17:00,İngiltere,1.Lig,Huddersfield Town,Northampton Town,0,2,1,3,1.15,4.52,7.51,2/2,1.41,1.94,1767864,4117822
+2024-09-21,17:00,İngiltere,1.Lig,Rotherham United,Birmingham,0,2,0,2,2.75,3.13,1.84,2/2,1.51,1.77,1767885,4117826
+2024-09-21,17:00,İngiltere,1.Lig,Peterborough United,Bristol Rovers,2,0,3,2,1.32,3.83,4.77,1/1,1.35,2.07,1767948,4117825
+2024-09-21,17:00,İngiltere,1.Lig,Stockport County,Leyton Orient,0,2,1,4,1.54,3.03,4.07,2/2,1.76,1.52,1767994,4117827
+2024-09-21,17:00,İngiltere,1.Lig,Wycombe Wanderers,Cambridge United,1,1,2,1,1.41,3.32,4.62,X/1,1.57,1.7,1768253,4117829
+2024-09-21,17:00,İngiltere,1.Lig,Wrexham,Crawley Town,1,0,2,1,1.25,3.97,5.78,1/1,1.4,1.95,1768259,4117828
+2024-09-21,17:00,İngiltere,1.Lig,Charlton Athletic,Blackpool,0,2,1,2,2.12,2.92,2.44,2/2,1.64,1.62,1768347,4117820
+2024-09-21,17:30,Bulgaristan,1.Lig,CSKA Sofia,Stara Zagora Beroe,1,0,1,0,1.05,5.44,13.6,1/1,1.56,1.71,1768562,4109992
+2024-09-21,15:00,Almanya,3. Lig,Waldhof Mannheim,Osnabrück,1,1,3,2,1.95,3.23,2.71,X/1,1.48,1.95,1767703,4125008
+2024-09-21,15:00,Almanya,3. Lig,Energie Cottbus,Stuttgart II,2,0,4,0,1.88,3.25,2.85,1/1,1.4,2.09,1767984,4125010
+2024-09-21,15:00,Almanya,3. Lig,Ingolstadt,Rot-Weiss Essen,1,1,2,2,1.53,3.65,3.8,X/X,1.33,2.3,1768240,4125009
+2024-09-21,15:00,Almanya,3. Lig,Wehen Wiesbaden,Sandhausen,1,0,1,3,1.75,3.28,3.15,1/2,1.53,1.87,1768243,4125011
+2024-09-21,15:00,Almanya,3. Lig,Dynamo Dresden,Hansa Rostock,1,0,1,1,1.44,3.57,4.62,1/X,1.61,1.75,1768408,4125017
+2024-09-21,17:30,Almanya,3. Lig,Arminia Bielefeld,1860 München,0,0,0,1,1.52,3.43,4.1,X/2,1.53,1.85,1768970,4125014
+2024-09-21,19:30,İtalya,Serie C Grup A,Alcione,Vicenza,0,0,1,2,6.43,3.38,1.29,X/2,2.11,1.33,1768452,4166487
+2024-09-21,19:30,İtalya,Serie C Grup A,Lecco,Triestina,1,1,2,1,2.0,2.73,2.79,X/1,2.08,1.34,1768508,4166490
+2024-09-21,19:30,İtalya,Serie C Grup A,Pergolettese,FeralpiSalo,0,2,2,2,3.0,2.83,1.85,2/X,1.98,1.39,1768537,4166492
+2024-09-21,19:30,İtalya,Serie C Grup A,Arzignano Valchiampo,Clodiense,0,0,1,0,1.79,2.72,3.34,X/1,2.21,1.29,1768634,4166488
+2024-09-21,17:15,İtalya,Serie C Grup B,Legnago Salus,Sestri Levante,0,1,0,3,2.19,2.71,2.51,2/2,2.02,1.38,1768467,4166109
+2024-09-21,21:45,İtalya,Serie C Grup B,Sassari Torres,Pineto,0,1,1,1,1.38,3.17,5.5,2/X,2.16,1.31,1768504,4166115
+2024-09-21,21:45,İtalya,Serie C Grup B,Pontedera,Arezzo,0,0,0,1,2.22,2.79,2.4,X/2,1.81,1.49,1768554,4166112
+2024-09-21,19:30,İtalya,Serie C Grup C,Sorrento Calcio,Torre Neapolis,0,0,0,0,1.63,2.84,3.86,X/X,2.08,1.34,1769068,4165734
+2024-09-21,21:45,İtalya,Serie C Grup C,Cavese,SS Monopoli,0,1,0,1,2.08,2.71,2.66,2/2,2.07,1.35,1768575,4165732
+2024-09-21,21:45,İtalya,Serie C Grup C,Taranto,Team Altamura,1,0,1,2,2.26,2.72,2.41,1/2,2.11,1.33,1769011,4165735
+2024-09-21,21:45,İtalya,Serie C Grup C,Avellino,US Latina,0,1,0,1,1.27,3.65,6.06,2/2,1.75,1.53,1769021,4165729
+2024-09-21,14:00,Danimarka,1.Lig,B93 Kopenhag,AC Horsens,1,0,1,0,4.08,3.63,1.42,1/1,1.37,2.03,1770553,4110903
+2024-09-21,18:30,Hırvatistan,1.HNL,Slaven Belupo,Dinamo Zagreb,1,1,4,1,8.04,4.68,1.12,X/1,1.43,1.9,1768607,4106917
+2024-09-21,21:00,Hırvatistan,1.HNL,Hajduk Split,HNK Gorica,1,1,4,1,1.09,4.95,9.21,X/1,1.43,1.9,1768433,4106916
+2024-09-21,16:30,Galler,Premier Lig 1.Aşama,Briton Ferry,Flint Town United,0,0,1,1,4.21,3.83,1.38,X/X,1.28,2.26,1767811,4114823
+2024-09-21,16:30,Galler,Premier Lig 1.Aşama,Barry Town,Caernarfon Town,1,1,1,1,1.64,3.36,3.12,X/X,1.37,2.02,1768368,4114822
+2024-09-21,16:30,Galler,Premier Lig 1.Aşama,Cardiff MU,Connahs Quay,1,1,2,1,2.44,2.95,2.1,X/1,1.62,1.65,1768417,4114824
+2024-09-21,18:15,İran,Persian Gulf Pro Lig,Havadar,Foolad Khuzestan,0,1,0,1,3.3,2.52,1.9,2/2,3.02,1.12,1793607,4192970
+2024-09-21,19:00,İran,Persian Gulf Pro Lig,Esteghlal Khuzestan,Chadormalu SC,1,0,1,1,1.38,3.2,5.42,1/X,2.08,1.35,1793616,4192971
+2024-09-21,17:00,Kuzey İrlanda,Premiership,Linfield FC,Carrick Rangers,0,0,1,0,1.05,6.16,11.05,X/1,1.23,2.45,1767878,4119593
+2024-09-21,17:00,Kuzey İrlanda,Premiership,Coleraine FC,Loughgall FC,1,0,2,0,1.29,3.96,5.03,1/1,1.36,2.05,1768022,4119589
+2024-09-21,17:00,Kuzey İrlanda,Premiership,Ballymena United,Cliftonville,1,1,3,2,3.38,3.24,1.61,X/1,1.55,1.73,1768058,4119588
+2024-09-21,17:00,Kuzey İrlanda,Premiership,Glenavon FC,Dungannon Swifts,0,1,1,1,2.35,3.11,2.08,2/X,1.45,1.86,1768182,4119591
+2024-09-21,17:00,Kuzey İrlanda,Premiership,Crusaders FC,Portadown FC,0,1,0,3,1.28,3.88,5.4,2/2,1.46,1.85,1768282,4119590
+2024-09-21,17:00,Belçika,Challenger Pro Lig,Lierse Kempenzonen,AS Eupen,1,0,3,0,3.62,3.38,1.53,1/1,1.42,1.91,1766710,4105198
+2024-09-21,21:00,Belçika,Challenger Pro Lig,KRC Genk II,RWDM 47,0,1,0,3,2.51,3.12,1.97,2/2,1.39,1.96,1766469,4105201
+2024-09-21,21:00,Belçika,Challenger Pro Lig,Patro Eisden,Royal Francs Borains,2,0,4,1,1.57,3.16,3.68,1/1,1.63,1.64,1766800,4105203
+2024-09-21,18:00,Finlandiya,Suomen Kupası Final,Inter Turku,KuPS Kuopio,0,0,1,2,3.54,2.92,1.67,X/2,1.8,1.49,1783466,4197191
+2024-09-21,20:00,Fas,Botola Pro,Hassania Agadir,CR Khemis Zemamra,0,0,0,1,2.19,2.67,2.54,X/2,2.21,1.29,1807471,4193744
+2024-09-21,10:00,Rusya,FNL,Yenisey Krasnoyarsk,SKA Khabarovsk,1,1,2,2,1.76,2.91,3.22,X/X,1.94,1.41,1768061,4123389
+2024-09-21,11:30,Rusya,FNL,Tyumen,FK Rodina Moskva,1,0,1,2,3.03,2.83,1.85,1/2,2.03,1.37,1767709,4123395
+2024-09-21,15:00,Rusya,FNL,Sokol Saratov,FC Sochi,0,0,1,1,3.98,3.07,1.54,X/X,1.93,1.41,1768238,4123396
+2024-09-21,15:00,Rusya,FNL,Shinnik,Torpedo Moscow,1,0,1,1,2.93,2.63,1.98,1/X,2.35,1.25,1768330,4123391
+2024-09-21,17:30,Rusya,FNL,KAMAZ,Ural,0,2,0,2,3.39,2.64,1.82,2/2,2.41,1.24,1767740,4123393
+2024-09-21,18:00,Rusya,FNL,Neftekhimik,Alaniya Vladikavkaz,0,0,0,0,1.95,2.72,2.9,X/X,2.21,1.29,1767761,4123390
+2024-09-21,21:15,Rusya,FNL,Baltika FK Kaliningrad,Arsenal Tula,0,0,0,0,1.78,2.75,3.31,X/X,2.21,1.29,1768369,4123388
+2024-09-21,16:00,Norveç,1.Lig,Kongsvinger,Aalesund,0,4,1,5,1.74,3.33,2.85,2/2,1.44,1.88,1768279,4052130
+2024-09-21,17:00,Norveç,1.Lig,Levanger,Raufoss,0,0,0,1,1.61,3.35,3.26,X/2,1.51,1.77,1767781,4052131
+2024-09-21,17:00,Norveç,1.Lig,Asane,Mjondalen,2,0,5,0,1.93,3.19,2.54,1/1,1.4,1.95,1767809,4052132
+2024-09-21,17:00,Norveç,1.Lig,Bryne,Valerenga,0,0,1,1,3.24,3.25,1.64,X/X,1.48,1.82,1768088,4052129
+2024-09-21,17:00,Norveç,1.Lig,Ranheim,Moss,1,0,1,0,2.17,3.11,2.26,1/1,1.49,1.81,1768133,4052133
+2024-09-21,17:00,Norveç,1.Lig,Stabaek,Start,1,2,2,3,1.64,3.67,2.9,2/2,1.19,2.58,1768263,4052136
+2024-09-21,17:00,Norveç,1.Lig,Sandnes Ulf,Sogndal,1,0,1,0,2.93,3.24,1.73,1/1,1.39,1.97,1768354,4052134
+2024-09-21,15:30,Macaristan,NB I,Zalaegerszegi TE,Kecskemeti TE,1,1,2,1,1.91,2.9,2.81,X/1,1.63,1.63,1768822,4113669
+2024-09-21,18:00,Macaristan,NB I,Ujpest,Diosgyor,0,0,0,0,1.57,3.25,3.59,X/X,1.49,1.81,1769077,4113670
+2024-09-21,20:30,Macaristan,NB I,Nyiregyhaza Spartacus,Debrecen,2,1,3,2,2.58,2.99,1.99,1/1,1.55,1.73,1768980,4113668
+2024-09-21,19:00,Slovakya,Süper Lig,Skalica,Dunajska Streda,1,1,1,3,3.92,3.09,1.55,X/2,1.7,1.57,1768682,4113114
+2024-09-21,19:00,Slovakya,Süper Lig,KFC Komarno,Trencin,1,1,2,1,2.39,3.02,2.11,X/1,1.49,1.81,1768809,4113115
+2024-09-21,19:00,Slovakya,Süper Lig,FK Kosice,Zilina,1,0,1,2,3.47,3.22,1.6,1/2,1.46,1.85,1768920,4113112
+2024-09-21,21:30,Slovakya,Süper Lig,Slovan Bratislava,Ruzomberok,1,1,2,1,1.21,4.15,6.35,X/1,1.43,1.9,1768584,4113111
+2024-09-21,21:30,İrlanda,1.Lig,Longford Town,Wexford Youths,1,0,3,0,5.2,3.88,1.29,1/1,1.42,1.92,1768666,4046721
+2024-09-21,15:30,Polonya,1.Lig,Warta Poznan,Arka Gdynia,0,0,0,1,4.16,3.19,1.49,X/2,1.72,1.55,1769069,4106597
+2024-09-21,18:30,Polonya,1.Lig,Nieciecza,Lodzki KS,2,1,2,2,1.76,2.98,3.12,1/X,1.58,1.69,1768605,4106601
+2024-09-21,20:35,Polonya,1.Lig,Kotwica Kolobrzeg,Gornik Leczna,1,0,1,1,2.5,2.77,2.15,1/X,1.88,1.44,1768922,4106596
+2024-09-21,15:00,Litvanya,A Ligi,TransINVEST Vilnius,FA Siauliai,1,0,2,0,2.0,3.18,2.43,1/1,1.43,1.9,1767779,4107298
+2024-09-21,15:00,Belarus,Premier Lig,Gomel,Naftan Novopolotsk,0,1,2,1,1.4,3.56,4.29,2/1,1.51,1.79,1766677,4075703
+2024-09-21,17:00,Belarus,Premier Lig,Shakhtyor Soligorsk,Neman Grodno,0,0,0,1,11.35,4.73,1.08,X/2,1.63,1.64,1766441,4075698
+2024-09-21,20:00,Belarus,Premier Lig,Slavia Mozyr,Slutsk,0,0,0,0,1.72,2.84,3.42,X/X,2.01,1.38,1766485,4075697
+2024-09-21,18:00,Cezayir,1.Lig,Paradou,ASO Chlef,1,0,2,0,1.97,2.7,2.87,1/1,2.19,1.3,1759689,4138178
+2024-09-21,16:30,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Sharjah,Al Jazira Abu Dhabi,3,0,4,0,1.87,3.13,2.7,1/1,1.41,1.95,1795384,4196919
+2024-09-21,19:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Wasl Dubai,Al Nasr,0,1,3,1,1.57,3.56,3.28,2/1,1.25,2.38,1795361,4196920
+2024-09-21,18:00,Katar,Yıldızlar Ligi,Al Duhail SC,Al Sadd,4,1,5,1,2.11,3.42,2.18,1/1,1.19,2.6,1797260,4138767
+2024-09-21,20:00,Katar,Yıldızlar Ligi,Umm Salal,Al Shahaniya,1,2,4,2,1.66,3.16,3.25,2/1,1.49,1.81,1797262,4138766
+2024-09-21,20:00,Katar,Yıldızlar Ligi,Al Khor,Al Shamal,1,1,1,2,2.67,3.12,1.89,X/2,1.44,1.89,1797264,4138769
+2024-09-21,19:00,Ürdün,Premier Lig,Al Wihdat,Al Faisaly,0,0,1,1,2.72,2.73,2.03,X/X,1.88,1.44,1811813,4192890
+2024-09-21,14:30,İngiltere,2.Lig,Accrington Stanley,Port Vale,2,0,2,2,2.94,3.04,1.8,1/X,1.61,1.66,1767913,4146649
+2024-09-21,14:30,İngiltere,2.Lig,Chesterfield,Cheltenham Town,1,0,1,1,1.33,3.7,4.87,1/X,1.44,1.89,1768300,4146650
+2024-09-21,17:00,İngiltere,2.Lig,Bradford City,AFC Wimbledon,0,0,0,0,2.04,2.87,2.59,X/X,1.78,1.51,1767782,4146652
+2024-09-21,17:00,İngiltere,2.Lig,Barrow,Newport County,1,0,2,0,1.22,3.92,6.66,1/1,1.48,1.83,1767850,4146651
+2024-09-21,17:00,İngiltere,2.Lig,Crewe Alexandra,Harrogate Town,2,0,3,0,1.7,2.9,3.4,1/1,1.78,1.51,1767912,4146654
+2024-09-21,17:00,İngiltere,2.Lig,Salford City,Walsall,0,0,0,2,2.48,2.9,2.09,X/2,1.68,1.58,1767921,4146658
+2024-09-21,17:00,İngiltere,2.Lig,Notts County,Gillingham,0,1,0,1,1.66,3.24,3.17,2/2,1.47,1.83,1767981,4146657
+2024-09-21,17:00,İngiltere,2.Lig,Milton Keynes Dons,Doncaster Rovers,1,0,1,1,2.09,2.98,2.42,1/X,1.5,1.79,1768017,4146656
+2024-09-21,17:00,İngiltere,2.Lig,Colchester,Tranmere Rovers,2,0,3,0,1.84,2.88,2.98,1/1,1.74,1.54,1768045,4146653
+2024-09-21,17:00,İngiltere,2.Lig,Swindon Town,Carlisle United,0,1,0,2,1.7,3.11,3.19,2/2,1.57,1.69,1768090,4146659
+2024-09-21,17:00,İngiltere,2.Lig,Grimsby Town,Bromley,0,0,1,0,1.83,2.98,2.92,X/1,1.49,1.81,1768169,4146655
+2024-09-21,14:30,Norveç,2.Lig Grup 1,Notodden,Sotra SK,0,0,0,0,2.59,2.92,2.02,X/X,1.61,1.66,1768269,4086386
+2024-09-21,16:00,Norveç,2.Lig Grup 1,Orn Horten,Jerv,1,0,1,1,3.75,3.49,1.49,1/X,1.37,2.03,1767868,4086387
+2024-09-21,17:00,Norveç,2.Lig Grup 1,Flekkeroy,Eik Toensberg,1,0,2,1,2.15,3.31,2.19,1/1,1.43,1.9,1768156,4086388
+2024-09-21,15:00,Norveç,2.Lig Grup 2,Gjovik-Lyn,Grorud IL,1,1,1,2,8.29,5.54,1.08,X/2,1.13,2.91,1768115,4086568
+2024-09-21,04:00,Kolombiya,Primera A Clausura,Deportivo Pereira,Patriotas Boyaca,0,1,0,1,1.56,2.94,4.11,2/2,1.88,1.44,1770805,4127904
+2024-09-21,23:15,Kolombiya,Primera A Clausura,Envigado,Once Caldas,0,0,0,1,3.48,2.96,1.67,X/2,1.88,1.44,1770417,4127898
+2024-09-21,00:45,Venezuela,Premier Lig Clausura,Caracas FC,Monagas,1,0,1,2,2.22,2.85,2.36,1/2,1.79,1.5,1818838,4128780
+2024-09-21,03:30,Venezuela,Premier Lig Clausura,Academia Puerto Cabello,Angostura FC,0,0,1,1,1.34,3.43,5.32,X/X,1.91,1.43,1818835,4128781
+2024-09-21,23:00,Venezuela,Premier Lig Clausura,Rayo Zuliano,Metropolitanos,1,1,2,2,2.37,2.76,2.27,X/X,1.93,1.41,1819323,4128783
+2024-09-21,11:15,Çek Cumhuriyeti,FNL,Chrudim,MAS Taborsko,0,0,0,0,1.83,3.03,2.86,X/X,1.59,1.67,1768711,4114149
+2024-09-21,11:30,Çek Cumhuriyeti,FNL,Sparta Prag II,Vyskov,0,0,1,0,1.95,2.92,2.69,X/1,1.55,1.73,1768489,4114148
+2024-09-21,18:00,Çek Cumhuriyeti,FNL,Zbrojovka Brno,SK Artis Brno,0,1,1,1,1.52,3.35,3.72,2/X,1.6,1.67,1769002,4114146
+2024-09-21,03:00,Arjantin,Ulusal Primera Lig,Atletico Rafaela,Deportivo Madryn,0,0,0,0,2.46,2.29,2.6,X/X,3.24,1.09,1769013,4057149
+2024-09-21,20:00,Arjantin,Ulusal Primera Lig,Almagro,Colon,0,0,0,2,3.23,2.53,1.93,X/2,2.67,1.18,1768689,4057145
+2024-09-21,21:00,Arjantin,Ulusal Primera Lig,Club Atletico Guemes,San Miguel,2,0,2,0,1.79,2.53,3.66,1/1,2.76,1.16,1769095,4057491
+2024-09-21,22:00,Arjantin,Ulusal Primera Lig,Tristan Suarez,Chacarita Juniors,0,0,0,0,1.83,2.53,3.5,X/X,2.34,1.25,1768755,4057495
+2024-09-21,16:00,Moldova,Ulusal Lig,Dacia-Buiucani,Floreşti,1,0,2,0,1.12,4.75,8.53,1/1,1.44,1.88,1768729,4131350
+2024-09-21,19:00,Moldova,Ulusal Lig,FC Sheriff,CSF Balti,0,0,1,0,1.1,4.49,10.5,X/1,1.77,1.51,1768835,4131351
+2024-09-21,17:00,İskoçya,Championship,Partick Thistle,Dunfermline Athletic,0,0,1,0,1.76,2.9,3.22,X/1,1.76,1.52,1767770,4118328
+2024-09-21,17:00,İskoçya,Championship,Raith Rovers,Hamilton,2,1,3,3,1.78,2.74,3.34,1/X,1.82,1.48,1767794,4118330
+2024-09-21,17:00,İskoçya,Championship,Queens Park,Ayr United,1,0,1,1,2.64,3.07,1.92,1/X,1.51,1.78,1767901,4118329
+2024-09-21,17:00,İskoçya,Championship,Greenock Morton,Airdrieonians,1,0,2,0,1.97,3.0,2.59,1/1,1.78,1.51,1768206,4118327
+2024-09-21,15:30,Avusturya,1.Lig,Austria Lustenau,Sturm Graz II,0,0,0,0,1.41,3.78,3.96,X/X,1.25,2.35,1768019,4122008
+2024-09-21,23:00,Brezilya,Serie B,Goias,Mirassol FC,0,0,0,1,1.83,2.6,3.43,X/2,2.27,1.27,1768661,4080254
+2024-09-21,21:15,Slovenya,1.SNL,Olimpija Ljubljana,NK Bravo,1,0,1,1,1.43,3.38,4.33,1/X,1.6,1.67,1768294,4120216
+2024-09-21,17:00,Slovenya,2.SNL,Rudar Velenje,NS Drava,0,0,0,0,1.38,3.85,4.17,X/X,1.28,2.27,1770180,4126330
+2024-09-21,17:00,Slovenya,2.SNL,Aluminij,Jadran Dekani,1,1,1,1,1.4,3.54,4.36,X/X,1.53,1.75,1770389,4126325
+2024-09-21,17:00,Slovenya,2.SNL,Ilirija,Tolmin,1,0,1,0,1.68,3.1,3.26,1/1,1.74,1.54,1770748,4126326
+2024-09-21,17:15,Slovenya,2.SNL,Gorica,Krka,0,0,1,0,1.11,5.04,8.17,X/1,1.31,2.16,1770830,4126327
+2024-09-21,18:30,Slovenya,2.SNL,Triglav,Bistrica,2,1,3,1,1.56,3.36,3.49,1/1,1.47,1.83,1770716,4126331
+2024-09-21,16:30,Slovakya,2.Lig,Povazska Bystrica,Humenne,1,0,3,1,1.61,3.28,3.36,1/1,1.57,1.71,1768416,4137256
+2024-09-21,16:30,Slovakya,2.Lig,Malzenice,Stara Lubovna,2,0,2,0,1.76,3.2,2.92,1/1,1.66,1.6,1770743,4137258
+2024-09-21,19:00,Slovakya,2.Lig,Liptovsky Mikulas,Tatran Presov,0,0,1,2,2.29,3.02,2.18,X/2,1.73,1.55,1768645,4137257
+2024-09-21,13:00,Polonya,2.Lig,Polonia Bytom,LKS Lodz II,3,0,3,0,1.21,4.33,5.93,1/1,1.25,2.37,1768887,4116082
+2024-09-21,16:00,Polonya,2.Lig,Pogon Grodzisk Mazowiecki,Olimpia Grudziadz,0,0,2,1,1.6,3.18,3.48,X/1,1.53,1.75,1768748,4116086
+2024-09-21,17:00,Polonya,2.Lig,Olimpia Elblag,Rekord Bielsko-Biala,0,1,2,4,2.15,3.04,2.31,2/2,1.46,1.85,1768741,4116085
+2024-09-21,19:00,Polonya,2.Lig,Radunia Stezyca,Wisla Pulawy,1,0,2,1,2.63,2.9,2.0,1/1,1.67,1.6,1768642,4116090
+2024-09-21,20:00,Polonya,2.Lig,Kalisz,Zaglebie Lubin II,2,0,2,1,1.59,3.2,3.49,1/1,1.57,1.7,1768702,4116083
+2024-09-21,01:30,Uruguay,Premier Lig Clausura,Deportivo Maldonado,Montevideo Wanderers,0,1,1,3,2.34,2.55,2.47,2/2,2.18,1.31,1811818,4197022
+2024-09-21,19:30,Uruguay,Premier Lig Clausura,Rampla Juniors,Cerro Largo,1,0,2,0,2.45,2.63,2.29,1/1,1.95,1.4,1811834,4197023
+2024-09-21,22:00,Uruguay,Premier Lig Clausura,Racing Club Montevideo,Progreso,0,0,1,0,1.85,2.79,3.05,X/1,1.72,1.55,1811811,4197024
+2024-09-21,12:00,Japonya,J2 Lig,Vegalta Sendai,Ventforet Kofu,1,0,2,2,2.01,2.87,2.63,1/X,1.73,1.55,1767970,4061458
+2024-09-21,12:00,Japonya,J2 Lig,Yokohama FC,Oita Trinita,1,0,1,1,1.31,3.55,5.58,1/X,1.76,1.52,1767990,4061460
+2024-09-21,12:00,Japonya,J2 Lig,Roasso Kumamoto,Blaublitz Akita,1,0,3,1,1.89,2.77,2.98,1/1,1.89,1.44,1768266,4061462
+2024-09-21,12:00,Japonya,J2 Lig,Ehime FC,Montedio Yamagata,1,1,1,3,4.26,3.75,1.38,X/2,1.36,2.03,1768337,4061461
+2024-09-21,13:00,Japonya,J2 Lig,JEF United,Renofa Yamaguchi,1,0,4,1,1.66,2.97,3.51,1/1,1.81,1.49,1767792,4061459
+2024-09-21,06:00,Meksika,Ascenso MX Apertura,Tepatitlan de Morelos,Correcaminos UAT,3,0,6,0,1.45,3.48,3.98,1/1,1.51,1.78,1768138,4135773
+2024-09-21,13:00,Singapur,Premier Lig,Young Lions,Hougang United,2,4,4,4,3.16,4.07,1.51,2/X,1.07,3.43,1768392,4093201
+2024-09-21,16:00,Güney Afrika,PSL,Magesi,Polokwane City,0,1,0,2,2.43,2.54,2.38,2/2,2.35,1.25,1767887,4176455
+2024-09-21,16:00,Güney Afrika,PSL,Golden Arrows,Marumo Gallants,2,0,2,0,1.75,2.69,3.55,1/1,2.21,1.3,1768031,4176454
+2024-09-21,21:00,Güney Afrika,PSL,Chippa United,Richards Bay,1,0,1,0,2.47,2.49,2.39,1/1,2.55,1.2,1768966,4176457
+2024-09-21,11:00,Hong Kong,Premier Lig,Southern District RSA,Wofoo Tai Po,0,1,1,1,2.62,2.93,1.99,2/X,1.5,1.79,1774256,4173592
+2024-09-21,13:30,Hong Kong,Premier Lig,Kitchee,Hong Kong Rangers,4,0,8,0,1.12,5.09,7.18,1/1,1.18,2.66,1774253,4173593
+2024-09-21,18:10,Kuveyt,Premier Lig,Al Salmiyah,Al Fahaheel,0,0,2,2,1.74,3.08,3.06,X/X,1.51,1.79,1783417,4178641
+2024-09-21,20:25,Kuveyt,Premier Lig,Kazma,Al Qadsia,0,0,0,0,2.73,2.78,2.0,X/X,1.78,1.51,1783446,4178642
+2024-09-21,19:00,Bahreyn,Premier Lig,Sitra,AAli FC,1,0,2,1,1.92,2.92,2.76,1/1,1.67,1.6,1768650,4153300
+2024-09-21,19:00,Bahreyn,Premier Lig,East Riffa,Malkiya,1,0,1,2,2.02,2.86,2.61,1/2,1.78,1.51,1769085,4153304
+2024-09-21,19:00,Bahreyn,Premier Lig,Al Riffa,Al Najma,1,0,3,0,1.19,4.4,6.36,1/1,1.32,2.14,1769091,4153302
+2024-09-21,14:30,Hindistan,Süper Lig,Jamshedpur,Mumbai City,2,1,3,2,3.68,3.36,1.52,1/1,1.46,1.85,1787785,4192668
+2024-09-21,17:00,Hindistan,Süper Lig,Mohammedan,FC Goa,0,0,1,1,3.57,3.18,1.58,X/X,1.57,1.7,1787774,4192669
+2024-09-21,11:30,Endonezya,Süper Lig,Dewa United,Madura United,2,1,3,3,1.44,3.4,4.14,1/X,1.55,1.72,1767728,4146006
+2024-09-21,15:00,Endonezya,Süper Lig,Malut United,Bali United,1,1,1,4,2.23,2.8,2.38,X/2,1.81,1.49,1768255,4146007
+2024-09-21,10:30,Güney Kore,K Lig 2,Asan Mugunghwa,Jeonnam Dragons,0,1,2,1,1.92,3.06,2.64,2/1,1.54,1.73,1767726,4060735
+2024-09-21,13:00,Güney Kore,K Lig 2,Cheonan City,Cheongju FC,1,0,1,0,2.55,2.72,2.15,1/1,1.83,1.47,1767747,4060737
+2024-09-21,13:00,Güney Kore,K Lig 2,Anyang,Ansan Greeners,1,0,2,1,1.31,3.71,5.3,1/1,1.59,1.68,1768410,4060736
+2024-09-21,14:00,Tayland,1.Lig,Nong Bua Pitchaya,Uthai Thani,1,2,3,2,2.12,3.11,2.31,2/1,1.44,1.89,1766748,4161671
+2024-09-21,15:00,Tayland,1.Lig,Ratchaburi,Nakhon Ratchasima,2,0,4,0,1.26,3.8,5.9,1/1,1.61,1.66,1766733,4161672
+2024-09-21,16:00,Tayland,1.Lig,Sukhothai,Lamphun Warrior,2,0,4,0,2.68,3.08,1.89,1/1,1.51,1.77,1766675,4161673
+2024-09-21,17:00,Kuzey İrlanda,Championship,Ards FC,Harland & Wolff Welders,0,0,3,1,3.25,3.68,1.55,X/1,1.19,2.58,1768100,4119780
+2024-09-21,17:00,Kuzey İrlanda,Championship,Institute FC,Newington Youth,0,0,4,0,1.62,3.53,3.1,X/1,1.35,2.07,1768157,4119783
+2024-09-21,17:00,Kuzey İrlanda,Championship,Dundela,Annagh United,0,0,2,0,2.29,3.25,2.08,X/1,1.31,2.16,1768186,4119782
+2024-09-21,17:00,Kuzey İrlanda,Championship,Limavady United,Ballinamallard United,0,0,1,2,1.61,3.41,3.22,X/2,1.36,2.04,1768273,4119784
+2024-09-21,17:00,Kuzey İrlanda,Championship,Armagh City,Bangor FC,0,0,1,4,3.7,3.68,1.46,X/2,1.27,2.27,1768358,4119781
+2024-09-21,17:00,İngiltere,Ulusal Lig,Altrincham,Boston United,0,0,2,2,1.53,3.44,3.56,X/X,1.51,1.79,1767735,4147238
+2024-09-21,17:00,İngiltere,Ulusal Lig,Braintree Town,Tamworth,0,0,0,1,1.92,2.88,2.79,X/2,1.81,1.49,1767848,4147239
+2024-09-21,17:00,İngiltere,Ulusal Lig,Aldershot Town,York City,0,0,0,0,3.01,3.19,1.72,X/X,1.51,1.78,1767870,4147237
+2024-09-21,17:00,İngiltere,Ulusal Lig,Eastleigh,Rochdale,2,1,4,2,2.39,3.13,2.05,1/1,1.52,1.76,1767944,4147240
+2024-09-21,17:00,İngiltere,Ulusal Lig,Solihull Moors,Southend United,1,2,2,4,2.05,3.05,2.44,2/2,1.7,1.57,1768005,4147245
+2024-09-21,17:00,İngiltere,Ulusal Lig,AFC Fylde,Woking,0,0,1,1,2.12,3.11,2.32,X/X,1.48,1.82,1768160,4147236
+2024-09-21,17:00,İngiltere,Ulusal Lig,Gateshead,Forest Green Rovers,0,1,0,2,1.97,3.14,2.51,2/2,1.45,1.86,1768176,4147241
+2024-09-21,17:00,İngiltere,Ulusal Lig,Sutton United,Ebbsfleet United,1,0,3,2,1.47,3.49,3.87,1/1,1.5,1.8,1768178,4147246
+2024-09-21,17:00,İngiltere,Ulusal Lig,Maidenhead United,Halifax Town,0,0,0,1,2.83,2.92,1.89,X/2,1.8,1.5,1768307,4147243
+2024-09-21,17:00,İngiltere,Ulusal Lig,Hartlepool United,Dagenham & Redbridge,0,1,0,1,2.07,3.05,2.41,2/2,1.57,1.69,1768331,4147242
+2024-09-21,17:00,İngiltere,Ulusal Lig,Oldham Athletic,Yeovil,0,0,1,0,1.62,3.18,3.43,X/1,1.72,1.55,1768387,4147244
+2024-09-21,19:30,İngiltere,Ulusal Lig,Wealdstone,Barnet,0,0,0,3,4.18,3.49,1.43,X/2,1.36,2.04,1767812,4147247
+2024-09-21,16:00,Lübnan,Premier Lig,Bourj,Al Ahed,0,0,1,3,4.65,3.24,1.43,X/2,1.83,1.47,1793614,4196907
+2024-09-21,16:15,Lübnan,Premier Lig,Safa,Racing Beirut,1,1,4,1,1.7,3.04,3.21,X/1,1.66,1.6,1793644,4196908
+2024-09-21,10:00,Çin Halk Cumhuriyeti,1.Lig,Dingnan United,Yanbian Longding,0,1,0,1,2.12,2.66,2.65,2/2,1.92,1.42,1768228,4075049
+2024-09-21,14:30,Çin Halk Cumhuriyeti,1.Lig,Guangzhou Evergrande,Dalian Yingbo,0,0,2,0,2.04,2.95,2.53,X/1,1.58,1.69,1767851,4075052
+2024-09-21,14:30,Çin Halk Cumhuriyeti,1.Lig,Yunnan Yukun,Qingdao Red Lions,1,0,5,0,1.1,6.43,14.75,1/1,1.32,2.13,1767897,4075051
+2024-09-21,14:30,Çin Halk Cumhuriyeti,1.Lig,Guangxi Baoyun,Ningbo,1,1,2,2,1.35,3.32,5.51,X/X,2.0,1.38,1768102,4075050
+2024-09-21,16:00,Almanya,Bölgesel Lig Kuzey,Jeddeloh,Eintracht Norderstedt,0,0,1,2,2.06,3.25,2.31,X/2,1.39,1.96,1767966,4130472
+2024-09-21,18:30,Almanya,Bölgesel Lig Kuzey,Drochtersen / Assel,Phönix Lübeck,0,0,2,1,1.95,3.08,2.58,X/1,1.51,1.77,1769012,4130473
+2024-09-21,15:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Rödinghausen,0,0,1,1,2.26,3.11,2.16,X/X,1.42,1.91,1767776,4130152
+2024-09-21,15:00,Almanya,Bölgesel Lig Batı,Sportfreunde Lotte,Fortuna Köln,0,0,1,1,2.37,3.14,2.06,X/X,1.46,1.85,1767780,4130158
+2024-09-21,15:00,Almanya,Bölgesel Lig Batı,Gütersloh,Fortuna Düsseldorf II,0,1,0,2,1.77,3.17,2.88,2/2,1.44,1.88,1768109,4130157
+2024-09-21,15:00,Almanya,Bölgesel Lig Batı,MSV Duisburg,Wiedenbrück,1,1,3,1,1.25,3.99,5.61,X/1,1.44,1.88,1768167,4130150
+2024-09-21,15:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Oberhausen,Eintracht Hohkeppel,1,0,1,0,1.31,4.12,4.62,1/1,1.26,2.31,1768363,4130155
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Augsburg II,Würzburger Kickers,0,1,1,3,2.4,3.24,2.0,2/2,1.36,2.04,1766818,4129251
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Buchbach,Nürnberg II,0,0,0,0,2.59,3.31,1.86,X/X,1.33,2.11,1767873,4129258
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Aubstadt,Viktoria Aschaffenburg,0,0,1,1,1.7,3.11,3.19,X/X,1.64,1.62,1767954,4129254
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Eintracht Bamberg,Ansbach 09,0,2,1,3,2.06,3.28,2.31,2/2,1.31,2.18,1768180,4129257
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Greuther Fürth II,Schwaben Augsburg,0,0,1,0,1.82,3.46,2.59,X/1,1.23,2.45,1768289,4129256
+2024-09-21,15:00,Almanya,Bölgesel Lig Bayern,Vilzing,Bayreuth,0,1,2,2,2.91,3.3,1.73,2/X,1.45,1.87,1768374,4129255
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,Steinbach,0,1,0,2,2.44,3.12,2.02,2/2,1.5,1.8,1768044,4129860
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Villingen,FC Giessen,1,1,1,1,2.0,3.1,2.48,X/X,1.51,1.77,1768077,4129857
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Stuttgarter Kickers,FSV Frankfurt,0,0,0,1,1.43,3.56,4.11,X/2,1.44,1.89,1768162,4129854
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Lehnerz,Hoffenheim II,0,0,0,0,3.14,3.23,1.68,X/X,1.46,1.84,1768209,4129856
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Eintracht Trier,SGV Freiberg,1,0,2,0,1.72,3.2,3.02,1/1,1.47,1.83,1768293,4129855
+2024-09-21,15:00,Almanya,Bölgesel Lig Güney Batı,Homburg,Astoria Walldorf,1,0,2,0,1.45,3.75,3.68,1/1,1.26,2.31,1768413,4129858
+2024-09-21,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Luckenwalde,Greifswalder SV,0,0,2,1,4.0,3.62,1.43,X/1,1.42,1.91,1768065,4129547
+2024-09-21,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Chemnitzer FC,Hertha Zehlendorf,0,0,0,0,1.51,3.49,3.59,X/X,1.38,1.98,1768291,4129550
+2024-09-21,17:00,Almanya,Bölgesel Lig Kuzey Doğu,Rot-Weiss Erfurt,Chemie Leipzig,2,0,5,1,2.21,3.05,2.25,1/1,1.54,1.74,1768313,4129548
+2024-09-21,05:00,Guatemala,Ulusal Lig Apertura,Malacateco,Coban Imperial,0,0,1,0,1.75,2.85,3.3,X/1,1.94,1.41,1768251,4142211
+2024-09-21,18:30,İspanya,Primera Lig RFEF Grup 1,Sestao River,FC Andorra,0,0,0,1,2.78,2.77,1.98,X/2,2.29,1.27,1770050,4158763
+2024-09-21,20:30,İspanya,Primera Lig RFEF Grup 1,Celta Vigo II,Unionistas,0,0,0,0,1.84,2.86,3.01,X/X,1.64,1.62,1770491,4158754
+2024-09-21,20:30,İspanya,Primera Lig RFEF Grup 1,Barcelona II,Zamora CF,0,0,1,0,1.84,2.83,3.05,X/1,1.92,1.42,1770795,4158758
+2024-09-21,18:30,İspanya,Primera Lig RFEF Grup 2,Merida AD,UD Ibiza,0,0,1,0,2.33,2.68,2.37,X/1,2.18,1.31,1770846,4159140
+2024-09-21,20:30,İspanya,Primera Lig RFEF Grup 2,Atletico Madrid II,Yeclano,0,0,0,0,1.76,2.92,3.17,X/X,2.04,1.36,1770562,4159134
+2024-09-21,22:30,İspanya,Primera Lig RFEF Grup 2,Hercules,Real Murcia,1,0,2,0,2.22,2.72,2.45,1/1,2.08,1.34,1770990,4159135
+2024-09-21,17:00,İsviçre,1.Lig Promotion,Breitenrain,Zürich II,1,1,3,1,2.18,3.14,2.23,X/1,1.44,1.89,1767715,4144206
+2024-09-21,17:00,İsviçre,1.Lig Promotion,Young Boys II,Grand-Saconnex,1,1,1,1,2.4,3.33,1.97,X/X,1.25,2.38,1767783,4144204
+2024-09-21,17:00,İsviçre,1.Lig Promotion,Lugano II,Luzern II,0,0,1,1,2.67,3.4,1.8,X/X,1.25,2.38,1768351,4144205
+2024-09-21,18:00,İsviçre,1.Lig Promotion,Bulle,Cham,0,0,0,0,2.68,3.21,1.85,X/X,1.42,1.92,1768882,4144209
+2024-09-21,18:30,İsviçre,1.Lig Promotion,Vevey Sport,Bavois,2,0,4,1,2.0,3.25,2.39,1/1,1.3,2.2,1768710,4144210
+2024-09-21,18:30,İsviçre,1.Lig Promotion,Kriens,Paradiso,0,0,3,1,1.72,3.09,3.12,X/1,1.64,1.63,1768765,4144202
+2024-09-21,21:00,İsviçre,1.Lig Promotion,Delemont,Basel II,0,2,1,2,2.02,3.23,2.38,2/2,1.33,2.11,1768576,4144203
+2024-09-21,03:00,Ekvador,Pro Lig 2. Tur,Libertad,Independiente Del Valle,1,1,1,1,6.63,4.06,1.21,X/X,1.6,1.67,1770170,4142069
+2024-09-21,22:00,Ekvador,Pro Lig 2. Tur,Cumbaya,Aucas,0,1,0,3,3.81,3.04,1.58,2/2,1.87,1.45,1770414,4142068
+2024-09-21,17:00,İskoçya,1.Lig,Inverness CT,Cove Rangers,0,1,1,1,1.64,3.1,3.42,2/X,1.55,1.73,1767741,4118892
+2024-09-21,17:00,İskoçya,1.Lig,Stenhousemuir,Queen Of The South,0,0,0,0,1.98,2.99,2.59,X/X,1.58,1.69,1767816,4118893
+2024-09-21,17:00,İskoçya,1.Lig,Dumbarton,Montrose,0,1,0,1,1.68,3.2,3.17,2/2,1.54,1.74,1768154,4118891
+2024-09-21,17:00,İskoçya,1.Lig,Arbroath,Annan Athletic,0,0,2,0,1.91,3.11,2.62,X/1,1.44,1.87,1768213,4118890
+2024-09-21,17:00,İskoçya,1.Lig,Alloa Athletic,Kelty Hearts,0,0,1,0,1.72,3.13,3.08,X/1,1.53,1.75,1768248,4118889
+2024-09-21,13:00,Vietnam,V-Lig 1,Hoang Anh Gia Lai,Song Lam Nghe An,1,0,2,0,1.78,2.81,3.24,1/1,2.01,1.38,1773401,4173692
+2024-09-21,14:00,Vietnam,V-Lig 1,Binh Duong,Xi Mang Hai Phong,1,0,1,1,1.95,2.9,2.7,1/X,1.66,1.61,1773456,4173693
+2024-09-21,17:00,İskoçya,2.Lig,East Fife,Peterhead,2,0,2,0,1.92,3.0,2.7,1/1,1.63,1.64,1767833,4118710
+2024-09-21,17:00,İskoçya,2.Lig,Forfar Athletic,Stranraer,1,1,2,1,1.91,2.91,2.79,X/1,1.83,1.48,1768195,4118712
+2024-09-21,17:00,İskoçya,2.Lig,Stirling Albion,Bonnyrigg Rose Athletic,0,1,0,2,2.08,2.92,2.47,2/2,1.7,1.57,1768235,4118713
+2024-09-21,17:00,İskoçya,2.Lig,Clyde,Elgin City,0,0,0,0,1.76,3.09,3.01,X/X,1.63,1.63,1768426,4118709
+2024-09-21,14:00,Letonya,Virsliga,FK Tukums 2000,BFC Daugavpils,0,0,0,0,2.08,3.02,2.43,X/X,1.51,1.77,1768361,4070099
+2024-09-21,14:00,İngiltere,Premier Lig 2,Manchester United U21,Manchester City U21,0,1,1,3,1.87,3.75,2.36,2/2,1.07,3.44,1767773,4150680
+2024-09-21,16:00,İngiltere,Premier Lig 2,Liverpool U21,Derby County U21,1,0,3,1,1.33,4.21,4.23,1/1,1.14,2.86,1770456,4150681
+2024-09-21,16:30,İngiltere,Premier Lig 2,Chelsea U21,West Bromwich Albion U21,1,0,1,2,1.23,4.76,5.03,1/2,1.06,3.47,1768219,4150679
+2024-09-21,15:00,Danimarka,2.Lig,AB Gladsaxe,Skive IK,0,2,1,2,1.65,3.27,3.19,2/2,1.67,1.6,1767749,4141748
+2024-09-21,15:00,Danimarka,2.Lig,Aarhus Fremad,Frem,1,0,2,1,1.3,3.99,4.89,1/1,1.44,1.89,1768040,4141749
+2024-09-21,14:00,İsveç,1.Lig Güney,Falkenbergs FF,Ljungskile,2,0,2,3,1.12,4.91,8.11,1/2,1.38,2.01,1768258,4077969
+2024-09-21,14:00,İsveç,1.Lig Güney,Torslanda IK,Rosengard,1,0,2,2,2.53,3.01,2.0,1/X,1.6,1.66,1768407,4077970
+2024-09-21,17:00,İsveç,1.Lig Güney,Jönköpings Södra,Lunds BK,0,1,3,1,2.38,3.04,2.1,2/1,1.57,1.7,1767827,4077971
+2024-09-21,17:00,İsveç,1.Lig Güney,Oskarshamns AIK,BK Olympic,1,2,2,4,1.97,3.09,2.53,2/2,1.51,1.78,1768112,4077972
+2024-09-21,14:00,İsveç,1.Lig Kuzey,Vasalund IF,Stocksund,4,1,6,2,1.27,4.14,5.0,1/1,1.31,2.18,1767916,4077729
+2024-09-21,14:00,İsveç,1.Lig Kuzey,Stockholm Internazionale,AFC Eskilstuna,2,0,4,0,1.25,4.15,5.47,1/1,1.36,2.05,1768285,4077728
+2024-09-21,15:00,İsveç,1.Lig Kuzey,Umea FC,Hammarby Talang,0,1,1,2,1.31,3.88,4.78,2/2,1.34,2.08,1767949,4077730
+2024-09-21,17:00,İsveç,1.Lig Kuzey,Karlbergs BK,FBK Karlstad,0,1,1,2,1.72,3.31,2.92,2/2,1.34,2.08,1768107,4077731
+2024-09-21,12:30,Estonya,Premium Lig,Paide Linnameeskond,FC Kuressaare,2,3,4,3,1.07,5.59,8.5,2/1,1.17,2.73,1768348,4062061
+2024-09-21,14:30,Estonya,Premium Lig,Nomme United,Trans Narva,0,2,0,4,3.73,3.39,1.51,2/2,1.47,1.84,1767778,4062062
+2024-09-21,17:00,Estonya,Premium Lig,FC Flora Tallinn,JK Tammeka Tartu,1,0,2,1,1.27,4.06,5.21,1/1,1.34,2.08,1768036,4062063
+2024-09-21,17:00,Bosna-Hersek,Premier Lig,Borac Banja Luka,FK Sarajevo,0,1,0,1,1.6,3.05,3.65,2/2,1.77,1.51,1769032,4122305
+2024-09-21,19:30,Bosna-Hersek,Premier Lig,Posusje,Radnik Bijeljina,0,0,3,1,1.62,2.86,3.86,X/1,2.22,1.29,1768461,4122304
+2024-09-21,21:45,Bosna-Hersek,Premier Lig,Zeljeznicar,Zrinjski Mostar,0,0,0,2,2.25,2.83,2.34,X/2,1.93,1.41,1769078,4122306
+2024-09-21,14:00,İngiltere,Kadınlar Premier Lig,Manchester United (K),West Ham United (K),2,0,3,0,1.09,5.14,9.13,1/1,1.35,2.06,1770467,4151006
+2024-09-21,14:30,İngiltere,Kadınlar Premier Lig,Brighton & Hove Albion (K),Everton (K),1,0,4,0,1.66,3.24,3.2,1/1,1.44,1.89,1770324,4151003
+2024-09-21,16:00,İtalya,Kadınlar Serie A,Lazio (K),Juventus (K),1,1,1,2,8.95,5.3,1.08,X/2,1.27,2.27,1768801,4165598
+2024-09-21,18:00,Fransa,Kadınlar 1.Lig,Stade de Reims (K),Saint-Etienne (K),1,2,1,2,1.89,3.3,2.53,2/2,1.33,2.12,1768560,4157451
+2024-09-21,18:00,Fransa,Kadınlar 1.Lig,Strasbourg (K),Dijon (K),1,0,1,1,2.66,3.12,1.89,1/X,1.48,1.82,1768803,4157447
+2024-09-21,22:00,Fransa,Kadınlar 1.Lig,Montpellier (K),PSG (K),0,2,1,3,8.11,4.83,1.12,2/2,1.38,2.02,1768977,4157449
+2024-09-21,13:00,Almanya,Kadınlar Bundesliga,Freiburg (K),Carl Zeiss Jena (K),0,1,1,1,1.27,4.05,5.26,2/X,1.36,2.05,1767947,4136248
+2024-09-21,15:00,Almanya,Kadınlar Bundesliga,Essen-Schönebeck (K),Bayer Leverkusen (K),0,0,0,2,2.26,2.91,2.28,X/2,1.76,1.52,1768386,4136245
+2024-09-21,18:00,İspanya,2. Lig RFEF Grup 1,Bergantinos,Numancia,0,0,1,1,2.75,2.85,1.95,X/X,1.82,1.48,1771011,4159501
+2024-09-21,18:30,İspanya,2. Lig RFEF Grup 1,Real Valladolid II,Marino De Luanco,0,0,1,1,1.87,2.69,3.15,X/X,2.31,1.26,1770820,4159507
+2024-09-21,17:00,İspanya,2. Lig RFEF Grup 2,Deportivo Alaves II,Izarra,1,1,1,1,1.45,3.19,4.45,X/X,1.83,1.47,1770160,4159814
+2024-09-21,17:00,İspanya,2. Lig RFEF Grup 2,Subiza,Utebo,0,1,0,2,3.15,2.87,1.79,2/2,2.03,1.37,1770622,4159810
+2024-09-21,18:00,İspanya,2. Lig RFEF Grup 2,Real Sociedad III,Eibar II,0,0,0,1,2.28,2.72,2.39,X/2,2.18,1.31,1770266,4159811
+2024-09-21,19:00,İspanya,2. Lig RFEF Grup 2,Arenas de Getxo,Teruel,1,0,2,0,2.22,2.56,2.6,1/1,2.47,1.22,1770620,4159807
+2024-09-21,17:00,İspanya,2. Lig RFEF Grup 3,Elche II,Torrent,1,1,2,2,1.96,2.6,3.01,X/X,2.38,1.25,1770566,4160118
+2024-09-21,20:00,İspanya,2. Lig RFEF Grup 3,UE Olot,Andratx,0,0,1,0,1.84,2.72,3.17,X/1,2.17,1.31,1771017,4160116
+2024-09-21,19:00,İspanya,2. Lig RFEF Grup 4,Estepona,Juventud Torremolinos,0,2,3,3,1.91,2.68,3.04,2/X,2.27,1.27,1770239,4160427
+2024-09-21,19:00,İspanya,2. Lig RFEF Grup 5,Colonia Moscardo,Union Adarve,1,0,2,0,1.93,2.69,2.98,1/1,1.97,1.39,1770641,4160730
+2024-09-21,21:00,İspanya,2. Lig RFEF Grup 5,CD Coria,Conquense,0,0,1,0,1.95,2.74,2.89,X/1,2.33,1.25,1770288,4160726
+2024-09-21,15:00,Kazakistan,Premier Lig,Atyrau,Zhenys,0,1,2,1,1.63,2.98,3.64,2/1,1.96,1.39,1768128,4070285
+2024-09-21,17:00,Kazakistan,Premier Lig,Kairat,Kaisar,0,0,1,0,1.31,3.49,5.87,X/1,1.83,1.48,1768025,4070284
+2024-09-21,08:00,Güney Kore,K3 Ligi,Pocheon,Daegu II,1,1,1,1,1.52,3.35,3.72,X/X,1.5,1.79,1768096,4072776
+2024-09-21,09:00,Güney Kore,K3 Ligi,Gimhae City,Ulsan Citizen,1,0,1,0,1.59,3.01,3.79,1/1,1.85,1.46,1767880,4072777
+2024-09-21,11:00,Güney Kore,K3 Ligi,Hwaseong,Siheung Citizen,1,0,2,2,1.68,3.1,3.26,1/X,1.65,1.61,1767969,4072778
+2024-09-21,15:00,Norveç,3.Lig Grup 1,Fana,Froya,2,3,5,3,1.12,5.45,6.55,2/1,1.06,3.46,1767910,4085479
+2024-09-21,16:00,Norveç,3.Lig Grup 1,Loddefjord,Sandviken,0,0,0,3,6.84,5.66,1.11,X/2,1.07,3.43,1768118,4085480
+2024-09-21,15:00,Norveç,3.Lig Grup 2,Vindbjart,Vidar,1,0,4,2,4.41,4.26,1.31,1/1,1.13,2.92,1767829,4085294
+2024-09-21,15:00,Norveç,3.Lig Grup 2,Fram Larvik,Sola,1,1,4,3,1.49,4.01,3.3,X/1,1.07,3.38,1767867,4085296
+2024-09-21,15:00,Norveç,3.Lig Grup 2,Staal Jorpeland,Vigor,1,0,4,1,1.05,7.48,10.85,1/1,1.07,3.43,1767914,4085295
+2024-09-21,14:00,Norveç,3.Lig Grup 3,Ullern,Oppsal,0,0,1,2,1.78,3.7,2.53,X/2,1.19,2.63,1768021,4085658
+2024-09-21,15:00,Norveç,3.Lig Grup 3,Gamle Oslo,Asker,1,0,4,1,2.15,3.62,2.07,1/1,1.09,3.25,1768179,4085659
+2024-09-21,16:00,Norveç,3.Lig Grup 3,Frigg,Baerum,2,1,3,3,1.8,3.62,2.53,1/X,1.11,3.09,1767756,4085660
+2024-09-21,16:00,Norveç,3.Lig Grup 4,Surnadal,Orkla,0,0,5,1,1.8,3.49,2.61,X/1,1.19,2.57,1768087,4085842
+2024-09-21,16:00,Norveç,3.Lig Grup 4,Byasen,Melhus,0,0,1,2,2.22,3.75,1.96,X/2,1.19,2.6,1768223,4085840
+2024-09-21,16:00,Norveç,3.Lig Grup 4,Lilleström II,Nardo,0,1,1,4,5.37,4.9,1.19,2/2,1.07,3.45,1768344,4085841
+2024-09-21,16:00,Norveç,3.Lig Grup 5,Kristiansund II,Skjetten,0,0,1,0,2.53,3.56,1.82,X/1,1.14,2.85,1767985,4086023
+2024-09-21,16:00,Norveç,3.Lig Grup 5,Bjorkelangen,IF Ready,0,0,2,1,1.66,3.56,2.92,X/1,1.19,2.59,1768038,4086022
+2024-09-21,16:00,Norveç,3.Lig Grup 5,Skedsmo,Spjelkavik,1,0,1,1,1.89,3.58,2.39,1/X,1.23,2.43,1768129,4086024
+2024-09-21,16:00,Norveç,3.Lig Grup 6,Fredrikstad II,Hönefoss BK,1,3,1,5,17.3,10.05,1.07,2/2,1.07,3.44,1768072,4086204
+2024-09-21,03:00,Kanada,Premier Lig,Inter Toronto,Cavalry,0,1,0,2,2.28,2.85,2.29,2/2,1.83,1.48,1766612,4082686
+2024-09-21,22:00,Kanada,Premier Lig,Valour,HFX Wanderers,0,0,1,1,2.58,2.92,2.02,X/X,1.7,1.57,1768993,4082687
+2024-09-21,06:00,Japonya,WE Ligi Kadınlar,Albirex Niigata (K),Cerezo Osaka (K),0,0,0,0,1.69,2.79,3.64,X/X,2.23,1.29,1768425,4165527
+2024-09-21,08:00,Japonya,WE Ligi Kadınlar,AS Elfen Saitama (K),Tokyo Verdy B. (K),0,1,0,4,6.0,4.1,1.23,2/2,1.44,1.89,1768039,4165524
+2024-09-21,08:30,Japonya,WE Ligi Kadınlar,JEF United (K),Parceiro Nagano (K),0,2,1,2,1.66,2.85,3.69,2/2,2.15,1.31,1767964,4165526
+2024-09-21,12:00,Japonya,WE Ligi Kadınlar,Sanfrecce Hiroshima (K),Mynavi Sendai (K),2,0,4,1,1.36,3.49,4.92,1/1,1.65,1.62,1767978,4165525
+2024-09-21,02:00,Bolivya,Premier Lig Clausura,Gualberto Villarroel SJ,Royal Pari,2,0,3,0,1.37,3.57,4.68,1/1,1.5,1.79,1793579,4192580
+2024-09-21,22:00,Bolivya,Premier Lig Clausura,Santa Cruz,San Antonio Bulo Bulo,0,0,1,0,2.28,3.1,2.15,X/1,1.51,1.78,1793630,4192581
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Oxford City,Needham Market,2,0,3,0,1.73,3.2,2.99,1/1,1.63,1.63,1767825,4147783
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Alfreton Town,0,0,0,1,1.51,3.2,3.93,X/2,1.86,1.45,1767865,4147782
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Warrington Town,Spennymoor Town,0,0,1,1,3.23,3.16,1.67,X/X,1.55,1.72,1767877,4147788
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Marine,0,0,1,0,1.46,3.28,4.23,X/1,1.85,1.46,1767893,4147777
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Scarborough Athletic,Scunthorpe United,1,0,1,0,3.36,3.1,1.65,1/1,1.76,1.51,1767898,4147786
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Farsley AFC,Leamington,0,0,0,1,1.93,2.86,2.79,X/2,1.91,1.43,1767917,4147780
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Darlington 1883,Southport,1,0,3,0,1.85,2.96,2.88,1/1,1.77,1.51,1767971,4147779
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Rushall Olympic,Chester,1,0,1,2,3.45,3.18,1.61,1/2,1.73,1.55,1768069,4147785
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,South Shields,Chorley,0,2,3,3,2.32,3.05,2.15,2/X,1.58,1.69,1768198,4147787
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Curzon Ashton,Peterborough Sports,0,0,1,1,1.72,3.17,3.04,X/X,1.7,1.57,1768254,4147778
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Kuzey,Hereford FC,Kings Lynn Town,0,0,0,0,1.74,3.09,3.08,X/X,1.72,1.55,1768287,4147781
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Torquay United,St. Albans City,0,0,1,1,1.48,3.37,3.95,X/X,1.52,1.76,1767769,4148337
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Chesham United,0,1,2,2,1.72,3.07,3.12,2/X,1.63,1.63,1767785,4148334
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Hemel Hempstead Town,Farnborough,3,2,3,3,2.02,2.93,2.56,1/X,1.67,1.59,1767803,4148332
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Weston-super-Mare,Dorking Wanderers,1,1,1,1,1.92,3.09,2.62,X/X,1.57,1.7,1767861,4148338
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Bath City,Enfield Town,0,0,0,1,1.37,3.56,4.75,X/2,1.57,1.69,1767929,4148329
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Weymouth,Worthing,0,1,1,1,2.98,3.37,1.69,2/X,1.34,2.08,1767930,4148339
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,AFC Hornchurch,Chelmsford City,0,2,0,2,2.21,2.87,2.36,2/2,1.71,1.56,1768106,4148333
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Slough Town,1,1,1,1,2.27,2.98,2.23,X/X,1.57,1.7,1768192,4148331
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Aveley,Truro City,1,1,1,2,2.83,3.0,1.86,X/2,1.64,1.62,1768308,4148328
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Salisbury,Chippenham Town,1,0,3,2,1.8,3.01,2.98,1/1,1.66,1.61,1768323,4148335
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Boreham Wood,Welling United,3,0,6,0,1.23,4.07,6.06,1/1,1.5,1.79,1768360,4148330
+2024-09-21,17:00,İngiltere,Ulusal Lig N / S Güney,Tonbridge Angels,Hampton & Richmond,1,1,2,2,1.68,3.01,3.36,X/X,1.81,1.49,1768419,4148336
+2024-09-21,15:00,Danimarka,3.Lig,Naesby,Holbaek,1,0,2,3,1.53,3.51,3.48,1/2,1.34,2.09,1767902,4141616
+2024-09-21,15:00,Danimarka,3.Lig,Young Boys FD,Brabrand,2,0,2,2,3.84,3.64,1.44,1/X,1.79,1.5,1768079,4141615
+2024-09-21,16:00,Danimarka,3.Lig,FA 2000,Odder,0,1,2,2,1.64,3.29,3.18,2/X,1.38,2.0,1768127,4141617
+2024-09-21,17:40,Umman,Profesyonel Lig,Al Nahda,Dhofar SCSC,0,0,2,0,1.23,3.61,7.57,X/1,2.07,1.35,1815673,4176387
+2024-09-21,19:00,İzlanda,Kupa Final,Vikingur R.,KA Akureyri,0,1,0,2,1.42,3.46,4.3,2/2,1.44,1.89,1783476,4165584
+2024-09-21,12:30,Malezya,Süper Lig,PDRM,Sabah,0,0,1,0,2.66,2.94,1.96,X/1,1.63,1.63,1767923,4093103
+2024-09-21,15:15,Malezya,Süper Lig,Perak,Kuala Lumpur FA,0,0,1,0,2.5,3.09,1.99,X/1,1.47,1.84,1767717,4093104
+2024-09-21,19:00,Malta,Premier Lig Açılış,Gzira United,Sliema Wanderers,0,1,2,2,3.24,2.74,1.81,2/X,2.08,1.34,1772051,4131406
+2024-09-21,21:30,Malta,Premier Lig Açılış,Balzan FC,Hamrun Spartans,0,1,1,1,4.9,3.75,1.32,2/X,1.62,1.64,1772036,4131405
+2024-09-21,15:00,İsveç,2.Lig Norra Svealand,Viggbyholms IK,Hudiksvalls FF,1,0,1,1,1.31,4.0,4.67,1/X,1.28,2.25,1767767,4076790
+2024-09-21,17:00,İsveç,2.Lig Norra Svealand,Enköpings SK,Sandvikens AIK,0,0,1,1,1.16,4.84,6.4,X/X,1.2,2.55,1768144,4076793
+2024-09-21,19:00,İsveç,2.Lig Norra Svealand,FC Gute,Jarfalla,0,0,0,1,1.57,3.44,3.33,X/2,1.42,1.93,1768684,4076794
+2024-09-21,13:00,İsveç,2.Lig Vastra Götaland,Hittarps IK,Qviding FIF,0,2,1,3,4.27,4.11,1.34,2/2,1.18,2.67,1771000,4077521
+2024-09-21,15:00,İsveç,2.Lig Vastra Götaland,Öckerö,Jonsereds IF,3,0,5,0,2.02,3.41,2.29,1/1,1.25,2.37,1767784,4077520
+2024-09-21,15:00,İsveç,2.Lig Vastra Götaland,Husqvarna FF,Lindome GIF,1,0,1,0,1.34,3.94,4.46,1/1,1.28,2.25,1767951,4077519
+2024-09-21,15:00,İsveç,2.Lig Vastra Götaland,Laholms FK,Astrio,0,2,1,2,3.61,3.69,1.48,2/2,1.24,2.41,1768231,4077518
+2024-09-21,14:00,İsveç,2.Lig Södra Götaland,FK Karlskrona,IFK Berga ,1,0,3,0,1.32,4.08,4.49,1/1,1.23,2.44,1767758,4077156
+2024-09-21,15:00,İsveç,2.Lig Södra Götaland,Nosaby IF,Karlshamn,0,1,1,1,1.91,3.36,2.47,2/X,1.34,2.08,1768352,4077155
+2024-09-21,13:00,İsveç,2.Lig Norraland,Umea FC Akademi,Kiruna FF,1,1,4,2,1.34,4.13,4.24,X/1,1.14,2.86,1767950,4076971
+2024-09-21,14:00,İsveç,2.Lig Norraland,IFK Lulea,IFK Östersund,1,0,1,1,1.83,3.37,2.6,1/X,1.28,2.24,1767774,4076972
+2024-09-21,15:00,İsveç,2.Lig Norraland,Algarna,Skelleftea,0,2,0,3,9.13,6.18,1.05,2/2,1.1,3.15,1768011,4076973
+2024-09-21,15:00,İsveç,2.Lig Norraland,Taftea,Lucksta,2,0,3,1,1.8,3.5,2.6,1/1,1.19,2.58,1768405,4076974
+2024-09-21,14:00,İsveç,2.Lig Norra Götaland,Vanersborgs IF,Lidköpings FK,1,0,1,1,1.82,3.11,2.83,1/X,1.45,1.85,1768183,4076609
+2024-09-21,14:00,İsveç,2.Lig Norra Götaland,BK Forward,Saffle SK,1,0,3,0,1.31,4.04,4.74,1/1,1.28,2.24,1768284,4076608
+2024-09-21,14:00,İsveç,2.Lig Norra Götaland,Stenungsund,IFK Kumla,0,1,1,1,1.77,3.38,2.74,2/X,1.29,2.22,1768415,4076610
+2024-09-21,15:00,İsveç,2.Lig Norra Götaland,Grebbestads IF,IK Gauthiod,0,0,7,0,1.35,4.2,4.09,X/1,1.12,2.99,1768104,4076611
+2024-09-21,16:00,Güney Afrika,1.Lig,Upington City,University Of Pretoria,0,0,0,0,1.99,2.47,3.17,X/X,2.66,1.18,1784784,4173123
+2024-09-21,16:00,Güney Afrika,1.Lig,JDR Stars,Real Native,0,0,0,2,2.14,2.51,2.79,X/2,2.39,1.24,1784792,4173122
+2024-09-21,16:00,Nijerya,NPFL,Lobi Stars,Rivers United,0,0,0,1,1.47,2.99,4.71,X/2,2.22,1.29,1815700,4193716
+2024-09-21,18:00,Nijerya,NPFL,Nasarawa United,El Kanemi Warriors,2,3,3,4,1.51,2.84,4.78,2/2,2.57,1.19,1815687,4193717
+2024-09-21,14:00,Letonya,1.Lig,Smiltene,Progress / AFA Olaine,0,2,0,4,2.4,3.36,1.96,2/2,1.26,2.3,1767974,4090061
+2024-09-21,16:00,Letonya,1.Lig,Skanste,Leevon / PPK,0,0,3,0,1.95,3.05,2.6,X/1,1.55,1.73,1768907,4090064
+2024-09-21,13:00,Litvanya,1.Lig,FK Riteriai,BFA,1,0,2,0,1.06,6.01,10.55,1/1,1.22,2.48,1768153,4107388
+2024-09-21,16:00,Litvanya,1.Lig,Tauras Taurage,Babrungas,0,0,1,1,2.54,3.34,1.88,X/X,1.39,1.98,1768165,4107389
+2024-09-21,15:30,Hollanda,Tweede Divisie,ACV,Rijnsburgse Boys,0,0,1,1,4.28,3.8,1.38,X/X,1.32,2.12,1767857,4158430
+2024-09-21,15:30,Hollanda,Tweede Divisie,HHC Hardenberg,Quick Boys,1,0,1,0,2.73,3.49,1.74,1/1,1.3,2.21,1768056,4158433
+2024-09-21,15:30,Hollanda,Tweede Divisie,Excelsior Maassluis,Scheveningen,1,0,2,1,2.12,3.15,2.3,1/1,1.41,1.94,1768230,4158429
+2024-09-21,15:30,Hollanda,Tweede Divisie,GVVV,Jong Almere City,2,0,3,3,1.51,3.8,3.33,1/X,1.25,2.34,1768319,4158431
+2024-09-21,16:00,Hollanda,Tweede Divisie,ADO 20,SV Spakenburg,0,4,1,6,6.27,4.71,1.17,2/2,1.22,2.47,1768364,4158434
+2024-09-21,16:00,Hollanda,Tweede Divisie,AFC Amsterdamsche,BVV Barendrecht,1,0,2,2,1.4,3.73,4.13,1/X,1.35,2.07,1768482,4158436
+2024-09-21,16:30,Hollanda,Tweede Divisie,Katwijk,Jong Sparta,0,2,2,4,1.29,4.28,4.64,2/2,1.22,2.48,1768189,4158435
+2024-09-21,19:15,Hollanda,Tweede Divisie,De Treffers,Koninklijke HFC,0,1,1,1,1.86,3.31,2.59,2/X,1.43,1.9,1770977,4158437
+2024-09-21,19:00,Faroe Adaları,Master Lig,B68 Toftir,KI Klaksvik,0,1,0,2,13.15,6.2,1.05,2/2,1.34,2.09,1765484,4075216
+2024-09-21,20:30,Faroe Adaları,Master Lig,07 Vestur Sorvagur,B36 Torshavn,0,1,0,3,5.73,4.71,1.19,2/2,1.17,2.71,1765424,4075217
+2024-09-21,12:00,Japonya,J3 Lig,Sagamihara,Imabari,2,0,2,0,3.79,2.85,1.63,1/1,2.07,1.35,1767748,4061798
+2024-09-21,12:00,Japonya,J3 Lig,Ryukyu,Azul Claro Numazu,0,0,1,1,2.21,3.01,2.27,X/X,1.5,1.8,1767826,4061801
+2024-09-21,12:00,Japonya,J3 Lig,Giravanz Kitakyushu,FC Gifu,1,0,2,0,1.88,2.8,2.98,1/1,1.91,1.43,1768283,4061800
+2024-09-21,12:00,Japonya,J3 Lig,Vanraure Hachinohe,Omiya Ardija,2,1,2,3,2.8,2.74,1.98,1/2,2.02,1.38,1768388,4061797
+2024-09-21,13:00,Japonya,J3 Lig,Gainare Tottori,Parceiro Nagano,1,0,2,0,2.33,3.02,2.15,1/1,1.58,1.69,1768131,4061799
+2024-09-21,13:00,Kenya,Premier Lig,Posta Rangers,KCB Nairobi,0,2,0,3,2.98,2.61,1.97,2/2,2.28,1.27,1768048,4165176
+2024-09-21,15:00,Kenya,Premier Lig,Mathare United,Sofapaka,1,0,1,1,2.67,2.8,2.02,1/X,2.08,1.34,1767884,4165177
+2024-09-21,15:00,Kenya,Premier Lig,TransMara Sugar,Nairobi City Stars,0,0,1,0,1.77,2.82,3.26,X/1,2.11,1.33,1768057,4165178
+2024-09-21,16:00,Kenya,Premier Lig,Bidco United,Leopards SC,0,0,0,1,2.26,2.66,2.46,X/2,2.2,1.3,1768403,4165180
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Guiseley,Worksop Town,0,0,1,2,2.68,3.24,1.83,X/2,1.41,1.94,1767708,4149361
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Basford United,Macclesfield,0,0,1,5,4.0,3.36,1.48,X/2,1.53,1.74,1767823,4149358
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Ashton United,Prescot Cables,0,2,0,3,1.38,3.81,4.17,2/2,1.41,1.94,1767835,4149357
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Hebburn Town,Lancaster City,0,0,2,1,2.18,2.96,2.34,X/1,1.66,1.6,1767837,4149362
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Mickleover Sports,Blyth Spartans,0,0,4,0,1.79,3.16,2.85,X/1,1.5,1.79,1767856,4149364
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Workington,Whitby Town,0,0,3,1,2.18,3.09,2.26,X/1,1.54,1.74,1767911,4149367
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Gainsborough Trinity,Stockton Town,1,0,1,1,1.87,3.24,2.61,1/X,1.39,1.96,1767996,4149360
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,United of Manchester,Matlock Town,0,0,1,1,1.45,3.62,3.8,X/X,1.3,2.21,1768215,4149359
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Rylands,Bamber Bridge,0,0,1,2,1.58,3.48,3.26,X/2,1.47,1.83,1768275,4149366
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Leek Town,Ilkeston Town,1,1,1,3,2.53,3.24,1.92,X/2,1.4,1.95,1768292,4149363
+2024-09-21,17:00,İngiltere,Non League Premier Kuzey,Morpeth Town,Hyde United,0,0,2,2,2.88,3.18,1.77,X/X,1.45,1.87,1768322,4149365
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Hanwell Town,Gloucester City,0,0,0,0,2.23,3.16,2.17,X/X,1.44,1.89,1767737,4150251
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Basingstoke Town,Sholing,0,0,1,1,1.54,3.46,3.49,X/X,1.37,2.02,1767766,4150248
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Bracknell Town,AFC Totton,1,1,1,1,2.41,3.1,2.05,X/X,1.5,1.79,1767788,4150249
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Taunton Town,Marlow,3,0,5,2,1.42,3.62,4.08,1/1,1.38,2.0,1767909,4150256
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Dorchester Town,Chertsey Town,2,0,3,1,1.82,3.24,2.74,1/1,1.4,1.95,1767960,4150250
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Merthyr Town,Gosport Borough,0,0,0,0,1.75,3.33,2.83,X/X,1.36,2.03,1768006,4150254
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Tiverton Town,Winchester City,1,0,2,1,2.13,3.12,2.3,1/1,1.49,1.81,1768046,4150257
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Wimborne Town,Swindon Supermarine,0,0,0,0,1.99,3.37,2.34,X/X,1.26,2.31,1768098,4150258
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Hungerford Town,Plymouth Parkway,5,2,9,3,1.75,3.3,2.86,1/1,1.39,1.97,1768207,4150253
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Havant & Waterlooville,Frome Town,2,0,5,0,1.29,3.94,5.11,1/1,1.4,1.95,1768268,4150252
+2024-09-21,17:00,İngiltere,Non League Premier Güney,Poole Town,Walton & Hersham,0,1,1,1,3.54,3.56,1.51,2/X,1.34,2.08,1768381,4150255
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,AFC Sudbury,AFC Telford United,0,0,2,2,2.66,3.02,1.94,X/X,1.57,1.69,1767701,4149786
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Halesowen Town,Hitchin Town,0,0,0,4,1.14,4.52,7.61,X/2,1.38,2.01,1767895,4149792
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Alvechurch,Stamford,0,0,0,1,2.15,3.05,2.31,X/2,1.52,1.76,1767935,4149787
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Barwell,Leiston,0,0,0,0,1.83,3.26,2.69,X/X,1.36,2.05,1767956,4149788
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Bishops Stortford,Stourbridge,0,0,3,1,2.23,2.94,2.28,X/1,1.66,1.6,1768080,4149790
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Stratford Town,Harborough Town,0,0,0,0,1.84,3.06,2.81,X/X,1.55,1.73,1768097,4149796
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Bromsgrove Sporting,St Ives Town,0,0,2,3,2.24,3.13,2.17,X/2,1.48,1.83,1768203,4149791
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Kettering Town,Lowestoft Town,1,0,4,1,1.58,3.43,3.3,1/1,1.36,2.04,1768232,4149793
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Bedford Town,Redditch United,0,0,2,0,2.34,3.0,2.15,X/1,1.59,1.68,1768302,4149789
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Spalding United,Biggleswade Town,0,0,3,2,2.41,3.07,2.06,X/1,1.51,1.76,1768402,4149795
+2024-09-21,17:00,İngiltere,Non League Premier Güney Merkez,Royston Town,Banbury United,0,0,1,0,1.88,3.09,2.72,X/1,1.57,1.7,1768412,4149794
+2024-09-21,12:00,İtalya,Primavera Şampiyonası 1,Lecce U20,Juventus U20,2,1,3,3,2.03,3.22,2.37,1/X,1.33,2.11,1766429,4169213
+2024-09-21,14:00,İtalya,Primavera Şampiyonası 1,Monza U20,Lazio U20,0,0,1,1,3.22,3.25,1.65,X/X,1.45,1.86,1766528,4169204
+2024-09-21,16:00,İtalya,Primavera Şampiyonası 1,Roma U20,Sassuolo U20,0,0,0,0,1.39,3.77,4.16,X/X,1.31,2.19,1766522,4169205
+2024-09-21,21:30,Andorra,1.Lig,FC Santa Coloma,FC Rangers,1,0,1,1,1.7,3.43,2.87,1/X,1.34,2.09,1771049,4151583
+2024-09-21,11:00,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,BIT Beijing,Wenzhou FC,1,0,1,0,2.53,2.44,2.38,1/1,2.54,1.2,1773066,4170187
+2024-09-21,12:30,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Ganzhou Ruishi,Hubei Istar,0,0,1,1,1.64,3.02,3.49,X/X,1.76,1.51,1773182,4170188
+2024-09-21,14:00,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Dalian Huayi,Hunan Billows,1,0,3,0,1.65,2.96,3.56,1/1,1.95,1.4,1773493,4170237
+2024-09-21,14:30,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Haimen Codion,Guangxi Hengchen,0,1,1,3,3.81,3.02,1.58,2/2,1.88,1.44,1773436,4170238
+2024-09-21,16:00,Hırvatistan,2.HNL,Dubrava Zagreb,Radnik Sesvete,0,0,0,0,1.77,2.98,3.06,X/X,1.83,1.48,1768020,4158050
+2024-09-21,17:00,Hırvatistan,2.HNL,Opatija,Orijent 1919,1,0,2,0,2.08,2.91,2.51,1/1,1.91,1.42,1768042,4158047
+2024-09-21,17:00,Hırvatistan,2.HNL,HNK Cibalia,Zrinski Jurjevac,1,0,5,0,1.72,3.05,3.16,1/1,1.83,1.47,1768054,4158049
+2024-09-21,18:00,Cezayir,2.Lig Batı,MCB Oued Sly,Temouchent,0,0,1,0,1.34,3.17,6.11,X/1,2.27,1.27,1773065,4154304
+2024-09-21,18:00,Cezayir,2.Lig Batı,ASM Oran,Kolea,0,0,1,0,1.65,2.87,3.69,X/1,2.06,1.35,1773119,4154309
+2024-09-21,18:00,Cezayir,2.Lig Batı,JSM Tiaret,GC Mascara,0,0,1,1,1.85,2.77,3.09,X/X,2.06,1.35,1773121,4154305
+2024-09-21,18:00,Cezayir,2.Lig Batı,RC Kouba,NA Hussein Dey,0,0,0,0,1.39,3.04,5.6,X/X,2.34,1.25,1773213,4154306
+2024-09-21,19:00,Etiyopya,Premier Lig,Welwalo Adigrat Uni,Bahardar,0,1,0,1,2.85,2.63,2.02,2/2,2.23,1.29,1804502,4197077
+2024-09-21,18:00,Gana,Premier Lig,Vision,Legon Cities,0,0,1,1,1.69,2.78,3.65,X/X,2.17,1.31,1766533,4151154
+2024-09-21,17:00,Portekiz,U23 Ulusal Şampiyonası Grup B,Sporting CP U23,Estrela U23,0,0,1,0,1.44,3.24,4.43,X/1,1.71,1.56,1773499,4153384
+2024-09-21,12:00,Avustralya,NPL Başkent Bölgesi Büyük Final,Canberra FC,Cooma Tigers,1,2,3,3,1.59,3.61,3.13,2/X,1.24,2.4,1818266,4197040
+2024-09-21,14:00,Avustralya,NPL Batı Avustralya Büyük Final,Olympic Kingsway,Stirling Lions,0,0,1,1,1.61,3.61,3.05,X/X,1.19,2.58,1825442,4197073
+2024-09-21,12:00,Almanya,U19 Bundesliga Grup G,Ingolstadt U19,1860 München U19,0,0,1,2,1.51,3.64,3.46,X/2,1.25,2.34,1770588,4145122
+2024-09-21,14:00,Almanya,U19 Bundesliga Grup E,Arminia Bielefeld U19,Hannover 96 U19,1,2,1,2,3.27,3.64,1.55,2/2,1.31,2.15,1828132,4145249
+2024-09-21,15:00,Almanya,U19 Bundesliga Grup F,Viktoria Köln U19,Borussia Mgladbach U19,2,0,2,3,1.89,3.26,2.59,1/2,1.36,2.05,1768083,4145273
+2024-09-21,12:00,Almanya,U19 Bundesliga Grup B,Holstein Kiel U19,BAK 07 U19,2,1,3,2,2.19,3.56,2.06,1/1,1.09,3.28,1770147,4145442
+2024-09-21,15:00,Almanya,U19 Bundesliga Grup B,Union Berlin U19,Hamburger SV U19,4,0,4,1,1.79,3.58,2.59,1/1,1.22,2.47,1770438,4145441

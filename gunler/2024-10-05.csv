@@ -1,0 +1,630 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2024-10-05,13:30,Türkiye,Süper Lig,Kasımpaşa,Bodrum FK,0,0,0,0,1.63,3.16,3.84,X/X,1.74,1.63,1792061,4125477
+2024-10-05,16:00,Türkiye,Süper Lig,Göztepe,Sivasspor,2,0,3,2,1.5,3.34,4.5,1/1,1.75,1.61,1791993,4125481
+2024-10-05,19:00,Türkiye,Süper Lig,Hatayspor,Trabzonspor,1,0,1,1,2.72,2.94,2.07,1/X,1.74,1.62,1791166,4125475
+2024-10-05,19:00,Türkiye,Süper Lig,Başakşehir FK,Kayserispor,0,1,1,1,1.53,3.46,4.01,2/X,1.49,1.93,1792212,4125482
+2024-10-05,16:00,Türkiye,TFF 1. Lig,MKE Ankaragücü,Adanaspor,0,0,0,0,1.17,4.54,8.18,X/X,1.58,1.79,1791528,4136469
+2024-10-05,19:00,Türkiye,TFF 1. Lig,Fatih Karagümrük,Sakaryaspor,1,0,4,0,1.66,3.21,3.62,1/1,1.69,1.66,1791599,4136471
+2024-10-05,14:30,İngiltere,Premier Lig,Crystal Palace,Liverpool,0,1,0,1,4.3,3.6,1.47,2/2,1.46,1.98,1787912,4109529
+2024-10-05,17:00,İngiltere,Premier Lig,West Ham United,Ipswich Town,2,1,4,1,1.65,3.36,3.48,1/1,1.53,1.87,1787995,4109533
+2024-10-05,17:00,İngiltere,Premier Lig,Brentford,Wolverhampton,4,2,5,3,1.8,3.2,3.11,1/1,1.54,1.85,1788042,4109526
+2024-10-05,17:00,İngiltere,Premier Lig,Manchester City,Fulham,1,1,3,2,1.13,5.3,8.48,X/1,1.32,2.32,1788067,4109532
+2024-10-05,17:00,İngiltere,Premier Lig,Leicester City,Bournemouth,1,0,1,0,3.04,3.36,1.77,1/1,1.43,2.03,1788090,4109531
+2024-10-05,17:00,İngiltere,Premier Lig,Arsenal,Southampton,0,0,3,1,1.05,6.49,12.7,X/1,1.27,2.47,1788218,4109524
+2024-10-05,19:30,İngiltere,Premier Lig,Everton,Newcastle United,0,0,0,0,3.12,3.32,1.75,X/X,1.5,1.9,1788960,4109530
+2024-10-05,15:00,İspanya,LaLiga,Espanyol,Mallorca,1,0,2,1,3.12,2.63,2.05,1/1,2.45,1.27,1792219,4119047
+2024-10-05,17:15,İspanya,LaLiga,Getafe,Osasuna,1,0,1,1,1.9,2.65,3.46,1/X,2.47,1.27,1791783,4111117
+2024-10-05,19:30,İspanya,LaLiga,Valladolid,Rayo Vallecano,0,0,1,2,2.95,2.64,2.11,X/2,2.32,1.32,1791619,4111125
+2024-10-05,19:30,İspanya,LaLiga,Las Palmas,Celta Vigo,0,1,0,1,3.27,3.21,1.74,2/2,1.58,1.79,1791785,4111124
+2024-10-05,22:00,İspanya,LaLiga,Real Madrid,Villarreal,1,0,2,0,1.11,5.76,8.2,1/1,1.17,2.96,1792584,4111118
+2024-10-05,16:00,İtalya,Serie A,Udinese,Lecce,0,0,1,0,2.29,2.65,2.64,X/1,2.05,1.42,1792333,4122623
+2024-10-05,19:00,İtalya,Serie A,Atalanta,Genoa,1,0,5,1,1.26,4.2,6.19,1/1,1.44,2.0,1791727,4122614
+2024-10-05,21:45,İtalya,Serie A,Inter,Torino,2,1,3,2,1.17,4.67,8.18,1/1,1.5,1.9,1791630,4122618
+2024-10-05,18:00,Fransa,Ligue 1,Saint-Etienne,Auxerre,1,0,3,1,2.68,3.05,2.04,1/1,1.6,1.77,1792551,4115446
+2024-10-05,20:00,Fransa,Ligue 1,Lille,Toulouse,0,1,2,1,1.57,3.38,3.92,2/1,1.68,1.67,1791882,4115445
+2024-10-05,22:00,Fransa,Ligue 1,Rennes,Monaco,1,2,1,2,2.52,3.01,2.16,2/2,1.53,1.86,1791301,4115449
+2024-10-05,16:30,Almanya,Bundesliga,Union Berlin,Borussia Dortmund,2,0,2,1,3.23,3.2,1.76,1/1,1.58,1.79,1787836,4121394
+2024-10-05,16:30,Almanya,Bundesliga,Werder Bremen,Freiburg,0,0,0,1,2.33,3.07,2.29,X/2,1.51,1.88,1788074,4121392
+2024-10-05,16:30,Almanya,Bundesliga,Bochum,Wolfsburg,0,2,1,3,2.67,3.28,1.96,2/2,1.42,2.04,1788121,4121395
+2024-10-05,19:30,Almanya,Bundesliga,St. Pauli,Mainz 05,0,2,0,3,1.92,2.97,3.0,2/2,1.69,1.66,1788011,4121396
+2024-10-05,19:45,Hollanda,Eredivisie,NAC Breda,NEC Nijmegen,0,0,1,0,2.75,2.88,2.08,X/1,1.77,1.59,1786098,4111589
+2024-10-05,21:00,Hollanda,Eredivisie,PSV Eindhoven,Sparta Rotterdam,2,1,2,1,1.06,6.41,11.0,1/1,1.2,2.81,1788839,4111592
+2024-10-05,22:00,Hollanda,Eredivisie,Utrecht,RKC Waalwijk,1,1,3,2,1.21,4.58,6.72,X/1,1.34,2.25,1789026,4111593
+2024-10-05,17:30,Portekiz,Premier Lig,Gil Vicente,Estrela,2,0,3,0,1.7,3.08,3.6,1/1,1.87,1.52,1791279,4126695
+2024-10-05,17:30,Portekiz,Premier Lig,Moreirense,Santa Clara,0,0,1,0,2.37,2.55,2.65,X/1,2.75,1.21,1791641,4126697
+2024-10-05,20:00,Portekiz,Premier Lig,Arouca,AVS,1,0,1,1,1.89,2.87,3.2,1/X,2.05,1.42,1791229,4126701
+2024-10-05,18:15,Suudi Arabistan,Pro Lig,Al Taawon,Al Fateh,1,0,2,0,1.68,3.09,3.27,1/1,1.62,1.64,1786253,4138473
+2024-10-05,21:00,Suudi Arabistan,Pro Lig,Al Ahli Jeddah,Al Hilal Riyadh,1,0,1,2,3.74,3.88,1.43,1/2,1.23,2.43,1786093,4138470
+2024-10-05,17:00,Belçika,Pro Lig,Mechelen,OH Leuven,2,0,5,0,2.14,3.1,2.48,1/1,1.62,1.74,1786329,4104999
+2024-10-05,19:15,Belçika,Pro Lig,Kortrijk,Genk,2,1,2,1,4.34,3.79,1.43,1/1,1.48,1.94,1786511,4104998
+2024-10-05,21:45,Belçika,Pro Lig,Dender EH,Sporting Charleroi,1,0,1,0,2.93,2.9,1.98,1/1,1.83,1.55,1786753,4105002
+2024-10-05,14:30,İngiltere,Championship,Norwich City,Hull City,2,0,4,0,1.76,3.25,3.16,1/1,1.43,2.02,1787975,4117259
+2024-10-05,14:30,İngiltere,Championship,Portsmouth,Oxford United,0,0,1,1,2.24,3.01,2.42,X/X,1.75,1.61,1788041,4117261
+2024-10-05,14:30,İngiltere,Championship,Burnley,Preston North End,0,0,0,0,1.58,3.07,4.25,X/X,2.05,1.42,1788204,4117256
+2024-10-05,17:00,İngiltere,Championship,Derby County,Queens Park Rangers,0,0,2,0,1.98,3.03,2.79,X/1,1.85,1.54,1788512,4117258
+2024-10-05,17:00,İngiltere,Championship,Sheffield United,Luton Town,1,0,2,0,1.75,3.15,3.29,1/1,1.68,1.67,1788712,4117262
+2024-10-05,17:00,İngiltere,Championship,Plymouth Argyle,Blackburn Rovers,1,0,2,1,2.71,3.19,1.97,1/1,1.52,1.87,1788864,4117260
+2024-10-05,17:00,İngiltere,Championship,Swansea City,Stoke City,0,0,0,0,2.0,3.09,2.71,X/X,1.61,1.75,1789093,4117264
+2024-10-05,17:00,İngiltere,Championship,Watford,Middlesbrough,0,0,2,1,3.07,3.34,1.77,X/1,1.44,2.01,1789104,4117265
+2024-10-05,17:00,İngiltere,Championship,West Bromwich,Millwall,0,0,0,0,1.64,3.09,3.88,X/X,2.01,1.44,1789326,4117266
+2024-10-05,17:00,İngiltere,Championship,Coventry,Sheffield Wednesday,1,1,1,2,1.51,3.21,4.56,X/2,1.68,1.67,1789404,4117257
+2024-10-05,15:00,İspanya,2.Lig,Racing Ferrol,Elche,1,0,1,0,2.84,2.62,2.2,1/1,2.48,1.27,1791879,4119162
+2024-10-05,17:15,İspanya,2.Lig,Mirandes,Granada,0,1,0,1,2.35,2.57,2.66,2/2,2.39,1.29,1791929,4119163
+2024-10-05,17:15,İspanya,2.Lig,Eibar,Sporting Gijon,1,2,1,3,1.73,2.86,3.81,2/2,1.92,1.5,1792526,4119157
+2024-10-05,19:30,İspanya,2.Lig,Real Zaragoza,Racing Santander,0,2,2,3,2.06,2.87,2.8,2/2,1.71,1.66,1791906,4119164
+2024-10-05,19:30,İspanya,2.Lig,Almeria,Burgos,1,0,2,0,1.48,3.55,4.27,1/1,1.52,1.87,1792322,4119155
+2024-10-05,22:00,İspanya,2.Lig,Tenerife,Cartagena,1,0,2,0,1.5,3.07,4.95,1/1,2.19,1.36,1792071,4119160
+2024-10-05,16:00,İtalya,Serie B,Spezia,Reggiana,1,0,1,0,1.82,2.98,3.26,1/1,1.95,1.48,1788649,4125975
+2024-10-05,16:00,İtalya,Serie B,Frosinone,Carrarese,0,0,0,1,1.74,3.05,3.46,X/2,1.83,1.55,1788898,4125969
+2024-10-05,16:00,İtalya,Serie B,Sassuolo,Cittadella,1,1,6,1,1.45,3.47,4.7,X/1,1.65,1.72,1789289,4125974
+2024-10-05,16:00,İtalya,Serie B,Pisa,Cesena,2,0,3,1,2.23,2.75,2.64,1/1,1.99,1.45,1789352,4125972
+2024-10-05,15:00,Fransa,Ligue 2,Caen,Lorient,1,1,1,2,2.87,3.2,1.89,X/2,1.61,1.76,1788640,4169914
+2024-10-05,15:00,Fransa,Ligue 2,Ajaccio,Martigues,1,1,1,1,1.74,2.77,3.96,X/X,2.42,1.29,1789135,4169919
+2024-10-05,15:00,Fransa,Ligue 2,Clermont,Guingamp,2,0,4,1,2.99,2.88,1.96,1/1,1.99,1.45,1789494,4169913
+2024-10-05,21:00,Fransa,Ligue 2,Metz,Amiens SC,3,1,3,2,1.52,3.2,4.49,1/1,1.96,1.47,1788666,4169915
+2024-10-05,14:00,Almanya,2. Bundesliga,Elversberg,Kaiserslautern,0,0,1,0,1.91,3.35,2.71,X/1,1.34,2.23,1791245,4121717
+2024-10-05,14:00,Almanya,2. Bundesliga,Nürnberg,Preussen Münster,1,2,3,2,2.33,3.21,2.22,2/1,1.43,2.02,1791446,4121718
+2024-10-05,14:00,Almanya,2. Bundesliga,Köln,Ulm 1846,1,0,2,0,1.14,5.3,8.11,1/1,1.24,2.6,1792579,4121712
+2024-10-05,21:30,Almanya,2. Bundesliga,Schalke 04,Hertha Berlin,2,1,2,2,2.06,3.35,2.47,1/X,1.34,2.24,1791261,4121716
+2024-10-05,17:00,İskoçya,Premiership,Hibernian,Motherwell,0,0,1,2,1.59,3.28,3.89,X/2,1.67,1.68,1788582,4118519
+2024-10-05,17:00,İskoçya,Premiership,St. Mirren,Dundee United,0,0,0,1,2.14,2.94,2.62,X/2,1.84,1.54,1788829,4118522
+2024-10-05,17:00,İskoçya,Premiership,Dundee FC,Kilmarnock,1,0,2,3,2.02,3.13,2.66,1/2,1.68,1.68,1789450,4118518
+2024-10-05,18:00,Avusturya,Bundesliga,Wolfsberger AC,Hartberg,0,1,2,3,2.07,2.95,2.71,2/2,1.72,1.64,1788672,4117076
+2024-10-05,18:00,Avusturya,Bundesliga,Austria Wien,Grazer AK,1,0,2,1,1.5,3.65,4.01,1/1,1.39,2.12,1789133,4117077
+2024-10-05,18:00,Avusturya,Bundesliga,WSG Tirol,Blau-Weiss Linz,0,1,1,1,2.46,2.85,2.31,2/X,1.78,1.58,1789312,4117080
+2024-10-05,18:30,Yunanistan,Süper Lig,Atromitos,Volos NFC,1,0,1,2,1.57,2.92,4.07,1/2,1.75,1.53,1791595,4131134
+2024-10-05,19:30,Yunanistan,Süper Lig,Panaitolikos,AEK Atina,0,0,1,0,7.43,4.23,1.17,X/1,1.51,1.78,1791570,4131137
+2024-10-05,20:00,Yunanistan,Süper Lig,Aris Saloniki,Lamia,2,0,2,0,1.18,4.2,7.41,1/1,1.45,1.86,1791538,4131133
+2024-10-05,16:00,İsveç,Allsvenskan,Mjallby,Vasteras SK FK,1,1,2,1,1.69,3.3,3.36,X/1,1.52,1.87,1787863,4050393
+2024-10-05,16:00,İsveç,Allsvenskan,Hammarby,Halmstad,0,0,1,0,1.19,4.63,7.32,X/1,1.43,2.02,1788283,4050389
+2024-10-05,18:30,İsveç,Allsvenskan,Brommapojkarna,GAIS,0,0,2,0,1.89,3.35,2.76,X/1,1.39,2.13,1788972,4050394
+2024-10-05,13:15,Polonya,Ekstraklasa,Stal Mielec,Lechia Gdansk,0,1,2,1,1.85,2.92,2.93,2/1,1.64,1.63,1788345,4106304
+2024-10-05,15:45,Polonya,Ekstraklasa,Radomiak Radom,Rakow Czestochowa,0,1,0,2,3.22,2.93,1.75,2/2,1.79,1.51,1788280,4106303
+2024-10-05,18:30,Polonya,Ekstraklasa,Gornik Zabrze,Zaglebie Lubin,0,1,0,1,1.81,2.99,2.96,2/2,1.58,1.69,1788481,4106298
+2024-10-05,21:15,Polonya,Ekstraklasa,Lech Poznan,Motor Lublin,1,1,1,2,1.31,3.74,5.03,X/2,1.51,1.78,1788805,4106300
+2024-10-05,19:00,İsviçre,Süper Lig,Sion,Yverdon,0,1,1,1,1.34,3.92,5.35,2/X,1.52,1.87,1789057,4112260
+2024-10-05,19:00,İsviçre,Süper Lig,Luzern,Lausanne Sports,1,2,2,2,1.73,3.38,3.15,2/X,1.42,2.06,1789249,4112259
+2024-10-05,21:30,İsviçre,Süper Lig,Winterthur,Grasshoppers,0,0,1,0,2.93,3.09,1.9,X/1,1.59,1.78,1789195,4112261
+2024-10-05,14:00,Rusya,Premier Lig,Akron,Pari Nizhny Novgorod,1,0,2,2,1.6,3.28,3.84,1/X,1.66,1.7,1788018,4113431
+2024-10-05,16:30,Rusya,Premier Lig,Zenit St. Petersburg,FK Orenburg,0,0,1,0,1.09,5.86,10.45,X/1,1.26,2.5,1787934,4113424
+2024-10-05,19:00,Rusya,Premier Lig,Spartak Moskova,Rostov,3,0,3,0,1.66,3.27,3.59,1/1,1.54,1.84,1788644,4113425
+2024-10-05,19:00,Rusya,Premier Lig,Rubin Kazan,FC Akhmat Grozny,1,0,2,0,2.02,2.95,2.79,1/1,1.82,1.56,1789485,4113430
+2024-10-05,14:30,Çek Cumhuriyeti,Czech Liga,Karvina,Hradec Kralove,0,0,0,0,2.02,2.85,2.63,X/X,1.79,1.5,1788855,4113916
+2024-10-05,17:00,Çek Cumhuriyeti,Czech Liga,Ceske Budejovice,Slovacko,0,1,0,2,2.66,2.89,1.98,2/2,1.78,1.51,1789070,4113917
+2024-10-05,17:00,Çek Cumhuriyeti,Czech Liga,Teplice,Dukla Prag,1,0,1,1,1.49,3.24,4.08,1/X,1.61,1.66,1789156,4113913
+2024-10-05,20:00,Çek Cumhuriyeti,Czech Liga,Slovan Liberec,Jablonec,0,1,0,5,1.84,3.08,2.79,2/2,1.53,1.76,1789504,4113910
+2024-10-05,16:00,Norveç,Eliteserien,Kristiansund BK,Sandefjord,1,0,2,1,2.15,3.23,2.4,1/1,1.43,2.04,1789148,4051831
+2024-10-05,20:00,Norveç,NM Kupası Çeyrek Final,Sandnes Ulf,Levanger,1,0,2,0,2.6,3.04,1.95,1/1,1.42,1.91,1788689,4107441
+2024-10-05,17:00,Finlandiya,Veikkausliiga Şampiyonluk Grubu,SJK Seinajoki,KuPS Kuopio,0,0,0,1,2.47,3.31,2.06,X/2,1.39,2.13,1803347,4192955
+2024-10-05,13:00,Ukrayna,Premier Lig,Veres Rivne,Zorya Luhansk,1,1,2,1,2.68,2.95,1.95,X/1,1.66,1.61,1788292,4174673
+2024-10-05,15:30,Ukrayna,Premier Lig,Oleksandria,Rukh Vynnyky,0,0,1,1,1.91,2.72,2.99,X/X,2.09,1.34,1788433,4174674
+2024-10-05,18:00,Ukrayna,Premier Lig,Kolos Kovalivka,Livyi Bereh,0,0,0,0,1.62,2.7,4.21,X/X,2.45,1.22,1787837,4174672
+2024-10-05,16:45,Romanya,1.Lig,Unirea Slobozia,Universitatea Cluj,2,0,2,2,3.29,2.67,1.83,1/X,2.21,1.3,1788996,4123152
+2024-10-05,19:00,Romanya,1.Lig,CFR Cluj,CSMS Iaşi,2,0,2,1,1.21,4.0,6.76,1/1,1.49,1.81,1788616,4123153
+2024-10-05,21:30,Romanya,1.Lig,Otelul Galati,Universitatea Craiova,1,1,1,1,3.0,2.61,1.96,X/X,1.89,1.44,1788642,4123150
+2024-10-05,15:00,Sırbistan,Süper Lig,Radnicki 1923 Kragujevac,Cukaricki Stankom,1,0,1,1,2.61,2.94,1.99,1/X,1.65,1.61,1789430,4105799
+2024-10-05,17:00,Sırbistan,Süper Lig,Zeleznicar Pancevo,Mladost Lucani,1,1,1,2,1.7,2.92,3.4,X/2,1.86,1.45,1788494,4105802
+2024-10-05,19:30,Sırbistan,Süper Lig,FK Partizan,Tekstilac Odzaci,1,1,4,1,1.06,5.65,16.7,X/1,1.45,1.85,1789456,4105801
+2024-10-05,15:00,Türkiye,2.Lig Kırmızı Grup,Van Spor FK,68 Aksaray Belediyespor,0,0,0,1,1.57,2.89,4.13,X/2,2.2,1.3,1792437,4142711
+2024-10-05,16:00,Türkiye,2.Lig Kırmızı Grup,Güzide Gebze Spor Kulübü,Erbaaspor,0,1,1,1,2.75,2.7,2.03,2/X,2.06,1.35,1791376,4142709
+2024-10-05,16:00,Türkiye,2.Lig Kırmızı Grup,Nazilli Belediyespor,Arnavutköy Belediye,1,0,2,1,5.33,3.73,1.3,1/1,1.57,1.69,1792120,4142712
+2024-10-05,19:00,Türkiye,2.Lig Kırmızı Grup,Bucaspor 1928 ,Giresunspor,0,0,2,1,1.19,3.95,7.73,X/1,1.81,1.49,1792096,4142708
+2024-10-05,19:00,Türkiye,2.Lig Kırmızı Grup,Karacabey Belediye Spor,Serik Spor,1,1,1,2,2.21,2.75,2.44,X/2,1.98,1.38,1792356,4142710
+2024-10-05,16:00,Türkiye,2.Lig Beyaz Grup,Kırklarelispor,Afyonspor Kulübü,2,0,2,0,1.18,3.98,8.22,1/1,1.74,1.54,1791454,4142401
+2024-10-05,19:00,Türkiye,2.Lig Beyaz Grup,Erzincanspor,Sarıyer,0,0,0,0,2.41,2.63,2.32,X/X,2.02,1.37,1792248,4142403
+2024-10-05,14:00,Finlandiya,Veikkausliiga Küme Düşme Grubu,Gnistan,FC Lahti,1,1,2,2,1.49,3.47,3.79,X/X,1.35,2.07,1803297,4192939
+2024-10-05,17:00,Finlandiya,Veikkausliiga Küme Düşme Grubu,EIF,Oulu,1,0,1,1,2.9,3.19,1.76,1/X,1.48,1.83,1803367,4192940
+2024-10-05,15:00,Türkiye,3.Lig 1.Grup,Kahramanmaraşspor,Kütahyaspor,0,0,1,0,2.47,2.73,2.2,X/1,2.1,1.33,1791767,4142998
+2024-10-05,15:00,Türkiye,3.Lig 1.Grup,Tokat Bld,23 Elazığ Futbol Kulübü,1,0,1,0,1.51,3.06,4.28,1/1,2.0,1.38,1792284,4143004
+2024-10-05,15:30,Türkiye,3.Lig 1.Grup,Eskişehir Anadolu SF,Bursaspor,0,1,0,1,5.5,3.46,1.32,2/2,1.78,1.51,1791136,4143000
+2024-10-05,15:30,Türkiye,3.Lig 1.Grup,Silifke Belediye Spor,Kuşadasıspor,1,1,3,1,1.3,3.54,5.89,X/1,1.83,1.47,1791169,4142997
+2024-10-05,15:30,Türkiye,3.Lig 1.Grup,Düzcespor,Artvin Hopaspor,0,0,0,0,1.34,3.44,5.31,X/X,1.76,1.52,1792230,4143001
+2024-10-05,16:00,Türkiye,3.Lig 1.Grup,Ergene Velimeşe,Bulvarspor,0,1,1,2,1.74,3.04,3.1,2/2,1.7,1.57,1791258,4143002
+2024-10-05,16:00,Türkiye,3.Lig 1.Grup,Karşıyaka,Bornova 1877,0,1,2,1,1.35,3.54,4.97,2/1,1.6,1.67,1792267,4142999
+2024-10-05,15:30,Türkiye,3.Lig 2.Grup,Nevşehir Belediyespor,Kelkit Hürriyet SK,0,0,0,0,1.86,2.9,2.92,X/X,1.93,1.41,1791472,4143239
+2024-10-05,15:30,Türkiye,3.Lig 2.Grup,Türk Metal 1963,Mazıdağı Fosfat SK,0,0,0,1,1.22,4.12,6.1,X/2,1.61,1.65,1791534,4143244
+2024-10-05,15:30,Türkiye,3.Lig 2.Grup,Etimesgut Spor,Amasyaspor Futbol Kulübü,2,0,4,1,1.74,2.96,3.19,1/1,1.86,1.45,1791923,4143241
+2024-10-05,16:00,Türkiye,3.Lig 2.Grup,İnegöl Kafkas GK,Fatsa Belediyespor,0,0,0,0,1.84,2.8,3.07,X/X,2.02,1.37,1791377,4143242
+2024-10-05,16:00,Türkiye,3.Lig 2.Grup,Büyükçekmece Gücü FK,Silivrispor,1,2,1,2,3.39,3.2,1.71,2/2,1.86,1.45,1792405,4143237
+2024-10-05,19:00,Türkiye,3.Lig 2.Grup,Balıkesirspor,Muğlaspor,0,1,0,1,1.99,2.57,3.0,2/2,2.02,1.37,1792223,4143238
+2024-10-05,08:00,Japonya,J1 Lig,Albirex Niigata,Kashima Antlers,0,3,0,4,2.25,2.93,2.47,2/2,1.78,1.59,1787789,4061105
+2024-10-05,09:00,Japonya,J1 Lig,FC Tokyo,Sagan Tosu,0,0,1,1,1.69,3.31,3.37,X/X,1.47,1.96,1788268,4061102
+2024-10-05,09:00,Japonya,J1 Lig,Machida Zelvia,Kawasaki Frontale,1,2,1,4,1.98,3.12,2.74,2/2,1.53,1.86,1788300,4061104
+2024-10-05,10:00,Japonya,J1 Lig,Urawa Red Diamonds,Cerezo Osaka,0,1,0,1,1.97,3.02,2.85,2/2,1.67,1.68,1787971,4061100
+2024-10-05,10:00,Japonya,J1 Lig,Kashiwa Reysol,Yokohama F. Marinos,1,0,1,0,1.64,3.68,3.23,1/1,1.27,2.47,1788455,4061101
+2024-10-05,11:30,Japonya,J1 Lig,Gamba Osaka,Consadole Sapporo,0,1,2,1,1.9,3.1,2.94,2/1,1.55,1.83,1788129,4061108
+2024-10-05,23:00,ABD,MLS,Toronto FC,Inter Miami,0,0,0,1,1.83,3.3,2.65,X/2,1.33,2.11,1789365,4060312
+2024-10-05,03:30,Brezilya,Serie A,Gremio,Fortaleza,1,1,3,1,1.85,2.92,2.92,X/1,1.79,1.5,1788565,4080644
+2024-10-05,22:30,Brezilya,Serie A,RB Bragantino,Palmeiras,0,0,0,0,3.62,3.08,1.6,X/X,1.69,1.58,1788646,4080650
+2024-10-05,22:30,Brezilya,Serie A,Atletico Mineiro,Vitoria,2,0,2,2,1.57,2.79,4.39,1/X,2.16,1.31,1788984,4080645
+2024-10-05,22:30,Brezilya,Serie A,Atletico Paranaense,Botafogo,0,1,0,1,2.66,3.01,1.94,2/2,1.74,1.54,1789424,4080651
+2024-10-05,01:00,Arjantin,Premier Lig 2. Aşama,Union Santa Fe,Central Cordoba Santiago,0,1,0,2,1.65,2.84,3.74,2/2,2.22,1.29,1791797,4047628
+2024-10-05,03:00,Arjantin,Premier Lig 2. Aşama,Huracan,CA Sarmiento,1,1,3,1,1.57,2.64,4.87,X/1,2.9,1.13,1792453,4047629
+2024-10-05,21:00,Arjantin,Premier Lig 2. Aşama,Velez Sarsfield,Racing Club,0,0,1,0,1.76,2.78,3.35,X/1,2.03,1.37,1791221,4047637
+2024-10-05,23:30,Arjantin,Premier Lig 2. Aşama,Gimnasia La Plata,Godoy Cruz,0,0,0,1,1.65,2.76,3.88,X/2,2.21,1.3,1791730,4047630
+2024-10-05,23:30,Arjantin,Premier Lig 2. Aşama,Newells Old Boys,Lanus,0,0,2,1,2.35,2.57,2.44,X/1,2.27,1.27,1792285,4047631
+2024-10-05,05:00,Meksika,Liga MX Apertura,Mazatlan,Queretaro,2,1,2,2,1.29,3.82,5.31,1/X,1.48,1.82,1788237,4105639
+2024-10-05,06:00,Meksika,Liga MX Apertura,Tijuana,Pachuca,0,0,2,1,2.11,3.05,2.36,X/1,1.45,1.86,1788200,4105640
+2024-10-05,16:00,Azerbaycan,Premier Lig,Sabail,Shamakhi,1,0,2,0,2.1,2.9,2.47,1/1,1.8,1.5,1786384,4138022
+2024-10-05,18:30,Azerbaycan,Premier Lig,Sabah,Araz Nahçıvan,1,1,1,1,1.42,3.41,4.41,X/X,1.62,1.65,1786472,4138023
+2024-10-05,14:30,İngiltere,1.Lig,Peterborough United,Stevenage,1,0,2,1,2.0,2.85,2.68,1/1,1.71,1.57,1788276,4117861
+2024-10-05,14:30,İngiltere,1.Lig,Huddersfield Town,Barnsley,0,0,2,0,1.94,3.07,2.6,X/1,1.5,1.8,1788285,4117858
+2024-10-05,17:00,İngiltere,1.Lig,Charlton Athletic,Birmingham,0,0,1,0,3.76,3.28,1.53,X/1,1.58,1.69,1788493,4117856
+2024-10-05,17:00,İngiltere,1.Lig,Wrexham,Northampton Town,2,1,4,1,1.33,3.64,4.97,1/1,1.51,1.77,1788542,4117864
+2024-10-05,17:00,İngiltere,1.Lig,Rotherham United,Reading,0,1,2,1,1.8,3.01,2.95,2/1,1.57,1.7,1788551,4117862
+2024-10-05,17:00,İngiltere,1.Lig,Lincoln City,Leyton Orient,0,0,2,1,1.91,2.8,2.89,X/1,1.94,1.41,1788627,4117859
+2024-10-05,17:00,İngiltere,1.Lig,Bolton Wanderers,Shrewsbury,0,2,2,2,1.21,4.08,6.37,2/X,1.45,1.86,1788854,4117854
+2024-10-05,17:00,İngiltere,1.Lig,Mansfield Town,Blackpool,2,0,2,0,2.6,3.14,1.91,1/1,1.42,1.91,1789069,4117860
+2024-10-05,17:00,İngiltere,1.Lig,Burton Albion,Bristol Rovers,1,0,1,3,2.1,2.98,2.42,1/2,1.57,1.71,1789305,4117855
+2024-10-05,17:00,İngiltere,1.Lig,Wycombe Wanderers,Crawley Town,1,0,1,0,1.36,3.65,4.69,1/1,1.44,1.89,1789476,4117865
+2024-10-05,17:00,İngiltere,1.Lig,Exeter City,Cambridge United,1,0,1,0,1.44,3.3,4.42,1/1,1.64,1.62,1789483,4117857
+2024-10-05,13:00,Portekiz,2.Lig,Felgueiras 1932,Academico Viseu,0,1,1,1,1.92,2.82,2.86,2/X,1.87,1.45,1791386,4126991
+2024-10-05,16:00,Portekiz,2.Lig,Maritimo,Porto II,1,0,1,0,1.52,3.19,3.9,1/1,1.55,1.73,1792513,4126999
+2024-10-05,17:30,Portekiz,2.Lig,UD Oliveirense,Paços De Ferreira,0,2,0,2,2.56,2.73,2.13,2/2,1.89,1.44,1791264,4126995
+2024-10-05,20:00,Portekiz,2.Lig,Leixoes,Portimonense,3,0,3,0,1.81,2.89,3.07,1/1,1.88,1.44,1791645,4126997
+2024-10-05,17:30,Bulgaristan,1.Lig,CSKA Sofia,Septemvri Sofia,0,1,0,1,1.08,5.02,10.15,2/2,1.44,1.88,1788612,4110007
+2024-10-05,20:00,Bulgaristan,1.Lig,Botev Plovdiv,Levski Sofia,0,0,1,0,2.88,2.73,1.95,X/1,2.13,1.32,1788803,4110010
+2024-10-05,15:00,Almanya,3. Lig,Sandhausen,Waldhof Mannheim,1,1,2,1,1.86,3.24,2.9,X/1,1.49,1.92,1786191,4125044
+2024-10-05,15:00,Almanya,3. Lig,Erzgebirge Aue,Hansa Rostock,1,1,1,2,1.96,3.12,2.78,X/2,1.56,1.82,1786430,4125038
+2024-10-05,15:00,Almanya,3. Lig,1860 München,Wehen Wiesbaden,1,2,2,3,2.26,3.04,2.38,2/2,1.6,1.76,1786602,4125043
+2024-10-05,15:00,Almanya,3. Lig,Verl,Unterhaching,0,0,2,0,1.53,3.53,3.9,X/1,1.43,2.02,1786728,4125047
+2024-10-05,15:00,Almanya,3. Lig,Rot-Weiss Essen,Viktoria Köln,0,0,2,1,1.74,3.26,3.27,X/1,1.47,1.97,1786738,4125046
+2024-10-05,17:30,Almanya,3. Lig,Alemannia Aachen,Ingolstadt,1,0,1,1,2.52,3.06,2.14,1/X,1.58,1.79,1786395,4125042
+2024-10-05,16:00,İtalya,Serie C Grup A,Novara,Pergolettese,2,1,3,1,1.75,2.8,3.36,1/1,2.08,1.34,1791144,4166523
+2024-10-05,16:00,İtalya,Serie C Grup A,Triestina,Pro Vercelli,0,0,1,1,1.73,2.92,3.29,X/X,1.92,1.42,1792033,4166525
+2024-10-05,18:30,İtalya,Serie C Grup A,Lumezzane,Trento AC,0,1,0,2,2.06,2.66,2.75,2/2,2.21,1.3,1792181,4166522
+2024-10-05,18:30,İtalya,Serie C Grup A,Arzignano Valchiampo,Alcione,0,1,0,2,1.69,2.85,3.56,2/2,2.17,1.31,1792346,4166517
+2024-10-05,16:00,İtalya,Serie C Grup B,Milan II,Pianese,0,0,0,1,1.66,2.98,3.46,X/2,1.89,1.44,1791274,4166139
+2024-10-05,16:00,İtalya,Serie C Grup B,Athletic Carpi,Pontedera,1,0,2,1,2.3,2.86,2.27,1/1,1.78,1.51,1792159,4166138
+2024-10-05,16:00,İtalya,Serie C Grup B,Sestri Levante,Vis Pesaro,0,0,1,1,3.18,2.86,1.78,X/X,1.98,1.38,1792300,4166143
+2024-10-05,16:00,İtalya,Serie C Grup C,Juventus II,Rossoblu Potenza,1,2,2,3,2.09,2.88,2.49,2/2,1.65,1.62,1791970,4165762
+2024-10-05,18:30,İtalya,Serie C Grup C,Team Altamura,SS Monopoli,0,1,0,1,2.63,2.72,2.09,2/2,2.15,1.31,1791437,4165765
+2024-10-05,18:30,İtalya,Serie C Grup C,Picerno,Cavese,0,1,1,1,1.66,2.79,3.79,2/X,2.12,1.32,1792200,4165758
+2024-10-05,19:00,Fransa,Ligue 3,Rouen,Versailles,0,0,0,0,2.07,2.76,2.64,X/X,1.91,1.42,1786566,4174382
+2024-10-05,14:00,İsveç,Superettan,Utsiktens BK,Helsingborgs IF,2,0,4,0,3.17,2.98,1.74,1/1,1.6,1.67,1788168,4050638
+2024-10-05,14:00,İsveç,Superettan,Sandvikens IF,Östersunds FK,0,1,3,1,1.42,3.56,4.2,2/1,1.36,2.05,1788456,4050640
+2024-10-05,16:00,İsveç,Superettan,Gefle,IK Brage,2,1,2,1,3.88,3.43,1.48,1/1,1.42,1.93,1787927,4050636
+2024-10-05,16:00,İsveç,Superettan,Varbergs,Örebro,0,1,1,1,2.02,2.8,2.66,2/X,1.76,1.51,1788071,4050642
+2024-10-05,16:00,Danimarka,1.Lig,FC Fredericia,AC Horsens,1,0,1,2,3.57,3.69,1.48,1/2,1.19,2.57,1791638,4110916
+2024-10-05,16:00,Finlandiya,Ykkösliiga,SalPa Salo,KaPa,0,1,1,4,2.15,3.3,2.19,2/2,1.24,2.4,1787892,4162367
+2024-10-05,16:00,Finlandiya,Ykkösliiga,JaPS,JIPPO,0,2,1,4,3.49,3.45,1.54,2/2,1.37,2.02,1788343,4162366
+2024-10-05,17:00,Finlandiya,Ykkönen Yükselme Turu,RoPS,OLS,1,0,1,1,3.43,4.1,1.52,1/X,1.21,2.75,1814604,4193027
+2024-10-05,17:00,Hırvatistan,1.HNL,Lokomotiva Zagreb,HNK Gorica,1,0,2,0,1.43,3.25,4.58,1/1,1.7,1.57,1788696,4106927
+2024-10-05,19:30,Hırvatistan,1.HNL,Slaven Belupo,Rijeka,0,0,0,0,4.43,3.3,1.44,X/X,1.65,1.61,1789012,4106926
+2024-10-05,16:30,Galler,Premier Lig 1.Aşama,Cardiff MU,Caernarfon Town,1,1,1,2,1.86,3.15,2.71,X/2,1.44,1.87,1788408,4114842
+2024-10-05,16:30,İran,Persian Gulf Pro Lig,Persepolis,Chadormalu SC,0,0,1,0,1.25,3.74,6.28,X/1,1.75,1.53,1793674,4192988
+2024-10-05,18:30,İran,Persian Gulf Pro Lig,Esteghlal Khuzestan,Sepahan,0,1,0,1,3.93,2.81,1.63,2/2,2.2,1.3,1793659,4192987
+2024-10-05,19:30,İran,Persian Gulf Pro Lig,Havadar,Esteghlal FC,0,2,1,2,5.77,3.26,1.34,2/2,2.1,1.33,1793692,4192986
+2024-10-05,17:00,Kuzey İrlanda,Premiership,Ballymena United,Loughgall FC,3,1,4,1,1.37,3.58,4.64,1/1,1.53,1.76,1787847,4119600
+2024-10-05,17:00,Kuzey İrlanda,Premiership,Carrick Rangers,Cliftonville,1,0,2,0,4.31,3.62,1.39,1/1,1.43,1.9,1788273,4119601
+2024-10-05,17:00,Kuzey İrlanda,Premiership,Crusaders FC,Coleraine FC,1,1,2,1,1.68,3.15,3.21,X/1,1.57,1.7,1788395,4119602
+2024-10-05,17:00,Kuzey İrlanda,Premiership,Glenavon FC,Portadown FC,0,1,2,1,1.92,3.0,2.69,2/1,1.61,1.66,1789100,4119603
+2024-10-05,17:00,Belçika,Challenger Pro Lig,Waasland-Beveren,Lokeren-Temse,0,0,0,1,1.54,3.35,3.59,X/2,1.5,1.79,1786475,4105212
+2024-10-05,21:00,Belçika,Challenger Pro Lig,RWDM 47,La Louvière,1,0,1,1,1.5,3.38,3.83,1/X,1.5,1.79,1786113,4105214
+2024-10-05,21:00,Belçika,Challenger Pro Lig,RFC Seraing,AS Eupen,1,0,1,2,3.8,3.32,1.51,1/2,1.51,1.76,1786414,4105217
+2024-10-05,14:00,Finlandiya,Ykkönen Küme Düşme Turu,Vaajakoski,EPS,1,1,2,2,3.35,3.9,1.5,X/X,1.12,3.06,1816237,4193700
+2024-10-05,15:00,Finlandiya,Ykkönen Küme Düşme Turu,KuPS Ak.,PKKU,1,1,2,3,2.35,3.76,1.87,X/2,1.08,3.36,1816249,4193701
+2024-10-05,17:00,Finlandiya,Ykkönen Küme Düşme Turu,JJK Jyvaskyla,VIFK Vaasa,0,0,0,4,1.31,4.35,4.35,X/2,1.12,2.99,1816244,4193702
+2024-10-05,20:00,Fas,Botola Pro,CODM Meknes,Maghreb Fes,1,0,2,0,2.67,2.56,2.17,1/1,2.33,1.25,1807530,4193763
+2024-10-05,22:00,Fas,Botola Pro,Hassania Agadir,Wydad Casablanca,0,0,1,1,4.86,3.22,1.41,X/X,2.15,1.31,1807529,4193764
+2024-10-05,12:00,Rusya,FNL,FK Ufa,SKA Khabarovsk,1,1,3,3,1.86,2.72,3.13,X/X,2.21,1.3,1788750,4123412
+2024-10-05,16:00,Rusya,FNL,Ural,Torpedo Moscow,1,0,1,1,1.74,2.88,3.31,1/X,2.01,1.38,1789124,4123411
+2024-10-05,17:00,Rusya,FNL,Tyumen,KAMAZ,1,0,1,1,2.09,2.65,2.7,1/X,2.21,1.29,1788811,4123413
+2024-10-05,20:00,Rusya,FNL,FK Rodina Moskva,Arsenal Tula,0,0,1,1,2.3,2.62,2.44,X/X,2.28,1.27,1788840,4123408
+2024-10-05,18:00,Norveç,1.Lig,Start,Bryne,1,0,2,1,2.51,2.99,2.03,1/1,1.48,1.82,1788993,4052155
+2024-10-05,18:00,Norveç,1.Lig,Sogndal,Aalesund,0,0,0,1,2.55,3.09,1.96,X/2,1.52,1.76,1789301,4052154
+2024-10-05,15:30,Macaristan,NB I,Györi ETO,MOL Fehervar,2,1,3,1,1.78,3.11,2.92,1/1,1.49,1.81,1788954,4113685
+2024-10-05,18:00,Macaristan,NB I,MTK Budapest,Kecskemeti TE,2,1,3,1,1.6,3.22,3.43,1/1,1.54,1.73,1789005,4113684
+2024-10-05,20:30,Macaristan,NB I,Nyiregyhaza Spartacus,Diosgyor,0,1,0,2,1.8,3.02,2.94,2/2,1.6,1.66,1788888,4113680
+2024-10-05,19:00,Slovakya,Süper Lig,FK Kosice,Ruzomberok,2,1,2,1,2.08,2.85,2.53,1/1,1.83,1.48,1788550,4113122
+2024-10-05,19:00,Slovakya,Süper Lig,Skalica,KFC Komarno,1,0,3,0,1.86,2.96,2.85,1/1,1.71,1.57,1788932,4113123
+2024-10-05,19:00,Slovakya,Süper Lig,Podbrezova,Spartak Trnava,0,1,0,4,2.46,2.86,2.13,2/2,1.72,1.55,1789088,4113127
+2024-10-05,21:30,Slovakya,Süper Lig,Slovan Bratislava,Trencin,0,1,1,1,1.12,4.9,7.54,2/X,1.28,2.27,1789183,4113125
+2024-10-05,21:30,İrlanda,1.Lig,Longford Town,Athlone Town,0,1,1,1,3.33,3.3,1.61,2/X,1.4,1.95,1789086,4046731
+2024-10-05,15:30,Polonya,1.Lig,Stal Stalowa Wola,Stal Rzeszow,1,1,2,2,2.98,3.21,1.73,X/X,1.43,1.91,1789515,4106621
+2024-10-05,18:30,Polonya,1.Lig,Wisla Plock,Polonia Warszawa,1,1,4,1,1.63,3.22,3.35,X/1,1.49,1.81,1789484,4106619
+2024-10-05,20:35,Polonya,1.Lig,Pogon Siedlce,Wisla Krakow,1,1,1,3,4.91,4.0,1.3,X/2,1.32,2.14,1789298,4106617
+2024-10-05,13:00,Litvanya,A Ligi,Kauno Zalgiris,FK Panevezys,0,0,0,0,1.79,2.81,3.21,X/X,1.87,1.44,1788299,4107304
+2024-10-05,15:00,Litvanya,A Ligi,Banga Gargzdai,FK Dainava Alytus,0,2,0,3,2.06,2.72,2.68,2/2,2.02,1.37,1787989,4107303
+2024-10-05,14:00,Belarus,Premier Lig,Isloch Minsk,Smorgon,2,0,3,2,1.45,3.24,4.39,1/1,1.76,1.52,1786507,4075716
+2024-10-05,17:00,Belarus,Premier Lig,Torpedo Zhodino,Gomel,1,1,2,2,1.57,3.1,3.73,X/X,1.76,1.52,1786119,4075719
+2024-10-05,21:00,Belarus,Premier Lig,Slavia Mozyr,BATE Borisov,0,2,2,3,1.94,2.8,2.84,2/2,2.02,1.37,1786162,4075714
+2024-10-05,16:10,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Dibba Al Hisn,Al Jazira Abu Dhabi,0,4,1,6,5.12,4.01,1.28,2/2,1.33,2.11,1795572,4196930
+2024-10-05,16:10,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Nasr,Ajman,1,1,3,1,1.66,3.3,3.11,X/1,1.38,1.99,1795600,4196931
+2024-10-05,18:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Ittihad Kalba,Al Bataeh,2,0,3,0,1.77,3.36,2.74,1/1,1.31,2.19,1795449,4196932
+2024-10-05,18:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Wasl Dubai,Khorfakkan,3,1,3,4,1.07,5.67,8.44,1/2,1.16,2.73,1795522,4196933
+2024-10-05,14:30,Gürcistan,Erovnuli Liga,Samgurali,Dinamo Tbilisi,1,1,1,2,2.5,2.94,2.06,X/2,1.63,1.63,1787881,4097162
+2024-10-05,18:00,Gürcistan,Erovnuli Liga,Telavi,FC Iberia 1999,0,1,1,2,3.91,3.15,1.53,2/2,1.68,1.58,1788193,4097160
+2024-10-05,19:00,Gürcistan,Erovnuli Liga,Kolkheti 1913 Poti,Dinamo Batumi,0,1,0,1,2.75,2.97,1.9,2/2,1.7,1.57,1787918,4097161
+2024-10-05,14:30,İngiltere,2.Lig,Fleetwood Town,Bromley,0,0,0,0,1.54,3.33,3.62,X/X,1.51,1.79,1788030,4146685
+2024-10-05,14:30,İngiltere,2.Lig,Grimsby Town,Doncaster Rovers,0,3,0,3,2.67,2.96,1.95,2/2,1.6,1.66,1788207,4146686
+2024-10-05,17:00,İngiltere,2.Lig,Accrington Stanley,Morecambe,2,0,2,1,1.83,3.02,2.89,1/1,1.56,1.71,1788539,4146687
+2024-10-05,17:00,İngiltere,2.Lig,Milton Keynes Dons,Tranmere Rovers,1,0,1,1,1.48,3.37,3.94,1/X,1.57,1.7,1788732,4146692
+2024-10-05,17:00,İngiltere,2.Lig,Swindon Town,Harrogate Town,0,0,0,0,1.5,3.28,3.97,X/X,1.51,1.76,1788798,4146695
+2024-10-05,17:00,İngiltere,2.Lig,Notts County,Port Vale,0,1,0,1,2.21,3.05,2.23,2/2,1.45,1.86,1788860,4146693
+2024-10-05,17:00,İngiltere,2.Lig,Crewe Alexandra,Gillingham,1,0,2,0,2.3,2.8,2.31,1/1,1.9,1.43,1788863,4146691
+2024-10-05,17:00,İngiltere,2.Lig,Salford City,AFC Wimbledon,0,0,1,0,2.72,2.9,1.95,X/1,1.76,1.52,1789130,4146694
+2024-10-05,17:00,İngiltere,2.Lig,Chesterfield,Walsall,1,1,2,2,1.89,3.02,2.73,X/X,1.66,1.61,1789145,4146689
+2024-10-05,17:00,İngiltere,2.Lig,Colchester,Carlisle United,0,0,0,0,1.79,2.98,3.01,X/X,1.68,1.59,1789216,4146690
+2024-10-05,17:00,İngiltere,2.Lig,Barrow,Cheltenham Town,0,1,2,1,1.62,3.13,3.49,2/1,1.84,1.46,1789428,4146688
+2024-10-05,19:00,İsviçre,Challenge Lig,Aarau,Vaduz,0,0,0,0,1.82,3.28,2.71,X/X,1.28,2.26,1786379,4166827
+2024-10-05,19:00,İsviçre,Challenge Lig,Wil 1900,Stade Ouchy,2,1,2,2,1.95,3.05,2.6,1/X,1.5,1.79,1786407,4166831
+2024-10-05,14:00,Norveç,2.Lig Grup 1,Kvik Halden,Brattvag IL,0,1,0,1,3.17,3.56,1.59,2/2,1.2,2.53,1787987,4086401
+2024-10-05,14:00,Norveç,2.Lig Grup 1,Arendal,Vard Haugesund,2,1,3,1,1.42,3.7,3.96,1/1,1.31,2.19,1788467,4086400
+2024-10-05,15:00,Norveç,2.Lig Grup 2,Follo,Strommen,2,0,2,1,2.01,3.31,2.35,1/1,1.32,2.14,1787849,4086582
+2024-10-05,16:00,Norveç,2.Lig Grup 2,Junkeren,Eidsvold Turn,1,1,3,1,4.39,4.31,1.31,X/1,1.12,2.98,1787999,4086583
+2024-10-05,16:00,Norveç,2.Lig Grup 2,Tromsdalen,Skeid,1,1,4,3,1.79,3.14,2.88,X/1,1.38,2.0,1788315,4086584
+2024-10-05,03:40,Kolombiya,Primera A Clausura,Deportivo Cali,Millonarios,0,1,0,1,2.97,2.53,2.03,2/2,2.27,1.27,1791504,4127922
+2024-10-05,22:00,Kolombiya,Primera A Clausura,Envigado,Atletico Bucaramanga,0,0,0,0,2.98,2.54,2.02,X/X,2.42,1.23,1791137,4127919
+2024-10-05,00:00,Venezuela,Premier Lig Clausura,Angostura FC,Monagas,0,0,0,2,2.83,2.9,1.89,X/2,1.75,1.53,1819345,4128795
+2024-10-05,02:45,Venezuela,Premier Lig Clausura,Portuguesa FC,Deportivo La Guaira,1,0,2,1,2.87,2.71,1.97,1/1,1.97,1.39,1819336,4128796
+2024-10-05,23:00,Venezuela,Premier Lig Clausura,Rayo Zuliano,Carabobo,0,0,2,1,2.71,2.66,2.08,X/1,2.08,1.35,1819347,4128792
+2024-10-05,21:00,Şili,Premier Lig,Cobresal,CD Everton,1,1,2,1,2.09,3.04,2.39,X/1,1.45,1.87,1791689,4067836
+2024-10-05,11:15,Çek Cumhuriyeti,FNL,Chrudim,Viktoria Zizkov,1,1,1,5,1.57,3.17,3.64,X/2,1.52,1.76,1788806,4114163
+2024-10-05,17:00,Çek Cumhuriyeti,FNL,MAS Taborsko,SK Artis Brno,0,1,1,1,1.53,3.13,3.96,2/X,1.97,1.39,1788724,4114165
+2024-10-05,18:00,Çek Cumhuriyeti,FNL,Zbrojovka Brno,Graffin Vlasim,1,0,2,2,1.69,3.47,2.89,1/X,1.31,2.15,1789379,4114160
+2024-10-05,02:10,Arjantin,Ulusal Primera Lig,Racing Cordoba,Chacarita Juniors,0,0,1,1,1.51,2.83,4.86,X/X,2.42,1.23,1788792,4057512
+2024-10-05,21:00,Arjantin,Ulusal Primera Lig,Club Atletico Guemes,Talleres Remedios,1,0,2,1,1.47,2.89,4.98,1/1,2.54,1.2,1788544,4057510
+2024-10-05,21:15,Arjantin,Ulusal Primera Lig,San Telmo,Almirante Brown,0,0,0,1,1.63,2.83,3.86,X/2,2.29,1.26,1788663,4057167
+2024-10-05,21:30,Arjantin,Ulusal Primera Lig,Almagro,Atletico Aldosivi,1,1,1,2,2.94,2.58,2.01,X/2,2.55,1.2,1788583,4057164
+2024-10-05,21:30,Arjantin,Ulusal Primera Lig,Temperley,Gimnasia Y Tiro,0,0,1,1,1.72,2.53,4.01,X/X,3.21,1.1,1788882,4057162
+2024-10-05,23:00,Arjantin,Ulusal Primera Lig,Agropecuario Argentino,Guillermo Brown,0,1,2,1,1.48,2.87,5.0,2/1,2.43,1.23,1789252,4057516
+2024-10-05,23:45,Arjantin,Ulusal Primera Lig,Chaco For Ever,Colon,0,0,0,0,3.17,2.39,2.03,X/X,2.71,1.17,1789244,4057166
+2024-10-05,15:00,Moldova,Ulusal Lig,Dacia-Buiucani,CSF Balti,1,0,1,1,4.74,3.4,1.39,1/X,1.8,1.49,1788513,4131357
+2024-10-05,17:00,İskoçya,Championship,Airdrieonians,Dunfermline Athletic,0,1,1,1,2.38,2.76,2.26,2/X,1.95,1.4,1788600,4118336
+2024-10-05,17:00,İskoçya,Championship,Partick Thistle,Livingston,0,0,0,0,2.29,2.81,2.31,X/X,1.86,1.45,1788747,4118339
+2024-10-05,17:00,İskoçya,Championship,Greenock Morton,Raith Rovers,0,0,2,0,2.47,2.81,2.15,X/1,2.07,1.35,1788809,4118338
+2024-10-05,17:00,İskoçya,Championship,Queens Park,Hamilton,0,0,1,0,1.63,3.17,3.33,X/1,1.51,1.76,1788816,4118340
+2024-10-05,17:00,İskoçya,Championship,Falkirk,Ayr United,1,0,2,0,1.68,3.06,3.31,1/1,1.57,1.7,1788866,4118337
+2024-10-05,15:30,Avusturya,1.Lig,Rapid Wien II,Floridsdorfer AC,1,0,2,0,2.29,3.01,2.19,1/1,1.54,1.74,1788157,4122024
+2024-10-05,01:00,Brezilya,Serie B,America Mineiro,Coritiba,0,1,2,1,1.6,2.9,3.94,2/1,1.98,1.39,1786375,4080278
+2024-10-05,02:00,Brezilya,Serie B,CRB,Paysandu,1,1,3,2,1.64,2.86,3.74,X/1,2.08,1.34,1789197,4080280
+2024-10-05,03:30,Brezilya,Serie B,Avai,Brusque,0,0,0,0,1.62,2.74,4.11,X/X,2.42,1.23,1786550,4080279
+2024-10-05,03:30,Brezilya,Serie B,Amazonas,Novorizontino,0,0,1,0,2.4,2.46,2.49,X/1,2.66,1.18,1787972,4080282
+2024-10-05,23:00,Brezilya,Serie B,Ituano,Guarani FC,0,0,1,0,1.94,2.65,3.02,X/1,2.21,1.29,1788930,4080277
+2024-10-05,23:00,Brezilya,Serie B,Ponte Preta,Botafogo SP,1,0,1,0,1.96,2.66,2.94,1/1,2.3,1.26,1789376,4080275
+2024-10-05,21:15,Slovenya,1.SNL,Mura,Domzale,0,0,0,1,1.63,3.01,3.56,X/2,1.78,1.51,1789129,4120229
+2024-10-05,16:30,Slovenya,2.SNL,Beltinci,Tolmin,2,0,2,0,1.24,4.07,5.85,1/1,1.49,1.81,1792019,4126343
+2024-10-05,16:30,Slovenya,2.SNL,Bistrica,NS Drava,0,2,3,2,1.25,4.18,5.51,2/1,1.34,2.08,1792287,4126347
+2024-10-05,17:00,Slovenya,2.SNL,Gorica,Jadran Dekani,2,0,2,1,1.28,3.8,5.56,1/1,1.54,1.74,1791692,4126342
+2024-10-05,16:00,Slovakya,2.Lig,Puchov,Stara Lubovna,0,0,1,0,1.59,3.39,3.31,X/1,1.48,1.83,1830840,4137270
+2024-10-05,19:00,Slovakya,2.Lig,Liptovsky Mikulas,Povazska Bystrica,1,0,1,0,1.68,3.17,3.19,1/1,1.53,1.75,1830855,4137271
+2024-10-05,15:00,Polonya,2.Lig,Swit Skolwin,Zaglebie Sosnowiec,1,0,1,0,2.36,2.91,2.19,1/1,1.77,1.51,1789369,4116106
+2024-10-05,16:00,Polonya,2.Lig,Olimpia Elblag,Zaglebie Lubin II,0,0,0,0,1.79,3.11,2.88,X/X,1.47,1.83,1789035,4116102
+2024-10-05,16:00,Polonya,2.Lig,Hutnik Krakow,LKS Lodz II,1,1,1,1,1.7,3.17,3.11,X/X,1.47,1.83,1789198,4116101
+2024-10-05,17:00,İzlanda,Urvalsdeild Küme Düşme Grubu,Fram Reykjavik,Vestri,1,3,2,4,1.76,3.19,2.91,2/2,1.38,2.01,1826417,4197323
+2024-10-05,16:00,Uruguay,Premier Lig Clausura,Cerro,Miramar Misiones,0,0,0,1,2.21,2.69,2.49,X/2,1.99,1.38,1835431,4203865
+2024-10-05,19:30,Uruguay,Premier Lig Clausura,Racing Club Montevideo,Cerro Largo,0,0,0,0,1.86,2.69,3.16,X/X,2.19,1.31,1835448,4203866
+2024-10-05,22:00,Uruguay,Premier Lig Clausura,Danubio,Defensor Sporting,1,0,1,1,2.65,2.47,2.26,1/X,2.21,1.3,1835422,4203867
+2024-10-05,00:30,Paraguay,Profesyonel Lig Clausura,General Caballero JLM,Sol De America,0,0,1,1,2.12,2.66,2.65,X/X,2.03,1.37,1832552,4137465
+2024-10-05,03:00,Paraguay,Profesyonel Lig Clausura,Sportivo Trinidense,Club Olimpia,1,0,1,2,4.05,2.93,1.57,1/2,1.95,1.41,1832573,4137460
+2024-10-05,08:00,Japonya,J2 Lig,Ventforet Kofu,Fagiano Okayama,0,0,3,1,2.9,2.92,1.86,X/1,1.68,1.58,1787798,4061480
+2024-10-05,08:00,Japonya,J2 Lig,JEF United,ThespaKusatsu Gunma,1,0,1,0,1.19,4.27,6.79,1/1,1.44,1.89,1788197,4061479
+2024-10-05,11:00,Japonya,J2 Lig,Fujieda MYFC,Iwaki,1,0,1,1,2.72,3.07,1.88,1/X,1.46,1.84,1788033,4061481
+2024-10-05,04:00,Meksika,Ascenso MX Apertura,Atlante,CD Tapatio,1,1,1,1,1.31,3.72,5.1,X/X,1.54,1.74,1788259,4135787
+2024-10-05,04:00,Meksika,Ascenso MX Apertura,Venados,Correcaminos UAT,3,1,5,1,1.2,4.28,6.18,1/1,1.38,2.0,1788386,4135786
+2024-10-05,06:00,Meksika,Ascenso MX Apertura,CA La Paz,Tepatitlan de Morelos,1,2,2,5,1.93,2.95,2.72,2/2,1.72,1.56,1788190,4135788
+2024-10-05,10:00,Hong Kong,Premier Lig,Southern District RSA,North District,1,0,2,0,1.2,4.37,5.99,1/1,1.28,2.25,1788248,4173601
+2024-10-05,19:00,Güney Afrika,8 Kupası Final,Orlando Pirates,Stellenbosch FC,1,1,3,1,1.82,2.6,3.45,X/1,2.21,1.3,1821031,4204610
+2024-10-05,14:30,Hindistan,Süper Lig,Jamshedpur,East Bengal,1,0,2,0,2.0,3.08,2.51,1/1,1.44,1.89,1788108,4192682
+2024-10-05,17:00,Hindistan,Süper Lig,Mohun Bagan Super Giant,Mohammedan,3,0,3,0,1.63,3.34,3.21,1/1,1.46,1.84,1789097,4192683
+2024-10-05,13:00,Belarus,1.Lig,ABFF U17,Shakhtyor Petrikov,0,0,0,1,1.82,2.86,3.07,X/2,1.5,1.79,1788304,4089089
+2024-10-05,14:00,Belarus,1.Lig,Orsha,Lokomotiv Gomel,0,1,1,1,1.57,3.19,3.61,2/X,1.7,1.57,1787905,4089091
+2024-10-05,15:00,Belarus,1.Lig,Belshina,FC Molodechno,2,0,2,0,3.56,2.98,1.64,1/1,1.29,2.22,1788379,4089087
+2024-10-05,10:30,Güney Kore,K Lig 2,Cheonan City,Gyeongnam FC,1,1,3,1,2.36,3.1,2.09,X/1,1.47,1.84,1787906,4060755
+2024-10-05,10:30,Güney Kore,K Lig 2,Busan I Park,Seoul E-Land,0,0,0,0,2.23,2.91,2.31,X/X,1.7,1.57,1787991,4060753
+2024-10-05,10:30,Güney Kore,K Lig 2,Gimpo Citizen,Asan Mugunghwa,2,0,3,0,2.28,2.85,2.29,1/1,1.94,1.41,1788432,4060754
+2024-10-05,13:00,Güney Kore,K Lig 2,Seongnam,Jeonnam Dragons,0,0,0,1,2.49,3.12,1.99,X/2,1.43,1.9,1787917,4060757
+2024-10-05,13:00,Güney Kore,K Lig 2,Bucheon 1995,Cheongju FC,0,0,0,0,1.7,2.93,3.36,X/X,1.88,1.44,1788238,4060756
+2024-10-05,18:05,Suudi Arabistan,1.Lig,Al Adalah,Al Jabalain,1,1,1,1,1.79,2.89,3.12,X/X,1.83,1.47,1788833,4140681
+2024-10-05,18:15,Suudi Arabistan,1.Lig,Al Zulfi,Al Jubail,0,0,0,1,1.78,2.85,3.2,X/2,2.05,1.36,1788498,4140682
+2024-10-05,18:50,Suudi Arabistan,1.Lig,Neom SC,Al Hazm,1,0,2,0,1.2,4.01,6.9,1/1,1.53,1.75,1788821,4140683
+2024-10-05,20:00,Suudi Arabistan,1.Lig,Ohod,Jeddah Club,1,1,1,2,2.34,2.63,2.39,X/2,2.16,1.31,1788800,4140684
+2024-10-05,14:00,Tayland,1.Lig,Sukhothai,Nakhon Ratchasima,0,0,1,0,1.56,3.36,3.53,X/1,1.49,1.81,1778427,4161691
+2024-10-05,14:00,Tayland,1.Lig,Prachuap,BG Pathum United,0,1,2,2,2.41,3.08,2.06,2/X,1.48,1.82,1815724,4161687
+2024-10-05,15:00,Tayland,1.Lig,Khonkaen Utd,Uthai Thani,0,0,0,1,2.59,3.11,1.93,X/2,1.47,1.84,1815766,4161689
+2024-10-05,16:00,Tayland,1.Lig,Ratchaburi,Rayong FC,1,0,2,0,1.25,3.94,5.98,1/1,1.52,1.76,1778593,4161686
+2024-10-05,17:00,Kuzey İrlanda,Championship,Harland & Wolff Welders,Limavady United,0,2,0,5,1.55,3.56,3.36,2/2,1.25,2.34,1788842,4119796
+2024-10-05,17:00,Kuzey İrlanda,Championship,Armagh City,Newington Youth,0,0,0,1,1.56,3.73,3.17,X/2,1.22,2.47,1788937,4119793
+2024-10-05,17:00,Kuzey İrlanda,Championship,Annagh United,Ballinamallard United,0,0,1,0,1.42,3.65,4.09,X/1,1.37,2.02,1789123,4119792
+2024-10-05,17:00,Kuzey İrlanda,Championship,Bangor FC,Institute FC,0,0,3,1,1.35,3.97,4.27,X/1,1.25,2.38,1789163,4119795
+2024-10-05,17:00,Kuzey İrlanda,Championship,Ballyclare Comrades,Dundela,0,2,0,3,2.38,3.44,1.94,2/2,1.22,2.45,1789480,4119794
+2024-10-05,17:00,İngiltere,Ulusal Lig,Eastleigh,Forest Green Rovers,1,0,1,3,2.79,3.08,1.84,1/2,1.57,1.69,1788515,4147275
+2024-10-05,17:00,İngiltere,Ulusal Lig,Ebbsfleet United,Rochdale,0,2,2,2,3.2,3.24,1.65,2/X,1.51,1.77,1788536,4147276
+2024-10-05,17:00,İngiltere,Ulusal Lig,Barnet,Boston United,0,1,3,1,1.07,5.61,8.82,2/1,1.18,2.65,1788607,4147273
+2024-10-05,17:00,İngiltere,Ulusal Lig,AFC Fylde,Aldershot Town,3,2,5,2,2.24,3.18,2.15,1/1,1.39,1.98,1788787,4147272
+2024-10-05,17:00,İngiltere,Ulusal Lig,Oldham Athletic,Solihull Moors,0,0,2,3,1.64,3.12,3.36,X/2,1.7,1.57,1788848,4147280
+2024-10-05,17:00,İngiltere,Ulusal Lig,Halifax Town,Tamworth,0,2,3,2,1.76,2.9,3.17,2/1,1.81,1.49,1789000,4147277
+2024-10-05,17:00,İngiltere,Ulusal Lig,Braintree Town,Altrincham,1,0,2,0,2.89,2.94,1.85,1/1,1.75,1.53,1789023,4147274
+2024-10-05,17:00,İngiltere,Ulusal Lig,Yeovil,Dagenham & Redbridge,0,0,1,0,2.71,2.99,1.92,X/1,1.7,1.57,1789220,4147283
+2024-10-05,17:00,İngiltere,Ulusal Lig,Gateshead,Wealdstone,0,0,1,0,1.19,4.51,6.13,X/1,1.31,2.18,1789444,4147278
+2024-10-05,17:00,İngiltere,Ulusal Lig,Hartlepool United,Sutton United,0,2,4,3,2.35,2.8,2.26,2/1,1.87,1.45,1789448,4147279
+2024-10-05,17:00,İngiltere,Ulusal Lig,Southend United,Maidenhead United,0,1,0,2,1.49,3.33,3.92,2/2,1.62,1.64,1789488,4147281
+2024-10-05,19:30,İngiltere,Ulusal Lig,Woking,York City,0,0,1,1,3.47,3.03,1.65,X/X,1.81,1.49,1789161,4147282
+2024-10-05,05:00,Kosta Rika,Premier Lig Apertura,Municipal Liberia,Santa Ana,0,2,2,3,1.34,3.78,4.61,2/2,1.41,1.93,1791160,4113279
+2024-10-05,10:30,Çin Halk Cumhuriyeti,1.Lig,Wuxi Wugou,Liaoning Tieren,0,1,1,2,3.35,3.07,1.66,2/2,1.65,1.62,1787911,4075065
+2024-10-05,14:30,Çin Halk Cumhuriyeti,1.Lig,Nanjing City,Hebei Kungfu,1,0,1,1,1.83,2.73,3.21,1/X,2.1,1.33,1787922,4075066
+2024-10-05,14:30,Çin Halk Cumhuriyeti,1.Lig,Suzhou Dongwu,Qingdao Red Lions,1,1,2,1,1.53,3.17,3.88,X/1,1.7,1.57,1788056,4075069
+2024-10-05,14:30,Çin Halk Cumhuriyeti,1.Lig,Guangzhou Evergrande,Guangxi Baoyun,1,0,1,1,1.44,3.37,4.27,1/X,1.53,1.75,1788264,4075068
+2024-10-05,14:30,Çin Halk Cumhuriyeti,1.Lig,Foshan Nanshi,Dingnan United,2,1,5,1,2.02,2.78,2.71,1/1,1.91,1.42,1788319,4075067
+2024-10-05,17:45,Katar,Yıldızlar Kupası Grup B,Umm Salal,Al Gharafa,1,0,5,0,1.82,3.43,2.61,1/1,1.28,2.26,1788079,4178783
+2024-10-05,19:45,Katar,Yıldızlar Kupası Grup B,Al Shamal,Al Khor,0,0,1,1,1.97,3.14,2.49,X/X,1.46,1.84,1789224,4178784
+2024-10-05,19:00,Almanya,Bölgesel Lig Kuzey,Kickers Emden,Jeddeloh,1,1,3,1,1.26,4.04,5.44,X/1,1.38,2.01,1788766,4130498
+2024-10-05,15:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Düren Merzenich,2,0,5,0,1.56,3.34,3.53,1/1,1.42,1.93,1788876,4130170
+2024-10-05,15:00,Almanya,Bölgesel Lig Batı,Sportfreunde Lotte,Schalke 04 II,4,0,4,1,1.45,3.8,3.64,1/1,1.2,2.53,1788969,4130176
+2024-10-05,15:00,Almanya,Bölgesel Lig Batı,Eintracht Hohkeppel,Paderborn 07 II,0,1,1,1,2.93,3.36,1.7,2/X,1.31,2.15,1789153,4130172
+2024-10-05,15:00,Almanya,Bölgesel Lig Batı,MSV Duisburg,Rödinghausen,1,1,2,1,1.76,3.12,2.96,X/1,1.51,1.77,1789207,4130168
+2024-10-05,15:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,FC Bocholt,1,2,1,5,2.36,3.08,2.09,2/2,1.51,1.78,1789405,4130169
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,FSV Frankfurt,0,0,0,1,2.53,2.97,2.03,X/2,1.66,1.61,1787797,4129878
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,Mainz 05 II,SGV Freiberg,2,2,3,2,1.84,3.34,2.61,X/1,1.34,2.09,1787957,4129879
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,FC Giessen,Astoria Walldorf,0,0,1,2,2.22,3.07,2.22,X/2,1.52,1.76,1788155,4129874
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,Eintracht Trier,Bahlinger SC,1,1,4,1,1.42,3.61,4.07,X/1,1.43,1.9,1788384,4129873
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,Villingen,Göppinger SV,0,1,1,3,1.79,3.18,2.85,2/2,1.5,1.8,1788391,4129875
+2024-10-05,15:00,Almanya,Bölgesel Lig Güney Batı,Homburg,Steinbach,0,0,0,0,1.76,3.21,2.89,X/X,1.4,1.95,1788423,4129876
+2024-10-05,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Luckenwalde,Chemnitzer FC,0,1,0,2,2.98,2.92,1.83,2/2,1.78,1.51,1791126,4129565
+2024-10-05,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Rot-Weiss Erfurt,Hertha Zehlendorf,1,0,2,0,1.71,3.49,2.83,1/1,1.22,2.47,1791588,4129566
+2024-10-05,16:00,Almanya,Bölgesel Lig Kuzey Doğu,Hallescher FC,Carl Zeiss Jena,1,0,2,1,2.13,3.09,2.32,1/1,1.46,1.84,1791346,4129569
+2024-10-05,16:30,İspanya,Primera Lig RFEF Grup 1,Barakaldo,Arenteiro,1,0,2,0,1.68,2.77,3.73,1/1,2.19,1.3,1792339,4158783
+2024-10-05,18:30,İspanya,Primera Lig RFEF Grup 1,Ponferradina,Celta Vigo II,0,0,2,1,1.69,2.8,3.62,X/1,2.11,1.33,1791430,4158774
+2024-10-05,20:30,İspanya,Primera Lig RFEF Grup 1,Cultural Leonesa,Tarazona,1,1,2,1,1.31,3.24,6.49,X/1,2.2,1.3,1791886,4158779
+2024-10-05,22:30,İspanya,Primera Lig RFEF Grup 1,Ourense CF,Unionistas,0,0,2,2,2.32,2.7,2.36,X/X,2.32,1.26,1792196,4158777
+2024-10-05,16:30,İspanya,Primera Lig RFEF Grup 2,Intercity Alicante,Yeclano,1,0,1,1,2.27,2.53,2.57,1/X,2.42,1.23,1791399,4159156
+2024-10-05,18:30,İspanya,Primera Lig RFEF Grup 2,Real Betis II,Algeciras,0,0,1,1,1.99,2.64,2.91,X/X,2.23,1.29,1791288,4159163
+2024-10-05,19:30,İspanya,Primera Lig RFEF Grup 2,Sevilla II,Real Madrid II,0,0,1,0,2.21,2.72,2.47,X/1,1.97,1.39,1792508,4159158
+2024-10-05,20:30,İspanya,Primera Lig RFEF Grup 2,Recreativo Huelva,Fuenlabrada,1,1,1,1,1.78,2.63,3.52,X/X,2.31,1.26,1791759,4159159
+2024-10-05,16:00,İsviçre,1.Lig Promotion,Lugano II,Cham,2,0,3,1,2.66,3.04,1.91,1/1,1.38,2.0,1788253,4144221
+2024-10-05,17:00,İsviçre,1.Lig Promotion,Young Boys II,Bavois,0,2,1,2,2.16,3.26,2.2,2/2,1.32,2.14,1788549,4144222
+2024-10-05,17:00,İsviçre,1.Lig Promotion,Breitenrain,Luzern II,2,0,3,1,1.7,3.4,2.92,1/1,1.28,2.26,1788927,4144220
+2024-10-05,17:00,İsviçre,1.Lig Promotion,Baden,Grand-Saconnex,0,1,1,2,2.2,3.17,2.21,2/2,1.4,1.95,1789331,4144225
+2024-10-05,18:30,İsviçre,1.Lig Promotion,Vevey Sport,Paradiso,0,0,0,0,1.52,3.33,3.71,X/X,1.46,1.84,1789107,4144227
+2024-10-05,18:30,İsviçre,1.Lig Promotion,Kriens,Delemont,0,0,1,1,1.76,3.3,2.85,X/X,1.3,2.2,1789490,4144223
+2024-10-05,03:00,Ekvador,Pro Lig 2. Tur,Libertad,Cumbaya,1,1,2,1,1.38,3.24,5.21,X/1,1.88,1.44,1791135,4142086
+2024-10-05,19:00,Ekvador,Pro Lig 2. Tur,Mushuc Runa,Independiente Del Valle,1,1,1,1,3.89,3.22,1.52,X/X,1.66,1.61,1791694,4142085
+2024-10-05,21:30,Ekvador,Pro Lig 2. Tur,Deportivo Cuenca,Tecnico Universitario,0,0,1,1,2.09,2.79,2.57,X/X,1.9,1.43,1792626,4142087
+2024-10-05,17:00,İskoçya,1.Lig,Annan Athletic,Montrose,1,0,1,0,2.16,2.98,2.34,1/1,1.62,1.64,1788485,4118900
+2024-10-05,17:00,İskoçya,1.Lig,Arbroath,Inverness CT,0,0,1,0,2.25,2.84,2.34,X/1,1.74,1.54,1788733,4118901
+2024-10-05,17:00,İskoçya,1.Lig,Queen Of The South,Kelty Hearts,0,3,1,5,1.77,3.13,2.92,2/2,1.58,1.69,1789193,4118903
+2024-10-05,17:00,İskoçya,1.Lig,Dumbarton,Stenhousemuir,1,2,1,3,1.58,3.21,3.56,2/2,1.51,1.77,1789202,4118902
+2024-10-05,17:00,İskoçya,1.Lig,Alloa Athletic,Cove Rangers,0,2,0,2,1.57,3.29,3.49,2/2,1.44,1.89,1789467,4118899
+2024-10-05,17:00,İskoçya,2.Lig,Clyde,Spartans,0,1,1,1,1.89,2.9,2.85,2/X,1.8,1.49,1788658,4118719
+2024-10-05,17:00,İskoçya,2.Lig,Peterhead,Elgin City,0,1,0,1,1.7,3.02,3.25,2/2,1.7,1.57,1788727,4118722
+2024-10-05,17:00,İskoçya,2.Lig,Edinburgh City,Stranraer,0,1,1,2,2.53,3.07,1.98,2/2,1.54,1.74,1789045,4118721
+2024-10-05,17:00,İskoçya,2.Lig,East Fife,Bonnyrigg Rose Athletic,2,0,5,0,1.49,3.36,3.9,1/1,1.57,1.7,1789261,4118720
+2024-10-05,17:00,İskoçya,2.Lig,Stirling Albion,Forfar Athletic,2,1,2,1,2.25,2.87,2.31,1/1,1.86,1.45,1789349,4118723
+2024-10-05,15:00,Letonya,Virsliga,Liepaja,Auda,1,0,2,1,3.68,3.01,1.61,1/1,1.86,1.45,1788186,4070110
+2024-10-05,16:00,İngiltere,Professional Development Lig,Cardiff City U21,Charlton Athletic U21,0,0,2,0,1.77,3.81,2.5,X/1,1.12,2.96,1787896,4161967
+2024-10-05,14:00,İngiltere,Premier Lig 2,Aston Villa U21,Newcastle United U21,1,1,2,3,1.15,5.12,6.13,X/2,1.12,3.04,1788306,4150704
+2024-10-05,15:00,İngiltere,Premier Lig 2,Arsenal U21,Tottenham U21,2,0,2,5,1.57,3.85,3.02,1/2,1.12,2.98,1788243,4150702
+2024-10-05,18:00,İngiltere,Premier Lig 2,Brighton & Hove Alb. U21,Crystal Palace U21,2,0,10,0,1.58,3.78,3.04,1/1,1.15,2.81,1788956,4150706
+2024-10-05,21:00,İngiltere,Premier Lig 2,Manchester City U21,West Ham United U21,1,1,4,1,1.63,3.75,2.89,X/1,1.12,2.97,1787938,4150703
+2024-10-05,15:00,Danimarka,2.Lig,Aarhus Fremad,Skive IK,3,0,4,0,1.47,3.53,3.78,1/1,1.56,1.71,1788165,4141762
+2024-10-05,15:00,Danimarka,2.Lig,AB Gladsaxe,Middelfart,0,1,1,3,2.85,3.21,1.78,2/2,1.49,1.81,1788175,4141760
+2024-10-05,15:00,Danimarka,2.Lig,Frem,Ishoj,1,0,1,2,1.61,3.35,3.27,1/2,1.41,1.94,1788331,4141761
+2024-10-05,14:00,İsveç,1.Lig Güney,Falkenbergs FF,Angelholm,0,1,0,2,1.17,4.5,6.96,2/2,1.44,1.88,1787854,4077985
+2024-10-05,14:00,İsveç,1.Lig Güney,Tvaaker,Lunds BK,0,0,0,1,2.79,2.93,1.9,X/2,1.67,1.59,1788305,4077986
+2024-10-05,17:00,İsveç,1.Lig Güney,Oskarshamns AIK,FC Trollhattan,0,0,0,1,2.64,3.28,1.85,X/2,1.38,2.01,1787973,4077988
+2024-10-05,17:00,İsveç,1.Lig Güney,Jönköpings Södra,Ljungskile,0,1,0,1,1.41,3.56,4.25,2/2,1.48,1.82,1788246,4077987
+2024-10-05,13:00,İsveç,1.Lig Kuzey,Vasalund IF,Friska Viljor FC,0,1,2,2,1.06,6.87,13.8,2/X,1.2,2.55,1787872,4077748
+2024-10-05,14:00,İsveç,1.Lig Kuzey,Örebro Syrianska,Taby,1,1,2,2,1.87,3.2,2.64,X/X,1.38,2.02,1788272,4077745
+2024-10-05,15:00,İsveç,1.Lig Kuzey,Umea FC,Stockholm Internazionale,0,2,2,4,2.89,3.17,1.77,2/2,1.47,1.84,1788179,4077746
+2024-10-05,17:00,İsveç,1.Lig Kuzey,IF Karlstad,United Nordic,0,0,0,2,3.36,3.37,1.58,X/2,1.39,1.97,1787982,4077747
+2024-10-05,12:30,Estonya,Premium Lig,Nomme United,FC Flora Tallinn,0,1,0,4,9.39,5.56,1.06,2/2,1.25,2.38,1788020,4062071
+2024-10-05,14:30,Estonya,Premium Lig,Trans Narva,FC Levadia,0,2,0,2,6.43,4.27,1.19,2/2,1.39,1.96,1788402,4062072
+2024-10-05,17:00,Estonya,Premium Lig,Tallinna Kalev,JK Tammeka Tartu,0,1,1,2,2.65,3.18,1.88,2/2,1.4,1.95,1788413,4062073
+2024-10-05,14:30,İngiltere,Kadınlar Premier Lig,Brighton & Hove Albion (K),Aston Villa (K),2,1,4,2,2.34,3.09,2.11,1/1,1.46,1.85,1792473,4151016
+2024-10-05,13:30,İtalya,Kadınlar Serie A,Fiorentina (K),Como (K),3,1,3,1,1.28,3.94,5.19,1/1,1.36,2.04,1788684,4165605
+2024-10-05,16:00,İtalya,Kadınlar Serie A,Inter Milano (K),Roma (K),0,1,1,1,2.47,3.43,1.89,2/X,1.24,2.4,1789438,4165606
+2024-10-05,15:00,Fransa,Kadınlar 1.Lig,Saint-Etienne (K),Paris FC (K),0,0,1,0,8.07,5.39,1.09,X/1,1.22,2.46,1789492,4157461
+2024-10-05,18:00,Fransa,Kadınlar 1.Lig,Stade de Reims (K),Dijon (K),0,2,0,2,2.58,2.97,2.0,2/2,1.58,1.69,1788532,4157462
+2024-10-05,18:00,Fransa,Kadınlar 1.Lig,Strasbourg (K),Fleury 91 (K),0,2,0,2,3.38,3.37,1.58,2/2,1.39,1.97,1788654,4157463
+2024-10-05,18:00,Fransa,Kadınlar 1.Lig,Guingamp (K),FC Nantes (K),0,1,0,1,4.5,3.56,1.38,2/2,1.48,1.83,1789386,4157464
+2024-10-05,15:00,Hollanda,Kadınlar Eredivisie,PEC Zwolle (K),Utrecht (K),0,2,0,4,3.48,3.78,1.49,2/2,1.34,2.08,1792331,4201421
+2024-10-05,17:30,Hollanda,Kadınlar Eredivisie,Telstar (K),Fortuna Sittard (K),1,2,1,4,3.88,3.66,1.44,2/2,1.3,2.21,1788850,4201423
+2024-10-05,17:30,Hollanda,Kadınlar Eredivisie,Twente (K),PSV Eindhoven (K),0,0,0,0,1.62,3.42,3.17,X/X,1.37,2.02,1789212,4201422
+2024-10-05,13:00,Almanya,Kadınlar Bundesliga,Freiburg (K),Turbine Potsdam (K),2,0,3,0,1.12,4.8,7.67,1/1,1.32,2.13,1786537,4136262
+2024-10-05,17:00,İspanya,2. Lig RFEF Grup 1,RC Deportivo Fabril,Langreo,0,0,1,1,1.72,2.85,3.41,X/X,1.97,1.39,1792263,4159527
+2024-10-05,19:00,İspanya,2. Lig RFEF Grup 1,CD Laredo,Coruxo,0,1,0,2,2.15,2.57,2.69,2/2,2.37,1.25,1792279,4159521
+2024-10-05,19:00,İspanya,2. Lig RFEF Grup 2,Gernika,Izarra,1,1,5,2,1.78,2.77,3.3,X/1,2.21,1.3,1792073,4159833
+2024-10-05,19:30,İspanya,2. Lig RFEF Grup 2,Subiza,SD Logrones,1,0,2,3,3.23,2.76,1.81,1/2,2.04,1.36,1791776,4159827
+2024-10-05,20:00,İspanya,2. Lig RFEF Grup 2,Real Sociedad III,CD Calahorra,0,0,1,1,3.21,2.9,1.76,X/X,1.88,1.44,1791871,4159828
+2024-10-05,18:00,İspanya,2. Lig RFEF Grup 3,Elche II,Andratx,1,1,1,1,1.63,2.82,3.91,X/X,1.96,1.39,1791237,4160135
+2024-10-05,18:00,İspanya,2. Lig RFEF Grup 4,Juventud Torremolinos,Cadiz II,1,0,1,1,1.31,3.66,5.32,1/X,1.65,1.62,1792412,4160445
+2024-10-05,19:00,İspanya,2. Lig RFEF Grup 5,CD Guadalajara,SS Reyes,2,0,6,0,1.86,2.83,2.98,1/1,1.9,1.43,1792538,4160750
+2024-10-05,08:00,Güney Kore,K3 Ligi,Hwaseong,Gyeongju HNP,1,0,2,0,2.09,2.81,2.55,1/1,1.89,1.44,1788081,4072792
+2024-10-05,08:00,Güney Kore,K3 Ligi,Gangneung City,Changwon City,0,0,1,0,2.28,2.82,2.31,X/1,1.83,1.48,1788120,4072678
+2024-10-05,08:00,Güney Kore,K3 Ligi,Yeoju Sejong,Pocheon,0,1,1,1,2.66,2.79,2.03,2/X,1.83,1.47,1788323,4072794
+2024-10-05,08:00,Güney Kore,K3 Ligi,Gimhae City,Chuncheon Citizen,0,0,0,0,1.5,3.22,4.04,X/X,1.8,1.5,1788475,4072793
+2024-10-05,15:00,Norveç,3.Lig Grup 1,Stord Sunnhordland,Askoy,2,0,4,0,1.89,3.91,2.26,1/1,1.1,3.16,1787941,4085493
+2024-10-05,15:00,Norveç,3.Lig Grup 1,Haugesund II,Sandviken,1,0,2,1,4.84,4.56,1.25,1/1,1.11,3.11,1788205,4085494
+2024-10-05,15:00,Norveç,3.Lig Grup 1,Fana,Loddefjord,0,1,2,2,1.16,5.48,5.59,2/X,1.06,3.46,1788297,4085495
+2024-10-05,15:00,Norveç,3.Lig Grup 2,Fram Larvik,Madla,0,0,3,2,1.39,4.03,3.86,X/1,1.1,3.18,1787805,4085308
+2024-10-05,16:00,Norveç,3.Lig Grup 2,Vindbjart,Brodd,0,0,1,1,2.85,3.38,1.73,X/X,1.37,2.02,1788122,4085309
+2024-10-05,16:00,Norveç,3.Lig Grup 2,Vidar,Pors Grenland,0,0,0,1,1.38,3.87,4.09,X/2,1.26,2.29,1788437,4085312
+2024-10-05,15:00,Norveç,3.Lig Grup 3,Gamle Oslo,Frigg,1,2,2,5,2.2,3.53,2.06,2/2,1.08,3.34,1788062,4085672
+2024-10-05,15:00,Norveç,3.Lig Grup 3,Nordstrand,Oppsal,1,0,1,0,1.11,5.43,7.39,1/1,1.16,2.78,1788353,4085673
+2024-10-05,16:00,Norveç,3.Lig Grup 3,KFUM II,Asker,0,1,0,5,5.8,5.03,1.17,2/2,1.09,3.24,1787800,4085674
+2024-10-05,16:00,Norveç,3.Lig Grup 3,Askollen,Baerum,0,2,0,4,4.13,4.56,1.31,2/2,1.1,3.18,1788153,4085675
+2024-10-05,16:00,Norveç,3.Lig Grup 4,Verdal,Tiller,1,1,1,3,2.41,3.33,1.95,X/2,1.31,2.18,1788159,4085857
+2024-10-05,16:00,Norveç,3.Lig Grup 4,Orkla,Byasen,0,2,0,3,2.26,3.62,1.97,2/2,1.18,2.66,1788301,4085855
+2024-10-05,16:00,Norveç,3.Lig Grup 4,Stabaek II,Nardo,0,1,0,3,6.43,5.32,1.13,2/2,1.07,3.45,1788429,4085856
+2024-10-05,17:00,Norveç,3.Lig Grup 4,Lilleström II,Trygg/Lade,1,1,1,1,5.13,4.97,1.2,X/X,1.07,3.41,1788354,4085859
+2024-10-05,16:00,Norveç,3.Lig Grup 5,Lorenskog,Skjetten,2,1,3,3,1.26,4.24,5.01,1/X,1.3,2.19,1787794,4086038
+2024-10-05,17:00,Norveç,3.Lig Grup 5,Spjelkavik,IF Ready,0,0,1,1,1.76,3.61,2.61,X/X,1.14,2.87,1788174,4086039
+2024-10-05,19:00,Norveç,3.Lig Grup 5,Kristiansund II,Funnefoss / Vormsund,0,0,1,2,1.08,5.61,7.99,X/2,1.12,3.04,1787885,4086037
+2024-10-05,21:00,Kanada,Premier Lig,HFX Wanderers,Vancouver FC,0,0,1,1,1.44,3.5,4.09,X/X,1.49,1.8,1788856,4082694
+2024-10-05,07:00,Japonya,WE Ligi Kadınlar,Mynavi Sendai (K),Omiya Ardija (K),0,0,0,0,2.56,2.71,2.15,X/X,2.12,1.32,1787951,4165537
+2024-10-05,07:30,Japonya,WE Ligi Kadınlar,Cerezo Osaka (K),Tokyo Verdy B. (K),1,1,1,4,5.73,3.68,1.28,X/2,1.64,1.62,1788325,4165538
+2024-10-05,08:00,Japonya,WE Ligi Kadınlar,Nojima Stella (K),Sanfrecce Hiroshima (K),0,0,0,1,4.88,3.27,1.4,X/2,1.92,1.42,1788407,4165536
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Stamford,Anstey Nomads,1,1,1,5,1.36,3.76,4.45,X/2,1.38,2.02,1838428,4204608
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Spalding United,Alvechurch,0,0,1,2,2.4,3.08,2.07,X/2,1.51,1.77,1838435,4199588
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Tavistock,Horndean,1,1,3,1,1.82,3.3,2.69,X/1,1.35,2.08,1838437,4199565
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Poole Town,Gosport Borough,0,0,1,1,2.14,3.16,2.27,X/X,1.45,1.87,1838441,4199562
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Lowestoft Town,Royston Town,0,1,2,3,2.21,3.1,2.21,2/2,1.43,1.9,1838442,4199545
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Chichester City,Herne Bay,0,0,2,0,1.58,3.62,3.13,X/1,1.25,2.33,1838450,4199548
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Congleton Town FC,Hyde United,0,0,1,0,3.73,3.63,1.46,X/1,1.32,2.13,1838455,4199570
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Hanwell Town,Berkhamsted,1,0,1,1,1.46,3.73,3.68,1/X,1.27,2.29,1838463,4199534
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Hebburn Town,United of Manchester,0,3,0,3,1.96,3.42,2.36,2/2,1.43,1.9,1838473,4199575
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Plymouth Parkway,Banbury United,2,1,3,2,2.64,3.19,1.88,1/1,1.41,1.94,1838476,4199561
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Mousehole,Bristol Manor Farm,0,1,0,2,1.95,3.21,2.48,2/2,1.38,1.98,1838484,4199554
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Blyth Spartans,Stockton Town,0,2,0,2,2.31,3.19,2.09,2/2,1.4,1.95,1838490,4199567
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Sittingbourne,Bognor Regis Town,1,0,2,1,2.31,3.24,2.07,1/1,1.37,2.02,1838499,4199529
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Whitby Town,Newton Aycliffe,0,0,0,1,1.2,4.61,5.7,X/2,1.19,2.6,1838506,4199569
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Stocksbridge Park,Rylands,1,1,1,1,2.31,3.18,2.09,X/X,1.48,1.83,1838508,4199573
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Ashford United,Walton & Hersham,1,0,1,0,7.14,5.13,1.12,1/1,1.19,2.6,1838510,4199532
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Littlehampton Town,Barton Rovers,0,1,0,1,2.24,3.23,2.13,2/2,1.37,2.02,1838514,4199547
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Worksop Town,St Ives Town,0,1,2,1,1.08,5.52,8.17,2/1,1.17,2.71,1838520,4199586
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Dover Athletic,Cheshunt,0,0,3,0,1.38,3.94,4.12,X/1,1.24,2.4,1838525,4199543
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Chatham Town,Wingate & Finchley,1,0,1,0,2.11,3.25,2.26,1/1,1.36,2.03,1838528,4199550
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Basford United,Hanley Town,2,2,2,2,1.37,3.62,4.63,X/X,1.54,1.74,1838533,4199582
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,AFC Sudbury,Cambridge City,0,1,0,1,1.1,4.95,8.74,2/2,1.38,1.99,1838537,4199535
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Tiverton Town,Dorchester Town,0,0,0,0,2.96,3.25,1.72,X/X,1.43,1.9,1838545,4199560
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Marlow,Biggleswade Town,0,1,0,1,2.25,3.23,2.12,2/2,1.37,2.02,1838554,4199546
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Workington,Morpeth Town,0,1,3,1,1.95,3.25,2.47,2/1,1.36,2.05,1838558,4199566
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Leek Town,Mickleover Sports,0,0,0,1,2.59,3.25,1.88,X/2,1.35,2.06,1838560,4199587
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Kettering Town,Gainsborough Trinity,0,2,0,2,1.42,3.64,4.07,2/2,1.37,2.02,1838561,4199578
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Redditch United,Halesowen Town,0,1,0,3,1.92,3.11,2.61,2/2,1.61,1.66,1838567,4199581
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Chertsey Town,Billericay Town,1,1,1,1,3.17,3.52,1.6,X/X,1.26,2.29,1838568,4199549
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Belper Town,Leicester Road,1,0,3,1,1.32,3.88,4.71,1/1,1.36,2.05,1838573,4199579
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Potters Bar Town,Whitehawk,1,1,2,1,2.15,3.14,2.27,X/1,1.44,1.89,1838574,4199530
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Ramsgate,Cray Valley PM,0,3,1,3,2.27,3.13,2.15,2/2,1.44,1.88,1838588,4199527
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Hashtag United,Hitchin Town,1,0,1,0,1.44,3.79,3.78,1/1,1.23,2.44,1838596,4199552
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Barwell,Stratford Town,1,0,1,0,2.2,3.17,2.2,1/1,1.4,1.95,1838602,4199583
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Trafford,Ashton United,0,2,2,5,2.91,3.45,1.69,2/2,1.42,1.93,1838608,4199572
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Winchester City,Swindon Supermarine,3,1,5,2,2.07,3.22,2.32,1/1,1.39,1.98,1838612,4199564
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Hadley,Carshalton Athletic,2,0,3,1,2.19,3.24,2.17,1/1,1.35,2.08,1838623,4199553
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Bowers & Pitsea,Real Bedford,2,0,3,0,1.58,3.45,3.28,1/1,1.33,2.1,1838627,4199528
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Hungerford Town,Sholing,0,0,3,1,2.02,3.29,2.34,X/1,1.31,2.18,1838630,4199559
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,AFC Telford United,Cleethorpes Town,1,0,1,1,1.24,4.12,5.73,1/X,1.4,1.95,1838635,4199584
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Clitheroe,Lancaster City,0,0,2,0,2.37,3.17,2.05,X/1,1.44,1.89,1838638,4199576
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Stourbridge,Matlock Town,0,0,3,0,1.38,3.87,4.19,X/1,1.48,1.82,1838640,4199577
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Leiston,Horsham,1,0,1,1,2.02,3.15,2.42,1/X,1.42,1.93,1838647,4199539
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Chasetown,Bromsgrove Sporting,0,0,1,0,3.43,3.5,1.54,X/1,1.34,2.08,1838648,4199580
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Yate Town,Melksham Town,2,0,3,0,1.21,4.27,5.93,1/1,1.34,2.08,1838670,4199563
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Felixstowe & Walton Utd.,Haringey Borough,3,0,4,0,1.42,3.69,4.01,1/1,1.33,2.1,1838671,4199533
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Uxbridge,Thame United,0,1,3,2,1.99,3.25,2.4,2/1,1.36,2.03,1838674,4199531
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Folkestone Invicta,Ascot United,5,0,8,1,1.34,3.89,4.47,1/1,1.3,2.21,1838679,4199537
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Bedford Town,Hendon,0,3,1,5,1.69,3.39,2.95,2/2,1.38,2.0,1838681,4199540
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Brentwood Town,Cray Wanderers,1,0,1,1,3.19,3.37,1.63,1/X,1.37,2.02,1838683,4199544
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,AFC Totton,Merthyr Town,0,0,1,0,1.82,3.38,2.64,X/1,1.27,2.27,1838686,4199558
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Flackwell Heath,Bishops Stortford,0,1,1,1,2.79,3.32,1.77,2/X,1.34,2.08,1838693,4199542
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Taunton Town,Basingstoke Town,1,0,1,0,1.64,3.39,3.12,1/1,1.37,2.02,1838695,4199557
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Leatherhead,Hastings United,1,0,1,2,2.79,3.3,1.77,1/2,1.37,2.02,1838697,4199536
+2024-10-05,17:00,İngiltere,FA Trophy 3. Eleme Turu,Maldon & Tiptree,Canvey Island,1,2,1,2,3.77,3.54,1.47,2/2,1.38,1.99,1838699,4199541
+2024-10-05,17:21,İngiltere,FA Trophy 3. Eleme Turu,Guiseley,Bamber Bridge,0,0,0,1,1.46,3.68,3.68,X/2,1.27,2.28,1838652,4199574
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Ilkeston Town,Coleshill Town,1,0,2,3,1.19,4.44,6.48,1/2,1.35,2.07,1838495,4199585
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Ossett United,Prescot Cables,1,0,2,0,4.1,3.65,1.41,1/1,1.38,2.02,1838555,4199571
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Lewes,Bracknell Town,4,0,5,3,1.62,3.28,3.31,1/1,1.48,1.83,1838624,4199538
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Frome Town,Havant & Waterlooville,0,0,1,1,4.05,3.59,1.43,X/X,1.42,1.93,1838633,4199556
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Dartford,Dulwich Hamlet,0,0,0,1,1.77,3.36,2.74,X/2,1.31,2.17,1838646,4199551
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Gloucester City,Wimborne Town,1,1,2,2,1.44,3.49,4.09,X/X,1.48,1.83,1838656,4199555
+2024-10-05,17:30,İngiltere,FA Trophy 3. Eleme Turu,Sporting Khalsa,Harborough Town,2,1,5,2,3.78,3.55,1.47,1/1,1.37,2.02,1838676,4204609
+2024-10-05,05:30,ABD,USL,Phoenix Rising,Monterey Bay,0,2,1,2,1.37,3.56,4.72,2/2,1.6,1.67,1788302,4074294
+2024-10-05,23:00,ABD,USL,Charleston Battery,Detroit City,0,0,2,2,1.25,3.84,5.93,X/X,1.6,1.67,1788735,4074295
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Leamington,Scarborough Athletic,0,0,1,1,2.45,2.99,2.07,X/X,1.73,1.54,1788604,4147794
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Brackley Town,0,0,0,0,2.8,2.88,1.92,X/X,1.95,1.4,1788923,4147799
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Spennymoor Town,Kidderminster Harriers,1,0,1,1,2.27,2.9,2.28,1/X,1.78,1.51,1788925,4147800
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chester,Farsley AFC,0,0,0,0,1.29,3.62,5.8,X/X,1.72,1.55,1789065,4147791
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Peterborough Sports,Rushall Olympic,0,1,0,2,1.67,3.12,3.27,2/2,1.73,1.55,1789083,4147797
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Hereford FC,0,0,0,0,1.93,3.0,2.68,X/X,1.76,1.51,1789171,4147789
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Scunthorpe United,Oxford City,1,1,2,2,1.07,5.36,9.69,X/X,1.37,2.03,1789180,4147798
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kings Lynn Town,Darlington 1883,1,1,2,1,2.08,2.76,2.62,X/1,2.16,1.31,1789189,4147793
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Buxton,Curzon Ashton,0,1,0,1,2.61,2.88,2.02,2/2,1.87,1.44,1789285,4147790
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Marine,Radcliffe Borough,1,0,1,0,2.03,3.14,2.4,1/1,1.54,1.74,1789315,4147795
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Needham Market,South Shields,3,0,3,0,2.82,3.14,1.81,1/1,1.6,1.67,1789360,4147796
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chorley,Warrington Town,0,0,1,1,1.3,3.9,5.02,X/X,1.47,1.83,1789362,4147792
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,Tonbridge Angels,1,0,3,1,1.79,2.99,3.0,1/1,1.63,1.64,1788480,4148347
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Welling United,Weston-super-Mare,1,2,1,3,2.6,2.94,2.0,2/2,1.64,1.62,1788514,4148350
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Chesham United,Bath City,0,0,0,1,1.78,3.0,3.02,X/2,1.74,1.54,1788516,4148341
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Chippenham Town,Boreham Wood,0,1,0,1,5.19,3.75,1.31,2/2,1.51,1.76,1788530,4148342
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Farnborough,Aveley,0,0,2,0,1.32,3.83,4.83,X/1,1.41,1.93,1788589,4148345
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Hampton & Richmond,Torquay United,0,1,0,1,2.41,2.97,2.11,2/2,1.59,1.68,1788610,4148346
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Salisbury,0,3,3,4,1.84,2.99,2.86,2/2,1.77,1.51,1788761,4148348
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Chelmsford City,Eastbourne Borough,3,0,4,2,1.49,3.36,3.91,1/1,1.57,1.7,1789015,4148340
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Dorking Wanderers,AFC Hornchurch,2,1,3,1,1.7,3.15,3.14,1/1,1.46,1.85,1789372,4148343
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Enfield Town,Weymouth,0,0,1,0,3.21,3.06,1.7,X/1,1.59,1.68,1789373,4148344
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Truro City,Hemel Hempstead Town,1,0,1,0,2.12,2.91,2.45,1/1,1.69,1.57,1789375,4148349
+2024-10-05,17:00,İngiltere,Ulusal Lig N / S Güney,Worthing,Maidstone United,0,1,0,2,2.22,3.1,2.21,2/2,1.44,1.88,1789477,4148351
+2024-10-05,14:15,Danimarka,3.Lig,Lyseng,Odder,0,1,1,2,2.19,3.22,2.19,2/2,1.35,2.06,1788113,4141627
+2024-10-05,14:30,Danimarka,3.Lig,VSK Arhus,Bronshoj BK,1,0,2,0,1.72,3.21,2.99,1/1,1.52,1.76,1787796,4141628
+2024-10-05,15:00,Danimarka,3.Lig,Holstebro BK,Holbaek,0,0,0,1,2.4,3.36,1.95,X/2,1.46,1.84,1788053,4141630
+2024-10-05,15:00,Danimarka,3.Lig,Naesby,Young Boys FD,3,1,4,1,1.4,3.59,4.28,1/1,1.36,2.05,1788263,4141629
+2024-10-05,16:00,Danimarka,3.Lig,FA 2000,Brabrand,1,0,1,0,2.38,3.04,2.1,1/1,1.7,1.57,1788261,4141631
+2024-10-05,16:30,Galler,FAW Championship Kuzey,Ruthin Town,Buckley Town,0,0,0,1,2.2,3.55,2.05,X/2,1.15,2.79,1786801,4114981
+2024-10-05,16:30,Galler,FAW Championship Kuzey,Flint Mountain,Llay Miners Welfare,2,0,4,2,1.3,4.39,4.45,1/1,1.11,3.11,1788003,4114983
+2024-10-05,16:30,Galler,FAW Championship Kuzey,Penrhyncoch,Bangor 1876,1,1,3,2,4.69,4.36,1.28,X/1,1.14,2.87,1788338,4114986
+2024-10-05,16:30,Galler,FAW Championship Kuzey,Gresford Athletic,Colwyn Bay,0,2,0,5,7.38,5.46,1.1,2/2,1.12,3.01,1788396,4114984
+2024-10-05,16:30,Galler,FAW Championship Kuzey,Caersws,Guilsfield,2,1,5,3,2.14,3.26,2.21,1/1,1.32,2.14,1788418,4114982
+2024-10-05,16:00,Galler,FAW Championship Güney,Llantwit Major,Goytre United,0,1,1,1,1.51,3.7,3.42,2/X,1.21,2.51,1787890,4115225
+2024-10-05,16:00,Galler,FAW Championship Güney,Penrhiwceiber Rangers,Pontypridd Town AFC,0,1,0,2,4.78,3.81,1.32,2/2,1.38,1.99,1787915,4115226
+2024-10-05,16:00,Galler,FAW Championship Güney,Cwmbran Celtic,Caerau (Ely),0,0,3,2,2.9,3.75,1.63,X/1,1.12,3.01,1788214,4115227
+2024-10-05,16:30,Galler,FAW Championship Güney,Carmarthen Town,Trethomas Bluebirds,1,0,2,0,1.85,3.49,2.51,1/1,1.2,2.55,1787954,4115228
+2024-10-05,14:00,İsveç,2.Lig Norra Svealand,Enköpings SK,IFK Österaker,3,0,3,0,1.16,4.81,6.5,1/1,1.23,2.43,1787998,4076803
+2024-10-05,15:00,İsveç,2.Lig Norra Svealand,Skiljebo SK,Sandvikens AIK,0,1,3,1,1.63,3.35,3.19,2/1,1.36,2.05,1788058,4076805
+2024-10-05,19:00,İsveç,2.Lig Norra Svealand,FC Gute,Farsta,2,1,2,2,1.57,3.51,3.32,1/X,1.31,2.15,1788697,4076806
+2024-10-05,14:00,İsveç,2.Lig Vastra Götaland,Jonsereds IF,Husqvarna FF,0,0,0,1,4.5,4.08,1.32,X/2,1.28,2.25,1788035,4077533
+2024-10-05,14:00,İsveç,2.Lig Vastra Götaland,Bergdalens,Savedalen,0,0,1,2,1.95,3.48,2.34,X/2,1.15,2.79,1788265,4077534
+2024-10-05,14:00,İsveç,2.Lig Södra Götaland,IFK Trelleborg,IFK Hassleholm,1,1,3,1,1.81,3.48,2.61,X/1,1.19,2.59,1787851,4077171
+2024-10-05,14:00,İsveç,2.Lig Södra Götaland,Hogaborgs BK,Nosaby IF,2,0,3,0,1.75,3.22,2.92,1/1,1.37,2.02,1787935,4077169
+2024-10-05,14:00,İsveç,2.Lig Södra Götaland,Österlen,Lödde,0,1,0,3,1.33,4.08,4.32,2/2,1.21,2.5,1788334,4077168
+2024-10-05,15:00,İsveç,2.Lig Södra Götaland,IFK Berga ,Rappe,0,1,0,1,2.29,3.29,2.06,2/2,1.31,2.14,1787909,4077170
+2024-10-05,12:00,İsveç,2.Lig Norraland,Ytterhogdal,Kiruna FF,1,0,2,0,1.38,4.08,3.86,1/1,1.19,2.62,1788458,4076985
+2024-10-05,14:20,İsveç,2.Lig Norraland,Lucksta,Skelleftea,1,1,3,4,3.87,4.13,1.38,X/2,1.23,2.43,1788144,4076986
+2024-10-05,15:00,İsveç,2.Lig Norra Götaland,IK Gauthiod,Motala AIF FK,0,2,1,3,2.51,3.46,1.86,2/2,1.22,2.45,1788294,4076625
+2024-10-05,15:00,İsveç,2.Lig Norra Götaland,Saffle SK,IFK Skövde,0,0,1,3,4.26,3.81,1.38,X/2,1.29,2.23,1788412,4076624
+2024-10-05,04:00,Honduras,Ulusal Lig Apertura,Genesis,CD Victoria,1,1,2,1,2.02,2.83,2.66,X/1,1.93,1.42,1792575,4193921
+2024-10-05,16:30,Güney Afrika,1.Lig,Orbit College,University Of Pretoria,0,0,1,0,2.65,2.45,2.27,X/1,2.78,1.16,1788054,4173139
+2024-10-05,16:30,Güney Afrika,1.Lig,Kruger United,JDR Stars,0,0,0,0,2.73,2.8,1.99,X/X,2.37,1.25,1788231,4173137
+2024-10-05,16:30,Güney Afrika,1.Lig,Leruma United,Ajax Cape Town,1,0,2,0,4.52,2.81,1.54,1/1,2.28,1.27,1843441,4173282
+2024-10-05,16:45,Güney Afrika,1.Lig,Black Leopards FC,Hungry Lions,1,1,1,1,1.87,2.69,3.14,X/X,2.22,1.29,1787834,4173136
+2024-10-05,16:45,Güney Afrika,1.Lig,Upington City,Venda FC,1,0,1,0,1.25,3.73,6.26,1/1,2.37,1.25,1788104,4173140
+2024-10-05,16:45,Güney Afrika,1.Lig,Milford,Highbury,0,1,2,1,1.21,3.91,6.94,2/1,2.53,1.2,1788162,4173138
+2024-10-05,17:00,Nijerya,NPFL,Lobi Stars,Shooting Stars,1,0,1,0,1.53,3.0,4.18,1/1,2.03,1.36,1838519,4204589
+2024-10-05,15:00,Letonya,1.Lig,Ogre United,Progress / AFA Olaine,1,1,1,1,2.18,3.26,2.18,X/X,1.33,2.1,1787930,4090075
+2024-10-05,15:00,Litvanya,1.Lig,Atmosfera,FA Siauliai II,2,1,2,3,1.36,4.0,4.19,1/2,1.19,2.62,1787835,4107405
+2024-10-05,15:00,Litvanya,1.Lig,Tauras Taurage,Neptüna Klaipeda,0,0,0,1,1.81,3.49,2.6,X/2,1.36,2.03,1787955,4107403
+2024-10-05,15:00,Litvanya,1.Lig,FK Riteriai,Garliava,4,1,5,1,1.06,6.78,13.0,1/1,1.23,2.41,1788112,4107404
+2024-10-05,15:00,Hollanda,Tweede Divisie,Koninklijke HFC,SV Spakenburg,0,0,0,0,3.76,3.49,1.49,X/X,1.41,1.95,1788115,4158447
+2024-10-05,15:30,Hollanda,Tweede Divisie,ACV,Quick Boys,0,2,1,2,3.54,3.72,1.49,2/2,1.32,2.14,1787897,4158451
+2024-10-05,15:30,Hollanda,Tweede Divisie,RKAV Volendam,GVVV,1,0,4,1,2.37,3.29,2.01,1/1,1.33,2.1,1788078,4158448
+2024-10-05,15:30,Hollanda,Tweede Divisie,HHC Hardenberg,Jong Almere City,0,0,0,0,1.66,3.54,2.94,X/X,1.26,2.31,1788094,4158450
+2024-10-05,15:30,Hollanda,Tweede Divisie,Excelsior Maassluis,Noordwijk,1,1,1,1,2.58,3.36,1.85,X/X,1.36,2.05,1788332,4158449
+2024-10-05,16:00,Hollanda,Tweede Divisie,ADO 20,Rijnsburgse Boys,0,3,0,5,2.53,3.75,1.77,2/2,1.29,2.22,1788240,4158452
+2024-10-05,16:00,Hollanda,Tweede Divisie,AFC Amsterdamsche,Jong Sparta,0,0,2,0,1.5,3.69,3.49,X/1,1.29,2.23,1792108,4158455
+2024-10-05,16:30,Hollanda,Tweede Divisie,Katwijk,Scheveningen,0,0,2,0,1.12,5.11,7.19,X/1,1.29,2.22,1788250,4158453
+2024-10-05,19:00,Hollanda,Tweede Divisie,De Treffers,BVV Barendrecht,1,0,1,0,1.7,3.47,2.85,1/1,1.32,2.12,1789390,4158454
+2024-10-05,18:00,Fas,Botola 2,Chabab Ben Guerir,Youssoufia Berrechid,1,0,2,1,1.84,2.4,3.74,1/1,3.05,1.12,1838438,4201636
+2024-10-05,18:00,Fas,Botola 2,Racing De Casablanca,Kawkab Marrakech,1,0,1,0,2.63,2.47,2.27,1/1,2.43,1.23,1838583,4201635
+2024-10-05,18:00,Faroe Adaları,Master Lig,HB Torshavn,07 Vestur Sorvagur,0,0,1,0,1.08,5.35,8.54,X/1,1.23,2.41,1786505,4075227
+2024-10-05,19:00,Faroe Adaları,Master Lig,EB Streymur,B36 Torshavn,1,0,1,0,4.16,3.69,1.4,1/1,1.33,2.1,1789475,4075229
+2024-10-05,04:00,Yeni Zelanda,Bölgesel Ligler Ulusal Lig,Birkenhead United,Western Suburbs,0,2,3,3,1.71,3.67,2.72,2/X,1.12,3.07,1826431,4201119
+2024-10-05,05:00,Yeni Zelanda,Bölgesel Ligler Ulusal Lig,Wellington Olympic,Auckland City,0,1,0,1,2.05,3.36,2.27,2/2,1.22,2.47,1826419,4201121
+2024-10-05,05:00,Yeni Zelanda,Bölgesel Ligler Ulusal Lig,Western Springs,Coastal Spirit,1,1,6,2,1.86,3.6,2.44,X/1,1.13,2.9,1826422,4201120
+2024-10-05,02:30,ABD,USL Lig 1,Charlotte Independence,Forward Madison,1,2,2,4,2.78,2.97,1.89,2/2,1.65,1.61,1786509,4071211
+2024-10-05,21:00,ABD,USL Lig 1,Greenville Triumph,Lexington,0,1,2,1,1.49,3.42,3.82,2/1,1.4,1.95,1788710,4071213
+2024-10-05,08:00,Japonya,J3 Lig,Nara Club,Omiya Ardija,0,0,0,0,3.75,3.17,1.56,X/X,1.7,1.57,1787867,4061820
+2024-10-05,08:00,Japonya,J3 Lig,Yokohama SCC,Ryukyu,2,0,2,0,2.9,2.98,1.83,1/1,1.62,1.65,1788004,4061818
+2024-10-05,10:30,Japonya,J3 Lig,Parceiro Nagano,Matsumoto Yamaga,1,1,1,1,2.77,2.93,1.91,X/X,1.7,1.57,1787990,4061819
+2024-10-05,12:00,İtalya,Primavera Şampiyonası 1,Roma U20,Lecce U20,0,1,1,1,1.7,3.38,2.95,2/X,1.31,2.15,1786452,4169232
+2024-10-05,14:00,İtalya,Primavera Şampiyonası 1,Inter U20,Hellas Verona U20,1,0,1,1,1.31,3.96,4.88,1/X,1.33,2.09,1786374,4169229
+2024-10-05,14:00,İtalya,Primavera Şampiyonası 1,Cesena U20,Cagliari U20,1,0,1,1,2.65,3.3,1.83,1/X,1.34,2.08,1786785,4169225
+2024-10-05,17:00,Portekiz,3.Lig Grup A,Sao Joao Ver,Anadia,1,1,3,1,1.94,2.93,2.72,X/1,1.85,1.46,1789325,4141872
+2024-10-05,19:00,Portekiz,3.Lig Grup B,Sporting Covilha,Oliveira Hospital,1,0,1,0,1.88,2.92,2.85,1/1,1.83,1.47,1788585,4141959
+2024-10-05,21:00,Portekiz,3.Lig Grup B,Dezembro,Academica,0,1,1,2,2.59,2.83,2.06,2/2,1.9,1.43,1789471,4141960
+2024-10-05,11:00,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Hainan Star,Hubei Istar,2,1,2,1,2.03,2.89,2.58,1/1,1.7,1.57,1788077,4170198
+2024-10-05,12:30,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Ganzhou Ruishi,Taian Tiankuang,2,0,3,1,1.33,3.63,5.03,1/1,1.6,1.67,1787818,4170197
+2024-10-05,14:30,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Guangxi Lanhang,BIT Beijing,0,0,1,1,1.78,2.72,3.36,X/X,2.15,1.31,1788189,4170199
+2024-10-05,10:00,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Shanghai Port II,Shaanxi Union,1,1,1,2,3.65,3.05,1.6,X/2,1.83,1.47,1787946,4170249
+2024-10-05,10:00,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Hangzhou Linping,Guangxi Hengchen,1,0,1,0,1.81,2.73,3.27,1/1,2.19,1.3,1788470,4170247
+2024-10-05,10:30,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Shandong Taishan II,Hunan Billows,2,0,3,0,2.65,2.72,2.08,1/1,2.16,1.31,1788118,4170248
+2024-10-05,14:50,Hırvatistan,2.HNL,Rudes,Radnik Sesvete,2,0,2,0,1.67,3.12,3.27,1/1,1.82,1.48,1788609,4158062
+2024-10-05,17:00,Hırvatistan,2.HNL,HNK Cibalia,Croatia Zmijavci,0,2,3,3,1.63,3.18,3.39,2/X,1.77,1.51,1788912,4158060
+2024-10-05,17:00,Hırvatistan,2.HNL,Bijelo Brdo,Orijent 1919,0,0,0,0,1.83,2.85,3.07,X/X,2.04,1.36,1788992,4158063
+2024-10-05,17:00,Hırvatistan,2.HNL,Dubrava Zagreb,Dugopolje,2,0,2,0,1.78,2.81,3.23,1/1,2.17,1.31,1789141,4158061
+2024-10-05,17:00,Cezayir,2.Lig Batı,JSM Tiaret,CR Mechria,4,0,4,0,1.14,3.8,11.25,1/1,2.34,1.25,1840048,4154321
+2024-10-05,17:00,Cezayir,2.Lig Batı,MCB Oued Sly,WA Mostaganem,0,0,1,1,2.47,2.63,2.27,X/X,2.37,1.25,1840054,4154320
+2024-10-05,17:00,Cezayir,2.Lig Batı,RC Arbaa,SKAF Khemis Melina,0,0,0,2,1.65,2.99,3.48,X/2,1.76,1.52,1840058,4154319
+2024-10-05,17:00,Cezayir,2.Lig Batı,RC Kouba,Temouchent,0,1,1,1,1.42,2.79,6.2,2/X,3.01,1.12,1840098,4154322
+2024-10-05,17:00,Cezayir,2.Lig Batı,ASM Oran,JS El Biar,0,0,0,0,1.58,2.93,3.96,X/X,1.95,1.4,1840102,4154325
+2024-10-05,16:00,Uganda,Premier Lig,Kiboga Young,URA,0,3,0,4,2.08,3.05,2.4,2/2,1.63,1.63,1841244,4193113
+2024-10-05,19:00,Uganda,Premier Lig,Vipers,SC Villa,1,1,2,1,1.76,2.92,3.17,X/1,1.83,1.47,1841229,4193115
+2024-10-05,21:00,Gana,Premier Lig,Medeama,Heart of Lions,0,0,0,0,1.28,3.46,6.53,X/X,2.01,1.38,1786111,4151177
