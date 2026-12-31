@@ -1,7 +1,7 @@
 name: Iddaa kapanis 2.5 arsivi
 
 # Tek istek = bir gunun butun iddaa maclari (MS 1/X/2 + 2.5 Alt/Ust + IY/MS).
-# Ham veri iddaa25-ham dalina yazilir; sitedeki analiz arsivlerine DOKUNMAZ.
+# Ham veri iddaa25-ham dalina yazilir; cekim tamamsa siteye buro_i25.bin kurulur (yalniz V3 Plus iddaa kapanis ikizleri okur).
 # Once 5 gunluk deneme: basarili olursa DENEME_OK yazilir, gece isi ancak ondan sonra tam ceker.
 on:
   workflow_dispatch:
@@ -68,3 +68,19 @@ jobs:
             [ $KOD -eq 0 ] && touch h/TAMAM && kaydet
             exit $KOD
           done
+      - name: Site arsivi (V3 Plus iddaa kapanis ikizleri, buro_i25.bin)
+        if: env.IS == 'tam'
+        env:
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
+        run: |
+          [ -f h/TAMAM ] || { echo "Cekim henuz tamam degil, site arsivi kurulmadi"; exit 0; }
+          pip install -q cryptography
+          git fetch -q --depth 1 origin iddaa25-eski && git show FETCH_HEAD:iddaa_kapanis25_2013_2019.csv > /tmp/eski.csv
+          for D in 1 2 3 4 5 6; do
+            git fetch -q origin main && git checkout -q -B main origin/main
+            (cd arsiv && python buro_kur.py i25 ../buro_i25.bin --iddaa /tmp/eski.csv ../h/iddaa_kapanis25.csv)
+            git add buro_i25.bin; git commit -qm "arşiv: iddaa kapanış 2.5 (şifreli)"
+            git push -q origin main && exit 0
+            sleep $((D * 7))
+          done
+          exit 1

@@ -4,6 +4,7 @@
 #   python buro_kur.py w buro_w.bin --csv bwin_acilis.csv bwin_kapanis.csv
 #   python buro_kur.py f buro_f.bin --ham betfair-ham/ham [--kv veri-dal/kv]
 #   python buro_kur.py b25 buro_b25.bin --ham betfair-ham/ham        (Bet365: yalnız 1X2 + 2.5 kapanışı bilinen maçlar; V3 Plus kapanış ikizleri)
+#   python buro_kur.py i25 buro_i25.bin --iddaa eski.csv yeni.csv          (iddaa: 1X2 + 2.5 kapanışı bilinen maçlar, 2015+; V3 Plus kapanış ikizleri)
 #   python buro_kur.py w buro_w.bin --ek bwin-ham/ham [--kv veri-dal/kv]   (mevcut .bin korunur, üstüne eklenir)
 import sys, os, re, json, csv, zlib, base64, struct, datetime, glob, functools, unicodedata, difflib, collections
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -52,6 +53,17 @@ def ham_oku(klasor, buro=None):
             if not b: continue
             out.append({'t': r['t'], 'c': r['c'], 'l': r['l'], 'h': r['h'], 'a': r['a'], 'iy': r['iy'], 'ms': r['ms'],
                                      'ac': b.get('ac'), 'kp': b.get('kp'), 'acAU': b.get('acAU'), 'kpAU': b.get('kpAU'), 'acKG': b.get('acKG'), 'kpKG': b.get('kpKG')})
+    return out
+
+def iddaa_oku(yollar):
+    out = []
+    for yol in yollar:
+        with open(yol, encoding='utf-8-sig', newline='') as fh:
+            for r in csv.DictReader(fh):
+                kp, au = [r['ms1'], r['ms0'], r['ms2']], [r['ust25'], r['alt25']]
+                if r['tarih'] < '2015-01-01' or not dortlu(kp) or not dortlu(au): continue
+                if not 1.05 < sum(1 / f(x) for x in au) < 1.35 or not 1.02 < sum(1 / f(x) for x in kp) < 1.45: continue  # bozuk oran
+                out.append({'t': r['tarih'], 'c': r['ulke'], 'l': r['lig'], 'h': r['ev_sahibi'], 'a': r['deplasman'], 'iy': f"{r['iy_ev_gol']}-{r['iy_dep_gol']}", 'ms': f"{r['ms_ev_gol']}-{r['ms_dep_gol']}", 'kp': kp, 'kpAU': au})
     return out
 
 def tekillestir(satirlar):
@@ -155,6 +167,9 @@ if __name__ == '__main__':
     if sys.argv[3] == '--csv': satir = csv_oku(sys.argv[4], sys.argv[5]); gol = False
     elif sys.argv[3] == '--ek':
         gol = True; satir = bin_oku(cikti, veri_anahtari()); n0 = len(satir); birlestir(satir, ham_oku(sys.argv[4]))
+    elif sys.argv[3] == '--iddaa':
+        gol = True; satir = tekillestir(iddaa_oku(sys.argv[4:]))
+        if len(satir) < 200000: raise SystemExit(f'iddaa arşivi eksik ({len(satir)}), yazılmadı')
     elif kod == 'b25': satir = [r for r in tekillestir(ham_oku(sys.argv[4], 'b365')) if dortlu(r.get('kp')) and dortlu(r.get('kpAU'))]; gol = True
     else: satir = tekillestir(ham_oku(sys.argv[4])); gol = True
     if '--kv' in sys.argv: birlestir(satir, kv_oku(sys.argv[sys.argv.index('--kv') + 1], {'w': 'bwin', 'f': 'betfair'}[kod]))
