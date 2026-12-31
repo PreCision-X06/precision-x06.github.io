@@ -1,0 +1,322 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2020-11-01,13:30,Türkiye,Süper Lig,Çaykur Rizespor,Kayserispor,1,0,1,0,1.55,3.5,4.0,1/1,1.55,1.9,226364,3454751
+2020-11-01,16:00,Türkiye,Süper Lig,Konyaspor,Başakşehir FK,0,1,1,2,3.0,3.1,1.85,2/2,1.7,1.75,226357,3454755
+2020-11-01,19:00,Türkiye,Süper Lig,Beşiktaş,Yeni Malatyaspor,0,0,1,0,1.55,3.5,3.9,X/1,1.55,1.95,226360,3454757
+2020-11-01,13:30,Türkiye,TFF 1. Lig,Keçiörengücü,İstanbulspor,1,0,1,1,2.2,2.85,2.7,1/X,1.85,1.62,213206,3455298
+2020-11-01,16:00,Türkiye,TFF 1. Lig,Eskişehirspor,Akhisarspor,0,1,0,1,3.6,3.2,1.55,2/2,1.55,1.75,213096,3455299
+2020-11-01,19:00,Türkiye,TFF 1. Lig,Adana Demirspor,Samsunspor,0,0,1,1,1.85,2.95,2.85,X/X,1.6,1.7,213197,3455295
+2020-11-01,15:00,İngiltere,Premier Lig,Aston Villa,Southampton,0,3,3,4,2.25,3.25,2.35,2/2,1.5,2.05,196468,3450355
+2020-11-01,17:00,İngiltere,Premier Lig,Newcastle United,Everton,0,0,2,1,2.85,3.0,2.0,X/1,1.8,1.67,196264,3450361
+2020-11-01,19:30,İngiltere,Premier Lig,Manchester United,Arsenal,0,0,0,1,1.75,3.25,3.25,X/2,1.67,1.75,196422,3450360
+2020-11-01,22:15,İngiltere,Premier Lig,Tottenham,Brighton & Hove Albion,1,0,2,1,1.48,3.75,4.0,1/1,1.48,2.05,196409,3450363
+2020-11-01,16:00,İspanya,LaLiga,Real Betis,Elche,2,0,3,1,1.35,4.0,5.25,1/1,1.62,1.8,209583,3459986
+2020-11-01,18:00,İspanya,LaLiga,Celta Vigo,Real Sociedad,0,2,1,4,2.9,2.9,2.0,2/2,1.9,1.58,209484,3459987
+2020-11-01,20:30,İspanya,LaLiga,Granada,Levante,1,1,1,1,2.1,2.95,2.75,X/X,1.85,1.62,209364,3459989
+2020-11-01,23:00,İspanya,LaLiga,Valencia,Getafe,1,0,2,2,2.65,2.65,2.35,1/X,2.35,1.35,209325,3459992
+2020-11-01,14:30,İtalya,Serie A,Udinese,Milan,0,1,1,2,3.25,3.25,1.75,2/2,1.62,1.8,226285,3467130
+2020-11-01,17:00,İtalya,Serie A,Torino,Lazio,2,1,3,4,2.55,3.1,2.1,1/2,1.58,1.9,226289,3467129
+2020-11-01,17:00,İtalya,Serie A,Spezia,Juventus,1,1,1,4,5.25,4.4,1.3,X/2,1.4,2.25,226292,3467128
+2020-11-01,20:00,İtalya,Serie A,Napoli,Sassuolo,0,0,0,2,1.32,4.4,5.25,X/2,1.42,2.2,226286,3467125
+2020-11-01,20:00,İtalya,Serie A,Roma,Fiorentina,1,0,2,0,1.55,3.75,3.6,1/1,1.3,2.55,226288,3467126
+2020-11-01,22:45,İtalya,Serie A,Sampdoria,Genoa,1,1,1,1,1.67,3.3,3.6,X/X,1.65,1.8,226287,3467127
+2020-11-01,15:00,Fransa,Ligue 1,Saint-Etienne,Montpellier,0,1,0,1,2.25,3.0,2.45,2/2,1.7,1.75,208984,3424269
+2020-11-01,17:00,Fransa,Ligue 1,Nimes,Metz,0,1,0,1,2.6,2.75,2.35,2/2,2.15,1.45,208986,3424266
+2020-11-01,17:00,Fransa,Ligue 1,Dijon,Lorient,0,0,0,0,2.7,3.25,2.0,X/X,1.6,1.85,209008,3424261
+2020-11-01,17:00,Fransa,Ligue 1,Reims,RC Strasbourg,2,1,2,1,2.35,2.85,2.5,1/1,1.9,1.58,209045,3424267
+2020-11-01,17:00,Fransa,Ligue 1,Angers,Nice,0,2,0,3,2.1,3.0,2.65,2/2,1.75,1.7,209223,3424260
+2020-11-01,19:00,Fransa,Ligue 1,Monaco,Bordeaux,3,0,4,0,1.67,3.4,3.4,1/1,1.55,1.9,209253,3424264
+2020-11-01,23:00,Fransa,Ligue 1,Lille,Lyon,1,1,1,1,2.4,3.0,2.25,X/X,1.6,1.85,209029,3424262
+2020-11-01,17:30,Almanya,Bundesliga,Freiburg,Bayer Leverkusen,1,2,2,4,3.0,3.3,1.85,2/2,1.55,1.95,196824,3445021
+2020-11-01,20:00,Almanya,Bundesliga,Hertha Berlin,Wolfsburg,1,1,1,1,2.15,3.1,2.55,X/X,1.55,1.9,196813,3445023
+2020-11-01,14:15,Hollanda,Eredivisie,Heracles,Utrecht,2,0,4,1,3.0,3.4,1.65,1/1,1.4,2.05,207168,3420651
+2020-11-01,16:30,Hollanda,Eredivisie,Sparta Rotterdam,Heerenveen,0,3,1,4,2.15,3.0,2.25,2/2,1.4,2.0,206980,3420653
+2020-11-01,16:30,Hollanda,Eredivisie,Emmen,Feyenoord,2,2,2,3,3.9,3.6,1.4,X/2,1.3,2.15,207208,3420654
+2020-11-01,18:45,Hollanda,Eredivisie,PSV Eindhoven,ADO Den Haag,1,0,4,0,1.15,4.75,6.5,1/1,1.2,2.55,207115,3420652
+2020-11-01,22:00,Hollanda,Eredivisie,AZ Alkmaar,RKC Waalwijk,1,0,3,0,1.12,4.75,7.0,1/1,1.2,2.65,207012,3420650
+2020-11-01,18:00,Portekiz,Premier Lig,Portimonense,Santa Clara,0,1,1,2,1.9,2.8,2.9,2/2,1.8,1.52,207329,3459022
+2020-11-01,20:30,Portekiz,Premier Lig,Gil Vicente,Vitoria Guimaraes,0,1,1,2,2.75,2.7,2.0,2/2,1.9,1.45,207527,3459015
+2020-11-01,23:00,Portekiz,Premier Lig,Sporting CP,Tondela,1,0,4,0,1.22,3.9,6.0,1/1,1.48,1.85,207463,3459023
+2020-11-01,19:50,Suudi Arabistan,Pro Lig,Al Shabab Riyadh,Al Nassr,0,0,2,1,1.6,3.2,3.5,X/1,1.7,1.62,242031,3481571
+2020-11-01,15:30,Belçika,Pro Lig,Anderlecht,Royal Antwerp,0,0,1,0,2.15,3.0,2.3,X/1,1.45,1.9,223771,3437830
+2020-11-01,20:15,Belçika,Pro Lig,Standard Liege,KV Oostende,0,0,1,0,1.75,3.0,3.0,X/1,1.5,1.8,223773,3437829
+2020-11-01,22:45,Belçika,Pro Lig,Waasland-Beveren,Gent,0,4,1,4,4.25,3.75,1.35,2/2,1.3,2.35,223776,3437837
+2020-11-01,16:00,İspanya,2.Lig,Leganes,Mirandes,0,0,1,0,1.75,2.55,3.6,X/1,2.3,1.3,226349,3460399
+2020-11-01,18:00,İspanya,2.Lig,Real Zaragoza,Mallorca,0,0,0,0,2.5,2.4,2.45,X/X,2.15,1.35,226345,3460404
+2020-11-01,20:15,İspanya,2.Lig,Fuenlabrada,Tenerife,1,0,1,1,2.3,2.3,2.8,1/X,2.35,1.25,226342,3460397
+2020-11-01,20:15,İspanya,2.Lig,Ponferradina,Sabadell,0,1,0,3,1.8,2.6,3.4,2/2,2.1,1.35,226350,3460403
+2020-11-01,22:30,İspanya,2.Lig,Lugo,Rayo Vallecano,1,0,1,0,3.0,2.5,2.0,1/1,2.1,1.35,226346,3460401
+2020-11-01,23:00,İspanya,2.Lig,Almeria,Girona,0,0,0,0,2.15,2.4,2.85,X/X,2.15,1.35,226351,3460395
+2020-11-01,17:00,İtalya,Serie B,Reggina,SPAL,0,1,0,1,2.0,2.75,2.75,2/2,1.75,1.55,224979,3468685
+2020-11-01,18:00,İtalya,Serie B,Venezia,Empoli,1,0,2,0,2.3,2.7,2.35,1/1,1.75,1.6,224975,3468687
+2020-11-01,23:00,İtalya,Serie B,Frosinone,Cremonese,1,0,1,0,1.67,2.8,3.6,1/1,1.9,1.5,224974,3468682
+2020-11-01,15:30,Almanya,2. Bundesliga,Würzburger Kickers,Bochum,2,2,2,3,2.9,3.1,1.75,X/2,1.5,1.8,226207,3445465
+2020-11-01,15:30,Almanya,2. Bundesliga,Greuther Fürth,Hannover 96,2,0,4,1,2.5,3.0,2.0,1/1,1.5,1.85,226208,3445461
+2020-11-01,15:30,Almanya,2. Bundesliga,Karlsruher SC,Darmstadt 98,2,1,3,4,2.1,2.85,2.5,1/2,1.55,1.75,226209,3445463
+2020-11-01,14:15,Hollanda,Eerste Divisie,Volendam,FC Eindhoven,2,0,2,0,1.4,3.9,4.0,1/1,1.2,2.5,223808,3420995
+2020-11-01,15:00,İskoçya,Premiership,Kilmarnock,Rangers,0,1,0,1,6.5,4.0,1.2,2/2,1.4,1.95,165356,3429662
+2020-11-01,16:30,Avusturya,Bundesliga,Admira Wacker,Wolfsberger AC,0,3,1,3,2.8,3.1,1.8,2/2,1.5,1.9,224667,3451808
+2020-11-01,16:30,Avusturya,Bundesliga,Rapid Wien,Rheindorf Altach,1,0,3,1,1.3,4.0,4.75,1/1,1.3,2.3,224670,3451804
+2020-11-01,19:00,Avusturya,Bundesliga,Sturm Graz,LASK Linz,0,1,0,2,2.75,3.1,1.8,2/2,1.4,2.0,224666,3451806
+2020-11-01,16:00,Danimarka,Süperlig,Odense,AC Horsens,1,0,1,0,1.45,3.3,4.25,1/1,1.5,1.85,226168,3443145
+2020-11-01,18:00,Danimarka,Süperlig,Kopenhag,Lyngby,2,0,4,2,1.18,4.25,6.75,1/1,1.35,2.1,226166,3443143
+2020-11-01,20:00,Danimarka,Süperlig,Aalborg,Brondby,1,1,2,1,1.95,3.0,2.55,X/1,1.5,1.85,226163,3443147
+2020-11-01,16:00,Yunanistan,Süper Lig,Aris Saloniki,Asteras Tripolis,0,0,1,0,2.15,2.65,2.55,X/1,1.85,1.5,248944,3482238
+2020-11-01,18:15,Yunanistan,Süper Lig,Panaitolikos,PAOK,0,1,1,3,6.25,3.5,1.25,2/2,1.7,1.6,248945,3482239
+2020-11-01,20:30,Yunanistan,Süper Lig,AEK Atina,OFI,1,1,2,1,1.3,3.75,5.5,X/1,1.5,1.85,248946,3482240
+2020-11-01,17:30,İskoçya,FA Cup Yarı Final,Celtic,Aberdeen,2,0,2,0,1.4,3.3,4.75,1/1,1.67,1.65,258952,3383685
+2020-11-01,16:30,İsveç,Allsvenskan,IK Sirius,Kalmar,2,1,2,2,1.6,3.2,3.4,1/X,1.5,1.85,165472,3417135
+2020-11-01,16:30,İsveç,Allsvenskan,Elfsborg,Norrköping,1,1,2,1,2.1,3.0,2.3,X/1,1.35,2.1,165490,3417137
+2020-11-01,16:30,İsveç,Allsvenskan,Mjallby,Östersunds FK,3,0,3,0,1.62,3.1,3.3,1/1,1.45,1.9,165515,3417142
+2020-11-01,19:30,İsveç,Allsvenskan,Falkenbergs FF,Djurgarden,1,1,3,2,3.75,3.3,1.5,X/1,1.5,1.8,165404,3417139
+2020-11-01,19:30,İsveç,Allsvenskan,Hammarby,Hacken,0,1,1,1,1.8,3.1,2.75,2/X,1.35,2.1,165537,3417136
+2020-11-01,19:30,İsveç,Allsvenskan,Göteborg,Örebro,0,1,0,1,1.4,3.5,4.0,2/2,1.45,1.9,165546,3417138
+2020-11-01,18:00,İsviçre,Süper Lig,St. Gallen,Basel,1,2,1,3,2.25,3.3,2.05,2/2,1.25,2.4,226354,3459614
+2020-11-01,20:00,Arjantin,Premier Lig Grup 1,Union Santa Fe,Arsenal Sarandi,0,0,0,0,2.35,2.75,2.25,X/X,1.8,1.5,259667,3484658
+2020-11-01,22:15,Arjantin,Premier Lig Grup 1,Racing Club,Atletico Tucuman,0,2,1,4,1.35,3.4,5.25,2/2,1.75,1.55,259668,3484659
+2020-11-01,17:00,Arjantin,Premier Lig Grup 2,Defensa y Justicia,Colon,0,1,0,3,1.65,3.1,3.3,2/2,1.8,1.5,259669,3484670
+2020-11-01,03:15,Arjantin,Premier Lig Grup 4,Lanus,Boca Juniors,1,1,1,2,4.25,3.3,1.45,X/2,1.62,1.7,263584,3484695
+2020-11-01,00:45,Arjantin,Premier Lig Grup 5,Argentinos Juniors,San Lorenzo,0,0,0,0,2.2,2.65,2.5,X/X,2.1,1.35,263582,3484707
+2020-11-01,20:45,İrlanda,Premier Lig,St Patricks,Dundalk,0,1,1,1,3.2,2.7,1.8,2/X,2.0,1.4,265584,3354622
+2020-11-01,22:45,İrlanda,Premier Lig,Finn Harps,Shamrock Rovers,0,1,0,2,4.0,3.0,1.55,2/2,1.75,1.55,266488,3354624
+2020-11-01,12:00,Rusya,Premier Lig,FK Ufa,Ural,0,2,1,2,1.95,2.5,3.0,2/2,2.35,1.28,178175,3428988
+2020-11-01,14:00,Rusya,Premier Lig,Khimki,Zenit St. Petersburg,0,1,0,2,4.0,3.4,1.45,2/2,1.5,1.85,178143,3428989
+2020-11-01,16:30,Rusya,Premier Lig,Rotor Volgograd,CSKA Moskova,0,1,0,1,6.0,3.75,1.25,2/2,1.52,1.8,178137,3428987
+2020-11-01,19:00,Rusya,Premier Lig,FK Tambov,Dinamo Moscow,0,1,1,2,4.25,2.85,1.55,2/2,2.0,1.42,178136,3428984
+2020-11-01,17:00,Norveç,Eliteserien,Mjondalen,Molde,1,0,1,3,3.6,3.3,1.55,1/2,1.4,2.0,235735,3482324
+2020-11-01,20:00,Norveç,Eliteserien,Rosenborg,Start,0,0,1,0,1.25,4.0,5.25,X/1,1.3,2.3,235727,3482332
+2020-11-01,20:00,Norveç,Eliteserien,Kristiansund BK,Bodo/Glimt,1,2,2,3,2.75,3.4,1.7,2/2,1.2,2.55,235728,3482333
+2020-11-01,20:00,Norveç,Eliteserien,Stabaek,Viking,1,1,1,1,1.8,3.2,2.7,X/X,1.3,2.15,235733,3482334
+2020-11-01,20:00,Norveç,Eliteserien,Sandefjord,Brann,1,0,3,3,2.6,2.85,2.0,1/X,1.7,1.6,235744,3482335
+2020-11-01,22:30,Norveç,Eliteserien,Stromsgodset,Valerenga,0,1,0,2,2.45,3.3,1.95,2/2,1.3,2.35,235738,3482336
+2020-11-01,15:00,Ukrayna,Premier Lig,Minai,Rukh Vynnyky,0,0,0,0,1.85,2.85,2.95,X/X,1.75,1.55,225146,3449730
+2020-11-01,18:00,Ukrayna,Premier Lig,FC Lviv,Vorskla Poltava,1,0,1,0,5.0,3.3,1.4,1/1,1.75,1.55,225143,3448728
+2020-11-01,20:30,Ukrayna,Premier Lig,Inhulets,Zorya Luhansk,0,0,1,1,4.25,3.25,1.45,X/X,1.55,1.75,225141,3449729
+2020-11-01,22:00,Romanya,1.Lig,CFR Cluj,Gaz Metan Medias,0,1,1,2,1.18,4.0,7.5,2/2,1.6,1.7,225062,3449353
+2020-11-01,17:00,Sırbistan,Süper Lig,Radnik Surdulica,Kızılyıldız,0,2,1,4,10.0,5.5,1.05,2/2,1.28,2.35,225096,3428236
+2020-11-01,17:00,Sırbistan,Süper Lig,Mladost Lucani,Proleter Novi Sad,0,0,0,0,1.55,2.95,4.0,X/X,1.85,1.5,225098,3428232
+2020-11-01,17:00,Sırbistan,Süper Lig,Napredak Krusevac,Spartak Subotica,1,0,1,1,2.5,2.65,2.2,1/X,1.75,1.55,225099,3428233
+2020-11-01,17:00,Sırbistan,Süper Lig,Javor Ivanjica,Radnicki Nis,0,0,1,0,2.4,2.8,2.2,X/1,1.7,1.6,225103,3428235
+2020-11-01,10:30,Çin Halk Cumhuriyeti,Süper Lig 9.luk-12.lik Play Off,Henan Jianye,Guangzhou R&F,1,1,3,2,2.65,3.1,1.9,X/1,1.58,1.7,259674,3484498
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,Cizrespor,Batman Petrolspor,0,0,0,0,5.5,4.25,1.2,X/X,1.5,1.8,216881,3458420
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,Çatalcaspor,Karşıyaka,0,0,1,1,2.0,2.65,2.55,X/X,1.85,1.45,216973,3458425
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,Yalovaspor,Yeni Mersin İdman Yurdu,0,0,0,3,7.0,5.0,1.1,X/2,1.35,2.05,216986,3458427
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,Gölcükspor,Hacettepe 1945,1,0,1,0,1.85,2.8,2.75,1/1,1.9,1.4,217015,3458424
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,23 Elazığ Futbol Kulübü,Şile Yıldızspor,1,2,2,4,1.7,3.3,2.75,2/2,1.67,1.6,217043,3458421
+2020-11-01,13:00,Türkiye,3.Lig 3.Grup,Arhavispor,Somaspor,0,1,0,2,5.5,4.25,1.2,2/2,1.4,1.95,217072,3458422
+2020-11-01,19:00,Türkiye,3.Lig 3.Grup,Isparta 32 Spor,Erbaaspor,1,0,2,0,1.7,3.1,2.9,1/1,1.55,1.75,216942,3458426
+2020-11-01,03:30,ABD,MLS,Nashville SC,Chicago Fire,1,1,1,1,2.0,2.8,2.65,X/X,1.75,1.55,228982,3478125
+2020-11-01,23:30,ABD,MLS,Columbus Crew,Philadelphia Union,1,0,2,1,1.7,3.1,3.0,1/1,1.5,1.85,228983,3478126
+2020-11-01,09:00,Güney Kore,K Lig 1 Şampiyonluk Turu,Ulsan Hyundai,Gwangju,2,0,3,0,1.2,4.0,5.5,1/1,1.3,2.3,226325,3470113
+2020-11-01,09:00,Güney Kore,K Lig 1 Şampiyonluk Turu,Pohang Steelers,Gimcheon Sangmu,0,0,3,1,1.62,3.3,3.1,X/1,1.3,2.2,226326,3470115
+2020-11-01,09:00,Güney Kore,K Lig 1 Şampiyonluk Turu,Jeonbuk Motors,Daegu,2,0,2,0,1.4,3.4,4.0,1/1,1.4,1.95,226328,3470114
+2020-11-01,01:00,Brezilya,Serie A,Corinthians,Internacional,1,0,1,0,2.7,2.7,2.0,1/1,1.95,1.45,184311,3436957
+2020-11-01,01:00,Brezilya,Serie A,Coritiba,Atletico Goianiense,1,0,1,0,2.05,2.65,2.65,1/1,1.85,1.5,184370,3436960
+2020-11-01,03:00,Brezilya,Serie A,Fortaleza,Fluminense,0,0,0,1,1.95,2.6,2.95,X/2,2.05,1.4,184174,3436961
+2020-11-01,22:00,Brezilya,Serie A,Sport Recife,Atletico Paranaense,0,0,1,0,2.55,2.65,2.15,X/1,1.95,1.4,184276,3436959
+2020-11-01,22:00,Brezilya,Serie A,Flamengo,Sao Paulo,1,2,1,4,1.65,3.0,3.4,2/2,1.5,1.85,184301,3436953
+2020-11-01,02:00,Meksika,Liga MX Apertura,Atlas,Puebla,0,1,0,1,1.95,2.9,2.65,2/2,1.67,1.65,177616,3420150
+2020-11-01,04:00,Meksika,Liga MX Apertura,Pumas UNAM,Guadalajara,1,2,2,2,2.0,2.8,2.6,2/X,1.7,1.62,177619,3420151
+2020-11-01,06:06,Meksika,Liga MX Apertura,Monterrey,Cruz Azul,0,0,1,0,2.2,3.0,2.25,X/1,1.45,1.9,177613,3420152
+2020-11-01,15:00,Azerbaycan,Premier Lig,Karabağ,Shamakhi,3,1,6,1,1.75,2.95,3.1,1/1,1.67,1.62,239888,3470609
+2020-11-01,02:00,Kolombiya,Primera A Apertura,Millonarios,Atletico Nacional,3,0,3,0,1.9,2.75,3.0,1/1,1.7,1.6,226143,3357844
+2020-11-01,04:10,Kolombiya,Primera A Apertura,Deportivo Cali,Deportes Tolima,1,0,1,2,2.35,2.45,2.5,1/2,2.05,1.4,226139,3357837
+2020-11-01,22:00,Kolombiya,Primera A Apertura,Inter Bogota,Aguilas Doradas,0,0,0,0,1.8,2.55,3.5,X/X,1.95,1.4,226146,3357840
+2020-11-01,10:00,Çin Halk Cumhuriyeti,1.Lig Yükselme Turu,Changchun YaTai,Zhejiang G. FC,0,0,0,0,1.6,3.0,3.6,X/X,1.75,1.55,264617,3484391
+2020-11-01,14:35,Çin Halk Cumhuriyeti,1.Lig Yükselme Turu,Chengdu Rongcheng,Meizhou Hakka,1,0,2,1,2.25,2.65,2.45,1/1,1.8,1.5,264614,3484392
+2020-11-01,10:00,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup E,Xinjiang Tianshan,Beijing Renhe,0,0,1,1,4.0,3.0,1.5,X/X,1.85,1.5,264608,3484406
+2020-11-01,14:35,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup E,Liaoning Tieren,Shenzhen Peng City,0,0,0,0,2.4,2.6,2.3,X/X,2.0,1.4,263642,3484407
+2020-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup F,Nantong Zhiyun,Nei Mongol Zhongyou,0,0,2,1,1.75,2.75,3.3,X/1,2.15,1.35,263641,3484421
+2020-11-01,13:00,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup F,Dingnan United,Shaanxi Changan,0,0,0,0,2.15,2.55,2.7,X/X,2.1,1.35,263635,3484422
+2020-11-01,14:15,Portekiz,2.Lig,Leixoes,Benfica II,1,2,3,2,1.95,2.8,2.75,2/1,1.65,1.65,226307,3459346
+2020-11-01,17:00,Portekiz,2.Lig,Casa Pia,Penafiel,1,3,3,3,2.5,2.8,2.1,2/X,1.65,1.65,226299,3459341
+2020-11-01,18:00,Portekiz,2.Lig,Academico Viseu,CD Feirense,0,1,0,1,3.5,2.75,1.7,2/2,1.9,1.45,226298,3459340
+2020-11-01,18:00,Portekiz,2.Lig,Arouca,Vizela,0,0,2,1,1.85,2.7,3.1,X/1,1.95,1.4,226300,3459344
+2020-11-01,20:30,Portekiz,2.Lig,Mafra,Varzim,1,1,3,1,1.67,2.9,3.4,X/1,1.7,1.6,226306,3459342
+2020-11-01,15:30,Norveç,2.Lig 2.Aşama Grup 1,Brattvag IL,Tromsdalen,1,0,1,1,1.8,3.25,2.65,1/X,1.35,2.1,255887,3480208
+2020-11-01,18:00,Norveç,2.Lig 2.Aşama Grup 2,Egersunds,Asker,0,1,1,1,1.75,3.3,2.75,2/X,1.5,1.85,255906,3480230
+2020-11-01,15:00,Almanya,3. Lig,Wehen Wiesbaden,Bayern München II,2,2,2,4,1.75,3.1,2.95,X/2,1.45,1.95,226206,3466497
+2020-11-01,16:00,Almanya,3. Lig,Türkgücü München,Ingolstadt,1,1,1,1,2.5,2.85,2.1,X/X,1.6,1.7,226205,3466505
+2020-11-01,17:00,İtalya,Serie C Grup A,Carrarese,Alessandria,0,0,0,2,2.15,2.6,2.6,X/2,1.9,1.45,226257,3469074
+2020-11-01,17:00,İtalya,Serie C Grup A,Juventus II,Lecco,1,1,1,1,2.0,2.75,2.7,X/X,1.85,1.5,226260,3474535
+2020-11-01,17:00,İtalya,Serie C Grup A,Livorno,Pergolettese,1,0,3,2,1.85,2.8,3.0,1/1,1.8,1.5,226264,3469079
+2020-11-01,19:30,İtalya,Serie C Grup A,AlbinoLeffe,Pistoiese,0,0,1,0,2.2,2.45,2.75,X/1,2.15,1.3,226256,3469073
+2020-11-01,19:30,İtalya,Serie C Grup A,Pro Sesto,Novara,1,0,3,0,2.95,2.65,1.9,1/1,1.75,1.55,226258,3474534
+2020-11-01,19:30,İtalya,Serie C Grup A,Piacenza,Renate,1,3,2,3,2.45,2.45,2.4,2/2,2.05,1.4,226262,3469076
+2020-11-01,19:30,İtalya,Serie C Grup A,Pontedera,Grosseto,0,0,0,0,2.1,2.45,2.85,X/X,2.0,1.4,226265,3469078
+2020-11-01,17:00,İtalya,Serie C Grup B,Fermana,Carpi,0,0,0,1,3.1,2.7,1.85,X/2,1.95,1.4,226266,3474594
+2020-11-01,17:00,İtalya,Serie C Grup B,Südtirol,Sambenedettese,0,0,0,0,1.62,2.9,3.75,X/X,1.95,1.4,226267,3469398
+2020-11-01,17:00,İtalya,Serie C Grup B,Modena,Perugia,0,1,0,1,2.15,2.55,2.65,2/2,2.0,1.4,226269,3469401
+2020-11-01,17:00,İtalya,Serie C Grup B,Virtus Verona,Matelica Calcio,1,0,1,0,1.85,2.55,3.25,1/1,1.9,1.45,226273,3469399
+2020-11-01,17:00,İtalya,Serie C Grup B,Mantova,Imolese,0,0,0,0,1.9,2.7,2.95,X/X,1.75,1.55,226274,3469400
+2020-11-01,19:30,İtalya,Serie C Grup B,Ravenna,Fano,0,0,1,0,2.7,2.5,2.15,X/1,2.1,1.35,226268,3469397
+2020-11-01,19:30,İtalya,Serie C Grup B,Legnago Salus,FeralpiSalo,1,1,1,1,2.0,2.7,2.75,X/X,1.8,1.5,226270,3469405
+2020-11-01,19:30,İtalya,Serie C Grup B,Vis Pesaro,Gubbio,0,0,1,0,1.75,2.75,3.3,X/1,1.9,1.45,226272,3469402
+2020-11-01,17:00,İtalya,Serie C Grup C,Ternana,Catanzaro,1,1,5,1,1.75,2.7,3.4,X/1,1.9,1.45,226276,3469716
+2020-11-01,19:30,İtalya,Serie C Grup C,Rossoblu Potenza,Cavese,3,1,4,4,1.8,2.8,3.2,1/X,1.8,1.5,226277,3469717
+2020-11-01,19:30,İtalya,Serie C Grup C,Casertana,Torre Neapolis,1,2,2,4,2.1,2.7,2.6,2/2,1.8,1.5,226283,3474657
+2020-11-01,19:30,İtalya,Serie C Grup C,Foggia Calcio,FC Bari 1908,1,0,1,0,4.0,3.0,1.5,1/1,1.67,1.65,235705,3474659
+2020-11-01,22:30,İtalya,Serie C Grup C,SS Monopoli,Virtus Francavilla,1,1,1,3,1.85,2.8,3.0,X/2,1.8,1.5,226278,3469719
+2020-11-01,22:30,İtalya,Serie C Grup C,Juve Stabia,Bisceglie,0,0,1,0,1.5,3.1,4.25,X/1,1.7,1.6,235709,3474658
+2020-11-01,16:30,İsveç,Superettan,Ljungskile,Umea FC,0,0,0,0,2.05,2.7,2.65,X/X,1.8,1.5,165692,3416011
+2020-11-01,19:30,İsveç,Superettan,Vasteras SK FK,Trelleborgs FF,2,1,3,1,1.8,2.95,3.0,1/1,1.6,1.7,165659,3416013
+2020-11-01,15:30,Danimarka,1.Lig,HB Koge,Skive IK,0,0,0,0,1.8,3.0,2.85,X/X,1.5,1.85,226176,3443297
+2020-11-01,17:00,Danimarka,1.Lig,Silkeborg IF,Vendsyssel FF,1,0,4,1,1.35,3.75,4.5,1/1,1.3,2.2,226172,3443296
+2020-11-01,17:00,Hırvatistan,1.HNL,Sibenik,Rijeka,1,0,2,0,3.9,3.0,1.55,1/1,1.67,1.65,190572,3444840
+2020-11-01,19:05,Hırvatistan,1.HNL,Lokomotiva Zagreb,Dinamo Zagreb,1,1,1,1,4.75,3.6,1.35,X/X,1.5,1.85,190647,3444839
+2020-11-01,18:00,Belçika,Challenger Pro Lig,Club Brugge II,RWDM 47,0,0,0,2,2.9,3.1,1.75,X/2,1.45,1.9,223780,3469964
+2020-11-01,08:00,Rusya,FNL,SKA Khabarovsk,Irtysh OMSK,1,1,1,1,1.25,3.6,6.25,X/X,1.7,1.62,177854,3429331
+2020-11-01,13:00,Rusya,FNL,Yenisey Krasnoyarsk,Pari Nizhny Novgorod,0,1,0,1,2.95,2.65,1.95,2/2,2.0,1.4,177647,3429334
+2020-11-01,13:00,Rusya,FNL,Krasnodar II,Alaniya Vladikavkaz,0,1,0,4,3.6,3.3,1.55,2/2,1.5,1.8,177863,3429328
+2020-11-01,14:00,Rusya,FNL,Veles,Dinamo Bryansk,1,1,2,1,1.5,3.0,4.4,X/1,1.85,1.5,177724,3429330
+2020-11-01,14:00,Rusya,FNL,Shinnik,Volgar Astrakhan,1,1,2,1,2.8,2.85,1.9,X/1,1.85,1.5,177828,3429325
+2020-11-01,14:00,Rusya,FNL,FK Orenburg,Chertanovo,1,1,3,1,1.12,4.25,9.0,X/1,1.5,1.8,177831,3429333
+2020-11-01,17:00,Rusya,FNL,Fakel,Spartak Moscow II,0,1,1,1,1.55,3.0,3.75,2/X,1.9,1.45,177651,3429324
+2020-11-01,17:00,Rusya,FNL,Torpedo Moscow,Krylya Sovetov,0,0,3,1,2.7,2.8,1.95,X/1,1.7,1.6,177682,3429326
+2020-11-01,17:00,Rusya,FNL,Chayka,Tom Tomsk,1,0,1,1,1.65,3.0,3.5,1/X,1.9,1.45,177817,3429332
+2020-11-01,16:00,Norveç,1.Lig,Strommen,Sogndal,1,0,1,1,4.0,3.4,1.45,1/X,1.45,1.9,141870,3412893
+2020-11-01,17:00,Norveç,1.Lig,HamKam,Asane,0,0,2,1,1.8,3.3,2.65,X/1,1.3,2.25,141650,3412888
+2020-11-01,17:00,Norveç,1.Lig,Stjordals-Blink,Grorud IL,1,3,2,3,1.62,3.4,3.1,2/2,1.25,2.45,141672,3412892
+2020-11-01,17:00,Norveç,1.Lig,Oygarden,Ranheim,0,0,0,0,4.0,3.75,1.4,X/X,1.25,2.35,141678,3412895
+2020-11-01,17:00,Norveç,1.Lig,Ullensaker / Kisa,Sandnes Ulf,3,0,3,0,2.05,3.0,2.4,1/1,1.3,2.25,141691,3412894
+2020-11-01,17:00,Norveç,1.Lig,Kongsvinger,Raufoss,2,2,3,3,2.35,3.0,2.1,X/X,1.45,1.95,141751,3412890
+2020-11-01,17:00,Norveç,1.Lig,Lilleström,Tromsö,2,0,3,0,1.6,3.1,3.5,1/1,1.5,1.8,141775,3412891
+2020-11-01,17:00,Norveç,1.Lig,Jerv,KFUM Oslo,0,0,0,1,2.45,2.95,2.1,X/2,1.4,2.0,141805,3412889
+2020-11-01,16:05,Macaristan,NB I,Budafoki MTE,Paksi SE,2,3,2,3,2.3,3.0,2.15,2/2,1.5,1.85,224935,3435185
+2020-11-01,18:00,Macaristan,NB I,Ujpest,MTK Budapest,0,3,0,4,3.6,3.6,1.5,2/2,1.3,2.25,224934,3435187
+2020-11-01,20:30,Macaristan,NB I,Kisvarda,Diosgyor,0,0,1,0,1.6,3.3,3.4,X/1,1.45,1.9,224932,3435188
+2020-11-01,19:00,Slovakya,Süper Lig,Trencin,Ruzomberok,1,0,3,1,2.1,3.0,2.35,1/1,1.45,1.95,225109,3430612
+2020-11-01,19:00,Slovakya,Süper Lig,Slovan Bratislava,Nitra,0,0,0,1,1.08,5.25,8.5,X/2,1.18,2.75,225114,3430607
+2020-11-01,13:00,Belarus,Premier Lig,Energetik-BGU Minsk,Slutsk,0,0,0,2,1.55,3.4,3.3,X/2,1.4,2.05,261487,3464017
+2020-11-01,00:30,Şili,Premier Lig,Audax Italiano,CD Everton,1,0,1,2,2.9,2.8,1.9,1/2,1.7,1.6,261510,3483956
+2020-11-01,22:00,Şili,Premier Lig,Coquimbo Unido,Union Espanola,0,0,1,1,3.4,3.4,1.55,X/X,1.35,2.1,261507,3483957
+2020-11-01,12:30,Avusturya,1.Lig,Austria Lustenau,FC Dornbirn 1913,0,1,0,1,1.6,3.3,3.4,2/2,1.4,1.95,223768,3464142
+2020-11-01,01:00,Brezilya,Serie B,Operario PR,Botafogo SP,0,0,0,0,2.3,2.45,2.6,X/X,2.3,1.3,145176,3437481
+2020-11-01,01:00,Brezilya,Serie B,Avai,America Mineiro,0,0,1,0,2.95,2.7,1.9,X/1,1.95,1.4,145178,3437477
+2020-11-01,03:00,Brezilya,Serie B,CSA Alagoano,Nautico,2,1,3,1,1.8,2.65,3.4,1/1,2.05,1.4,145179,3437478
+2020-11-01,04:00,Brezilya,Serie B,Cuiaba,CRB,0,0,3,0,1.4,3.1,5.25,X/1,1.9,1.5,145175,3437485
+2020-11-01,00:15,Paraguay,Profesyonel Lig Clausura,General Diaz,Sportivo Luqueno,0,0,0,1,2.55,2.8,2.05,X/2,1.7,1.6,263867,3485314
+2020-11-01,02:30,Paraguay,Profesyonel Lig Clausura,Cerro Porteno,Libertad,0,0,1,0,2.15,2.7,2.5,X/1,1.75,1.6,263860,3485315
+2020-11-01,07:00,Japonya,J2 Lig,Matsumoto Yamaga,Renofa Yamaguchi,2,1,2,1,1.7,3.0,3.2,1/1,1.65,1.65,134173,3415170
+2020-11-01,08:00,Japonya,J2 Lig,Albirex Niigata,Tokyo Verdy,1,1,2,2,1.85,2.9,2.95,X/X,1.7,1.62,134100,3415171
+2020-11-01,08:00,Japonya,J2 Lig,Zweigen Kanazawa,Giravanz Kitakyushu,0,2,1,4,1.7,3.1,3.2,2/2,1.55,1.75,134170,3415172
+2020-11-01,08:00,Japonya,J2 Lig,Fagiano Okayama,JEF United,1,1,3,2,2.1,2.5,2.8,X/1,2.15,1.3,134319,3415175
+2020-11-01,08:00,Japonya,J2 Lig,Omiya Ardija,Ryukyu,0,3,0,3,1.8,2.9,3.0,2/2,1.55,1.75,134374,3415168
+2020-11-01,08:00,Japonya,J2 Lig,V-Varen Nagasaki,Mito HollyHock,1,1,4,1,2.0,3.0,2.5,X/1,1.5,1.8,134386,3415176
+2020-11-01,08:00,Japonya,J2 Lig,Tochigi SC,Ventforet Kofu,0,0,0,0,2.35,2.5,2.45,X/X,2.25,1.3,134397,3415166
+2020-11-01,08:00,Japonya,J2 Lig,Kyoto Sanga,Montedio Yamagata,1,0,3,0,2.5,2.9,2.05,1/1,1.67,1.62,134545,3415174
+2020-11-01,09:00,Japonya,J2 Lig,Jubilo Iwata,Avispa Fukuoka,1,0,2,1,1.95,2.7,2.85,1/1,1.85,1.5,134336,3415173
+2020-11-01,10:00,Japonya,J2 Lig,Machida Zelvia,Ehime FC,0,0,1,2,1.8,2.85,3.1,X/2,1.9,1.45,134295,3415169
+2020-11-01,12:00,Japonya,J2 Lig,ThespaKusatsu Gunma,Tokushima Vortis,2,0,2,3,4.0,3.0,1.55,1/2,1.75,1.6,134289,3415167
+2020-11-01,12:30,Singapur,Premier Lig,Tanjong Pagar,Hougang United,0,0,0,0,3.2,3.4,1.62,X/X,1.3,2.25,266523,3371220
+2020-11-01,12:30,Singapur,Premier Lig,Lion City Sailors FC,Young Lions,0,0,5,0,1.15,4.75,6.0,X/1,1.15,2.85,266524,3371219
+2020-11-01,14:00,Belarus,1.Lig,Arsenal Dzyarzhynsk,Lida,0,2,1,2,1.48,3.3,3.9,2/2,1.55,1.75,263749,3390221
+2020-11-01,07:30,Güney Kore,K Lig 2,Jeju United,Seoul E-Land,1,0,3,2,1.6,2.95,3.75,1/1,1.67,1.65,111807,3481270
+2020-11-01,10:00,Güney Kore,K Lig 2,Jeonnam Dragons,Ansan Greeners,0,0,0,0,1.7,2.9,3.25,X/X,1.7,1.6,111750,3481276
+2020-11-01,01:30,Kosta Rika,Premier Lig Apertura,CS Herediano,Sporting San Jose,3,0,4,2,1.45,3.4,4.0,1/1,1.6,1.75,218593,3448988
+2020-11-01,05:00,Kosta Rika,Premier Lig Apertura,Deportivo Saprissa,Alajuelense,0,0,2,3,1.75,2.95,3.0,X/2,1.6,1.7,218597,3448991
+2020-11-01,20:00,Kosta Rika,Premier Lig Apertura,CS Cartagines,Grecia,0,0,2,1,1.4,3.5,4.25,X/1,1.4,1.95,218589,3448990
+2020-11-01,23:00,Kosta Rika,Premier Lig Apertura,ADR Jicaral,Guadalupe,1,1,3,1,1.85,2.95,2.85,X/1,1.6,1.7,218587,3448992
+2020-11-01,16:00,Almanya,Bölgesel Lig Kuzey,Holstein Kiel II,Hamburg II,0,0,1,3,2.45,3.25,1.95,X/2,1.35,2.1,223802,3461081
+2020-11-01,16:00,Almanya,Bölgesel Lig Kuzey,Teutonia Hamburg,Weiche Flensburg,0,2,1,2,3.1,3.3,1.65,2/2,1.4,2.0,226225,3461083
+2020-11-01,16:00,Almanya,Bölgesel Lig Kuzey,HSC Hannover,Oberneuland,0,2,1,3,1.95,3.1,2.5,2/2,1.4,2.0,226226,3460973
+2020-11-01,16:00,Almanya,Bölgesel Lig Güney Batı,Sonnenhof Grossaspach,Eintracht Stadtallendorf,0,0,3,2,1.4,3.75,4.0,X/1,1.3,2.2,226221,3445858
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Altglienicke,Carl Zeiss Jena,4,1,5,2,1.75,3.1,2.9,1/1,1.4,2.0,226212,3444542
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,VfB Germania Halberstadt,Babelsberg,0,1,2,2,2.7,2.95,1.9,2/X,1.5,1.8,226213,3444540
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Optik Rathenow,Bischofswerdaer,1,0,2,0,1.85,3.0,2.75,1/1,1.5,1.85,226215,3444543
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Chemie Leipzig,Chemnitzer FC,0,0,2,0,2.2,2.85,2.35,X/1,1.6,1.7,226217,3444539
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Meuselwitz,BFC Dynamo,1,1,1,1,2.55,3.3,1.85,X/X,1.3,2.2,226218,3444538
+2020-11-01,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Energie Cottbus,Luckenwalde,0,0,1,1,1.2,4.25,5.5,X/X,1.25,2.4,226219,3444537
+2020-11-01,00:30,Guatemala,Ulusal Lig Apertura,Coban Imperial,Guastatoya,2,0,3,1,1.9,2.7,3.0,1/1,1.9,1.45,226233,3455888
+2020-11-01,20:00,Guatemala,Ulusal Lig Apertura,Achuapa,Deportivo Sanarate,1,3,2,3,1.55,3.0,3.9,2/2,1.7,1.62,226231,3455889
+2020-11-01,02:00,Ekvador,Pro Lig,Universidad Catolica,Independiente Del Valle,1,0,3,1,2.3,2.9,2.2,1/1,1.35,2.1,253812,3346365
+2020-11-01,21:00,Ekvador,Pro Lig,Orense,Olmedo,0,0,2,1,1.95,3.0,2.6,X/1,1.5,1.8,253816,3346367
+2020-11-01,23:15,Ekvador,Pro Lig,Aucas,Emelec,0,1,1,1,1.62,3.0,3.4,2/X,1.55,1.75,253830,3346361
+2020-11-01,14:00,Letonya,Virsliga,Jelgava,Ventspils,0,2,0,5,3.75,3.0,1.6,2/2,1.8,1.5,171674,3407909
+2020-11-01,14:00,Letonya,Virsliga,BFC Daugavpils,Rigas Skola,1,2,1,2,5.25,3.9,1.25,2/2,1.4,2.0,171698,3407910
+2020-11-01,14:00,Letonya,Virsliga,Spartaks Jurmala,FK Tukums 2000,1,0,2,4,1.15,4.6,6.5,1/2,1.25,2.4,171707,3407907
+2020-11-01,15:00,İsveç,1.Lig Kuzey,IF Karlstad,Umea FF,1,0,4,0,1.18,4.6,5.75,1/1,1.18,2.75,150638,3411737
+2020-11-01,17:00,İsveç,1.Lig Kuzey,IK Frej Taby,IFK Lulea,1,0,1,1,1.45,3.6,3.6,1/X,1.3,2.3,150574,3411741
+2020-11-01,17:00,İsveç,1.Lig Kuzey,Brommapojkarna,Taby,1,1,1,2,1.12,5.0,6.75,X/2,1.2,2.65,150590,3411740
+2020-11-01,18:00,İsveç,1.Lig Kuzey,IF Sylvia,Nyköpings BIS,2,0,5,0,1.08,5.75,7.5,1/1,1.1,3.25,150504,3411735
+2020-11-01,15:30,Macaristan,NB II,Siofok,Nyiregyhaza Spartacus,0,2,1,2,2.25,2.9,2.25,2/2,1.6,1.7,226236,3434772
+2020-11-01,15:30,Macaristan,NB II,Gyirmot,Soroksar,1,0,1,0,1.67,3.2,3.1,1/1,1.6,1.75,226241,3434778
+2020-11-01,15:30,Macaristan,NB II,Szentlorinc SE,Csakvari TK,1,2,1,4,1.75,3.1,2.9,2/2,1.55,1.75,226245,3434774
+2020-11-01,19:00,Macaristan,NB II,Szeged 2011,Pecsi MFC,0,1,0,1,2.6,2.95,2.0,2/2,1.6,1.75,226238,3434777
+2020-11-01,19:00,Macaristan,NB II,Szolnoki MAV,Dorogi FC,1,1,3,2,1.9,2.95,2.75,X/1,1.65,1.67,226239,3434779
+2020-11-01,19:00,Macaristan,NB II,Szombathelyi Haladas,Bekescsaba,2,0,5,0,1.08,4.75,9.5,1/1,1.4,2.05,226240,3434781
+2020-11-01,19:00,Macaristan,NB II,Budapest Vasas,Kaposvari Rakoczi,1,0,1,0,1.5,3.4,3.6,1/1,1.45,1.9,226243,3434776
+2020-11-01,19:00,Macaristan,NB II,Ajka,DEAC,2,0,3,0,1.4,3.4,4.25,1/1,1.6,1.75,226244,3434775
+2020-11-01,19:00,Macaristan,NB II,Kazincbarcika,Budaörs,0,1,0,2,3.2,3.0,1.7,2/2,1.6,1.7,261545,3434969
+2020-11-01,21:00,Macaristan,NB II,Debrecen,Györi ETO,2,0,3,0,1.3,3.6,5.0,1/1,1.5,1.8,226242,3434780
+2020-11-01,14:00,Estonya,Premium Lig,Paide Linnameeskond,FC Kuressaare,2,0,6,2,1.0,6.25,10.0,1/1,1.15,2.95,103153,3359359
+2020-11-01,16:00,Estonya,Premium Lig,FC Flora Tallinn,Nomme JK Kalju,0,0,0,0,1.6,3.25,3.5,X/X,1.4,2.0,103194,3359318
+2020-11-01,16:00,Bosna-Hersek,Premier Lig,Sloboda Tuzla,Borac Banja Luka,1,0,1,0,3.5,2.9,1.65,1/1,1.8,1.5,224711,3464357
+2020-11-01,16:00,Güney Afrika,8 Kupası Yarı Final,SuperSport United,Royal AM,0,1,1,1,2.0,2.75,2.75,2/X,1.8,1.5,258163,3484840
+2020-11-01,04:00,Nikaragua,Premier Lig Apertura,Diriangen,Junior Managua,2,0,3,2,1.3,3.6,5.0,1/1,1.5,1.8,262484,3483699
+2020-11-01,05:30,Nikaragua,Premier Lig Apertura,Real Esteli,Walter Ferretti,1,1,1,1,1.6,3.1,3.6,X/X,1.65,1.65,262485,3483698
+2020-11-01,14:00,İspanya,2.Lig B Grup 1 Grup A,Coruxo,Compostela,0,0,0,0,1.8,2.75,3.2,X/X,1.95,1.4,250828,3482587
+2020-11-01,18:00,İspanya,2.Lig B Grup 1 Grup A,Unionistas,Deportivo La Coruna,0,1,0,1,3.0,2.85,1.8,2/2,1.75,1.6,250842,3482588
+2020-11-01,19:00,İspanya,2.Lig B Grup 1 Grup A,Pontevedra,Celta Vigo II,1,0,2,1,1.5,3.1,3.9,1/1,1.67,1.62,250834,3482584
+2020-11-01,19:00,İspanya,2.Lig B Grup 1 Grup A,Racing Ferrol,Zamora CF,1,0,2,2,1.75,2.85,3.2,1/X,1.75,1.55,250847,3482585
+2020-11-01,19:00,İspanya,2.Lig B Grup 1 Grup A,Guijuelo,Salamanca,1,0,2,0,2.05,2.8,2.6,1/1,1.75,1.55,250849,3482586
+2020-11-01,14:00,İspanya,2.Lig B Grup 1 Grup B,Lealtad,Cultural Leonesa,0,0,1,0,3.6,2.9,1.65,X/1,1.8,1.5,250860,3482677
+2020-11-01,13:30,İspanya,2.Lig B Grup 2 Grup A,Portugalete,Athletic Bilbao II,2,2,2,3,2.6,2.65,2.15,X/2,1.8,1.5,250928,3482764
+2020-11-01,20:00,İspanya,2.Lig B Grup 2 Grup A,Racing Santander,Deportivo Alaves II,1,0,3,0,1.65,2.85,3.6,1/1,1.95,1.45,250926,3482765
+2020-11-01,20:30,İspanya,2.Lig B Grup 2 Grup A,Real Sociedad II,CD Laredo,1,0,3,0,1.6,3.0,3.75,1/1,1.7,1.6,250936,3482767
+2020-11-01,14:00,İspanya,2.Lig B Grup 2 Grup B,Ebro,Ejea,1,0,1,1,1.95,2.75,2.8,1/X,1.9,1.45,250975,3482984
+2020-11-01,19:00,İspanya,2.Lig B Grup 2 Grup B,Tarazona,Tudelano,0,0,0,0,2.15,2.6,2.65,X/X,1.95,1.45,250963,3482986
+2020-11-01,19:00,İspanya,2.Lig B Grup 2 Grup B,Izarra,SD Logrones,1,0,1,1,2.25,2.65,2.45,1/X,1.85,1.5,250965,3482982
+2020-11-01,19:00,İspanya,2.Lig B Grup 2 Grup B,Haro Deportivo,Osasuna II,0,1,0,1,1.95,2.8,2.75,2/2,1.85,1.5,250972,3482985
+2020-11-01,14:00,İspanya,2.Lig B Grup 3 Grup A,Cornella,FC Andorra,1,1,2,2,2.05,2.5,2.9,X/X,2.2,1.3,250989,3482876
+2020-11-01,14:00,İspanya,2.Lig B Grup 3 Grup A,Gimnastic Tarragona,UE Olot,0,0,2,0,1.62,2.7,4.0,X/1,2.1,1.35,250990,3482874
+2020-11-01,19:00,İspanya,2.Lig B Grup 3 Grup A,Badalona,Lleida Esportiu,0,0,0,2,2.15,2.4,2.85,X/2,2.35,1.3,251003,3482878
+2020-11-01,20:00,İspanya,2.Lig B Grup 3 Grup A,Barcelona II,AE Prat,0,0,0,0,1.5,2.8,4.5,X/X,1.95,1.45,250982,3482875
+2020-11-01,14:00,İspanya,2.Lig B Grup 3 Grup B,Pena Deportiva,Levante II,0,0,0,0,1.85,2.65,3.2,X/X,1.8,1.5,251016,3483077
+2020-11-01,14:00,İspanya,2.Lig B Grup 3 Grup B,Valencia II,Hercules,0,0,0,0,2.9,2.5,2.05,X/X,2.05,1.4,251026,3483073
+2020-11-01,19:30,İspanya,2.Lig B Grup 3 Grup B,La Nucia,Villarreal II,1,0,1,2,2.65,2.55,2.15,1/2,1.95,1.4,251006,3483076
+2020-11-01,14:00,İspanya,2.Lig B Grup 4 Grup A,Tamaraceite,Marbella,0,1,3,1,3.0,2.55,1.95,2/1,2.1,1.35,251056,3483167
+2020-11-01,14:00,İspanya,2.Lig B Grup 4 Grup A,Cadiz II,Linense,1,1,1,2,2.4,2.15,2.85,X/2,2.65,1.2,251066,3483166
+2020-11-01,14:00,İspanya,2.Lig B Grup 4 Grup A,Algeciras,CD Marino,1,1,2,1,1.62,2.95,3.6,X/1,1.75,1.55,251073,3483168
+2020-11-01,14:00,İspanya,2.Lig B Grup 4 Grup A,Recreativo Huelva,Las Palmas II,1,0,2,0,1.6,2.8,4.25,1/1,2.1,1.35,252269,3483164
+2020-11-01,19:30,İspanya,2.Lig B Grup 4 Grup A,Atletico Sanluqueno,San Fernando,0,1,1,3,2.25,2.5,2.6,2/2,2.25,1.3,251074,3483165
+2020-11-01,19:00,İspanya,2.Lig B Grup 4 Grup B,Cordoba,UCAM Murcia,0,0,0,0,1.7,2.8,3.5,X/X,1.95,1.4,251042,3483255
+2020-11-01,19:00,İspanya,2.Lig B Grup 4 Grup B,Real Murcia,Sevilla II,1,1,1,1,2.15,2.55,2.6,X/X,2.0,1.4,251044,3483257
+2020-11-01,19:00,İspanya,2.Lig B Grup 4 Grup B,El Ejido,Yeclano,0,0,2,0,2.15,2.7,2.5,X/1,1.85,1.5,251052,3483254
+2020-11-01,20:00,İspanya,2.Lig B Grup 4 Grup B,Real Betis II,Lorca Deportiva,0,0,0,0,1.67,3.0,3.3,X/X,1.6,1.75,251045,3483253
+2020-11-01,13:30,İspanya,2.Lig B Grup 5 Grup A,Getafe II,Navalcarnero,0,0,0,1,2.1,2.7,2.6,X/2,1.8,1.5,250899,3483343
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup A,Las Rozas,Poblense,1,0,1,1,2.3,2.7,2.35,1/X,1.8,1.5,250890,3485458
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup A,SS Reyes,CF Internacional,1,0,2,1,2.05,2.95,2.45,1/1,1.6,1.7,250893,3483345
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup A,Atletico Baleares,Atletico Madrid II,0,1,1,1,1.62,3.0,3.5,2/X,1.7,1.6,250897,3483344
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup B,Socuellamos,Talavera CF,1,0,1,2,2.2,2.65,2.5,1/2,1.95,1.45,250907,3483423
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup B,Melilla,Villanovense,1,0,1,0,1.9,2.8,2.85,1/1,1.8,1.5,250909,3485446
+2020-11-01,14:00,İspanya,2.Lig B Grup 5 Grup B,Don Benito,CP Villarrobledo,1,0,1,0,1.6,3.0,3.6,1/1,1.7,1.6,250923,3483424
+2020-11-01,15:00,İsveç,2.Lig Yükselme Play Off Grup 1,Bodens BK,Skiljebo SK,1,0,3,0,1.9,3.4,2.45,1/1,1.3,2.3,267075,3485781
+2020-11-01,15:00,Danimarka,2.Lig Grup 1,Thisted,Middelfart,1,0,2,0,2.35,2.95,2.15,1/1,1.4,1.95,226169,3464037
+2020-11-01,15:00,Danimarka,2.Lig Grup 2,Slagelse B&I,Hellerup IK,0,0,0,1,2.8,2.85,1.9,X/2,1.7,1.62,226171,3455115
+2020-11-01,16:00,Danimarka,2.Lig Grup 2,Nykobing,Naestved,0,1,3,2,1.8,3.0,2.95,2/1,1.5,1.8,224731,3455114
+2020-11-01,02:00,Peru,Premier Lig Clausura Grup B,Ayacucho FC,Melgar,1,0,2,0,2.1,2.65,2.65,1/1,1.8,1.5,264739,3484304
+2020-11-01,00:00,Venezuela,Premier Lig Grup A,Mineros De Guayana,Estudiantes De Merida,1,2,2,3,1.8,2.85,3.0,2/2,1.7,1.6,252341,3482063
+2020-11-01,04:00,Venezuela,Premier Lig Grup A,Carabobo,Yaracuyanos,0,1,0,2,2.6,2.75,2.05,2/2,1.55,1.75,252312,3482064
+2020-11-01,00:00,Honduras,Ulusal Lig Apertura,Real de Minas,Lobos UPNFM,0,1,1,1,2.1,2.8,2.45,2/X,1.6,1.7,238029,3476883
+2020-11-01,04:00,Honduras,Ulusal Lig Apertura,Honduras Progreso,Platense,1,1,1,1,3.25,3.0,1.7,X/X,1.6,1.7,238019,3476884
+2020-11-01,04:00,Honduras,Ulusal Lig Apertura,Real Espana,Marathon,0,1,0,1,2.1,2.65,2.7,2/2,1.7,1.62,238021,3476887
+2020-11-01,21:00,Kosta Rika,Liga De Ascenso Apertura Grup A,Santa Rosa,Puntarenas FC,0,1,0,1,2.85,2.9,1.85,2/2,1.67,1.62,226161,3480163
+2020-11-01,04:00,El Salvador,Primera Lig Apertura 1.Tur Central,Santa Tecla,Alianza,0,1,1,3,2.55,2.7,2.1,2/2,1.8,1.5,264706,3479162
+2020-11-01,04:00,El Salvador,Primera Lig Apertura 1.Tur Occidental,Sonsonate,Once Deportivo,0,1,0,1,1.8,2.85,3.0,2/2,1.7,1.6,264707,3479174
+2020-11-01,23:30,El Salvador,Primera Lig Apertura 1.Tur Oriental,Municipal Limeno,Aguila,1,0,1,0,2.2,2.65,2.5,1/1,1.9,1.45,263768,3479185
+2020-11-01,17:00,Faroe Adaları,Master Lig,IF Fuglafjordur,AB Argir,0,0,1,0,1.9,3.25,2.55,X/1,1.35,2.1,226198,3484451
+2020-11-01,18:00,Faroe Adaları,Master Lig,Vikingur Gota,B36 Torshavn,1,0,1,3,3.25,3.5,1.6,1/2,1.2,2.5,226195,3484450
+2020-11-01,18:00,Faroe Adaları,Master Lig,NSI Runavik,KI Klaksvik,1,0,1,0,3.9,3.5,1.45,1/1,1.4,2.0,226197,3484454
+2020-11-01,18:00,Faroe Adaları,Master Lig,HB Torshavn,TB Tvoroyri,2,0,4,0,1.0,6.0,12.0,1/1,1.2,2.65,226199,3484453
+2020-11-01,20:00,Faroe Adaları,Master Lig,EB Streymur,Skala,0,0,1,1,1.65,3.3,3.1,X/X,1.4,2.0,226196,3484452
+2020-11-01,01:00,Brezilya,Serie C Grup A,Paysandu,Manaus,0,0,1,1,1.7,2.85,3.4,X/X,1.75,1.6,205869,3439191
+2020-11-01,21:30,Brezilya,Serie C Grup A,Ferroviario AC,Treze,0,0,0,1,1.95,2.7,2.85,X/2,1.85,1.5,205851,3439194
+2020-11-01,21:00,Brezilya,Serie C Grup B,Volta Redonda,EC Sao Jose,2,2,3,4,1.75,2.55,3.75,X/2,2.15,1.3,205878,3439285
+2020-11-01,22:00,Brezilya,Serie C Grup B,Boa EC,Londrina,0,0,0,0,2.25,2.55,2.55,X/X,2.1,1.35,205889,3439284
+2020-11-01,22:00,Brezilya,Serie C Grup B,Criciuma,Tombense,0,0,0,1,1.8,2.75,3.2,X/2,1.85,1.5,205913,3439282
+2020-11-01,22:30,Brezilya,Serie C Grup B,Ypiranga Erechim,Sao Bento,1,0,2,1,1.45,2.95,4.75,1/1,2.0,1.4,205910,3439281
+2020-11-01,15:00,Finlandiya,Kakkonen Grup C,JBK,VIFK Vaasa,0,0,0,0,2.05,3.1,2.35,X/X,1.4,2.05,219544,3408545
+2020-11-01,17:00,Finlandiya,Kakkonen Grup C,Kiisto Vaasa,JIPPO,0,1,0,3,9.0,4.75,1.1,2/2,1.3,2.2,219541,3408540
+2020-11-01,13:00,Özbekistan,Super League,Surkhon,Andijan,0,0,1,0,1.67,2.85,3.6,X/1,1.9,1.45,258973,3485729
+2020-11-01,15:00,Özbekistan,Super League,AGMK,Pakhtakor Tashkent,0,4,0,6,4.0,3.3,1.45,2/2,1.55,1.75,258976,3485730
+2020-11-01,07:00,Avustralya,NPL Kuzey YGG Eleme Final,Broadmeadow Magic,Maitland,0,0,0,2,1.85,3.2,2.6,X/2,1.32,2.2,262410,3485779

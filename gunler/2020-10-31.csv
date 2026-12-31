@@ -1,0 +1,362 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2020-10-31,13:30,Türkiye,Süper Lig,Gençlerbirliği,Gaziantep FK,0,1,1,1,2.4,3.0,2.3,2/X,1.7,1.7,226358,3454756
+2020-10-31,19:00,Türkiye,Süper Lig,Galatasaray,MKE Ankaragücü,1,0,1,0,1.2,5.0,6.75,1/1,1.35,2.35,226366,3454749
+2020-10-31,13:30,Türkiye,TFF 1. Lig,Giresunspor,Ümraniyespor,0,1,0,1,1.62,3.2,3.4,2/2,1.5,1.85,213184,3455302
+2020-10-31,16:00,Türkiye,TFF 1. Lig,Bursaspor,Boluspor,2,1,4,2,2.05,2.85,2.55,1/1,1.62,1.7,213247,3455300
+2020-10-31,15:30,İngiltere,Premier Lig,Sheffield United,Manchester City,0,1,0,1,6.75,4.75,1.2,2/2,1.4,2.25,196527,3450362
+2020-10-31,18:00,İngiltere,Premier Lig,Burnley,Chelsea,0,1,0,3,4.25,3.6,1.48,2/2,1.6,1.85,196578,3450356
+2020-10-31,20:30,İngiltere,Premier Lig,Liverpool,West Ham United,1,1,2,1,1.32,4.4,4.75,X/1,1.32,2.5,196266,3450359
+2020-10-31,16:00,İspanya,LaLiga,Real Madrid,Huesca,2,0,4,1,1.25,4.4,6.75,1/1,1.4,2.25,209485,3459991
+2020-10-31,18:15,İspanya,LaLiga,Athletic Bilbao,Sevilla,0,1,2,1,2.8,2.7,2.2,2/1,2.3,1.38,209344,3459985
+2020-10-31,20:30,İspanya,LaLiga,Osasuna,Atletico Madrid,0,1,1,3,4.0,3.1,1.62,2/2,2.1,1.48,209413,3459990
+2020-10-31,23:00,İspanya,LaLiga,Deportivo Alaves,Barcelona,1,0,1,1,6.0,4.75,1.22,1/X,1.38,2.3,209386,3459984
+2020-10-31,17:00,İtalya,Serie A,Crotone,Atalanta,1,2,1,2,4.0,4.0,1.42,2/2,1.28,2.6,226291,3467123
+2020-10-31,20:00,İtalya,Serie A,Inter,Parma,0,0,2,2,1.22,4.75,6.0,X/X,1.3,2.55,226293,3467124
+2020-10-31,22:45,İtalya,Serie A,Bologna,Cagliari,1,1,3,2,1.7,3.5,3.2,X/1,1.42,2.2,226290,3467122
+2020-10-31,19:00,Fransa,Ligue 1,Rennes,Brest,0,0,2,1,1.67,3.5,3.4,X/1,1.5,2.05,209065,3424268
+2020-10-31,23:00,Fransa,Ligue 1,Nantes,PSG,0,0,0,3,4.75,4.4,1.35,X/2,1.32,2.5,209046,3424265
+2020-10-31,17:30,Almanya,Bundesliga,Arminia Bielefeld,Borussia Dortmund,0,0,0,2,6.25,4.5,1.25,X/2,1.48,2.05,196596,3445027
+2020-10-31,17:30,Almanya,Bundesliga,Augsburg,Mainz 05,1,0,3,1,2.1,3.1,2.6,1/1,1.62,1.8,196627,3445026
+2020-10-31,17:30,Almanya,Bundesliga,Eintracht Frankfurt,Werder Bremen,0,0,1,1,1.62,3.6,3.4,X/X,1.45,2.1,196642,3445022
+2020-10-31,17:30,Almanya,Bundesliga,Köln,Bayern Münih,0,2,1,2,6.5,5.25,1.18,2/2,1.22,2.9,196815,3445025
+2020-10-31,20:30,Almanya,Bundesliga,Mönchengladbach,RB Leipzig,0,0,1,0,2.35,3.3,2.2,X/1,1.4,2.25,196659,3445019
+2020-10-31,20:45,Hollanda,Eredivisie,Twente,PEC Zwolle,3,0,5,1,1.7,3.1,3.1,1/1,1.5,1.85,207073,3420649
+2020-10-31,22:00,Hollanda,Eredivisie,Ajax,Fortuna Sittard,2,1,5,2,1.0,6.5,9.5,1/1,1.05,3.9,206989,3420647
+2020-10-31,22:00,Hollanda,Eredivisie,Groningen,VVV-Venlo,1,0,2,1,1.3,3.6,5.0,1/1,1.5,1.8,207188,3420648
+2020-10-31,23:00,Hollanda,Eredivisie,Willem II,Vitesse,1,0,1,3,2.25,3.0,2.15,1/2,1.5,1.85,207176,3420655
+2020-10-31,18:30,Portekiz,Premier Lig,Belenenses,Farense,0,0,1,1,2.3,2.65,2.4,X/X,1.85,1.48,207416,3459017
+2020-10-31,21:00,Portekiz,Premier Lig,Rio Ave,Moreirense,1,0,2,0,1.52,3.0,4.0,1/1,1.7,1.6,207435,3459021
+2020-10-31,23:30,Portekiz,Premier Lig,Maritimo,Nacional,0,0,0,0,2.0,2.75,2.7,X/X,1.7,1.6,207261,3485727
+2020-10-31,17:50,Suudi Arabistan,Pro Lig,Al Hilal Riyadh,Damac FC,1,0,2,0,1.08,5.0,9.0,1/1,1.3,2.3,242001,3481568
+2020-10-31,18:15,Suudi Arabistan,Pro Lig,Abha,Al Ettifaq,2,0,3,2,2.5,2.9,2.05,1/1,1.55,1.75,242019,3481569
+2020-10-31,19:50,Suudi Arabistan,Pro Lig,Al Ittihad-Jeddah,Al Ahli Jeddah,2,0,2,0,2.65,3.1,1.85,1/1,1.55,1.75,242020,3481570
+2020-10-31,18:15,Belçika,Pro Lig,Beerschot VA,OH Leuven,2,1,4,2,1.62,3.5,3.0,1/1,1.2,2.65,223774,3437834
+2020-10-31,20:30,Belçika,Pro Lig,Sporting Charleroi,Cercle Brugge,0,0,3,0,1.45,3.4,4.0,X/1,1.4,2.0,223772,3437835
+2020-10-31,22:45,Belçika,Pro Lig,Club Brugge,Mechelen,2,1,2,2,1.15,4.5,6.5,1/X,1.3,2.25,223775,3437831
+2020-10-31,15:30,İngiltere,Championship,Bristol City,Norwich City,1,3,1,3,2.6,2.9,2.0,2/2,1.65,1.67,196035,3461821
+2020-10-31,18:00,İngiltere,Championship,Preston North End,Birmingham,1,1,1,2,1.75,2.75,3.25,X/2,1.9,1.45,195804,3461826
+2020-10-31,18:00,İngiltere,Championship,Middlesbrough,Nottingham Forest,0,0,1,0,2.35,2.5,2.4,X/1,2.1,1.4,195815,3461824
+2020-10-31,18:00,İngiltere,Championship,Wycombe Wanderers,Sheffield Wednesday,1,0,1,0,3.1,2.95,1.75,1/1,1.62,1.67,195864,3461830
+2020-10-31,18:00,İngiltere,Championship,Stoke City,Rotherham United,1,0,1,0,1.6,3.0,3.9,1/1,1.8,1.5,195952,3461828
+2020-10-31,18:00,İngiltere,Championship,Millwall,Huddersfield Town,0,1,0,3,1.6,2.9,3.9,2/2,1.9,1.45,195997,3461825
+2020-10-31,18:00,İngiltere,Championship,Barnsley,Watford,1,0,1,0,2.6,2.7,2.1,1/1,1.9,1.45,196010,3461820
+2020-10-31,18:00,İngiltere,Championship,Queens Park Rangers,Cardiff City,2,0,3,2,2.5,2.75,2.1,1/1,1.7,1.6,196025,3461827
+2020-10-31,18:00,İngiltere,Championship,Bournemouth,Derby County,0,1,1,1,1.5,3.1,4.25,2/X,1.7,1.62,196067,3461819
+2020-10-31,18:00,İngiltere,Championship,Luton Town,Brentford,0,2,0,3,3.75,3.0,1.6,2/2,1.75,1.6,196135,3461823
+2020-10-31,18:00,İngiltere,Championship,Swansea City,Blackburn Rovers,1,0,2,0,2.15,2.9,2.4,1/1,1.6,1.7,196227,3461829
+2020-10-31,18:00,İspanya,2.Lig,Cartagena,Albacete,3,0,3,1,1.95,2.5,3.1,1/1,2.15,1.35,226352,3460396
+2020-10-31,20:15,İspanya,2.Lig,Las Palmas,Real Oviedo,0,2,1,2,2.2,2.35,2.8,2/2,2.25,1.3,226348,3460398
+2020-10-31,16:00,İtalya,Serie B,Cittadella,Monza,1,2,1,2,2.65,2.65,2.1,2/2,1.75,1.55,224976,3468681
+2020-10-31,18:00,İtalya,Serie B,Brescia,Virtus Entella,0,0,2,2,1.85,2.7,3.1,X/X,1.8,1.5,224970,3468679
+2020-10-31,18:00,İtalya,Serie B,Chievo,Cosenza Calcio,1,0,2,0,1.5,3.0,4.25,1/1,1.75,1.6,224971,3468680
+2020-10-31,18:00,İtalya,Serie B,Ascoli,Pordenone Calcio,0,1,0,1,2.6,2.65,2.15,2/2,1.7,1.6,224972,3468678
+2020-10-31,18:00,İtalya,Serie B,Vicenza,Pisa,2,2,4,4,1.85,2.75,3.0,X/X,1.7,1.6,224973,3468683
+2020-10-31,17:00,Fransa,Ligue 2,Paris FC,Caen,1,1,3,1,2.05,2.55,2.85,X/1,2.1,1.4,190852,3424650
+2020-10-31,21:00,Fransa,Ligue 2,Ajaccio,Troyes,0,1,0,4,2.5,2.5,2.3,2/2,2.0,1.4,190841,3424644
+2020-10-31,21:00,Fransa,Ligue 2,Nancy,Chateauroux,0,1,2,1,1.67,2.8,3.6,2/1,1.85,1.5,190879,3424648
+2020-10-31,21:00,Fransa,Ligue 2,Chambly,Dunkerque,0,0,0,1,2.5,2.4,2.4,X/2,2.05,1.4,190889,3424645
+2020-10-31,21:00,Fransa,Ligue 2,Valenciennes,Clermont,1,1,1,3,3.5,2.8,1.7,X/2,1.9,1.45,190900,3424652
+2020-10-31,21:00,Fransa,Ligue 2,Guingamp,Sochaux,0,0,0,0,1.8,2.6,3.4,X/X,2.1,1.35,190912,3424646
+2020-10-31,21:00,Fransa,Ligue 2,Rodez,Auxerre,2,1,2,2,2.8,2.7,2.0,1/X,1.8,1.5,191054,3424651
+2020-10-31,21:00,Fransa,Ligue 2,Le Havre,Pau,1,0,1,0,2.2,2.4,2.75,1/1,2.1,1.35,191059,3424647
+2020-10-31,15:00,Almanya,2. Bundesliga,Braunschweig,Nürnberg,1,2,3,2,2.75,2.95,1.85,2/1,1.5,1.8,224874,3445464
+2020-10-31,15:00,Almanya,2. Bundesliga,Erzgebirge Aue,Holstein Kiel,1,1,1,1,2.8,2.95,1.85,X/X,1.6,1.7,224875,3445460
+2020-10-31,15:00,Almanya,2. Bundesliga,Osnabrück,Sandhausen,2,0,2,1,2.15,2.85,2.4,1/1,1.62,1.7,224876,3445462
+2020-10-31,15:00,Almanya,2. Bundesliga,Paderborn,Jahn Regensburg,1,1,3,1,2.0,3.0,2.45,X/1,1.4,1.95,224877,3445458
+2020-10-31,16:00,Hollanda,Eerste Divisie,Go Ahead Eagles,Excelsior,0,0,0,0,1.8,3.0,2.9,X/X,1.4,1.95,223810,3420994
+2020-10-31,18:30,Hollanda,Eerste Divisie,Roda,Den Bosch,0,0,0,0,1.35,3.75,4.5,X/X,1.35,2.15,223805,3420993
+2020-10-31,18:00,İskoçya,Premiership,Livingston,Motherwell,0,2,0,2,1.9,2.85,2.8,2/2,1.75,1.55,165338,3429663
+2020-10-31,18:00,İskoçya,Premiership,Dundee United,Ross County,1,0,2,1,1.9,2.8,2.8,1/1,1.75,1.55,165361,3429661
+2020-10-31,19:00,Avusturya,Bundesliga,Hartberg,Austria Wien,1,1,2,1,2.8,3.3,1.75,X/1,1.3,2.25,224665,3451805
+2020-10-31,19:00,Avusturya,Bundesliga,Salzburg,WSG Tirol,2,0,5,0,1.0,6.25,9.0,1/1,1.05,3.6,224668,3451803
+2020-10-31,19:00,Avusturya,Bundesliga,St. Polten,Ried,2,0,4,0,1.67,3.4,2.95,1/1,1.3,2.3,224669,3451807
+2020-10-31,18:00,Danimarka,Süperlig,FC Nordsjaelland,Midtjylland,2,1,4,1,2.55,3.2,1.9,1/1,1.3,2.15,226165,3443146
+2020-10-31,16:00,Yunanistan,Süper Lig,Olympiakos,Apollon Smirnis,0,0,2,0,1.08,4.75,10.0,X/1,1.4,2.1,248916,3482234
+2020-10-31,18:15,Yunanistan,Süper Lig,Volos NFC,AE Larissa,0,0,1,1,1.95,2.5,3.1,X/X,2.1,1.35,248913,3482236
+2020-10-31,18:15,Yunanistan,Süper Lig,Atromitos,PAS Giannina,0,1,0,2,1.8,2.65,3.3,2/2,1.95,1.4,248919,3482235
+2020-10-31,20:30,Yunanistan,Süper Lig,Lamia,Panathinaikos,0,1,0,2,4.0,2.5,1.7,2/2,2.35,1.3,248915,3482237
+2020-10-31,20:00,İskoçya,FA Cup Yarı Final,Hearts,Hibernian,0,0,1,1,2.55,2.85,2.05,X/X,1.7,1.6,232437,3383684
+2020-10-31,17:00,Finlandiya,Veikkausliiga,TPS Turku,SJK Seinajoki,0,0,1,0,2.4,2.9,2.15,X/1,1.65,1.67,261525,3411276
+2020-10-31,03:15,Arjantin,Premier Lig Grup 4,Talleres Cordoba,Newells Old Boys,0,0,3,1,2.55,2.7,2.1,X/1,2.0,1.4,263583,3484694
+2020-10-31,20:00,Arjantin,Premier Lig Grup 5,Atletico Aldosivi,Estudiantes,0,0,0,0,2.85,2.65,1.95,X/X,2.05,1.4,263581,3484706
+2020-10-31,01:00,Arjantin,Premier Lig Grup 6,Gimnasia La Plata,Patronato,1,0,3,0,1.7,2.8,3.5,1/1,1.95,1.4,263585,3484718
+2020-10-31,22:15,Arjantin,Premier Lig Grup 6,Velez Sarsfield,Huracan,0,1,1,1,1.55,2.85,4.25,2/X,2.1,1.35,263586,3484719
+2020-10-31,14:00,Rusya,Premier Lig,Rubin Kazan,Arsenal Tula,2,0,3,1,1.45,3.25,4.25,1/1,1.65,1.65,178172,3428986
+2020-10-31,16:30,Rusya,Premier Lig,Spartak Moskova,Rostov,0,1,0,1,1.6,3.0,3.75,2/2,1.7,1.6,178072,3428982
+2020-10-31,16:30,Rusya,Premier Lig,FC Akhmat Grozny,Krasnodar,0,0,2,0,2.05,2.95,2.45,X/1,1.6,1.7,178150,3428983
+2020-10-31,19:00,Rusya,Premier Lig,FC Sochi,Lokomotiv Moscow,2,0,2,1,2.1,2.65,2.65,1/1,1.9,1.45,178104,3428985
+2020-10-31,20:00,Norveç,Eliteserien,Odds BK,Sarpsborg 08,0,0,1,1,1.6,3.2,3.4,X/X,1.5,1.85,235737,3482322
+2020-10-31,22:30,Norveç,Eliteserien,Haugesund,Aalesund,0,0,0,1,1.35,3.6,4.6,X/2,1.5,1.9,235748,3482323
+2020-10-31,15:00,Ukrayna,Premier Lig,Kolos Kovalivka,Olimpik Donetsk,0,1,1,2,2.0,2.85,2.65,2/2,1.7,1.62,225142,3448727
+2020-10-31,18:00,Ukrayna,Premier Lig,Oleksandria,Desna,0,1,2,2,2.5,2.8,2.1,2/X,1.7,1.62,225145,3448726
+2020-10-31,20:30,Ukrayna,Premier Lig,Dnipro-1,Dynamo Kiev,1,2,1,2,4.25,3.5,1.4,2/2,1.45,1.95,225144,3448725
+2020-10-31,13:30,Romanya,1.Lig,Academica Clinceni,Sepsi,2,0,2,0,3.3,2.75,1.75,1/1,1.9,1.45,225061,3449346
+2020-10-31,20:15,Romanya,1.Lig,Botosani,UTA Arad,2,1,2,3,1.55,2.95,4.0,1/2,1.8,1.5,225057,3449351
+2020-10-31,22:45,Romanya,1.Lig,Hermannstadt,Universitatea Craiova,0,1,0,1,3.0,2.85,1.8,2/2,1.75,1.6,225056,3449347
+2020-10-31,15:00,Sırbistan,Süper Lig,Indija,Metalac GM,0,0,0,1,1.85,2.8,2.95,X/2,1.85,1.48,225100,3428237
+2020-10-31,17:00,Sırbistan,Süper Lig,Vozdovac,Backa Topola,1,0,2,0,2.65,3.2,1.85,1/1,1.45,1.9,225095,3428231
+2020-10-31,17:00,Sırbistan,Süper Lig,Cukaricki Stankom,Novi Pazar,1,0,4,0,1.15,4.4,7.0,1/1,1.38,2.05,225097,3428230
+2020-10-31,17:00,Sırbistan,Süper Lig,Rad Beograd,FK Zlatibor,0,1,0,2,1.75,2.85,3.2,2/2,1.75,1.55,225104,3428239
+2020-10-31,19:00,Sırbistan,Süper Lig,FK Partizan,Macva Sabac,0,0,2,0,1.05,5.5,10.0,X/1,1.25,2.45,225102,3428234
+2020-10-31,10:30,Çin Halk Cumhuriyeti,Süper Lig 9.luk-12.lik Play Off,Tianjin Teda,Dalian Pro,0,2,1,2,3.75,3.25,1.52,2/2,1.48,1.85,259673,3484497
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Kardemir Karabükspor,Etimesgut Spor,0,0,0,0,7.5,4.0,1.12,X/X,1.45,1.85,216101,3457551
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Başkent Şafak FK,Kırklarelispor,0,0,1,0,3.1,2.85,1.7,X/1,1.75,1.5,216107,3457544
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Pendikspor,Tarsus İdman Yurdu,1,0,1,0,1.95,2.9,2.5,1/1,1.55,1.7,216197,3457546
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Serik Spor,GMG Kastamonuspor,1,0,1,1,1.35,3.3,4.6,1/X,1.55,1.7,216236,3457552
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Sivas 4 Eylül FAŞ,Turgutluspor,1,0,4,0,4.25,3.25,1.4,1/1,1.62,1.65,216299,3457545
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Elazığspor,Eyüpspor,2,0,2,3,4.5,3.3,1.35,1/2,1.6,1.67,216305,3457549
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Bayburt Özel İdare Spor,1922 Konyaspor,0,1,0,2,1.75,2.95,2.8,2/2,1.8,1.5,216325,3457553
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Kırşehir Futbol SK,Van Spor FK,1,0,1,0,1.7,2.85,3.0,1/1,1.75,1.5,216352,3457547
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Bodrum FK,Pazarspor,0,1,1,2,2.0,3.0,2.4,2/2,1.55,1.75,216366,3457550
+2020-10-31,13:00,Türkiye,2.Lig Kırmızı Grup,Karacabey Belediye Spor,Sakaryaspor,0,3,0,3,1.8,2.75,2.85,2/2,1.75,1.5,216376,3457548
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Sarıyer,Amed SK,0,0,2,0,1.8,3.2,2.6,X/1,1.62,1.65,215781,3457201
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Hacettepe Spor,1461 Trabzon FK,0,1,0,3,4.25,3.2,1.4,2/2,1.62,1.65,215835,3457200
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Manisa FK,Sancaktepe FK,1,0,2,0,1.45,3.3,3.6,1/1,1.5,1.8,215848,3457198
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Çorum FK,Ankara Demirspor,1,3,2,3,1.7,3.1,2.8,2/2,1.6,1.67,216025,3457195
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Zonguldakspor FK,Erzincanspor,0,0,0,0,2.65,3.0,1.8,X/X,1.75,1.5,216057,3457199
+2020-10-31,13:00,Türkiye,2.Lig Beyaz Grup,Uşak Spor A.Ş.,Şanlıurfaspor,2,0,2,1,1.05,5.0,8.5,1/1,1.2,2.4,216060,3457197
+2020-10-31,19:00,Türkiye,2.Lig Beyaz Grup,Afyonspor Kulübü,Niğde Anadolu FK,1,1,2,1,1.7,3.3,2.75,X/1,1.55,1.75,215896,3457202
+2020-10-31,13:00,Türkiye,3.Lig 3.Grup,Esenler Erokspor,Osmaniyespor FK,1,0,2,1,1.3,3.6,5.0,1/1,1.45,1.8,216921,3458423
+2020-10-31,13:00,Türkiye,3.Lig 4.Grup,Kelkit Hürriyet SK,Silivrispor,1,0,2,0,1.67,2.95,3.0,1/1,1.67,1.6,217606,3458693
+2020-10-31,13:00,Türkiye,3.Lig 4.Grup,Modafen,Muğlaspor,0,0,1,2,1.1,4.5,8.25,X/2,1.25,2.3,217666,3458694
+2020-10-31,13:00,Türkiye,3.Lig 4.Grup,Alanya 1221 FSK,Bursa Yıldırımspor,2,1,3,2,2.55,3.0,1.9,1/1,1.55,1.7,217702,3458698
+2020-10-31,13:00,Türkiye,3.Lig 4.Grup,Sultanbeyli Bld.,Siirt İl Özel İdare,0,0,0,1,2.1,2.8,2.4,X/2,1.67,1.6,217719,3458699
+2020-10-31,13:00,Türkiye,3.Lig 4.Grup,52 Orduspor FK,Bayrampaşa,0,0,0,0,1.8,3.1,2.55,X/X,1.6,1.67,217750,3458692
+2020-10-31,07:00,Japonya,J1 Lig,Vegalta Sendai,Sanfrecce Hiroshima,0,0,0,0,3.6,3.3,1.5,X/X,1.5,1.85,195365,3415534
+2020-10-31,08:00,Japonya,J1 Lig,Oita Trinita,Urawa Red Diamonds,0,0,0,0,2.5,2.85,2.1,X/X,1.75,1.6,195393,3415542
+2020-10-31,09:00,Japonya,J1 Lig,Shonan Bellmare,Yokohama FC,0,0,1,0,2.3,2.85,2.25,X/1,1.7,1.6,195367,3415539
+2020-10-31,10:00,Japonya,J1 Lig,Kashiwa Reysol,Shimizu S-Pulse,0,0,0,0,1.45,3.6,3.6,X/X,1.2,2.5,195428,3485741
+2020-10-31,11:00,Japonya,J1 Lig,Kashima Antlers,Nagoya Grampus,0,1,0,2,1.75,3.0,3.0,2/2,1.67,1.62,195494,3415535
+2020-10-31,12:00,Japonya,J1 Lig,Kawasaki Frontale,FC Tokyo,1,0,2,1,1.5,3.3,3.6,1/1,1.4,2.0,252204,3415537
+2020-10-31,13:00,Japonya,J1 Lig,Gamba Osaka,Consadole Sapporo,1,1,2,1,2.05,3.2,2.3,X/1,1.4,2.05,195465,3415540
+2020-10-31,22:30,ABD,MLS,FC Dallas,Houston Dynamo,2,0,3,0,1.7,3.3,2.9,1/1,1.3,2.3,228924,3478124
+2020-10-31,18:00,İrlanda,FAI Kupası Çeyrek Final,Athlone Town,Shelbourne,2,1,4,1,6.25,4.25,1.2,1/1,1.35,2.15,258118,3481318
+2020-10-31,09:00,Güney Kore,K Lig 1 Küme Düşme Turu,Gangwon,Suwon Bluewings,0,2,1,2,2.5,2.95,2.05,2/2,1.55,1.75,226331,3470129
+2020-10-31,09:00,Güney Kore,K Lig 1 Küme Düşme Turu,Seongnam,Busan I Park,0,1,2,1,1.95,2.65,2.9,2/1,1.95,1.45,226338,3470130
+2020-10-31,09:00,Güney Kore,K Lig 1 Küme Düşme Turu,FC Seoul,Incheon United,0,1,0,1,2.6,2.8,2.05,2/2,1.75,1.55,226339,3470128
+2020-10-31,23:00,Brezilya,Serie A,Botafogo,Ceara,2,1,2,2,2.0,2.8,2.65,1/X,1.7,1.6,184169,3436954
+2020-10-31,19:00,Polonya,Kupa Son 32 Turu,Pogon Siedlce,Radomiak Radom,0,0,0,1,3.1,3.1,1.7,X/2,1.4,2.0,225042,3473548
+2020-10-31,04:30,Meksika,Liga MX Apertura,Necaxa,Toluca,1,1,3,2,2.05,2.9,2.5,X/1,1.5,1.8,177610,3420147
+2020-10-31,06:06,Meksika,Liga MX Apertura,Tijuana,Pachuca,0,1,0,2,2.3,2.75,2.3,2/2,1.75,1.55,177623,3420148
+2020-10-31,06:30,Meksika,Liga MX Apertura,FC Juarez,Queretaro,0,0,1,0,2.2,2.8,2.35,X/1,1.7,1.6,177624,3420149
+2020-10-31,13:00,Azerbaycan,Premier Lig,Qabala,Sabah,1,0,2,1,2.15,2.7,2.55,1/1,1.9,1.45,239887,3470606
+2020-10-31,15:00,Azerbaycan,Premier Lig,Zira,Sabail,0,0,0,0,1.65,3.0,3.4,X/X,1.7,1.62,239881,3470607
+2020-10-31,23:30,Kolombiya,Primera A Apertura,Jaguares De Cordoba,Envigado,0,0,0,0,1.95,2.45,3.2,X/X,2.2,1.3,226142,3357839
+2020-10-31,10:00,Çin Halk Cumhuriyeti,1.Lig Yükselme Turu,Taizhou Yuanda,Kunshan FC,0,1,0,2,2.05,2.65,2.75,2/2,1.95,1.4,264618,3484390
+2020-10-31,14:35,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup E,Guizhou Hengfeng,Beijing Sport University,0,1,2,1,1.75,3.0,3.1,2/1,1.65,1.67,263643,3485735
+2020-10-31,13:00,Çin Halk Cumhuriyeti,1.Lig Küme Düşme Turu Grup F,Suzhou Dongwu,Jiangxi Beidamen,0,1,2,1,2.25,2.65,2.45,2/1,1.9,1.45,263634,3484420
+2020-10-31,16:00,İngiltere,1.Lig,Gillingham,Sunderland,0,0,0,2,3.9,3.0,1.55,X/2,1.7,1.62,224760,3462387
+2020-10-31,18:00,İngiltere,1.Lig,Swindon Town,Hull City,1,1,2,1,3.1,3.1,1.7,X/1,1.55,1.75,224756,3462393
+2020-10-31,18:00,İngiltere,1.Lig,Rochdale,Bristol Rovers,1,1,1,1,2.3,2.8,2.3,X/X,1.67,1.65,224757,3462392
+2020-10-31,18:00,İngiltere,1.Lig,Peterborough United,Shrewsbury,2,1,5,1,1.55,3.0,3.9,1/1,1.75,1.55,224758,3462390
+2020-10-31,18:00,İngiltere,1.Lig,Portsmouth,Charlton Athletic,0,1,0,2,1.55,3.1,3.75,2/2,1.7,1.6,224759,3462391
+2020-10-31,18:00,İngiltere,1.Lig,Doncaster Rovers,Lincoln City,1,0,1,0,2.2,2.8,2.4,1/1,1.65,1.67,224762,3462385
+2020-10-31,18:00,İngiltere,1.Lig,Milton Keynes Dons,AFC Wimbledon,1,1,1,1,1.67,2.95,3.4,X/X,1.7,1.6,224763,3462389
+2020-10-31,18:00,İngiltere,1.Lig,Burton Albion,Blackpool,0,1,1,2,2.4,2.85,2.15,2/2,1.62,1.67,224764,3462384
+2020-10-31,18:00,İngiltere,1.Lig,Fleetwood Town,Oxford United,1,0,2,0,2.1,2.8,2.5,1/1,1.67,1.65,224765,3462386
+2020-10-31,18:00,İngiltere,1.Lig,Ipswich Town,Crewe Alexandra,0,0,1,0,1.9,2.9,2.7,X/1,1.67,1.65,224766,3462388
+2020-10-31,18:00,İngiltere,1.Lig,Wigan Athletic,Northampton Town,0,2,2,3,2.4,2.8,2.15,2/2,1.65,1.67,224767,3462394
+2020-10-31,14:00,Portekiz,2.Lig,Sporting Covilha,Porto II,3,0,4,0,2.0,2.85,2.65,1/1,1.67,1.65,226303,3459347
+2020-10-31,18:00,Portekiz,2.Lig,Academica,UD Oliveirense,2,0,3,0,1.62,2.95,3.6,1/1,1.8,1.5,226305,3459339
+2020-10-31,20:30,Portekiz,2.Lig,Chaves,Vilafranquense,0,0,0,0,1.4,3.4,4.75,X/X,1.62,1.7,226304,3459345
+2020-10-31,18:00,Norveç,2.Lig 2.Aşama Grup 1,Alta,Skeid,0,0,0,1,2.15,3.0,2.3,X/2,1.4,2.05,255892,3480209
+2020-10-31,16:00,Norveç,2.Lig 2.Aşama Grup 2,Sotra SK,Vard Haugesund,1,2,2,3,2.65,3.1,1.85,2/2,1.4,1.95,255899,3480228
+2020-10-31,20:00,Norveç,2.Lig 2.Aşama Grup 2,Arendal,Flekkeroy,1,0,3,0,1.6,3.2,3.4,1/1,1.5,1.85,255912,3480229
+2020-10-31,16:00,Almanya,3. Lig,Dynamo Dresden,Meppen,1,0,3,0,1.62,3.2,3.3,1/1,1.45,1.9,224869,3466498
+2020-10-31,16:00,Almanya,3. Lig,1860 München,MSV Duisburg,0,0,0,2,1.4,3.5,4.25,X/2,1.45,1.9,224870,3466503
+2020-10-31,16:00,Almanya,3. Lig,Uerdingen,Saarbrücken,0,0,1,0,2.2,2.85,2.35,X/1,1.55,1.75,224871,3466501
+2020-10-31,16:00,Almanya,3. Lig,Waldhof Mannheim,Magdeburg,2,2,5,2,1.6,3.3,3.3,X/1,1.4,2.0,224872,3466499
+2020-10-31,18:30,İtalya,Serie C Grup B,Arezzo,Triestina,1,2,2,2,2.6,2.8,2.05,2/X,1.7,1.6,226271,3469403
+2020-10-31,22:30,İtalya,Serie C Grup C,Paganese,Teramo,0,1,1,2,3.1,2.75,1.8,2/2,1.95,1.45,226279,3469718
+2020-10-31,15:00,İsveç,Superettan,Degerfors,Akropolis IF,3,1,3,2,1.12,4.75,7.0,1/1,1.25,2.45,165651,3416017
+2020-10-31,19:30,İsveç,Superettan,GIF Sundsvall,Örgryte,2,1,4,1,1.9,3.0,2.65,1/1,1.5,1.85,165586,3416012
+2020-10-31,19:30,İsveç,Superettan,Östers,Halmstad,0,1,0,3,2.95,2.9,1.8,2/2,1.62,1.7,165621,3416018
+2020-10-31,15:00,Danimarka,1.Lig,Esbjerg,FC Fredericia,2,0,3,1,1.95,3.1,2.5,1/1,1.4,2.0,226175,3443295
+2020-10-31,17:00,Danimarka,1.Lig,Hobro IK,Fremad Amager,0,2,0,4,2.3,3.1,2.1,2/2,1.4,2.05,226174,3443294
+2020-10-31,17:00,Finlandiya,Ykkösliiga,EIF,Oulu,0,2,1,2,2.65,3.0,1.95,2/2,1.5,1.8,224846,3411432
+2020-10-31,17:00,Finlandiya,Ykkösliiga,KTP Kotka,AC Kajaani,1,2,1,4,1.15,4.75,6.0,2/2,1.18,2.75,224847,3411427
+2020-10-31,17:00,Finlandiya,Ykkösliiga,SJK Akatemia,MyPa,1,0,2,0,1.18,4.75,5.75,1/1,1.12,3.0,224848,3411431
+2020-10-31,17:00,Finlandiya,Ykkösliiga,Gnistan,KPV Kokkola,2,0,5,0,2.15,3.2,2.2,1/1,1.3,2.3,224849,3411430
+2020-10-31,17:00,Finlandiya,Ykkösliiga,Musan Salama,Jaro,1,1,3,1,4.0,4.0,1.35,X/1,1.2,2.6,224850,3411429
+2020-10-31,17:00,Finlandiya,Ykkösliiga,Mikkeli,VPS,1,1,2,2,2.45,3.1,2.0,X/X,1.4,2.05,224851,3411428
+2020-10-31,17:00,Hırvatistan,1.HNL,Slaven Belupo,Osijek,0,0,0,1,3.3,2.85,1.7,X/2,1.85,1.5,190635,3444837
+2020-10-31,19:05,Hırvatistan,1.HNL,Istra 1961,Hajduk Split,0,0,1,0,3.9,3.2,1.5,X/1,1.6,1.7,190644,3444838
+2020-10-31,20:15,Galler,Premier Lig 1.Aşama,Haverfordwest County,Bala Town,0,0,1,1,4.75,3.9,1.3,X/X,1.3,2.15,264761,3459885
+2020-10-31,18:00,Kuzey İrlanda,Premiership,Coleraine FC,Glentoran FC,2,0,2,1,2.25,2.85,2.25,1/1,1.6,1.75,227785,3472734
+2020-10-31,18:00,Kuzey İrlanda,Premiership,Larne FC,Ballymena United,0,0,2,0,1.6,3.25,3.5,X/1,1.5,1.85,227789,3472736
+2020-10-31,18:00,Kuzey İrlanda,Premiership,Glenavon FC,Dungannon Swifts,0,0,0,0,1.55,3.4,3.4,X/X,1.3,2.25,227795,3472735
+2020-10-31,18:00,Kuzey İrlanda,Premiership,Cliftonville,Carrick Rangers,0,0,3,0,1.3,3.6,5.5,X/1,1.55,1.75,227799,3472733
+2020-10-31,18:00,Kuzey İrlanda,Premiership,Warrenpoint Town,Portadown FC,0,1,1,1,1.75,3.2,2.9,2/X,1.4,2.0,227801,3472738
+2020-10-31,22:45,Belçika,Challenger Pro Lig,Westerlo,Union Saint-Gilloise,1,4,1,4,2.5,3.0,2.0,2/2,1.6,1.7,223781,3469967
+2020-10-31,16:00,Mısır,Premier Lig,Smouha,ZED,2,0,2,0,1.3,3.6,4.75,1/1,1.5,1.85,261523,3323932
+2020-10-31,18:30,Mısır,Premier Lig,Pyramids,Al Mokawloon,1,2,2,2,1.95,2.75,2.8,2/X,1.75,1.55,261520,3323936
+2020-10-31,21:00,Mısır,Premier Lig,El Geish,Al Ahly,0,3,0,3,4.75,3.1,1.4,2/2,1.85,1.5,261522,3323933
+2020-10-31,16:45,Macaristan,NB I,Puskas FC,Zalaegerszegi TE,1,1,1,2,1.62,3.3,3.1,X/2,1.4,2.0,224937,3435184
+2020-10-31,19:00,Macaristan,NB I,Budapest Honved,Mezokövesd-Zsory,0,0,1,1,2.2,2.75,2.45,X/X,1.8,1.5,224936,3435189
+2020-10-31,21:30,Macaristan,NB I,MOL Fehervar,Ferencvaros,0,1,1,1,2.1,2.75,2.55,2/X,1.7,1.62,224933,3435186
+2020-10-31,19:00,Slovakya,Süper Lig,Spartak Trnava,Zemplin Michalovce,0,0,1,2,1.4,3.5,4.5,X/2,1.5,1.8,225110,3430608
+2020-10-31,19:00,Slovakya,Süper Lig,Zilina,Senica,2,1,3,1,1.55,3.6,3.3,1/1,1.2,2.55,225112,3430611
+2020-10-31,19:00,Slovakya,Süper Lig,Pohronie,Zlate Moravce,1,1,2,2,1.95,2.8,2.7,X/X,1.75,1.55,225115,3430609
+2020-10-31,18:00,Litvanya,A Ligi,FK Panevezys,Banga Gargzdai,1,1,1,1,1.45,3.5,3.9,X/X,1.4,2.0,224988,3423458
+2020-10-31,18:00,Litvanya,A Ligi,Kauno Zalgiris,FK Riteriai,0,0,1,0,1.5,3.3,3.6,X/1,1.4,1.95,224992,3423460
+2020-10-31,13:00,Belarus,Premier Lig,Slavia Mozyr,Dinamo Brest,0,0,1,1,5.0,4.0,1.25,X/X,1.3,2.35,261488,3415822
+2020-10-31,15:00,Belarus,Premier Lig,Belshina,Shakhtyor Soligorsk,0,0,1,5,8.5,4.5,1.12,X/2,1.4,1.95,261473,3464013
+2020-10-31,17:00,Ürdün,Premier Lig,Al Ramtha,Al Sareeh,2,0,3,1,1.65,3.1,3.3,1/1,1.65,1.67,257403,3379000
+2020-10-31,19:30,Ürdün,Premier Lig,Al Wihdat,Al Faisaly,1,0,2,0,1.95,2.65,3.0,1/1,1.95,1.4,257405,3378998
+2020-10-31,16:00,İngiltere,2.Lig,Exeter City,Carlisle United,0,0,1,0,2.0,2.8,2.6,X/1,1.7,1.62,224776,3462939
+2020-10-31,18:00,İngiltere,2.Lig,Cheltenham Town,Forest Green Rovers,1,0,2,1,2.35,2.7,2.3,1/1,1.85,1.5,224768,3462937
+2020-10-31,18:00,İngiltere,2.Lig,Tranmere Rovers,Morecambe,0,0,0,1,1.85,2.75,3.0,X/2,1.9,1.45,224769,3462946
+2020-10-31,18:00,İngiltere,2.Lig,Newport County,Harrogate Town,1,1,2,1,1.9,2.75,2.9,X/1,1.85,1.5,224770,3462942
+2020-10-31,18:00,İngiltere,2.Lig,Barrow,Bradford City,1,0,1,0,2.3,2.75,2.3,1/1,1.67,1.65,224771,3462936
+2020-10-31,18:00,İngiltere,2.Lig,Mansfield Town,Walsall,1,0,1,1,2.15,2.75,2.45,1/X,1.75,1.6,224772,3462941
+2020-10-31,18:00,İngiltere,2.Lig,Salford City,Oldham Athletic,1,0,2,0,1.55,3.25,3.5,1/1,1.5,1.8,224773,3462943
+2020-10-31,18:00,İngiltere,2.Lig,Leyton Orient,Bolton Wanderers,3,0,4,0,1.9,2.85,2.85,1/1,1.67,1.62,224774,3462940
+2020-10-31,18:00,İngiltere,2.Lig,Stevenage,Grimsby Town,0,0,0,0,2.05,2.7,2.65,X/X,1.85,1.5,224775,3462945
+2020-10-31,18:00,İngiltere,2.Lig,Southend United,Port Vale,0,0,0,2,4.0,3.0,1.5,X/2,1.85,1.5,224778,3462944
+2020-10-31,18:00,İngiltere,2.Lig,Crawley Town,Cambridge United,1,1,2,1,2.4,2.8,2.2,X/1,1.67,1.62,224779,3462938
+2020-10-31,19:30,İsviçre,Challenge Lig,Chiasso,Wil 1900,0,0,1,1,2.8,3.3,1.75,X/X,1.4,2.05,225123,3459708
+2020-10-31,21:00,İsviçre,Challenge Lig,FC Schaffhausen,Kriens,1,0,3,1,1.95,3.2,2.5,1/1,1.35,2.1,225122,3459709
+2020-10-31,17:00,Şili,Premier Lig,Colo Colo,Deportes Iquique,0,2,0,2,1.5,3.2,3.75,2/2,1.55,1.75,261511,3483960
+2020-10-31,19:30,Şili,Premier Lig,Huachipato,O Higgins,0,0,2,0,2.05,2.8,2.6,X/1,1.7,1.6,261514,3483959
+2020-10-31,22:00,Şili,Premier Lig,Curico Unido,Palestino,0,0,1,0,2.6,2.75,2.05,X/1,1.8,1.5,261513,3483955
+2020-10-31,18:00,İrlanda,1.Lig Yükselme Play Off Yarı Final,Bray Wanderers,Galway United,0,0,0,1,1.85,2.95,2.85,X/2,1.75,1.6,265397,3485726
+2020-10-31,18:00,İrlanda,1.Lig Yükselme Play Off Yarı Final,Univ College Dublin,Longford Town,1,0,1,1,1.9,3.3,2.5,1/X,1.35,2.15,265398,3485725
+2020-10-31,18:00,İskoçya,Championship,Inverness CT,Arbroath,0,1,3,1,1.85,3.0,2.8,2/1,1.62,1.7,225080,3429799
+2020-10-31,18:00,İskoçya,Championship,Dunfermline Athletic,Queen Of The South,2,0,3,2,1.5,3.25,3.9,1/1,1.5,1.8,225082,3429798
+2020-10-31,18:00,İskoçya,Championship,Greenock Morton,Ayr United,0,1,3,2,2.0,2.9,2.55,2/1,1.55,1.75,225083,3429800
+2020-10-31,18:00,İskoçya,Championship,Dundee FC,Raith Rovers,1,0,1,1,1.67,3.1,3.1,1/X,1.5,1.85,225084,3429797
+2020-10-31,14:00,Avusturya,1.Lig,Blau-Weiss Linz,Rapid Wien II,2,0,3,1,1.6,3.3,3.4,1/1,1.4,2.0,223765,3464141
+2020-10-31,16:30,Avusturya,1.Lig,Austria Klagenfurt,Amstetten,1,0,3,0,1.4,3.6,3.75,1/1,1.25,2.4,224686,3464144
+2020-10-31,01:15,Brezilya,Serie B,Vitoria,Gremio Esportivo Brasil,0,0,0,0,1.45,3.0,4.6,X/X,1.85,1.5,145174,3437483
+2020-10-31,03:30,Brezilya,Serie B,Cruzeiro,Parana,2,0,2,0,1.7,2.6,3.75,1/1,2.2,1.3,145177,3437476
+2020-10-31,22:30,Brezilya,Serie B,Oeste,Sampaio Correa FC,0,2,0,3,3.2,2.7,1.8,2/2,1.85,1.5,145180,3437480
+2020-10-31,22:30,Brezilya,Serie B,Confiança,Chapecoense,0,1,0,2,2.4,2.45,2.5,2/2,2.4,1.25,145182,3437484
+2020-10-31,02:00,Paraguay,Profesyonel Lig Clausura,Nacional Asuncion,12 de Octubre,0,1,1,1,2.0,2.85,2.6,2/X,1.55,1.75,263869,3485313
+2020-10-31,13:50,Singapur,Premier Lig,Tampines Rovers,Albirex Niigata S,1,0,2,0,1.9,3.1,2.65,1/1,1.45,1.9,261593,3371256
+2020-10-31,07:30,Güney Kore,K Lig 2,Suwon City,Gyeongnam FC,1,0,2,1,1.85,3.0,2.7,1/1,1.5,1.85,111726,3481267
+2020-10-31,10:00,Güney Kore,K Lig 2,Bucheon 1995,Asan Mugunghwa,0,0,0,0,2.1,2.8,2.5,X/X,1.75,1.55,111732,3481268
+2020-10-31,18:00,İngiltere,Ulusal Lig,Dover Athletic,Altrincham,0,1,0,1,2.5,2.85,2.1,2/2,1.67,1.62,210748,3463454
+2020-10-31,18:00,İngiltere,Ulusal Lig,Stockport County,Weymouth,1,0,1,2,1.2,3.75,6.75,1/2,1.6,1.7,210749,3463460
+2020-10-31,18:00,İngiltere,Ulusal Lig,Maidenhead United,Solihull Moors,0,0,3,1,3.3,3.0,1.67,X/1,1.6,1.75,210752,3463459
+2020-10-31,18:00,İngiltere,Ulusal Lig,Yeovil,Chesterfield,0,0,0,1,1.8,3.2,2.8,X/2,1.45,1.95,210753,3463462
+2020-10-31,18:00,İngiltere,Ulusal Lig,Bromley,Eastleigh,0,0,1,2,2.15,3.0,2.3,X/2,1.5,1.85,210754,3463453
+2020-10-31,18:00,İngiltere,Ulusal Lig,Kings Lynn Town,Woking,1,2,3,2,2.55,3.0,1.95,2/1,1.5,1.85,210759,3463457
+2020-10-31,20:20,İngiltere,Ulusal Lig,Hartlepool United,Torquay United,0,3,0,5,1.9,3.0,2.7,2/2,1.5,1.85,210750,3463456
+2020-10-31,16:00,Almanya,Bölgesel Lig Batı,Rödinghausen,Sportfreunde Lotte,1,1,4,2,1.35,3.6,4.4,X/1,1.4,2.05,224913,3446306
+2020-10-31,16:00,Almanya,Bölgesel Lig Batı,Lippstadt 08,Wegberg-Beeck,1,0,1,2,1.95,2.85,2.7,1/2,1.7,1.62,224914,3446302
+2020-10-31,16:00,Almanya,Bölgesel Lig Batı,Bergisch Gladbach,Köln II,0,0,2,2,3.0,3.1,1.7,X/X,1.45,1.9,224918,3446305
+2020-10-31,16:00,Almanya,Bölgesel Lig Batı,Fortuna Köln,Borussia Dortmund II,0,2,1,2,2.3,2.85,2.25,2/2,1.6,1.7,224919,3446300
+2020-10-31,16:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Oberhausen,Wiedenbrück,0,1,3,3,1.85,3.1,2.65,2/X,1.4,2.0,224920,3446308
+2020-10-31,17:30,Almanya,Bölgesel Lig Batı,Schalke 04 II,Rot-Weiss Essen,0,0,1,1,3.6,3.1,1.55,X/X,1.67,1.62,224917,3446307
+2020-10-31,16:00,Almanya,Bölgesel Lig Bayern,Viktoria Aschaffenburg,Schalding-Heining,1,1,2,1,1.85,3.1,2.7,X/1,1.35,2.15,224880,3485723
+2020-10-31,16:00,Almanya,Bölgesel Lig Bayern,Nürnberg II,Aubstadt,1,1,6,3,1.5,3.4,3.6,X/1,1.3,2.15,224885,3482433
+2020-10-31,16:00,Almanya,Bölgesel Lig Bayern,Illertissen,Greuther Fürth II,1,1,2,1,1.95,3.1,2.5,X/1,1.4,2.0,224889,3482434
+2020-10-31,16:00,Almanya,Bölgesel Lig Bayern,Bayreuth,Eichstatt,0,1,2,1,1.4,3.5,4.0,2/1,1.4,2.0,224892,3485722
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,Mainz 05 II,Homburg,1,0,1,1,2.5,3.1,1.95,1/X,1.4,2.05,224923,3445849
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,Aalen,Elversberg,0,1,2,2,4.5,3.6,1.35,2/X,1.4,2.0,224924,3445850
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,FSV Frankfurt,Pirmasens,1,0,3,0,1.8,3.1,2.75,1/1,1.6,1.75,224925,3445852
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,Astoria Walldorf,TuS RW Koblenz,0,0,2,0,1.45,3.6,3.75,X/1,1.3,2.3,224926,3445851
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,Bahlinger SC,Hessen Kassel,3,2,5,4,2.2,3.25,2.1,1/1,1.3,2.2,224927,3445848
+2020-10-31,16:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,Ulm 1846,0,0,1,1,2.0,2.95,2.55,X/X,1.5,1.8,224928,3445854
+2020-10-31,15:30,Almanya,Bölgesel Lig Kuzey Doğu,Lichtenberg,Hertha Berlin II,1,0,1,1,2.5,3.0,2.0,1/X,1.45,1.9,226210,3444536
+2020-10-31,00:00,Guatemala,Ulusal Lig Apertura,Sacachispas,Municipal,1,0,1,3,2.8,2.9,1.9,1/2,1.7,1.6,226228,3455890
+2020-10-31,20:00,Guatemala,Ulusal Lig Apertura,CSD Comunicaciones,Malacateco,0,0,0,0,1.4,3.25,4.6,X/X,1.7,1.62,226230,3455860
+2020-10-31,22:05,Guatemala,Ulusal Lig Apertura,Iztapa,Santa Lucia,1,1,1,1,1.45,3.25,4.25,X/X,1.67,1.65,226232,3455858
+2020-10-31,11:30,Avustralya,NPL Güney Avustralya,Campbelltown City,Modbury Jets,1,1,2,1,1.1,5.25,7.5,X/1,1.12,3.0,224659,3363300
+2020-10-31,11:30,Avustralya,NPL Güney Avustralya,Adelaide Raiders,Croydon Kings,2,0,2,0,2.2,3.2,2.1,1/1,1.3,2.25,224660,3363303
+2020-10-31,11:30,Avustralya,NPL Güney Avustralya,Adelaide Comets,Adelaide City,1,1,1,1,1.45,3.6,3.75,X/X,1.3,2.25,224661,3363299
+2020-10-31,11:30,Avustralya,NPL Güney Avustralya,Para Hills Knights,Cumberland United,0,0,0,1,2.85,3.5,1.67,X/2,1.32,2.25,224662,3363301
+2020-10-31,11:30,Avustralya,NPL Güney Avustralya,Adelaide Blue Eagles,NE MetroStars,1,1,2,1,3.5,3.6,1.48,X/1,1.35,2.1,224664,3363298
+2020-10-31,03:00,Ekvador,Pro Lig,Deportivo Cuenca,El Nacional,0,0,0,0,2.35,2.9,2.15,X/X,1.6,1.7,253827,3346364
+2020-10-31,21:15,Ekvador,Pro Lig,Mushuc Runa,Tecnico Universitario,0,1,0,1,1.8,2.95,3.0,2/2,1.62,1.7,253822,3346366
+2020-10-31,23:30,Ekvador,Pro Lig,Delfin,LDU Portoviejo,2,1,4,2,1.5,3.2,3.9,1/1,1.5,1.8,253814,3346368
+2020-10-31,18:00,İskoçya,1.Lig,Forfar Athletic,Montrose,0,1,2,3,2.7,3.25,1.8,2/2,1.5,1.9,225085,3429936
+2020-10-31,18:00,İskoçya,1.Lig,Clyde,Peterhead,0,0,0,2,1.55,3.5,3.4,X/2,1.4,2.0,225087,3429932
+2020-10-31,18:00,İskoçya,1.Lig,Falkirk,East Fife,1,0,2,0,1.5,3.1,4.0,1/1,1.5,1.8,225088,3429935
+2020-10-31,18:00,İskoçya,1.Lig,Cove Rangers,Partick Thistle,0,0,1,0,1.67,3.3,2.95,X/1,1.35,2.1,225089,3429933
+2020-10-31,18:00,İskoçya,1.Lig,Airdrieonians,Dumbarton,0,1,0,2,1.7,3.2,3.0,2/2,1.6,1.7,267005,3429972
+2020-10-31,18:00,İskoçya,2.Lig,Stranraer,Queens Park,0,0,0,1,3.0,3.0,1.75,X/2,1.62,1.7,225090,3430071
+2020-10-31,18:00,İskoçya,2.Lig,Edinburgh City,Elgin City,1,0,1,0,2.15,2.95,2.35,1/1,1.5,1.85,225091,3430069
+2020-10-31,18:00,İskoçya,2.Lig,Cowdenbeath,Stenhousemuir,0,0,1,1,2.35,2.95,2.1,X/X,1.55,1.8,225092,3430068
+2020-10-31,18:00,İskoçya,2.Lig,Albion Rovers,Brechin City,0,1,0,2,2.0,3.5,2.25,2/2,1.3,2.3,225093,3430067
+2020-10-31,18:00,İskoçya,2.Lig,Stirling Albion,Annan Athletic,1,0,1,0,1.85,3.0,2.8,1/1,1.62,1.7,225094,3430070
+2020-10-31,15:00,İsveç,1.Lig Güney,Lunds BK,IFK Varnamo,1,1,3,1,3.9,3.5,1.45,X/1,1.4,2.05,174964,3412086
+2020-10-31,15:00,İsveç,1.Lig Güney,Assyriska Turab,FC Trollhattan,1,1,5,2,1.67,3.4,2.95,X/1,1.3,2.2,175064,3412087
+2020-10-31,16:00,İsveç,1.Lig Güney,Oskarshamns AIK,Lindome GIF,0,0,3,2,2.35,3.1,2.05,X/1,1.4,2.0,174994,3412088
+2020-10-31,16:00,İsveç,1.Lig Güney,Tvaaker,Motala AIF FK,1,1,2,1,1.5,3.4,3.5,X/1,1.3,2.2,175062,3412085
+2020-10-31,17:00,İsveç,1.Lig Güney,Linköping City,Qviding FIF,0,1,0,1,1.3,4.0,4.6,2/2,1.25,2.4,174961,3412091
+2020-10-31,17:00,İsveç,1.Lig Güney,Utsiktens BK,Torns,1,0,4,0,1.6,3.3,3.4,1/1,1.45,1.9,174999,3412094
+2020-10-31,17:00,İsveç,1.Lig Güney,Skövde AIK,Eskilsminne,0,1,2,3,1.6,3.4,3.25,2/2,1.3,2.2,175008,3412092
+2020-10-31,15:00,İsveç,1.Lig Kuzey,Sollen Utd,Örebro Syrianska,1,0,5,0,1.4,3.6,4.0,1/1,1.35,2.15,150579,3411731
+2020-10-31,17:00,İsveç,1.Lig Kuzey,Gefle,Vasalund IF,0,2,1,3,4.0,3.75,1.4,2/2,1.3,2.35,150490,3411489
+2020-10-31,18:00,İsveç,1.Lig Kuzey,Karlslunds IF HFK,IFK Berga ,1,0,1,0,1.3,4.0,4.75,1/1,1.3,2.35,150580,3411736
+2020-10-31,14:00,Estonya,Premium Lig,Viljandi JK Tulevik,TJK Legion,0,0,0,0,2.35,3.0,2.1,X/X,1.5,1.8,103156,3359307
+2020-10-31,14:00,Estonya,Premium Lig,Tallinna Kalev,Trans Narva,1,1,4,1,5.25,3.9,1.3,X/1,1.4,2.05,103231,3401621
+2020-10-31,17:00,Estonya,Premium Lig,FC Levadia,JK Tammeka Tartu,1,0,3,2,1.15,4.6,6.75,1/1,1.3,2.3,103096,3401622
+2020-10-31,16:00,Bosna-Hersek,Premier Lig,Krupa FK,Tuzla City,0,0,0,1,2.7,2.8,2.0,X/2,1.75,1.6,224707,3464362
+2020-10-31,19:00,Bosna-Hersek,Premier Lig,Siroki Brijeg,Olimpic Sarajevo,0,0,1,0,1.25,3.75,6.25,X/1,1.62,1.7,224706,3464361
+2020-10-31,19:00,Bosna-Hersek,Premier Lig,Zrinjski Mostar,Velez Mostar,1,0,3,1,1.5,3.1,4.25,1/1,1.67,1.62,224708,3464360
+2020-10-31,21:00,Bosna-Hersek,Premier Lig,Zeljeznicar,Radnik Bijeljina,0,0,3,1,1.2,3.75,7.25,X/1,1.67,1.62,224710,3464359
+2020-10-31,11:00,Kazakistan,Premier Lig,Okzhetpes,FK Taraz,0,0,0,0,2.0,2.75,2.65,X/X,1.85,1.5,245037,3357372
+2020-10-31,14:00,Kazakistan,Premier Lig,Kyzyl-Zhar,Zhetysu,2,0,2,1,2.95,2.6,1.95,1/1,2.15,1.35,245038,3357370
+2020-10-31,16:00,Güney Afrika,8 Kupası Yarı Final,Orlando Pirates,Kaizer Chiefs,1,0,3,0,2.45,2.55,2.3,1/1,1.85,1.5,258164,3484839
+2020-10-31,16:00,İngiltere,Ulusal Lig N / S Kuzey,Bradford Park Avenue,Chorley,0,0,0,0,2.6,3.1,1.9,X/X,1.4,1.95,224790,3477014
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Chester,0,0,2,1,2.45,3.1,2.0,X/1,1.5,1.9,224781,3477016
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Telford United,Alfreton Town,0,0,0,1,1.67,3.25,3.0,X/2,1.4,2.0,224782,3477013
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Fylde,Farsley AFC,0,0,2,0,1.5,3.4,3.5,X/1,1.5,1.85,224783,3477012
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Blyth Spartans,1,0,2,0,1.2,4.25,6.25,1/1,1.3,2.15,224784,3477018
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,Curzon Ashton,Darlington 1883,0,1,0,3,2.5,3.0,2.0,2/2,1.55,1.75,224785,3477015
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Boston United,0,1,0,1,2.8,2.95,1.85,2/2,1.62,1.67,224787,3477020
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Hemel Hempstead Town,2,4,3,4,2.7,3.2,1.8,2/2,1.4,1.95,224791,3477471
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Dulwich Hamlet,Chelmsford City,0,0,0,0,2.3,3.0,2.1,X/X,1.4,1.95,224792,3477473
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Chippenham Town,2,0,3,0,1.9,3.1,2.6,1/1,1.4,1.95,224793,3477479
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Hungerford Town,Dorking Wanderers,0,0,2,0,3.25,3.1,1.67,X/1,1.5,1.8,224794,3477475
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Concord Rangers,2,0,6,0,1.55,3.3,3.5,1/1,1.4,1.95,224795,3477476
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Billericay Town,Ebbsfleet United,0,2,1,2,2.15,3.0,2.3,2/2,1.45,1.9,224796,3477470
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,Bath City,0,0,2,1,2.05,3.0,2.4,X/1,1.5,1.85,224797,3477478
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Oxford City,Hampton & Richmond,0,1,0,2,1.5,3.5,3.4,2/2,1.35,2.15,224798,3477477
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Welling United,1,1,2,1,1.75,3.2,2.8,X/1,1.4,2.0,224799,3477474
+2020-10-31,18:00,İngiltere,Ulusal Lig N / S Güney,Dartford,Havant & Waterlooville,0,0,2,1,2.35,2.7,2.3,X/1,1.5,1.85,224800,3477472
+2020-10-31,17:45,İspanya,2.Lig B Grup 1 Grup B,Sporting Gijon II,Numancia,0,0,1,0,3.75,2.9,1.6,X/1,1.85,1.5,253606,3482678
+2020-10-31,18:00,İspanya,2.Lig B Grup 1 Grup B,Real Oviedo II,Marino De Luanco,0,1,2,1,2.35,2.5,2.45,2/1,2.05,1.4,250855,3482676
+2020-10-31,17:45,İspanya,2.Lig B Grup 2 Grup A,Amorebieta,Barakaldo,2,0,2,0,2.1,2.6,2.75,1/1,1.9,1.45,250924,3482768
+2020-10-31,18:30,İspanya,2.Lig B Grup 2 Grup B,Mutilvera,CD Calahorra,0,1,0,1,2.55,2.7,2.1,2/2,1.9,1.45,250958,3482983
+2020-10-31,18:30,İspanya,2.Lig B Grup 3 Grup B,Atzeneta,Orihuela,0,1,0,1,2.1,2.65,2.65,2/2,1.9,1.45,251021,3483074
+2020-10-31,20:00,İspanya,2.Lig B Grup 5 Grup B,Villarrubia,Merida AD,1,0,2,1,1.7,2.7,3.6,1/1,2.0,1.4,250903,3483425
+2020-10-31,20:00,İspanya,2.Lig B Grup 5 Grup B,Extremadura UD,CD Badajoz,0,1,0,1,1.75,2.8,3.25,2/2,1.8,1.5,250921,3483422
+2020-10-31,16:00,Danimarka,2.Lig Grup 1,Frem,VSK Arhus,0,0,0,0,2.05,2.9,2.5,X/X,1.67,1.65,224726,3460780
+2020-10-31,16:00,Danimarka,2.Lig Grup 1,Brabrand,SfB-Oure,1,1,4,1,1.5,3.3,3.9,X/1,1.6,1.7,224728,3484153
+2020-10-31,16:00,Danimarka,2.Lig Grup 1,Aarhus Fremad,Jammerbugt,0,0,1,1,2.35,3.0,2.05,X/X,1.45,1.9,224729,3485441
+2020-10-31,16:00,Danimarka,2.Lig Grup 1,Naesby,Dalum,0,1,1,2,2.4,3.1,2.0,2/2,1.4,2.05,224730,3484154
+2020-10-31,16:00,Danimarka,2.Lig Grup 1,Holbaek,Holstebro BK,0,0,3,0,1.7,3.25,3.0,X/1,1.4,1.95,226170,3484155
+2020-10-31,17:00,Danimarka,2.Lig Grup 1,B93 Kopenhag,Sydvest,1,1,3,1,1.45,3.5,3.75,X/1,1.3,2.2,224727,3484156
+2020-10-31,15:00,Danimarka,2.Lig Grup 2,Vanlose,AB Gladsaxe,0,0,0,2,2.65,3.1,1.85,X/2,1.5,1.85,224732,3455113
+2020-10-31,15:45,Danimarka,2.Lig Grup 2,FA 2000,Roskilde,1,1,2,1,2.1,2.95,2.35,X/1,1.5,1.85,224736,3485442
+2020-10-31,16:00,Danimarka,2.Lig Grup 2,AB Tarnby,Avarta,0,0,0,0,3.1,3.0,1.7,X/X,1.5,1.8,224734,3485443
+2020-10-31,16:00,Danimarka,2.Lig Grup 2,Skovshoved,KFUM Roskilde,0,0,1,2,2.0,3.2,2.4,X/2,1.4,2.05,224735,3485444
+2020-10-31,17:00,Danimarka,2.Lig Grup 2,Bronshoj BK,Hillerod,0,0,1,1,2.4,3.0,2.05,X/X,1.5,1.9,224733,3485445
+2020-10-31,19:00,Peru,Premier Lig Clausura Grup A,Cienciano,UTC Cajamarca,1,1,1,1,2.3,2.8,2.25,X/X,1.7,1.6,264744,3484257
+2020-10-31,21:15,Peru,Premier Lig Clausura Grup A,Universidad San Martin,Binacional,0,1,0,2,1.9,2.65,2.95,2/2,1.7,1.62,264745,3484259
+2020-10-31,23:30,Peru,Premier Lig Clausura Grup A,Alianza Universidad,Universitario,0,0,0,1,3.75,2.9,1.62,X/2,1.8,1.5,264743,3484260
+2020-10-31,03:00,Venezuela,Premier Lig Grup B,Aragua,Portuguesa FC,0,0,1,0,2.55,2.55,2.25,X/1,2.05,1.4,261238,3482123
+2020-10-31,13:00,Vietnam,V-Lig 1 Küme Düşme Turu,Xi Mang Hai Phong,Quang Nam,0,3,2,4,2.55,3.0,1.95,2/2,1.55,1.75,250764,3479288
+2020-10-31,13:00,Vietnam,V-Lig 1 Küme Düşme Turu,Song Lam Nghe An,Nam Dinh FC,1,1,1,1,2.45,2.6,2.25,X/X,2.1,1.35,250765,3479287
+2020-10-31,13:00,Vietnam,V-Lig 1 Küme Düşme Turu,Da Nang,Thanh Hoa,1,0,3,3,1.58,3.1,3.6,1/X,1.6,1.7,250767,3479286
+2020-10-31,07:00,Japonya,J3 Lig,Blaublitz Akita,Vanraure Hachinohe,1,1,2,1,1.4,3.4,4.75,X/1,1.62,1.7,156429,3418104
+2020-10-31,07:00,Japonya,J3 Lig,Gainare Tottori,Cerezo Osaka U23,0,0,0,1,1.5,3.3,3.6,X/2,1.45,1.9,156557,3418108
+2020-10-31,07:00,Japonya,J3 Lig,Yokohama SCC,Grulla Morioka,1,1,2,2,2.3,3.0,2.15,X/X,1.45,1.9,156730,3418105
+2020-10-31,09:00,Japonya,J3 Lig,FC Gifu,Sagamihara,1,1,1,1,2.05,2.9,2.5,X/X,1.62,1.67,156413,3418107
+2020-10-31,09:00,Japonya,J3 Lig,Kagoshima United,Imabari,0,1,0,1,2.0,2.8,2.65,2/2,1.75,1.6,156455,3418111
+2020-10-31,09:00,Japonya,J3 Lig,Parceiro Nagano,Kataller Toyama,0,0,0,1,1.9,2.75,2.85,X/2,1.75,1.55,156493,3418106
+2020-10-31,13:00,Japonya,J3 Lig,Roasso Kumamoto,Azul Claro Numazu,0,0,1,0,1.62,3.1,3.4,X/1,1.67,1.62,156452,3418110
+2020-10-31,10:30,Avustralya,NPL Queensland,Brisbane City,Capalaba,3,0,5,1,1.8,3.4,2.6,1/1,1.2,2.65,224655,3422274
+2020-10-31,11:30,Avustralya,NPL Queensland,Brisbane Strikers,Peninsula Power,2,1,2,4,2.85,3.5,1.67,1/2,1.22,2.5,224656,3422275
+2020-10-31,12:30,Avustralya,NPL Queensland,Eastern Suburbs Brisbane,Moreton Bay United Jets,1,1,2,1,1.8,3.6,2.5,X/1,1.18,2.75,224657,3422277
+2020-10-31,18:00,Avusturya,Regionalliga Vorarlberg,Bregenz,Lauterach,0,0,0,1,2.1,3.6,2.1,X/2,1.12,3.0,224688,3433995
+2020-10-31,15:00,Finlandiya,Kakkonen Grup A,PKKU,PEPO,2,1,2,5,2.85,3.3,1.7,1/2,1.3,2.2,224840,3407038
+2020-10-31,15:00,Finlandiya,Kakkonen Grup A,EPS,PK-35 ry,1,1,1,2,3.6,3.5,1.5,X/2,1.35,2.1,224841,3407034
+2020-10-31,15:00,Finlandiya,Kakkonen Grup A,Kultsu,Honka Akatemia,0,1,1,2,5.5,4.6,1.2,2/2,1.18,2.8,224842,3407035
+2020-10-31,15:00,Finlandiya,Kakkonen Grup A,Reipas Lahti,Viikingit,0,0,1,2,1.3,4.25,4.25,X/2,1.18,2.75,224843,3407039
+2020-10-31,15:00,Finlandiya,Kakkonen Grup A,JaPS,Miki Mikkeli,1,0,3,0,1.6,3.6,3.1,1/1,1.2,2.65,224845,3407037
+2020-10-31,15:00,Finlandiya,Kakkonen Grup B,GrIFK,Atlantis,3,0,3,4,1.95,3.6,2.2,1/2,1.08,3.5,224856,3408454
+2020-10-31,15:00,Finlandiya,Kakkonen Grup B,KaaPo Kaarina,P-Iirot,2,0,7,0,1.1,5.25,7.5,1/1,1.15,2.9,224857,3408455

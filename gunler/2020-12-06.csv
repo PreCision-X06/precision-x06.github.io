@@ -1,0 +1,276 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2020-12-06,13:30,Türkiye,Süper Lig,Fatih Karagümrük,Çaykur Rizespor,2,1,2,1,2.0,3.1,2.8,1/1,1.67,1.75,263948,3454832
+2020-12-06,16:00,Türkiye,Süper Lig,Antalyaspor,MKE Ankaragücü,1,0,1,0,1.9,3.2,2.95,1/1,1.65,1.8,263954,3454829
+2020-12-06,19:00,Türkiye,Süper Lig,Denizlispor,Fenerbahçe,0,2,0,2,4.0,3.6,1.5,2/2,1.5,2.0,263947,3454836
+2020-12-06,16:00,Türkiye,TFF 1. Lig,Altınordu,Keçiörengücü,0,1,0,2,2.75,2.95,2.1,2/2,1.8,1.62,213142,3455334
+2020-12-06,19:00,Türkiye,TFF 1. Lig,Adana Demirspor,Akhisarspor,1,0,2,0,1.3,3.75,5.5,1/1,1.5,1.85,213020,3455335
+2020-12-06,15:00,İngiltere,Premier Lig,West Bromwich,Crystal Palace,1,1,1,5,2.6,3.0,2.15,X/2,1.75,1.67,196457,3450403
+2020-12-06,17:15,İngiltere,Premier Lig,Sheffield United,Leicester City,1,1,1,2,3.3,3.2,1.75,X/2,1.75,1.7,196434,3450401
+2020-12-06,19:30,İngiltere,Premier Lig,Tottenham,Arsenal,2,0,2,0,1.95,3.1,2.85,1/1,1.67,1.75,196397,3450402
+2020-12-06,22:15,İngiltere,Premier Lig,Liverpool,Wolverhampton,1,0,4,0,1.45,3.9,4.25,1/1,1.45,2.1,196456,3450399
+2020-12-06,16:00,İspanya,LaLiga,Granada,Huesca,1,1,3,3,2.25,2.75,2.7,X/X,2.1,1.45,209571,3460029
+2020-12-06,18:15,İspanya,LaLiga,Osasuna,Real Betis,0,0,0,2,2.2,2.95,2.55,X/2,1.75,1.7,209417,3460031
+2020-12-06,20:30,İspanya,LaLiga,Villarreal,Elche,0,0,0,0,1.22,4.5,6.75,X/X,1.6,1.85,209557,3460033
+2020-12-06,23:00,İspanya,LaLiga,Deportivo Alaves,Real Sociedad,0,0,0,0,3.5,3.3,1.7,X/X,1.7,1.75,209367,3460024
+2020-12-06,14:30,İtalya,Serie A,Hellas Verona,Cagliari,1,0,1,1,1.58,3.6,3.75,1/X,1.48,2.05,263848,3467171
+2020-12-06,17:00,İtalya,Serie A,Parma,Benevento,0,0,0,0,2.0,3.1,2.5,X/X,1.45,2.05,263844,3467166
+2020-12-06,17:00,İtalya,Serie A,Roma,Sassuolo,0,0,0,0,1.45,4.0,3.6,X/X,1.2,2.9,263849,3467167
+2020-12-06,20:00,İtalya,Serie A,Crotone,Napoli,0,1,0,4,5.5,4.25,1.3,2/2,1.48,2.1,263845,3467162
+2020-12-06,22:45,İtalya,Serie A,Sampdoria,Milan,0,1,1,2,3.5,3.5,1.62,2/2,1.5,2.0,263847,3467168
+2020-12-06,15:00,Fransa,Ligue 1,Lille,Monaco,0,0,2,1,2.25,3.1,2.4,X/1,1.55,1.95,209205,3424303
+2020-12-06,17:00,Fransa,Ligue 1,Bordeaux,Brest,0,0,1,0,1.9,3.1,2.75,X/1,1.55,1.85,208961,3424301
+2020-12-06,17:00,Fransa,Ligue 1,Dijon,Saint-Etienne,0,0,0,0,2.95,3.1,1.8,X/X,1.6,1.8,209069,3424302
+2020-12-06,17:00,Fransa,Ligue 1,Angers,Lorient,1,0,2,0,1.58,3.25,3.75,1/1,1.7,1.67,209149,3424300
+2020-12-06,17:00,Fransa,Ligue 1,Nantes,RC Strasbourg,0,2,0,4,1.95,3.0,2.75,2/2,1.7,1.7,209209,3424306
+2020-12-06,19:00,Fransa,Ligue 1,Reims,Nice,0,0,0,0,2.05,2.85,2.65,X/X,1.8,1.6,209216,3424308
+2020-12-06,23:00,Fransa,Ligue 1,Metz,Lyon,0,1,1,3,4.75,3.9,1.32,2/2,1.5,1.95,209248,3424304
+2020-12-06,17:30,Almanya,Bundesliga,Werder Bremen,Stuttgart,0,1,1,2,2.5,3.1,2.15,2/2,1.55,1.95,196881,3445062
+2020-12-06,20:00,Almanya,Bundesliga,Schalke 04,Bayer Leverkusen,0,1,0,3,4.25,3.9,1.38,2/2,1.4,2.15,196603,3445060
+2020-12-06,14:15,Hollanda,Eredivisie,Feyenoord,Heracles,0,0,0,0,1.4,3.6,4.4,X/X,1.4,1.95,207158,3420689
+2020-12-06,16:30,Hollanda,Eredivisie,AZ Alkmaar,Groningen,1,0,1,2,1.45,3.3,4.0,1/2,1.55,1.8,207138,3420685
+2020-12-06,16:30,Hollanda,Eredivisie,Utrecht,ADO Den Haag,0,0,1,1,1.08,5.25,8.0,X/X,1.18,2.8,207243,3420688
+2020-12-06,18:45,Hollanda,Eredivisie,Heerenveen,PSV Eindhoven,0,1,2,2,4.25,3.75,1.35,2/X,1.3,2.2,207178,3420691
+2020-12-06,18:00,Portekiz,Premier Lig,Nacional,Santa Clara,1,2,1,3,2.25,2.7,2.4,2/2,1.8,1.5,207465,3459043
+2020-12-06,20:30,Portekiz,Premier Lig,Rio Ave,Boavista,0,0,0,0,2.0,2.7,2.8,X/X,1.85,1.48,207368,3459050
+2020-12-06,23:00,Portekiz,Premier Lig,Benfica,Paços De Ferreira,0,1,2,1,1.22,4.0,6.25,2/1,1.4,2.0,207334,3459045
+2020-12-06,23:00,Portekiz,Premier Lig,Belenenses,Sporting Braga,2,0,2,1,4.75,3.4,1.35,1/1,1.62,1.7,207457,3459044
+2020-12-06,17:25,Suudi Arabistan,Pro Lig,Al-Qadsiah,Al Shabab Riyadh,1,1,2,1,3.4,3.1,1.62,X/1,1.5,1.8,259713,3481597
+2020-12-06,19:45,Suudi Arabistan,Pro Lig,Al Wahda,Al Ittihad-Jeddah,0,1,1,2,2.55,2.95,1.95,2/2,1.6,1.7,259709,3481602
+2020-12-06,15:30,Belçika,Pro Lig,Genk,Royal Antwerp,2,1,4,2,1.95,3.0,2.55,1/1,1.35,2.15,261493,3437883
+2020-12-06,18:00,Belçika,Pro Lig,Beerschot VA,AS Eupen,0,1,0,1,1.75,3.3,2.8,2/2,1.3,2.3,261501,3437889
+2020-12-06,20:15,Belçika,Pro Lig,Standard Liege,Mechelen,1,0,2,2,1.85,3.0,2.75,1/X,1.5,1.85,261497,3437884
+2020-12-06,22:45,Belçika,Pro Lig,KV Oostende,Gent,0,1,2,1,2.7,3.2,1.8,2/1,1.4,2.0,261500,3437886
+2020-12-06,16:00,İspanya,2.Lig,Alcorcon,Almeria,0,0,0,1,2.65,2.45,2.2,X/2,2.1,1.35,263894,3460473
+2020-12-06,18:00,İspanya,2.Lig,Espanyol,Sporting Gijon,0,0,2,0,1.62,2.75,4.0,X/1,2.05,1.4,263887,3460474
+2020-12-06,20:15,İspanya,2.Lig,Albacete,Girona,0,0,0,2,2.9,2.5,2.05,X/2,2.2,1.3,263889,3460472
+2020-12-06,22:30,İspanya,2.Lig,Sabadell,Real Oviedo,0,0,0,1,2.85,2.55,2.05,X/2,2.1,1.35,263888,3460481
+2020-12-06,23:00,İspanya,2.Lig,Real Zaragoza,Fuenlabrada,0,0,1,0,2.65,2.5,2.2,X/1,2.15,1.3,263884,3460480
+2020-12-06,17:00,İtalya,Serie B,Reggiana,Monza,0,0,3,0,3.6,3.1,1.6,X/1,1.55,1.75,263383,3468724
+2020-12-06,13:00,AFC Şampiyonlar Ligi Elite,Son 16 Turu,Beijing Guoan,FC Tokyo,0,0,1,0,1.85,2.85,2.95,X/1,1.75,1.55,304055,3490783
+2020-12-06,17:00,AFC Şampiyonlar Ligi Elite,Son 16 Turu,Ulsan Hyundai,Melbourne Victory,0,0,3,0,1.2,4.0,5.5,X/1,1.3,2.2,304072,3490784
+2020-12-06,15:30,Almanya,2. Bundesliga,Erzgebirge Aue,Jahn Regensburg,0,2,0,2,2.15,2.9,2.4,2/2,1.5,1.85,263775,3445496
+2020-12-06,15:30,Almanya,2. Bundesliga,Paderborn,Nürnberg,0,1,0,2,2.0,3.0,2.5,2/2,1.35,2.1,263776,3445494
+2020-12-06,15:30,Almanya,2. Bundesliga,Würzburger Kickers,Sandhausen,1,1,2,3,2.65,2.95,1.9,X/2,1.5,1.85,263777,3445501
+2020-12-06,14:15,Hollanda,Eerste Divisie,Den Bosch,NEC Nijmegen,2,2,2,2,3.6,3.5,1.5,X/X,1.4,2.05,261537,3421040
+2020-12-06,22:00,Hollanda,Eerste Divisie,NAC Breda,Dordrecht,0,0,0,1,1.2,4.25,5.5,X/2,1.3,2.3,261536,3421044
+2020-12-06,15:00,İskoçya,Premiership,Ross County,Rangers,0,1,0,4,8.5,5.0,1.08,2/2,1.25,2.35,165366,3429680
+2020-12-06,18:00,İskoçya,Premiership,Celtic,St. Johnstone,0,0,1,1,1.2,4.0,6.5,X/X,1.5,1.85,165318,3429676
+2020-12-06,16:30,Avusturya,Bundesliga,Hartberg,Rapid Wien,0,2,1,3,4.4,4.0,1.3,2/2,1.2,2.65,263227,3451828
+2020-12-06,16:30,Avusturya,Bundesliga,WSG Tirol,Wolfsberger AC,2,0,4,1,2.3,3.0,2.15,1/1,1.45,1.95,263228,3451832
+2020-12-06,19:00,Avusturya,Bundesliga,LASK Linz,Ried,2,0,3,0,1.1,5.0,7.5,1/1,1.18,2.75,263232,3451827
+2020-12-06,16:00,Danimarka,Süperlig,SonderjyskE,FC Nordsjaelland,1,0,2,1,1.9,3.0,2.65,1/1,1.5,1.9,263759,3443169
+2020-12-06,18:00,Danimarka,Süperlig,Kopenhag,AC Horsens,2,0,2,0,1.4,3.5,4.4,1/1,1.5,1.85,263761,3443167
+2020-12-06,20:00,Danimarka,Süperlig,Lyngby,Randers FC,0,0,0,3,3.1,3.3,1.65,X/2,1.4,1.95,263760,3443171
+2020-12-06,16:00,Yunanistan,Süper Lig,OFI,Apollon Smirnis,0,1,0,2,1.9,2.8,2.9,2/2,1.8,1.5,298536,3482268
+2020-12-06,18:15,Yunanistan,Süper Lig,PAOK,Asteras Tripolis,0,0,2,0,1.2,3.75,6.0,X/1,1.5,1.8,298520,3482269
+2020-12-06,18:15,Yunanistan,Süper Lig,PAS Giannina,Lamia,1,0,2,0,1.7,2.7,3.6,1/1,2.05,1.4,298535,3482270
+2020-12-06,20:30,Yunanistan,Süper Lig,AEK Atina,Panathinaikos,0,2,1,2,1.75,2.7,3.3,2/2,2.0,1.4,298541,3482271
+2020-12-06,16:30,İsveç,Allsvenskan,Falkenbergs FF,Mjallby,1,1,2,3,1.8,3.3,2.65,X/2,1.3,2.2,165383,3417185
+2020-12-06,16:30,İsveç,Allsvenskan,Malmö FF,Östersunds FK,4,0,4,0,1.05,5.75,9.0,1/1,1.12,3.0,165389,3417187
+2020-12-06,16:30,İsveç,Allsvenskan,Elfsborg,AIK,2,0,2,2,1.62,3.2,3.4,1/X,1.5,1.8,165492,3417180
+2020-12-06,16:30,İsveç,Allsvenskan,Göteborg,IK Sirius,1,0,2,0,1.5,3.4,3.5,1/1,1.3,2.2,165495,3417182
+2020-12-06,16:30,İsveç,Allsvenskan,Norrköping,Helsingborgs IF,3,4,3,4,1.12,5.0,6.5,2/2,1.12,3.0,165502,3417181
+2020-12-06,16:30,İsveç,Allsvenskan,Djurgarden,Varbergs,0,0,1,0,1.25,4.0,5.75,X/1,1.4,2.05,165503,3417183
+2020-12-06,16:30,İsveç,Allsvenskan,Örebro,Hammarby,1,0,2,1,3.4,3.75,1.5,1/1,1.18,2.7,165531,3417186
+2020-12-06,16:30,İsveç,Allsvenskan,Kalmar,Hacken,0,0,0,0,3.75,3.0,1.6,X/X,1.75,1.6,165558,3417184
+2020-12-06,17:00,Polonya,Ekstraklasa,Piast Gliwice,Zaglebie Lubin,1,1,1,1,1.7,3.0,3.2,X/X,1.65,1.67,263417,3441739
+2020-12-06,19:30,Polonya,Ekstraklasa,Lech Poznan,Podbeskidzie Bielsko,2,0,4,0,1.15,4.6,6.5,1/1,1.25,2.45,263415,3441737
+2020-12-06,18:00,İsviçre,Süper Lig,Luzern,Young Boys,0,3,2,3,3.5,3.25,1.55,2/2,1.4,2.0,263502,3459631
+2020-12-06,18:00,İsviçre,Süper Lig,Zürich,Lausanne Sports,2,0,4,0,2.15,3.0,2.3,1/1,1.45,1.9,263505,3459634
+2020-12-06,03:30,Arjantin,Premier Lig Grup 3,River Plate,Godoy Cruz,2,0,3,1,1.3,3.75,5.25,1/1,1.4,1.95,276217,3484692
+2020-12-06,01:20,Arjantin,Premier Lig Grup 6,Patronato,Velez Sarsfield,0,0,0,0,3.5,2.9,1.67,X/X,1.8,1.5,276188,3484729
+2020-12-06,14:00,Rusya,Premier Lig,Rostov,FK Ufa,0,0,0,1,1.8,2.6,3.3,X/2,2.15,1.32,178025,3429015
+2020-12-06,16:30,Rusya,Premier Lig,Dinamo Moscow,Arsenal Tula,1,0,1,0,1.45,3.1,4.4,1/1,1.75,1.55,178065,3429018
+2020-12-06,19:00,Rusya,Premier Lig,CSKA Moskova,Khimki,1,0,2,2,1.32,3.6,5.0,1/X,1.48,1.85,178182,3429017
+2020-12-06,16:00,Çek Cumhuriyeti,Czech Liga,Zbrojovka Brno,Ceske Budejovice,0,2,1,3,2.05,3.0,2.45,2/2,1.5,1.8,294277,3442701
+2020-12-06,18:00,Çek Cumhuriyeti,Czech Liga,Mlada Boleslav,Teplice,0,1,0,2,1.6,3.3,3.4,2/2,1.4,2.0,294281,3442702
+2020-12-06,20:30,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Slavia Prag,0,2,0,3,2.9,3.0,1.8,2/2,1.5,1.85,294274,3442704
+2020-12-06,19:00,Norveç,Eliteserien,Stromsgodset,Haugesund,1,0,2,2,1.7,3.2,3.0,1/X,1.4,1.95,270741,3482391
+2020-12-06,19:00,Norveç,Eliteserien,Brann,Sarpsborg 08,0,0,1,1,1.65,3.0,3.4,X/X,1.6,1.7,270742,3482392
+2020-12-06,19:00,Norveç,Eliteserien,Mjondalen,Start,0,0,1,0,2.25,2.95,2.2,X/1,1.5,1.8,271842,3482396
+2020-12-06,19:00,Norveç,Eliteserien,Bodo/Glimt,Stabaek,3,0,5,2,1.18,4.75,6.0,1/1,1.18,2.8,271843,3482393
+2020-12-06,19:00,Norveç,Eliteserien,Sandefjord,Viking,1,0,2,2,2.15,3.0,2.25,1/X,1.45,1.9,271844,3482397
+2020-12-06,21:00,Norveç,Eliteserien,Molde,Aalesund,1,0,2,1,1.05,6.0,9.0,1/1,1.08,3.4,271840,3482398
+2020-12-06,15:00,Ukrayna,Premier Lig,Olimpik Donetsk,Rukh Vynnyky,2,0,3,1,1.8,2.85,3.1,1/1,1.62,1.67,263512,3449740
+2020-12-06,18:00,Ukrayna,Premier Lig,Desna,Vorskla Poltava,0,0,1,0,1.7,3.0,3.25,X/1,1.6,1.7,263515,3448744
+2020-12-06,18:00,Ukrayna,Premier Lig,Zorya Luhansk,Dnipro-1,0,0,3,1,1.4,3.4,4.6,X/1,1.55,1.75,263516,3448743
+2020-12-06,20:30,Ukrayna,Premier Lig,Kolos Kovalivka,Oleksandria,1,0,1,1,2.4,2.85,2.15,1/X,1.65,1.65,263514,3448745
+2020-12-06,19:30,Romanya,1.Lig,CSMS Iaşi,CFR Cluj,0,1,0,2,6.0,3.4,1.3,2/2,1.75,1.6,263441,3449377
+2020-12-06,15:00,Sırbistan,Süper Lig,Indija,Spartak Subotica,3,3,3,4,2.7,2.9,1.95,X/2,1.6,1.7,263477,3428275
+2020-12-06,16:00,Sırbistan,Süper Lig,Radnik Surdulica,Proleter Novi Sad,0,0,2,0,2.0,2.7,2.8,X/1,1.85,1.5,263475,3428274
+2020-12-06,16:00,Sırbistan,Süper Lig,Mladost Lucani,Novi Pazar,2,1,3,2,1.42,3.25,4.5,1/1,1.7,1.6,263483,3428270
+2020-12-06,18:00,Sırbistan,Süper Lig,FK Zlatibor,Kızılyıldız,0,1,0,1,10.0,4.75,1.08,2/2,1.45,1.95,263484,3428278
+2020-12-06,15:00,Çin Halk Cumhuriyeti,FA Kupası Yarı Final,Wuhan Zall,Shandong Taishan,0,3,0,5,12.0,6.0,1.0,2/2,1.2,2.7,304244,3490772
+2020-12-06,08:00,Japonya,J1 Lig,Oita Trinita,Vegalta Sendai,0,1,0,2,1.5,3.2,3.75,2/2,1.65,1.67,195427,3415596
+2020-12-06,09:00,Japonya,J1 Lig,Shonan Bellmare,Gamba Osaka,1,1,1,2,3.3,3.2,1.62,X/2,1.55,1.75,195329,3415593
+2020-12-06,23:00,ABD,MLS Kupası Conference Final,Columbus Crew,New England Revolution,0,0,1,0,2.2,2.85,2.3,X/1,1.6,1.7,303590,3490551
+2020-12-06,01:00,Brezilya,Serie A,Bahia,Ceara,0,0,0,2,2.25,2.75,2.35,X/2,1.8,1.5,184191,3437011
+2020-12-06,01:00,Brezilya,Serie A,Fluminense,Atletico Paranaense,1,1,3,1,2.05,2.7,2.7,X/1,1.95,1.4,184196,3437010
+2020-12-06,03:00,Brezilya,Serie A,Coritiba,RB Bragantino,0,0,0,0,2.9,2.8,1.9,X/X,1.8,1.5,184357,3437006
+2020-12-06,22:00,Brezilya,Serie A,Sao Paulo,Sport Recife,1,0,1,0,1.25,3.75,6.25,1/1,1.6,1.7,184177,3437009
+2020-12-06,22:00,Brezilya,Serie A,Gremio,Vasco da Gama,1,0,4,0,1.35,3.2,5.25,1/1,1.9,1.45,184300,3437004
+2020-12-06,06:00,Meksika,Liga MX Apertura Yarı Final,Leon,Guadalajara,1,0,1,0,1.55,3.2,3.6,1/1,1.55,1.75,303754,3490457
+2020-12-06,14:15,Portekiz,2.Lig,Vilafranquense,Estoril,0,0,0,1,3.0,2.75,1.85,X/2,1.75,1.55,263875,3459374
+2020-12-06,18:00,Portekiz,2.Lig,Porto II,Academica,0,2,1,2,2.45,2.75,2.15,2/2,1.7,1.6,263878,3459369
+2020-12-06,20:00,Portekiz,2.Lig,Varzim,Cova Piedade,0,2,1,3,1.85,2.8,2.9,2/2,1.8,1.5,263872,3459373
+2020-12-06,15:00,Almanya,3. Lig,Wehen Wiesbaden,Hansa Rostock,1,0,2,1,2.45,2.8,2.15,1/1,1.65,1.67,263773,3466557
+2020-12-06,16:00,Almanya,3. Lig,Verl,Hallescher FC,2,1,4,2,1.8,3.0,2.9,1/1,1.55,1.75,263774,3466562
+2020-12-06,17:00,İtalya,Serie C Grup A,Juventus II,Pro Patria,2,0,3,1,2.15,2.55,2.65,1/1,1.95,1.4,263818,3474546
+2020-12-06,17:00,İtalya,Serie C Grup A,Grosseto,Novara,0,0,1,1,2.25,2.65,2.45,X/X,1.9,1.45,263819,3474545
+2020-12-06,17:00,İtalya,Serie C Grup A,Lucchese,Alessandria,0,0,0,2,4.0,3.0,1.55,X/2,1.75,1.55,263820,3469121
+2020-12-06,17:00,İtalya,Serie C Grup A,Lecco,Pistoiese,2,0,4,1,1.7,2.7,3.6,1/1,1.95,1.4,263821,3469126
+2020-12-06,17:00,İtalya,Serie C Grup A,Piacenza,Pro Sesto,3,0,6,0,2.3,2.65,2.4,1/1,1.95,1.4,263822,3469124
+2020-12-06,17:00,İtalya,Serie C Grup A,AlbinoLeffe,Olbia 1905,0,0,0,0,1.8,2.75,3.25,X/X,1.8,1.5,263823,3469122
+2020-12-06,17:00,İtalya,Serie C Grup A,Pontedera,Como,0,0,2,2,2.2,2.6,2.55,X/X,2.05,1.4,263824,3469125
+2020-12-06,17:00,İtalya,Serie C Grup A,Carrarese,Pergolettese,0,0,1,2,1.4,3.3,4.5,X/2,1.6,1.7,263825,3469127
+2020-12-06,17:00,İtalya,Serie C Grup B,Ravenna,Padova Calcio,1,1,1,3,4.0,3.1,1.5,X/2,1.67,1.62,263828,3469447
+2020-12-06,17:00,İtalya,Serie C Grup B,Triestina,Sambenedettese,0,0,0,1,2.15,2.65,2.5,X/2,1.85,1.5,263829,3469453
+2020-12-06,17:00,İtalya,Serie C Grup B,Arezzo,Südtirol,0,3,0,4,3.4,2.75,1.75,2/2,1.8,1.5,263834,3469448
+2020-12-06,19:30,İtalya,Serie C Grup B,Perugia,Imolese,2,0,2,0,1.35,3.3,5.25,1/1,1.85,1.5,263830,3469449
+2020-12-06,19:30,İtalya,Serie C Grup B,Virtus Verona,Carpi,0,0,0,0,2.25,2.55,2.5,X/X,1.95,1.45,263831,3469451
+2020-12-06,19:30,İtalya,Serie C Grup B,Vis Pesaro,Fano,0,0,0,0,2.15,2.55,2.65,X/X,2.05,1.4,263832,3469450
+2020-12-06,19:30,İtalya,Serie C Grup B,FeralpiSalo,Mantova,0,0,1,3,1.8,2.9,3.0,X/2,1.67,1.62,263833,3469454
+2020-12-06,16:00,İtalya,Serie C Grup C,Foggia Calcio,Palermo,2,0,2,0,2.55,2.6,2.2,1/1,1.9,1.45,263843,3474677
+2020-12-06,17:00,İtalya,Serie C Grup C,Ternana,Bisceglie,2,0,3,0,1.18,4.25,7.0,1/1,1.45,1.95,263836,3474676
+2020-12-06,17:00,İtalya,Serie C Grup C,Teramo,Vibonese,1,1,2,2,1.55,2.9,4.0,X/X,1.9,1.45,263838,3469761
+2020-12-06,17:00,İtalya,Serie C Grup C,Catania,Cavese,1,0,1,1,1.4,3.2,4.75,1/X,1.8,1.5,263839,3469757
+2020-12-06,17:00,İtalya,Serie C Grup C,Rossoblu Potenza,Viterbese Castrense,2,0,2,3,2.1,2.7,2.65,1/2,1.9,1.5,263841,3469758
+2020-12-06,19:30,İtalya,Serie C Grup C,Catanzaro,Torre Neapolis,1,1,3,1,1.65,2.8,3.75,X/1,1.9,1.45,263840,3469759
+2020-12-06,19:35,İtalya,Serie C Grup C,Virtus Francavilla,Avellino,0,0,0,0,2.35,2.7,2.3,X/X,1.8,1.5,263842,3469756
+2020-12-06,16:00,Danimarka,1.Lig,FC Fredericia,Hvidovre,0,0,0,1,1.5,3.5,3.4,X/2,1.3,2.3,263766,3443320
+2020-12-06,17:00,Danimarka,1.Lig,Vendsyssel FF,Silkeborg IF,1,1,2,1,4.5,3.9,1.3,X/1,1.25,2.35,263763,3443318
+2020-12-06,17:00,Hırvatistan,1.HNL,Slaven Belupo,Dinamo Zagreb,0,2,1,5,4.25,3.2,1.45,2/2,1.67,1.65,190704,3444857
+2020-12-06,19:05,Hırvatistan,1.HNL,Hajduk Split,Rijeka,1,1,1,2,1.8,2.85,3.0,X/2,1.7,1.6,190609,3444858
+2020-12-06,14:30,İran,Persian Gulf Pro Lig,Zob Ahan,Omid Vahdat,0,1,0,2,3.25,2.35,2.0,2/2,2.4,1.25,287444,3486257
+2020-12-06,14:30,İran,Persian Gulf Pro Lig,Naft Masjed Soleyman,Sepahan,1,1,3,1,3.6,2.3,1.9,X/1,2.45,1.25,287448,3486253
+2020-12-06,18:00,Belçika,Challenger Pro Lig,Westerlo,Lommel United,1,0,2,1,2.05,2.85,2.5,1/1,1.6,1.75,261502,3469995
+2020-12-06,22:00,Belçika,Challenger Pro Lig,RWDM 47,Deinze,1,0,1,1,2.25,2.95,2.2,1/X,1.45,1.9,261503,3469992
+2020-12-06,17:30,Fas,Botola Pro,Hassania Agadir,Ittihad Tanger,0,1,0,1,2.05,2.45,2.95,2/2,2.35,1.3,304222,3490498
+2020-12-06,19:30,Fas,Botola Pro,Wydad Casablanca,Youssoufia Berrechid,1,0,2,0,1.2,3.9,7.25,1/1,1.62,1.67,304221,3490499
+2020-12-06,21:30,Fas,Botola Pro,FUS Rabat,Raja Casablanca,2,1,3,3,2.65,2.35,2.35,1/X,2.15,1.3,304223,3490500
+2020-12-06,17:00,Norveç,1.Lig,HamKam,Lilleström,1,0,1,1,2.65,2.95,1.95,1/X,1.5,1.8,298656,3412929
+2020-12-06,17:15,Macaristan,NB I,Budapest Honved,MTK Budapest,2,0,2,2,2.15,2.75,2.5,1/X,1.8,1.5,158568,3435208
+2020-12-06,19:30,Macaristan,NB I,Paksi SE,MOL Fehervar,0,0,1,0,3.5,3.4,1.5,X/1,1.4,1.95,263379,3435211
+2020-12-06,17:00,Slovakya,Süper Lig,Dunajska Streda,Zlate Moravce,1,2,1,3,1.2,4.25,6.25,2/2,1.35,2.1,263485,3430631
+2020-12-06,14:30,Polonya,1.Lig,Puszcza Niepolomice,Sandecja Nowy Sacz,0,0,0,1,2.2,2.75,2.4,X/2,1.8,1.5,263423,3442027
+2020-12-06,14:40,Polonya,1.Lig,Radomiak Radom,Arka Gdynia,0,0,0,0,2.15,2.8,2.45,X/X,1.62,1.7,263427,3442029
+2020-12-06,18:00,Polonya,1.Lig,Gornik Leczna,Zaglebie Sosnowiec,1,0,4,1,2.2,2.85,2.35,1/1,1.62,1.67,263422,3442030
+2020-12-06,19:00,Polonya,1.Lig,Tychy 71,Odra Opole,1,0,2,0,2.0,2.8,2.7,1/1,1.7,1.6,263425,3442031
+2020-12-06,21:40,İrlanda,FAI Kupası Final,Shamrock Rovers,Dundalk,0,0,2,2,1.75,2.75,3.3,X/X,2.05,1.4,303364,3490543
+2020-12-06,15:00,Tunus,1.Lig,Stade Tunisien,Olympique Beja,1,0,2,2,1.5,2.95,4.4,1/X,2.15,1.35,304094,3490788
+2020-12-06,16:00,Tunus,1.Lig,CA Bizertin,Etoile Du Sahel,1,1,1,2,2.45,2.75,2.15,X/2,2.1,1.35,304075,3490789
+2020-12-06,16:00,Tunus,1.Lig,ES Metlaoui,Ben Guerdane,0,0,0,0,1.75,2.7,3.4,X/X,2.1,1.35,304235,3490791
+2020-12-06,17:00,Tunus,1.Lig,ES Tunis,AS Slimane,1,0,2,2,1.15,4.0,8.5,1/X,1.75,1.55,304258,3490792
+2020-12-06,16:30,Şili,Premier Lig,Santiago Wanderers,Coquimbo Unido,0,1,1,1,1.5,3.25,3.6,2/X,1.5,1.8,297112,3485879
+2020-12-06,15:30,Çek Cumhuriyeti,FNL,MAS Taborsko,Dukla Prag,0,1,0,1,3.25,3.2,1.62,2/2,1.5,1.85,301441,3443006
+2020-12-06,12:30,Avusturya,1.Lig,Lafnitz,Blau-Weiss Linz,1,0,1,0,2.3,3.1,2.1,1/1,1.4,2.05,261463,3464170
+2020-12-06,00:30,Brezilya,Serie B,CSA Alagoano,America Mineiro,0,1,0,1,3.1,2.65,1.85,2/2,2.15,1.35,192429,3437548
+2020-12-06,01:00,Brezilya,Serie B,Sampaio Correa FC,CRB,2,0,3,0,1.9,2.7,2.95,1/1,1.9,1.5,192486,3437554
+2020-12-06,03:00,Brezilya,Serie B,Cruzeiro,Gremio Esportivo Brasil,3,1,4,1,1.45,2.9,5.0,1/1,2.15,1.3,192434,3437546
+2020-12-06,04:00,Brezilya,Serie B,Cuiaba,Botafogo SP,0,0,2,0,2.2,2.6,2.55,X/1,2.1,1.35,192496,3437555
+2020-12-06,16:00,Slovenya,1.SNL,Celje,Olimpija Ljubljana,0,1,1,1,2.6,2.85,2.0,2/X,1.65,1.67,270815,3440871
+2020-12-06,19:15,Slovenya,1.SNL,Maribor,Gorica,1,1,3,1,1.2,4.25,6.25,X/1,1.35,2.15,270817,3440872
+2020-12-06,12:30,Slovakya,2.Lig,Slovan Bratislava II,Dubnica,0,3,0,4,2.15,3.4,2.1,2/2,1.55,1.75,290506,3430434
+2020-12-06,14:30,Slovakya,2.Lig,Samorin,Podbrezova,0,0,0,2,3.4,3.25,1.6,X/2,1.6,1.7,290509,3430435
+2020-12-06,14:30,Slovakya,2.Lig,Partizan Bardejov,Zilina II,1,2,1,4,1.9,3.0,2.65,2/2,1.4,2.0,290514,3430432
+2020-12-06,15:00,Polonya,2.Lig,Lech Poznan II,Bytovia Bytow,0,0,1,1,3.1,3.2,1.67,X/X,1.5,1.8,263413,3442340
+2020-12-06,20:00,Polonya,2.Lig,Olimpia Grudziadz,Kalisz,0,1,0,1,2.45,2.8,2.15,2/2,1.75,1.6,263410,3442343
+2020-12-06,20:45,Polonya,2.Lig,Katowice,Chojniczanka Chojnice,0,1,1,2,1.67,3.0,3.3,2/2,1.67,1.65,263409,3442339
+2020-12-06,00:30,Paraguay,Profesyonel Lig Clausura,General Diaz,Club River Plate,0,0,0,0,3.3,3.2,1.62,X/X,1.5,1.85,301460,3490545
+2020-12-06,02:45,Paraguay,Profesyonel Lig Clausura,Sportivo Luqueno,Libertad,0,0,2,2,3.6,3.1,1.55,X/X,1.55,1.8,301463,3490546
+2020-12-06,07:00,Japonya,J2 Lig,Ryukyu,Fagiano Okayama,0,0,1,1,2.3,2.8,2.25,X/X,1.7,1.62,134032,3415275
+2020-12-06,07:00,Japonya,J2 Lig,Ehime FC,Kyoto Sanga,0,1,0,1,3.0,2.85,1.8,2/2,1.75,1.55,134253,3415272
+2020-12-06,08:00,Japonya,J2 Lig,Mito HollyHock,Tokushima Vortis,0,0,1,0,3.4,3.25,1.6,X/1,1.5,1.85,134150,3415265
+2020-12-06,08:00,Japonya,J2 Lig,Avispa Fukuoka,Zweigen Kanazawa,0,1,2,2,1.5,3.1,4.0,2/X,1.7,1.6,134198,3415273
+2020-12-06,08:00,Japonya,J2 Lig,Tochigi SC,ThespaKusatsu Gunma,0,1,2,2,1.8,2.7,3.3,2/X,2.1,1.35,134296,3415266
+2020-12-06,08:00,Japonya,J2 Lig,Matsumoto Yamaga,Albirex Niigata,1,1,3,1,2.2,2.75,2.4,X/1,1.8,1.5,134321,3415269
+2020-12-06,08:00,Japonya,J2 Lig,Machida Zelvia,Tokyo Verdy,0,0,1,0,2.4,2.7,2.25,X/1,1.8,1.5,134365,3415268
+2020-12-06,08:00,Japonya,J2 Lig,Renofa Yamaguchi,Giravanz Kitakyushu,2,1,4,1,3.0,3.3,1.67,1/1,1.35,2.1,134371,3415271
+2020-12-06,08:00,Japonya,J2 Lig,JEF United,Ventforet Kofu,0,0,1,0,2.5,2.7,2.15,X/1,1.85,1.5,134430,3415267
+2020-12-06,08:00,Japonya,J2 Lig,V-Varen Nagasaki,Montedio Yamagata,0,0,1,0,1.65,3.1,3.3,X/1,1.6,1.7,134495,3415274
+2020-12-06,09:00,Japonya,J2 Lig,Jubilo Iwata,Omiya Ardija,2,0,2,0,1.85,2.85,2.9,1/1,1.75,1.55,134035,3415270
+2020-12-06,16:30,Güney Afrika,PSL,TS Galaxy,Stellenbosch FC,0,0,0,1,2.05,2.5,2.95,X/2,2.3,1.3,266526,3480917
+2020-12-06,16:30,Güney Afrika,PSL,Baroka,Chippa United,0,1,2,1,1.85,2.5,3.3,2/1,2.35,1.3,266528,3480914
+2020-12-06,14:30,Hindistan,Süper Lig,Mumbai City,Odisha FC,2,0,2,0,1.5,3.3,4.0,1/1,1.45,1.9,290729,3488348
+2020-12-06,17:00,Hindistan,Süper Lig,FC Goa,Kerala Blasters,1,0,3,1,1.55,3.1,3.75,1/1,1.62,1.7,290716,3488349
+2020-12-06,03:00,Kosta Rika,Premier Lig Apertura,Alajuelense,Limon FC,2,0,4,1,1.35,3.75,4.5,1/1,1.35,2.15,241153,3449014
+2020-12-06,17:00,Almanya,Bölgesel Lig Batı,Fortuna Düsseldorf II,Schalke 04 II,0,1,0,1,1.6,3.1,3.5,2/2,1.6,1.7,263356,3446372
+2020-12-06,20:00,Guatemala,Ulusal Lig Apertura,Santa Lucia,Municipal,0,0,0,2,2.55,2.65,2.15,X/2,1.85,1.5,263797,3455917
+2020-12-06,01:30,Ekvador,Pro Lig,Macara,Aucas,1,1,2,1,2.1,3.0,2.3,X/1,1.4,2.05,297137,3346420
+2020-12-06,04:00,Ekvador,Pro Lig,Universidad Catolica,LDU Quito,1,0,2,0,2.4,3.1,2.0,1/1,1.4,1.95,297148,3346418
+2020-12-06,21:45,Ekvador,Pro Lig,Independiente Del Valle,El Nacional,2,0,2,0,1.4,3.5,4.0,1/1,1.4,2.0,297124,3346419
+2020-12-06,15:00,Macaristan,NB II,Csakvari TK,Gyirmot,0,1,2,1,2.8,3.0,1.85,2/1,1.4,1.95,263803,3434840
+2020-12-06,15:00,Macaristan,NB II,DEAC,Soroksar,0,0,1,0,4.0,3.5,1.4,X/1,1.4,1.95,263804,3434832
+2020-12-06,15:00,Macaristan,NB II,Szentlorinc SE,Szolnoki MAV,0,0,0,0,2.2,2.7,2.45,X/X,1.85,1.5,263805,3434836
+2020-12-06,15:00,Macaristan,NB II,Györi ETO,Ajka,1,0,3,1,1.75,3.1,2.95,1/1,1.6,1.7,263806,3434834
+2020-12-06,15:00,Macaristan,NB II,Nyiregyhaza Spartacus,Kaposvari Rakoczi,1,0,1,1,1.5,3.2,4.0,1/X,1.55,1.8,263807,3434838
+2020-12-06,15:00,Macaristan,NB II,Bekescsaba,Szeged 2011,1,0,4,1,2.05,2.95,2.5,1/1,1.65,1.67,263809,3434835
+2020-12-06,15:00,Macaristan,NB II,Dorogi FC,Pecsi MFC,0,3,0,4,3.4,2.8,1.7,2/2,1.9,1.45,263810,3434833
+2020-12-06,19:00,Macaristan,NB II,Kazincbarcika,Budapest Vasas,0,0,1,2,4.0,3.1,1.5,X/2,1.65,1.67,263808,3434839
+2020-12-06,21:30,Macaristan,NB II,Budaörs,Debrecen,2,2,3,4,2.9,3.1,1.75,X/2,1.5,1.9,263811,3434837
+2020-12-06,15:00,Bosna-Hersek,Premier Lig,Sloboda Tuzla,Krupa FK,0,0,2,0,1.95,2.8,2.8,X/1,1.95,1.4,263246,3464387
+2020-12-06,15:00,Bosna-Hersek,Premier Lig,Mladost Doboj Kakanj,Zrinjski Mostar,0,1,0,1,4.6,3.3,1.4,2/2,1.65,1.65,263248,3464391
+2020-12-06,17:00,Bosna-Hersek,Premier Lig,Zeljeznicar,Siroki Brijeg,0,1,2,3,1.5,3.2,4.0,2/2,1.62,1.7,263247,3464389
+2020-12-06,19:00,Bosna-Hersek,Premier Lig,Borac Banja Luka,FK Sarajevo,1,0,2,2,2.55,2.75,2.1,1/X,1.75,1.55,263249,3464388
+2020-12-06,22:00,Bolivya,Premier Lig Apertura,CA Palmaflor,Nacional Potosi,0,0,0,0,1.6,3.0,3.75,X/X,1.67,1.62,304090,3354289
+2020-12-06,23:00,Bolivya,Premier Lig Apertura,Bolivar,Royal Pari,0,0,4,0,1.15,4.75,6.5,X/1,1.2,2.65,304311,3354290
+2020-12-06,14:00,İspanya,2.Lig B Grup 1 Grup A,Celta Vigo II,Compostela,0,0,0,3,1.95,2.75,2.75,X/2,1.8,1.5,263895,3482605
+2020-12-06,14:00,İspanya,2.Lig B Grup 1 Grup A,Unionistas,Guijuelo,0,0,1,0,1.8,2.7,3.2,X/1,2.0,1.4,263898,3482608
+2020-12-06,19:00,İspanya,2.Lig B Grup 1 Grup A,Racing Ferrol,Coruxo,2,0,4,0,1.6,2.85,4.0,1/1,1.95,1.4,263897,3482607
+2020-12-06,19:30,İspanya,2.Lig B Grup 1 Grup A,Zamora CF,Salamanca,2,0,2,0,1.8,2.9,3.1,1/1,1.8,1.5,263896,3482604
+2020-12-06,14:00,İspanya,2.Lig B Grup 1 Grup B,Langreo,Cultural Leonesa,1,2,2,2,2.95,2.75,1.85,2/X,1.85,1.5,263902,3482695
+2020-12-06,17:30,İspanya,2.Lig B Grup 1 Grup B,Real Valladolid II,Lealtad,0,1,0,1,2.15,2.55,2.65,2/2,2.05,1.4,263900,3482697
+2020-12-06,19:00,İspanya,2.Lig B Grup 2 Grup A,SD Leioa,Amorebieta,0,1,1,1,2.4,2.45,2.45,2/X,2.2,1.3,263916,3482789
+2020-12-06,14:00,İspanya,2.Lig B Grup 2 Grup B,Tarazona,Ebro,0,0,2,0,2.35,2.5,2.45,X/1,2.05,1.4,263922,3483006
+2020-12-06,18:30,İspanya,2.Lig B Grup 2 Grup B,CD Calahorra,Ejea,0,0,1,0,1.62,2.85,3.75,X/1,2.0,1.4,263923,3483002
+2020-12-06,19:00,İspanya,2.Lig B Grup 2 Grup B,Izarra,Tudelano,1,1,1,1,2.25,2.5,2.6,X/X,2.1,1.35,263920,3483004
+2020-12-06,19:00,İspanya,2.Lig B Grup 2 Grup B,SD Logrones,Osasuna II,2,0,2,0,1.8,2.8,3.1,1/1,1.75,1.55,263921,3483003
+2020-12-06,19:00,İspanya,2.Lig B Grup 3 Grup A,UE Llagostera,Barcelona II,0,0,1,0,3.25,2.45,1.9,X/1,2.05,1.4,263929,3482902
+2020-12-06,20:00,İspanya,2.Lig B Grup 3 Grup A,Lleida Esportiu,Gimnastic Tarragona,0,0,2,2,2.35,2.3,2.7,X/X,2.1,1.35,263927,3482901
+2020-12-06,13:30,İspanya,2.Lig B Grup 3 Grup B,Orihuela,UD Ibiza,0,0,0,0,3.0,2.35,2.1,X/X,2.2,1.3,263932,3483093
+2020-12-06,14:00,İspanya,2.Lig B Grup 3 Grup B,Pena Deportiva,Alcoyano,0,0,0,1,1.85,2.4,3.6,X/2,2.3,1.3,263933,3483097
+2020-12-06,14:00,İspanya,2.Lig B Grup 3 Grup B,Hercules,Villarreal II,0,0,0,0,2.1,2.5,2.75,X/X,1.95,1.4,263934,3483094
+2020-12-06,14:00,İspanya,2.Lig B Grup 4 Grup A,Atletico Sanluqueno,Tamaraceite,0,0,0,0,1.8,2.65,3.3,X/X,2.05,1.4,263940,3483187
+2020-12-06,14:00,İspanya,2.Lig B Grup 4 Grup A,Las Palmas II,Marbella,0,1,1,1,3.1,2.5,1.95,2/X,2.25,1.3,263943,3483185
+2020-12-06,14:00,İspanya,2.Lig B Grup 4 Grup B,Real Betis II,Sevilla II,2,0,3,0,2.0,2.55,2.85,1/1,1.8,1.5,263936,3483275
+2020-12-06,14:00,İspanya,2.Lig B Grup 4 Grup B,Lorca Deportiva,Granada II,1,1,2,2,2.05,2.6,2.75,X/X,2.05,1.4,263938,3483274
+2020-12-06,14:00,İspanya,2.Lig B Grup 4 Grup B,El Ejido,Linares Deportivo,0,0,0,2,2.2,2.5,2.6,X/2,2.1,1.35,263939,3483276
+2020-12-06,19:00,İspanya,2.Lig B Grup 4 Grup B,Yeclano,UCAM Murcia,0,0,0,2,2.75,2.7,2.0,X/2,1.9,1.45,263935,3483273
+2020-12-06,19:00,İspanya,2.Lig B Grup 4 Grup B,Real Murcia,Cordoba,0,0,0,1,2.3,2.8,2.25,X/2,1.75,1.55,263937,3483277
+2020-12-06,13:30,İspanya,2.Lig B Grup 5 Grup A,Getafe II,SS Reyes,0,1,1,2,1.95,2.85,2.75,2/2,1.8,1.5,263905,3483359
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup A,Rayo Majadahonda,Atletico Madrid II,0,0,1,0,1.85,2.75,3.0,X/1,1.95,1.4,263906,3483360
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup A,Navalcarnero,Poblense,0,0,0,0,2.05,2.75,2.6,X/X,1.85,1.5,263908,3483362
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup A,Atletico Baleares,Las Rozas,2,0,2,0,1.4,3.2,5.25,1/1,1.8,1.5,263909,3483361
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup B,CP Villarrobledo,Talavera CF,1,1,3,2,3.6,2.75,1.7,X/1,1.85,1.5,263910,3483439
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup B,CD Badajoz,Villanovense,1,0,1,0,1.65,2.8,3.75,1/1,1.9,1.45,263911,3483442
+2020-12-06,14:00,İspanya,2.Lig B Grup 5 Grup B,Don Benito,Melilla,1,0,1,0,2.05,2.65,2.7,1/1,1.95,1.4,263914,3483443
+2020-12-06,19:00,İspanya,2.Lig B Grup 5 Grup B,Extremadura UD,Merida AD,1,1,1,1,1.62,2.85,3.75,X/X,1.85,1.5,263912,3483440
+2020-12-06,23:10,Arjantin,Ulusal Primera Lig Yükselme Grup B,Defensores De Belgrano,San Martin Tucuman,0,0,0,1,2.05,2.4,3.2,X/2,2.75,1.2,303137,3489607
+2020-12-06,00:00,Arjantin,Ulusal Primera Lig Düşme Grup A,San Martin San Juan,Barracas Central,0,0,0,0,1.95,2.5,3.1,X/X,2.2,1.3,303165,3489523
+2020-12-06,01:10,Arjantin,Ulusal Primera Lig Düşme Grup A,Belgrano Cordoba,Independiente Rivadavia,1,0,3,0,1.5,2.95,4.0,1/1,1.85,1.5,303092,3489526
+2020-12-06,23:10,Arjantin,Ulusal Primera Lig Düşme Grup A,Guillermo Brown,Club Atletico Mitre,2,0,4,2,1.95,2.5,3.2,1/1,2.35,1.3,303164,3489525
+2020-12-06,01:15,Şili,Primera B,CSD Rangers,Copiapo,0,0,1,1,1.8,2.9,2.95,X/X,1.5,1.8,295958,3490482
+2020-12-06,16:00,Şili,Primera B,Melipilla,San Marcos,0,0,0,1,1.62,2.9,3.6,X/2,1.85,1.5,295956,3490483
+2020-12-06,16:00,Şili,Primera B,Deportes Temuco,Deportes Santa Cruz,1,0,2,1,1.55,3.2,3.6,1/1,1.62,1.67,295963,3490485
+2020-12-06,04:00,Venezuela,Premier Lig Grup A,Deportivo Lara,Estudiantes De Merida,0,0,1,2,1.75,2.9,3.2,X/2,1.75,1.55,265622,3482106
+2020-12-06,00:00,Honduras,Ulusal Lig Apertura,Real de Minas,CD Real Sociedad,1,1,2,1,1.62,3.25,3.3,X/1,1.35,2.15,304083,3476870
+2020-12-06,00:00,Honduras,Ulusal Lig Apertura,Marathon,Honduras Progreso,2,0,4,0,1.0,6.25,10.0,1/1,1.12,3.2,304204,3476869
+2020-12-06,01:00,Brezilya,Serie C Grup B,Volta Redonda,Londrina,1,1,2,2,3.6,3.0,1.6,X/X,1.7,1.6,205874,3439310
+2020-12-06,01:00,Brezilya,Serie C Grup B,Tombense,Boa EC,0,1,1,1,1.2,3.75,7.25,2/X,1.7,1.6,205877,3439309
+2020-12-06,01:00,Brezilya,Serie C Grup B,Ypiranga Erechim,EC Sao Jose,1,0,3,1,1.45,3.1,4.25,1/1,1.8,1.5,205880,3439306
+2020-12-06,01:00,Brezilya,Serie C Grup B,Criciuma,Brusque,2,1,2,2,2.0,2.8,2.7,1/X,1.8,1.5,205885,3439307
+2020-12-06,01:00,Brezilya,Serie C Grup B,Sao Bento,Ituano,0,1,0,3,2.65,2.55,2.15,2/2,1.95,1.45,205914,3439308
+2020-12-06,07:00,Japonya,J3 Lig,Yokohama SCC,Parceiro Nagano,0,1,1,3,3.6,3.1,1.6,2/2,1.6,1.75,156368,3418170
+2020-12-06,07:00,Japonya,J3 Lig,Vanraure Hachinohe,Sagamihara,0,1,1,1,2.7,3.1,1.85,2/X,1.6,1.75,156527,3418167
+2020-12-06,07:00,Japonya,J3 Lig,Azul Claro Numazu,Gamba Osaka U23,1,1,1,2,1.9,2.95,2.75,X/2,1.65,1.67,156802,3418172
+2020-12-06,16:00,Estonya,Premium Lig Şampiyonluk Turu,Paide Linnameeskond,Nomme JK Kalju,3,2,7,4,1.5,3.6,3.3,1/1,1.2,2.55,287471,3489441
+2020-12-06,15:40,Birleşik Arap Emirlikleri,Cumhurbaşkanlığı Kupası Son 16 Turu,Emirates,Al Ittihad Kalba,0,0,0,0,2.8,3.2,1.75,X/X,1.4,2.0,304137,3490779
+2020-12-06,15:45,Birleşik Arap Emirlikleri,Cumhurbaşkanlığı Kupası Son 16 Turu,Baniyas SC,Al Urooba,0,0,2,0,1.15,4.6,6.5,X/1,1.25,2.4,304138,3490780
+2020-12-06,18:45,Birleşik Arap Emirlikleri,Cumhurbaşkanlığı Kupası Son 16 Turu,Al Dhafra,Al Jazira Abu Dhabi,1,0,1,0,4.6,3.9,1.3,1/1,1.3,2.25,304139,3490782
+2020-12-06,18:45,Birleşik Arap Emirlikleri,Cumhurbaşkanlığı Kupası Son 16 Turu,Shabab Al Ahli,Hatta Dubai,0,0,3,0,1.12,5.0,7.5,X/1,1.2,2.65,304140,3490781
+2020-12-06,15:00,Norveç,2.Lig Yükselme Play Off,Asker,Skeid,0,1,1,1,2.0,3.1,2.45,2/X,1.5,1.85,304092,3490872
+2020-12-06,16:00,Brezilya,Paulista Kupası Çeyrek Final,Portuguesa Santista,Sao Bernardo FC,0,1,0,2,2.3,2.55,2.5,2/2,1.9,1.45,304254,3490885
+2020-12-06,03:00,Yeni Zelanda,Premiership,Hamilton Wanderers,Wellington Phoenix Res,0,0,1,1,1.3,4.5,4.25,X/X,1.1,3.4,266504,3485364
+2020-12-06,03:30,Yeni Zelanda,Premiership,Hawkes Bay United,Canterbury United,0,0,0,3,2.0,3.5,2.25,X/2,1.15,2.9,266500,3485365
+2020-12-06,06:00,Yeni Zelanda,Premiership,Eastern Suburbs AFC,Waitakere United,0,2,2,2,1.7,3.6,2.7,2/X,1.12,3.0,266490,3485366
+2020-12-06,06:00,Yeni Zelanda,Premiership,Team Wellington,Auckland City,0,2,2,2,2.4,2.95,2.1,2/X,1.4,2.05,266496,3485367
