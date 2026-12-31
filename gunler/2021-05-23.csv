@@ -1,0 +1,240 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2021-05-23,18:00,İngiltere,Premier Lig,Manchester City,Everton,2,0,5,0,1.2,4.6,6.75,1/1,1.3,2.45,196257,3450671
+2021-05-23,18:00,İngiltere,Premier Lig,Leicester City,Tottenham,1,1,2,4,1.6,3.3,3.5,X/2,1.38,2.2,196310,3450669
+2021-05-23,18:00,İngiltere,Premier Lig,Sheffield United,Burnley,1,0,1,0,2.45,2.85,2.2,1/1,1.55,1.85,196318,3450672
+2021-05-23,18:00,İngiltere,Premier Lig,Fulham,Newcastle United,0,1,0,2,2.15,2.8,2.5,2/2,1.55,1.85,196363,3450667
+2021-05-23,18:00,İngiltere,Premier Lig,Arsenal,Brighton & Hove Albion,0,0,2,0,1.5,3.3,4.0,X/1,1.48,2.0,196381,3450665
+2021-05-23,18:00,İngiltere,Premier Lig,Aston Villa,Chelsea,1,0,2,1,5.25,3.75,1.32,1/1,1.42,2.1,196398,3450666
+2021-05-23,18:00,İngiltere,Premier Lig,Liverpool,Crystal Palace,1,0,2,0,1.08,6.0,10.0,1/1,1.18,3.0,196410,3450670
+2021-05-23,18:00,İngiltere,Premier Lig,Wolverhampton,Manchester United,1,2,1,2,2.1,2.6,2.85,2/2,2.0,1.45,196492,3450674
+2021-05-23,18:00,İngiltere,Premier Lig,West Ham United,Southampton,2,0,3,0,1.6,3.1,3.75,1/1,1.52,1.9,196518,3450673
+2021-05-23,18:00,İngiltere,Premier Lig,Leeds United,West Bromwich,2,0,3,1,1.42,3.75,4.4,1/1,1.35,2.3,196539,3450668
+2021-05-23,19:30,İspanya,LaLiga,Granada,Getafe,0,0,0,0,2.6,2.65,2.2,X/X,1.75,1.65,454162,3460288
+2021-05-23,22:00,İspanya,LaLiga,Sevilla,Deportivo Alaves,0,0,1,0,1.25,4.0,6.25,X/1,1.4,2.15,454161,3460293
+2021-05-23,16:00,İtalya,Serie A,Inter,Udinese,2,0,5,1,1.38,3.75,4.6,1/1,1.35,2.3,454171,3467450
+2021-05-23,21:45,İtalya,Serie A,Atalanta,Milan,0,1,0,2,2.1,3.1,2.4,2/2,1.32,2.35,454165,3467447
+2021-05-23,21:45,İtalya,Serie A,Napoli,Hellas Verona,0,0,1,1,1.15,5.25,7.0,X/X,1.28,2.6,454166,3467451
+2021-05-23,21:45,İtalya,Serie A,Spezia,Roma,2,0,2,2,3.75,3.75,1.48,1/X,1.2,2.85,454167,3467449
+2021-05-23,21:45,İtalya,Serie A,Torino,Benevento,1,0,1,1,1.48,3.5,3.9,1/X,1.32,2.35,454168,3467442
+2021-05-23,21:45,İtalya,Serie A,Bologna,Juventus,0,3,1,4,8.25,6.0,1.1,2/2,1.28,2.55,454169,3467445
+2021-05-23,21:45,İtalya,Serie A,Sassuolo,Lazio,1,0,2,0,1.58,3.5,3.5,1/1,1.3,2.45,454173,3467446
+2021-05-23,22:00,Fransa,Ligue 1,Rennes,Nimes,1,0,2,0,1.18,4.75,7.25,1/1,1.25,2.6,454144,3424557
+2021-05-23,22:00,Fransa,Ligue 1,Reims,Bordeaux,1,1,1,2,2.35,2.55,2.5,X/2,1.75,1.65,454145,3424556
+2021-05-23,22:00,Fransa,Ligue 1,Saint-Etienne,Dijon,0,1,0,1,1.2,4.6,6.5,2/2,1.28,2.5,454146,3424558
+2021-05-23,22:00,Fransa,Ligue 1,Nantes,Montpellier,1,1,1,2,1.45,3.5,4.25,X/2,1.38,2.2,454147,3424555
+2021-05-23,22:00,Fransa,Ligue 1,Lens,Monaco,0,0,0,0,4.25,3.6,1.45,X/X,1.35,2.3,454148,3424552
+2021-05-23,22:00,Fransa,Ligue 1,Brest,PSG,0,1,0,2,8.0,6.0,1.1,2/2,1.18,3.1,454149,3424551
+2021-05-23,22:00,Fransa,Ligue 1,Lyon,Nice,2,1,2,3,1.15,5.5,7.25,1/2,1.12,3.3,454150,3424553
+2021-05-23,22:00,Fransa,Ligue 1,Metz,Marsilya,0,0,1,1,3.3,3.1,1.7,X/X,1.48,2.0,454151,3424554
+2021-05-23,22:00,Fransa,Ligue 1,Angers,Lille,0,2,1,2,6.5,4.4,1.22,2/2,1.55,1.9,454152,3424550
+2021-05-23,22:00,Fransa,Ligue 1,RC Strasbourg,Lorient,1,0,1,1,2.45,1.9,3.6,1/X,2.25,1.35,454153,3424559
+2021-05-23,13:15,Hollanda,Eredivisie Avrupa Ligi Play Off Final,Feyenoord,Utrecht,1,0,2,0,1.95,3.0,2.55,1/1,1.5,1.8,454216,3540984
+2021-05-23,22:30,Portekiz,Kupa Final,Sporting Braga,Benfica,1,0,2,0,3.2,3.25,1.8,1/1,1.55,1.95,436175,3535243
+2021-05-23,21:00,Suudi Arabistan,Pro Lig,Al Faisaly,Al Shabab Riyadh,1,1,1,5,2.9,3.4,1.67,X/2,1.3,2.35,435744,3503819
+2021-05-23,21:00,Suudi Arabistan,Pro Lig,Al Taawon,Al Hilal Riyadh,0,1,0,1,4.25,3.9,1.35,2/2,1.3,2.35,436304,3503826
+2021-05-23,19:30,Belçika,1.Lig A Şampiyonluk Grubu,Royal Antwerp,Anderlecht,0,0,1,0,2.7,3.0,1.9,X/1,1.45,1.9,435036,3535011
+2021-05-23,19:30,Belçika,1.Lig A Şampiyonluk Grubu,Club Brugge,Genk,0,0,1,2,1.7,3.5,2.85,X/2,1.2,2.65,438246,3535012
+2021-05-23,19:15,İspanya,2.Lig,Espanyol,Tenerife,0,1,1,1,1.4,3.25,4.6,2/X,1.7,1.6,435759,3460739
+2021-05-23,19:15,İspanya,2.Lig,Mallorca,Real Zaragoza,0,1,2,1,1.4,3.1,4.75,2/1,1.85,1.5,435846,3460744
+2021-05-23,22:15,İtalya,Serie B Yükselme Play Off Final,Cittadella,Venezia,0,0,0,1,2.45,2.6,2.25,X/2,1.9,1.45,454747,3540986
+2021-05-23,19:00,Hollanda,Eerste Divisie Yükselme Play-off Final,NAC Breda,NEC Nijmegen,0,1,1,2,2.25,2.9,2.25,2/2,1.6,1.7,454750,3540985
+2021-05-23,16:30,Almanya,2. Bundesliga,Würzburger Kickers,Paderborn,0,1,1,1,3.3,3.75,1.5,2/X,1.12,3.0,434809,3445717
+2021-05-23,16:30,Almanya,2. Bundesliga,Bochum,Sandhausen,1,0,3,1,1.67,3.3,3.1,1/1,1.3,2.25,434900,3445713
+2021-05-23,16:30,Almanya,2. Bundesliga,Hamburg,Braunschweig,3,0,4,0,1.5,3.6,3.5,1/1,1.2,2.6,435124,3445710
+2021-05-23,16:30,Almanya,2. Bundesliga,Holstein Kiel,Darmstadt 98,1,0,2,3,1.4,3.9,3.75,1/2,1.2,2.7,435227,3445715
+2021-05-23,16:30,Almanya,2. Bundesliga,Hannover 96,Nürnberg,1,1,1,2,1.9,3.3,2.45,X/2,1.2,2.65,435277,3445711
+2021-05-23,16:30,Almanya,2. Bundesliga,Erzgebirge Aue,Osnabrück,0,1,2,1,3.1,3.4,1.62,2/1,1.3,2.25,435463,3445712
+2021-05-23,16:30,Almanya,2. Bundesliga,Heidenheim,Karlsruher SC,0,1,1,2,1.85,3.25,2.6,2/2,1.25,2.4,435562,3445709
+2021-05-23,16:30,Almanya,2. Bundesliga,Jahn Regensburg,St. Pauli,2,0,3,0,1.95,3.0,2.55,1/1,1.3,2.25,436401,3445716
+2021-05-23,16:30,Almanya,2. Bundesliga,Greuther Fürth,Fortuna Düsseldorf,0,1,3,2,1.4,3.9,3.75,2/1,1.2,2.65,436419,3445714
+2021-05-23,16:00,İsveç,Allsvenskan,Kalmar,Hammarby,1,1,2,1,2.45,2.85,2.1,X/1,1.65,1.67,435601,3510858
+2021-05-23,16:00,İsveç,Allsvenskan,Halmstad,Degerfors,0,0,0,0,1.75,2.95,3.1,X/X,1.62,1.7,435976,3510856
+2021-05-23,18:30,İsveç,Allsvenskan,Djurgarden,Göteborg,0,0,0,0,1.45,3.25,4.25,X/X,1.5,1.8,435878,3510855
+2021-05-23,18:30,İsveç,Allsvenskan,Hacken,Varbergs,3,0,3,1,1.6,3.1,3.5,1/1,1.5,1.8,436089,3510854
+2021-05-23,18:30,Finlandiya,Veikkausliiga,Oulu,HIFK Helsinki,1,1,1,2,2.95,2.55,2.0,X/2,2.15,1.35,435131,3506486
+2021-05-23,18:30,Finlandiya,Veikkausliiga,IFK Mariehamn,Haka,0,0,0,3,2.0,2.9,2.55,X/2,1.6,1.75,436140,3506485
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Karvina,Teplice,1,0,2,0,2.1,2.85,2.45,1/1,1.6,1.7,192536,3442911
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,FC Fastav Zlin,Slovan Liberec,0,0,0,0,3.9,3.25,1.5,X/X,1.62,1.7,192541,3442910
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Banik Ostrava,1,0,4,0,1.4,3.5,4.25,1/1,1.5,1.85,192564,3442914
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Bohemians 1905,Sparta Prag,1,1,1,2,3.5,3.25,1.55,X/2,1.45,1.9,192572,3442908
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Sigma Olomouc,Mlada Boleslav,0,1,0,3,2.05,3.0,2.4,2/2,1.4,1.95,192598,3442909
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Pribram,FK Pardubice,0,1,0,1,2.55,3.0,1.95,2/2,1.55,1.75,192634,3442907
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Zbrojovka Brno,Opava,2,0,4,1,1.35,3.75,4.5,1/1,1.35,2.1,192753,3442915
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Ceske Budejovice,Slovacko,0,1,0,1,2.45,2.85,2.1,2/2,1.55,1.8,192758,3442912
+2021-05-23,18:00,Çek Cumhuriyeti,Czech Liga,Jablonec,Slavia Prag,1,1,1,1,2.1,2.9,2.45,X/X,1.55,1.8,192790,3442913
+2021-05-23,09:05,Avustralya,A-Lig,Sydney,Western Sydney Wanderers,0,0,1,0,1.5,3.5,3.4,X/1,1.3,2.25,444669,3491112
+2021-05-23,11:10,Avustralya,A-Lig,Melbourne Victory,Adelaide United,0,1,0,1,2.9,3.3,1.7,2/2,1.3,2.35,444757,3491157
+2021-05-23,13:15,Avustralya,A-Lig,Perth Glory,Macarthur,1,1,1,1,1.62,3.3,3.2,X/X,1.4,2.0,444790,3491072
+2021-05-23,16:00,CAF Konfederasyon Kupası,Çeyrek Final,Enyimba,Pyramids,1,1,1,1,1.75,2.7,3.4,X/X,2.0,1.4,442075,3538396
+2021-05-23,19:00,CAF Konfederasyon Kupası,Çeyrek Final,Raja Casablanca,Orlando Pirates,4,0,4,0,1.5,3.1,4.25,1/1,1.9,1.45,442036,3538398
+2021-05-23,19:00,CAF Konfederasyon Kupası,Çeyrek Final,JS Kabylie,CS Sfaxien,1,0,1,1,2.15,2.5,2.75,1/X,2.15,1.35,442041,3538397
+2021-05-23,19:00,CAF Konfederasyon Kupası,Çeyrek Final,Jaraaf,Cotonsport,1,1,2,1,1.75,2.75,3.4,X/1,2.05,1.4,442312,3538399
+2021-05-23,10:30,Güney Kore,K Lig 1,Gwangju,Suwon Bluewings,1,1,3,4,3.0,2.55,1.95,X/2,2.05,1.38,434866,3509864
+2021-05-23,13:00,Güney Kore,K Lig 1,Gangwon,FC Seoul,0,0,0,0,2.15,2.7,2.5,X/X,1.8,1.52,435602,3509863
+2021-05-23,13:02,Güney Kore,K Lig 1,Daegu,Jeonbuk Motors,0,0,1,0,2.25,2.75,2.35,X/1,1.75,1.58,436095,3509865
+2021-05-23,09:00,Japonya,J1 Lig,Cerezo Osaka,Sanfrecce Hiroshima,0,0,1,2,2.55,2.7,2.15,X/2,1.95,1.4,434833,3513614
+2021-05-23,13:00,İspanya,2.Lig B Yükselme Play Off Final,UD Ibiza,UCAM Murcia,0,0,1,0,1.45,3.1,4.5,X/1,1.75,1.55,453514,3541048
+2021-05-23,21:00,İspanya,2.Lig B Yükselme Play Off Final,Burgos,Athletic Bilbao II,0,0,0,0,1.95,2.7,2.8,X/X,2.0,1.4,453454,3541049
+2021-05-23,01:00,ABD,MLS,Chicago Fire,Inter Miami,0,0,1,0,2.0,3.0,2.5,X/1,1.45,1.9,434991,3525996
+2021-05-23,02:00,ABD,MLS,Orlando City,Toronto FC,1,0,1,0,1.95,2.85,2.7,1/1,1.6,1.7,435055,3525997
+2021-05-23,02:30,ABD,MLS,New York City FC,Columbus Crew,1,0,1,2,1.67,3.1,3.3,1/2,1.5,1.8,434778,3525998
+2021-05-23,03:00,ABD,MLS,FC Dallas,Real Salt Lake,1,1,2,2,1.75,3.0,3.1,X/X,1.6,1.75,435042,3525999
+2021-05-23,03:00,ABD,MLS,New England Revolution,New York Red Bulls,2,1,3,1,1.5,3.25,3.75,1/1,1.5,1.85,435058,3526000
+2021-05-23,04:00,ABD,MLS,Houston Dynamo,Vancouver Whitecaps,2,0,2,1,1.4,3.5,4.0,1/1,1.45,1.9,434506,3526001
+2021-05-23,05:00,ABD,MLS,San Jose Earthquakes,Sporting Kansas City,1,1,1,3,2.2,3.1,2.15,X/2,1.35,2.1,435536,3526002
+2021-05-23,05:30,ABD,MLS,Los Angeles FC,Colorado Rapids,2,0,2,1,1.4,3.6,4.0,1/1,1.3,2.25,435336,3526003
+2021-05-23,23:30,ABD,MLS,Seattle Sounders,Atlanta United,1,0,1,1,1.55,3.2,3.6,1/X,1.5,1.85,435296,3526004
+2021-05-23,04:00,Meksika,Liga MX Clausura Yarı Final,Cruz Azul,Pachuca,0,0,1,0,1.6,2.9,3.75,X/1,1.85,1.5,452346,3539425
+2021-05-23,22:00,Brezilya,Paulista A1 Final,Sao Paulo,Palmeiras,1,0,2,0,2.45,2.5,2.35,1/1,2.2,1.3,452610,3539481
+2021-05-23,14:00,İsveç,Superettan,GAIS,Helsingborgs IF,0,1,0,1,2.6,2.65,2.15,2/2,1.8,1.5,434875,3511092
+2021-05-23,14:00,İsveç,Superettan,Östers,IK Brage,0,1,1,2,1.7,2.9,3.3,2/2,1.7,1.62,435344,3511088
+2021-05-23,15:00,İsveç,Superettan,Norrby IF,AFC Eskilstuna,2,0,2,1,1.67,2.95,3.3,1/1,1.7,1.6,434753,3511085
+2021-05-23,16:00,İsveç,Superettan,Falkenbergs FF,Vasalund IF,0,1,0,3,1.7,3.1,3.1,2/2,1.4,2.0,435377,3511089
+2021-05-23,18:30,Finlandiya,Ykkösliiga,Jaro,VPS,1,1,1,1,1.8,3.1,2.85,X/X,1.5,1.85,434535,3506609
+2021-05-23,18:30,Finlandiya,Ykkösliiga,Mikkeli,TPS Turku,0,1,1,2,3.1,2.85,1.8,2/2,1.75,1.55,435354,3506610
+2021-05-23,14:30,İngiltere,2.Lig Yükselme Play Off Yarı Final,Morecambe,Tranmere Rovers,1,0,1,1,2.5,2.85,2.05,1/X,1.7,1.62,446950,3538697
+2021-05-23,20:30,İngiltere,2.Lig Yükselme Play Off Yarı Final,Forest Green Rovers,Newport County,2,0,4,2,1.85,2.75,3.0,1/1,1.95,1.45,446834,3538698
+2021-05-23,19:00,Fas,Botola Pro,FUS Rabat,FAR Rabat,2,0,2,1,2.9,2.5,2.05,1/1,2.1,1.35,448950,3537928
+2021-05-23,21:15,Fas,Botola Pro,CR Khemis Zemamra,Mouloudia Oujda,2,1,3,4,2.05,2.7,2.7,1/2,1.9,1.45,448965,3537929
+2021-05-23,23:30,Fas,Botola Pro,Moghreb Tetouan,Ittihad Tanger,0,0,1,0,2.4,2.3,2.6,X/1,2.25,1.3,448841,3537930
+2021-05-23,19:00,Belarus,Kupa Final,BATE Borisov,Isloch Minsk,1,0,2,1,1.3,3.75,5.5,1/1,1.45,1.9,446057,3541004
+2021-05-23,16:30,İtalya,Serie C Yükselme Play Off 3.Tur,Pro Vercelli,Südtirol,0,1,2,1,2.1,2.8,2.5,2/1,1.8,1.5,454257,3541059
+2021-05-23,18:30,İtalya,Serie C Yükselme Play Off 3.Tur,Palermo,Avellino,0,0,1,0,2.2,2.75,2.45,X/1,1.85,1.5,454245,3541061
+2021-05-23,18:30,İtalya,Serie C Yükselme Play Off 3.Tur,AlbinoLeffe,Modena,0,1,0,1,2.5,2.85,2.05,2/2,1.7,1.6,454308,3541062
+2021-05-23,18:30,İtalya,Serie C Yükselme Play Off 3.Tur,Matelica Calcio,Renate,0,0,1,1,2.05,2.75,2.6,X/X,1.8,1.5,454343,3541060
+2021-05-23,18:30,İtalya,Serie C Yükselme Play Off 3.Tur,FeralpiSalo,FC Bari 1908,0,0,1,0,2.55,2.8,2.1,X/1,1.8,1.5,454603,3541063
+2021-05-23,19:00,Norveç,1.Lig,Aalesund,KFUM Oslo,0,0,1,0,1.62,3.25,3.25,X/1,1.4,1.95,401158,3515215
+2021-05-23,15:00,Danimarka,1.Lig Küme Düşme Grubu,Hobro IK,Vendsyssel FF,0,1,0,2,2.65,2.85,2.0,2/2,1.7,1.62,435924,3527239
+2021-05-23,13:40,Polonya,1.Lig,Arka Gdynia,Widzew Lodz,0,0,0,0,1.5,3.2,4.25,X/X,1.7,1.6,435944,3442165
+2021-05-23,20:05,Polonya,1.Lig,Resovia Rzeszow,Korona Kielce,0,0,1,1,1.8,2.8,3.1,X/X,1.8,1.5,436369,3442158
+2021-05-23,20:10,Polonya,1.Lig,Sandecja Nowy Sacz,Chrobry Glogow,0,1,1,1,1.7,3.0,3.2,2/X,1.7,1.62,436389,3442163
+2021-05-23,19:30,Gürcistan,Erovnuli Liga,Dila Gori,Dinamo Tbilisi,0,0,2,0,2.7,2.7,2.0,X/1,1.75,1.55,435815,3538440
+2021-05-23,18:00,Uruguay,Premier Lig Apertura,Plaza Colonia,Torque,0,0,1,0,2.4,2.8,2.2,X/1,1.7,1.62,449441,3538259
+2021-05-23,21:00,Uruguay,Premier Lig Apertura,Progreso,Nacional de Football,0,2,1,3,2.8,2.85,1.9,2/2,1.7,1.62,449541,3538260
+2021-05-23,23:15,Uruguay,Premier Lig Apertura,Montevideo Wanderers,Deportivo Maldonado,0,0,0,0,1.8,3.0,3.0,X/X,1.5,1.8,449454,3538261
+2021-05-23,19:00,Peru,Premier Lig Apertura,Sport Huancayo,Sport Boys,0,0,0,1,1.9,2.85,2.75,X/2,1.62,1.7,434563,3522245
+2021-05-23,23:30,Peru,Premier Lig Apertura,Academia Cantolao,Ayacucho FC,1,0,2,2,3.5,3.0,1.62,1/X,1.8,1.5,434585,3522201
+2021-05-23,23:30,Peru,Premier Lig Apertura,Universidad San Martin,Deportivo Municipal,0,0,1,0,1.75,2.9,3.2,X/1,1.75,1.6,434767,3522249
+2021-05-23,23:30,Peru,Premier Lig Apertura,Melgar,Cienciano,3,0,3,0,2.65,3.1,1.9,1/1,1.45,1.9,435100,3522203
+2021-05-23,23:30,Peru,Premier Lig Apertura,Universitario,Carlos Manucci Trujillo,0,0,0,0,2.0,2.9,2.6,X/X,1.5,1.8,436084,3522204
+2021-05-23,01:00,Şili,Premier Lig,Santiago Wanderers,O Higgins,0,0,0,0,2.35,2.7,2.25,X/X,1.75,1.55,445454,3525114
+2021-05-23,03:30,Şili,Premier Lig,Union Espanola,Universidad Catolica,1,0,3,2,3.0,3.1,1.75,1/1,1.5,1.9,445182,3524393
+2021-05-23,19:30,Şili,Premier Lig,Melipilla,Antofagasta,0,1,1,1,1.85,2.95,2.8,2/X,1.55,1.75,445422,3525112
+2021-05-23,22:00,Şili,Premier Lig,Huachipato,Colo Colo,0,1,0,2,2.4,2.8,2.15,2/2,1.65,1.65,445199,3525111
+2021-05-23,18:00,Avusturya,1.Lig,Wacker Innsbruck,FC Juniors OÖ,0,1,0,1,1.3,4.0,4.6,2/2,1.2,2.65,434528,3464315
+2021-05-23,18:00,Avusturya,1.Lig,SV Horn,Amstetten,2,0,3,0,2.15,3.4,2.1,1/1,1.18,2.8,434584,3464318
+2021-05-23,18:00,Avusturya,1.Lig,Grazer AK,Kapfenberger SV,0,0,1,0,1.5,3.6,3.6,X/1,1.25,2.45,435148,3464319
+2021-05-23,18:00,Avusturya,1.Lig,FC Dornbirn 1913,Floridsdorfer AC,0,2,0,4,2.25,3.3,2.05,2/2,1.3,2.3,435303,3464317
+2021-05-23,18:00,Avusturya,1.Lig,Rapid Wien II,Austria Klagenfurt,1,2,1,2,3.5,3.75,1.5,2/2,1.25,2.45,435780,3464320
+2021-05-23,18:00,Avusturya,1.Lig,Lafnitz,Austria Lustenau,1,2,4,4,1.67,3.5,2.9,2/X,1.2,2.6,435852,3464316
+2021-05-23,18:00,Avusturya,1.Lig,FC Liefering,Blau-Weiss Linz,0,1,1,1,1.75,3.5,2.6,2/X,1.2,2.6,436406,3464313
+2021-05-23,18:00,Slovakya,2.Lig,Zilina II,Partizan Bardejov,2,0,3,0,1.05,5.75,8.5,1/1,1.15,2.95,434874,3430539
+2021-05-23,14:00,Polonya,2.Lig,Lech Poznan II,Motor Lublin,0,0,0,0,2.65,3.2,1.85,X/X,1.45,1.95,434577,3442505
+2021-05-23,16:00,Polonya,2.Lig,Olimpia Elblag,SKRA Czestochowa,0,0,1,0,2.0,2.95,2.55,X/1,1.67,1.62,435043,3442500
+2021-05-23,17:00,Polonya,2.Lig,Pogon Siedlce,Kalisz,0,0,0,0,2.5,2.85,2.05,X/X,1.7,1.62,434837,3442503
+2021-05-23,18:00,Polonya,2.Lig,Hutnik Krakow,Chojniczanka Chojnice,0,0,0,0,3.1,3.0,1.7,X/X,1.5,1.8,435843,3442507
+2021-05-23,19:00,Polonya,2.Lig,Katowice,Bytovia Bytow,1,0,4,1,1.4,3.5,4.25,1/1,1.45,1.9,434569,3442506
+2021-05-23,00:45,Paraguay,Profesyonel Lig Apertura,Libertad,Sol De America,1,0,1,2,1.4,3.6,4.0,1/2,1.45,1.9,448952,3506872
+2021-05-23,15:30,Paraguay,Profesyonel Lig Apertura,Cerro Porteno,12 de Octubre,0,1,0,1,1.95,2.75,2.8,2/2,1.75,1.6,448946,3506874
+2021-05-23,14:15,Galler,Premier Lig Konferans Ligi Play Off Yarı Final,Penybont,Newtown,0,0,0,1,1.9,3.2,2.55,X/2,1.35,2.1,451915,3541058
+2021-05-23,08:00,Japonya,J2 Lig,Giravanz Kitakyushu,Omiya Ardija,1,1,3,1,3.0,2.8,1.85,X/1,1.85,1.5,435838,3514009
+2021-05-23,08:00,Japonya,J2 Lig,Albirex Niigata,Kyoto Sanga,0,0,0,1,2.15,2.95,2.35,X/2,1.62,1.7,435841,3514006
+2021-05-23,08:00,Japonya,J2 Lig,Zweigen Kanazawa,ThespaKusatsu Gunma,1,0,1,1,1.75,2.95,3.0,1/X,1.8,1.5,436351,3514007
+2021-05-23,08:00,Japonya,J2 Lig,Tochigi SC,Matsumoto Yamaga,1,0,3,0,2.55,2.5,2.3,1/1,2.3,1.3,436360,3514004
+2021-05-23,08:00,Japonya,J2 Lig,Fagiano Okayama,V-Varen Nagasaki,0,1,0,1,2.6,2.75,2.1,2/2,1.8,1.5,436412,3514008
+2021-05-23,08:00,Japonya,J2 Lig,Mito HollyHock,Ventforet Kofu,0,0,0,1,3.0,2.85,1.85,X/2,1.75,1.55,436417,3514003
+2021-05-23,08:00,Japonya,J2 Lig,JEF United,Machida Zelvia,1,1,1,1,2.75,2.6,2.05,X/X,2.1,1.35,436456,3514005
+2021-05-23,09:00,Japonya,J2 Lig,Tokyo Verdy,Jubilo Iwata,0,1,0,2,3.1,3.25,1.65,2/2,1.4,2.0,435648,3514010
+2021-05-23,12:30,Singapur,Premier Lig,Geylang International,Albirex Niigata S,0,1,1,2,6.0,4.6,1.18,2/2,1.2,2.55,436057,3521615
+2021-05-23,12:31,Singapur,Premier Lig,Tanjong Pagar,Balestier Khalsa,1,0,2,2,2.4,3.2,2.0,1/X,1.3,2.15,435381,3521614
+2021-05-23,10:00,Güney Kore,K Lig 2,Jeonnam Dragons,Busan I Park,1,1,1,2,1.95,2.7,2.8,X/2,1.85,1.5,435129,3510017
+2021-05-23,12:30,Güney Kore,K Lig 2,Gyeongnam FC,Asan Mugunghwa,1,0,2,1,1.75,2.85,3.25,1/1,1.85,1.5,435997,3510018
+2021-05-23,12:30,Güney Kore,K Lig 2,Anyang,Gimcheon Sangmu,0,0,0,0,2.4,2.7,2.25,X/X,1.8,1.5,436171,3510020
+2021-05-23,14:45,İngiltere,Ulusal Lig,Sutton United,Hartlepool United,1,0,3,0,1.8,2.95,3.0,1/1,1.65,1.67,434516,3463915
+2021-05-23,15:00,Almanya,Bölgesel Lig Batı,Köln II,Rot-Weiss Essen,2,0,2,1,4.4,3.9,1.35,1/1,1.3,2.25,434524,3446588
+2021-05-23,15:00,Almanya,Bölgesel Lig Batı,SV 1919 Straelen,Borussia Dortmund II,1,1,1,3,8.0,5.0,1.1,X/2,1.25,2.4,436347,3446585
+2021-05-23,08:00,Avustralya,NPL Başkent Bölgesi,Gungahlin,Canberra FC,0,0,1,0,3.4,3.9,1.5,X/1,1.25,2.45,434497,3505633
+2021-05-23,08:00,Avustralya,NPL Başkent Bölgesi,Cooma Tigers,Monaro Panthers,1,1,3,1,1.3,4.25,4.25,X/1,1.15,2.95,435698,3505634
+2021-05-23,06:00,Avustralya,NPL Yeni Güney Galler,Sydney II,Sydney United,0,4,1,5,3.6,3.75,1.45,2/2,1.28,2.35,435510,3505768
+2021-05-23,08:00,Avustralya,NPL Yeni Güney Galler,North Shore Mariners,Blacktown City Demons,1,1,1,1,3.5,3.4,1.52,X/X,1.38,2.05,435167,3505763
+2021-05-23,08:00,Avustralya,NPL Yeni Güney Galler,Sydney Olympic,Rockdale Ilinden,2,0,2,2,2.55,2.95,2.0,1/X,1.52,1.8,435578,3505767
+2021-05-23,08:00,Avustralya,NPL Victoria,Heidelberg United,Avondale Heights,0,1,1,1,2.3,3.1,2.05,2/X,1.35,2.1,436222,3506003
+2021-05-23,02:00,Ekvador,Pro Lig,Mushuc Runa,Emelec,0,1,1,2,2.3,2.95,2.2,2/2,1.5,1.85,426895,3515563
+2021-05-23,22:00,Ekvador,Pro Lig,Aucas,Deportivo Cuenca,2,0,2,0,1.5,3.5,3.6,1/1,1.35,2.1,426894,3515570
+2021-05-23,16:00,İsveç,1.Lig Kuzey,Umea FC,Assyriska,0,1,2,1,1.3,4.0,4.25,2/1,1.18,2.7,435568,3525635
+2021-05-23,16:30,İsveç,1.Lig Kuzey,Hammarby Talang,Brommapojkarna,1,2,1,3,6.5,4.75,1.15,2/2,1.25,2.45,435059,3525639
+2021-05-23,18:00,Bosna-Hersek,Premier Lig,FK Sarajevo,Radnik Bijeljina,0,0,3,0,1.3,3.5,5.25,X/1,1.7,1.62,434526,3523060
+2021-05-23,18:00,Bosna-Hersek,Premier Lig,Velez Mostar,Sloboda Tuzla,0,0,2,0,1.25,3.75,5.75,X/1,1.6,1.75,435050,3523058
+2021-05-23,18:00,Bosna-Hersek,Premier Lig,Siroki Brijeg,Mladost Doboj Kakanj,1,0,1,0,1.2,3.9,6.5,1/1,1.6,1.7,435586,3523059
+2021-05-23,18:00,Bosna-Hersek,Premier Lig,Borac Banja Luka,Tuzla City,1,0,2,0,1.3,3.6,5.25,1/1,1.62,1.7,436327,3523062
+2021-05-23,14:00,Kazakistan,Premier Lig,Zhetysu,Kaisar,1,0,2,0,1.95,2.85,2.7,1/1,1.65,1.67,435202,3519593
+2021-05-23,18:00,Kazakistan,Premier Lig,Aktobe,FK Turan,0,1,0,2,1.3,3.75,4.6,2/2,1.4,2.0,434890,3519591
+2021-05-23,18:00,Kazakistan,Premier Lig,FC Astana,Kairat,0,0,1,1,1.95,2.8,2.75,X/X,1.7,1.62,435057,3519592
+2021-05-23,09:00,Güney Kore,K3 Ligi,Mokpo City,Changwon City,0,0,1,1,1.9,2.95,2.7,X/X,1.8,1.5,444938,3523370
+2021-05-23,11:00,Hong Kong,Premier Lig Şampiyonluk Turu,Kitchee,Eastern Sports,1,0,2,0,1.8,3.0,2.85,1/1,1.55,1.75,452987,3539461
+2021-05-23,15:00,Hong Kong,Premier Lig Şampiyonluk Turu,Pegasus FC,Lee Man,0,1,1,5,1.9,3.1,2.55,2/2,1.45,1.9,453000,3539462
+2021-05-23,02:00,ABD,USL,Pittsburgh Riverhounds,Charlotte Independence,0,1,0,1,1.95,3.0,2.55,2/2,1.5,1.85,434728,3526427
+2021-05-23,02:00,ABD,USL,Indy Eleven,Sporting Kansas City II,0,0,2,0,1.3,3.6,4.75,X/1,1.45,1.9,436382,3526421
+2021-05-23,02:30,ABD,USL,Tampa Bay Rowdies,Miami FC,1,1,2,1,1.35,3.6,4.5,X/1,1.45,1.9,435656,3526423
+2021-05-23,02:30,ABD,USL,Louisville City,San Diego Loyal,1,0,2,1,1.4,3.5,4.6,1/1,1.55,1.75,435837,3526422
+2021-05-23,03:30,ABD,USL,San Antonio,Birmingham Legion,1,0,2,1,1.8,3.1,2.8,1/1,1.45,1.9,434940,3526426
+2021-05-23,04:30,ABD,USL,El Paso Locomotive,Rio Grande Valley,1,0,1,0,1.5,3.3,3.6,1/1,1.5,1.8,435060,3526424
+2021-05-23,05:00,ABD,USL,Orange County SC,Sacramento Republic,1,0,1,0,2.2,2.95,2.25,1/1,1.6,1.75,436334,3526428
+2021-05-23,05:30,ABD,USL,Phoenix Rising,Las Vegas Lights,2,1,5,1,1.08,5.5,8.0,1/1,1.12,3.1,435606,3526425
+2021-05-23,21:00,ABD,USL,Charleston Battery,New York RB II,2,0,2,2,1.5,3.1,4.0,1/X,1.62,1.7,434977,3526429
+2021-05-23,22:30,ABD,USL,Atlanta United II,Memphis 901,1,1,2,2,2.0,3.1,2.4,X/X,1.4,1.95,434531,3526430
+2021-05-23,13:00,İspanya,2.Lig B Grup 1 2. Aşama Küme Düşme Grubu,Coruxo,Covadonga,1,2,3,2,1.4,3.25,4.5,2/1,1.7,1.6,434599,3534436
+2021-05-23,13:00,İspanya,2.Lig B Grup 1 2. Aşama Küme Düşme Grubu,Pontevedra,Real Oviedo II,0,0,3,0,1.8,2.9,3.0,X/1,1.75,1.55,435423,3534435
+2021-05-23,13:00,İspanya,2.Lig B Grup 1 2. Aşama Küme Düşme Grubu,Salamanca,Sporting Gijon II,2,0,4,1,2.05,2.85,2.55,1/1,1.7,1.62,436253,3534433
+2021-05-23,13:00,İspanya,2.Lig B Grup 2 2. Aşama Küme Düşme Grubu,Barakaldo,Izarra,0,0,1,1,2.3,2.7,2.35,X/X,1.7,1.6,436070,3534506
+2021-05-23,13:00,İspanya,2.Lig B Grup 3 2. Aşama Yükselme Play Off Grubu,UE Llagostera,Hercules,1,0,3,3,2.25,2.6,2.5,1/X,1.9,1.45,435961,3534550
+2021-05-23,13:00,İspanya,2.Lig B Grup 3 2. Aşama Yükselme Play Off Grubu,Badalona,Levante II,1,0,1,2,2.0,2.7,2.8,1/2,1.95,1.4,436176,3534548
+2021-05-23,13:00,İspanya,2.Lig B Grup 3 2. Aşama Küme Düşme Grubu,AE Prat,Orihuela,1,0,1,0,1.35,3.4,5.0,1/1,1.67,1.62,434695,3534580
+2021-05-23,13:00,İspanya,2.Lig B Grup 3 2. Aşama Küme Düşme Grubu,Espanyol II,Atzeneta,1,0,3,0,1.4,3.3,4.5,1/1,1.67,1.65,434747,3534582
+2021-05-23,13:00,İspanya,2.Lig B Grup 3 2. Aşama Küme Düşme Grubu,UE Olot,Pena Deportiva,1,1,1,1,1.35,3.25,5.25,X/X,1.85,1.5,434868,3534581
+2021-05-23,18:00,İspanya,2.Lig B Grup 3 2. Aşama Küme Düşme Grubu,LHospitalet,Valencia II,0,1,1,1,1.67,3.0,3.3,2/X,1.67,1.65,435286,3534583
+2021-05-23,12:00,İspanya,2.Lig B Grup 4 2. Aşama Küme Düşme Grubu,Recreativo Huelva,Lorca Deportiva,2,0,4,0,2.4,2.7,2.25,1/1,1.7,1.6,435970,3534646
+2021-05-23,13:00,İspanya,2.Lig B Grup 4 2. Aşama Küme Düşme Grubu,CD Marino,El Ejido,0,0,1,1,4.4,3.1,1.5,X/X,1.7,1.62,434682,3535869
+2021-05-23,13:00,İspanya,2.Lig B Grup 4 2. Aşama Küme Düşme Grubu,Marbella,Yeclano,3,0,3,0,1.3,3.4,5.25,1/1,1.7,1.6,435160,3534647
+2021-05-23,13:00,İspanya,2.Lig B Grup 5 2. Aşama Küme Düşme Grubu,Getafe II,Villarrubia,0,0,1,0,3.0,2.65,1.9,X/1,1.95,1.4,435237,3534711
+2021-05-23,13:00,İspanya,2.Lig B Grup 5 2. Aşama Küme Düşme Grubu,Las Rozas,Melilla,0,2,2,2,2.3,2.5,2.5,2/X,1.85,1.5,435915,3534709
+2021-05-23,13:00,İspanya,2.Lig B Grup 5 2. Aşama Küme Düşme Grubu,Poblense,Socuellamos,0,0,2,0,1.5,3.1,4.25,X/1,1.85,1.5,436361,3541073
+2021-05-23,19:00,Şili,Primera B,Deportes Iquique,Magallanes,0,0,1,1,1.62,2.9,3.6,X/X,1.62,1.67,452066,3525496
+2021-05-23,03:30,Venezuela,Premier Lig Central,Deportivo Lara,Deportivo La Guaira,0,0,1,2,1.65,3.0,3.3,X/2,1.72,1.58,447228,3535263
+2021-05-23,01:15,Venezuela,Premier Lig Occidental,Zamora,Deportivo Tachira,1,0,2,1,1.7,3.0,3.2,1/1,1.65,1.67,447237,3535303
+2021-05-23,18:00,Nijerya,NPFL,Rivers United,Abia Warriors,0,0,0,0,1.3,3.3,5.5,X/X,1.9,1.45,401270,3494723
+2021-05-23,18:00,Nijerya,NPFL,Plateau United,Wikki Tourist,2,1,4,1,1.3,3.4,5.75,1/1,1.85,1.5,447404,3494721
+2021-05-23,18:00,Nijerya,NPFL,Adamawa United,Warri Wolves,2,2,3,3,1.62,2.7,4.0,X/X,2.35,1.3,447449,3494728
+2021-05-23,18:00,Nijerya,NPFL,Ifeanyi Uba,Sunshine Stars,1,0,1,0,1.5,2.9,4.6,1/1,2.2,1.3,447479,3494726
+2021-05-23,18:00,Nijerya,NPFL,Katsina United,Kano Pillars,1,1,1,1,2.35,2.7,2.25,X/X,2.0,1.4,447555,3494719
+2021-05-23,18:00,Nijerya,NPFL,MFM,Lobi Stars,1,0,1,0,1.5,2.95,4.5,1/1,2.05,1.4,447641,3494727
+2021-05-23,18:00,Nijerya,NPFL,Jigawa Golden Stars,Dakkada FC,0,1,1,1,1.4,3.0,5.0,2/X,1.95,1.4,447675,3494725
+2021-05-23,18:00,Nijerya,NPFL,Nasarawa United,Heartland,1,0,3,1,1.35,3.3,5.25,1/1,1.8,1.5,447705,3494720
+2021-05-23,22:00,Brezilya,Gaucho 1 Final,Gremio,Internacional,1,0,1,1,2.0,2.7,2.75,1/X,1.95,1.42,448839,3538419
+2021-05-23,04:00,Nikaragua,Premier Lig Clausura Final,Managua,Diriangen,0,0,0,2,1.95,3.1,2.45,X/2,1.45,1.9,453477,3541054
+2021-05-23,01:30,ABD,USL Lig 1,Richmond Kickers,North Carolina,0,0,0,0,2.5,2.8,2.1,X/X,1.65,1.67,435940,3526899
+2021-05-23,02:00,ABD,USL Lig 1,Tormenta,Greenville Triumph,0,0,0,1,4.0,2.9,1.6,X/2,1.8,1.5,435067,3526900
+2021-05-23,02:00,ABD,USL Lig 1,Chattanooga Red Wolves,Fort Lauderdale,1,0,2,1,1.75,3.1,2.9,1/1,1.55,1.75,436438,3526897
+2021-05-23,05:00,ABD,USL Lig 1,Toronto FC II,North Texas,1,1,2,1,2.25,3.0,2.2,X/1,1.6,1.7,434498,3526898
+2021-05-23,17:00,İskoçya,2.Lig Play Out 4/5 Final,Brechin City,Kelty Hearts,0,0,0,1,4.0,3.9,1.35,X/2,1.25,2.4,447359,3538787
+2021-05-23,11:00,Avustralya,NPL Queensland,Gold Coast United,Brisbane Roar II,2,2,2,3,2.65,3.75,1.72,X/2,1.12,3.1,434629,3519161
+2021-05-23,17:00,Finlandiya,Kakkonen Grup C,JJK Jyvaskyla,VIFK Vaasa,2,0,4,0,1.2,4.4,5.25,1/1,1.2,2.5,435403,3537485
+2021-05-23,17:00,Finlandiya,Kakkonen Grup C,RoPS II,Vaajakoski,0,0,1,0,1.62,3.4,3.1,X/1,1.3,2.25,436342,3537486
+2021-05-23,18:30,Finlandiya,Kakkonen Grup C,Kraft,OLS,0,0,4,1,3.75,3.6,1.45,X/1,1.3,2.2,435456,3537487
+2021-05-23,22:00,Brezilya,Paraibano 1.Tur,Campinense,Treze,1,0,1,0,2.95,2.55,2.0,1/1,2.1,1.35,422288,3528780
+2021-05-23,21:00,Brezilya,Potiguar 2.Aşama,Globo FC,Santa Cruz de Natal RN,1,1,2,3,1.6,3.4,3.2,X/2,1.35,2.1,447206,3537775
+2021-05-23,22:00,Brezilya,Potiguar 2.Aşama,ABC FC,America RN,2,1,3,1,2.1,2.95,2.35,1/1,1.65,1.67,447199,3537776
+2021-05-23,22:00,Brezilya,Goiano 1 Final,Vila Nova,Gremio Anapolis,0,0,1,1,1.48,3.2,4.0,X/X,1.85,1.5,448877,3538411
+2021-05-23,21:00,Brezilya,Capixaba Final,Rio Branco-VN,Real Noroeste,1,0,1,1,1.67,3.0,3.3,1/X,1.75,1.55,453458,3541072
+2021-05-23,22:00,Brezilya,Pernambucano 1 Final,Nautico,Sport Recife,0,0,1,1,2.05,2.8,2.55,X/X,1.8,1.52,449856,3538415
+2021-05-23,23:00,Brezilya,Paraense 1.Aşama Final,Paysandu,Tuna Luso,1,1,4,1,1.4,3.6,3.9,X/1,1.35,2.15,450030,3538407
+2021-05-23,04:15,El Salvador,Primera Lig Clausura Yarı Final,Alianza,Luis Angel Firpo,0,0,0,1,1.45,3.0,4.75,X/2,1.6,1.72,450101,3538425
+2021-05-23,22:00,Brezilya,Catarinense 1 Final,Avai,Chapecoense,0,0,2,1,2.15,2.6,2.65,X/1,2.2,1.3,454395,3541076
+2021-05-23,22:00,Brezilya,Baiano 1 Final,Bahia De Feira,Atletico Alagoinhas,1,2,2,3,1.6,3.1,3.4,2/2,1.8,1.55,449910,3538421
+2021-05-23,16:00,Brezilya,Matogrossense Final,Cuiaba,CEOV Operario,0,1,1,1,1.38,3.25,4.75,2/X,1.72,1.6,448968,3538011
+2021-05-23,17:30,Cezayir,2.Lig Batı,MCB Oued Sly,JSM Tiaret,2,1,2,1,1.45,3.1,4.6,1/1,1.9,1.45,448888,3539403
+2021-05-23,03:05,Brezilya,Carioca 1 Şampiyona Final,Flamengo,Fluminense,2,0,3,1,1.42,3.5,4.0,1/1,1.48,1.85,448858,3538380
+2021-05-23,22:00,Brezilya,Alagoano 1.Aşama Play Off Final,CSE,ASA,1,1,2,1,1.95,2.65,2.95,X/1,2.05,1.4,455645,3541074
+2021-05-23,16:00,Brezilya,Maranhense Final,Moto Club MA,Sampaio Correa FC,0,2,1,3,2.8,2.7,2.0,2/2,1.95,1.45,448977,3538403
+2021-05-23,18:00,Litvanya,Kupa 1.Tur,Suduva,FK Riteriai,1,0,1,0,1.3,3.75,5.0,1/1,1.5,1.85,453456,3540999
+2021-05-23,19:00,Angola,Girabola,1 De Agosto,Sagrada Esperança,0,0,0,0,1.62,2.85,3.75,X/X,2.15,1.32,420077,3495057

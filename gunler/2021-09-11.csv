@@ -1,0 +1,592 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2021-09-11,17:00,Türkiye,Süper Lig,Konyaspor,Altay,2,0,3,1,2.14,2.8,2.6,1/1,1.81,1.62,507926,3562575
+2021-09-11,17:00,Türkiye,Süper Lig,Fatih Karagümrük,Adana Demirspor,2,0,4,0,2.22,2.95,2.42,1/1,1.6,1.83,508486,3562570
+2021-09-11,20:00,Türkiye,Süper Lig,Beşiktaş,Yeni Malatyaspor,2,0,3,0,1.19,4.5,6.8,1/1,1.41,2.17,507114,3562571
+2021-09-11,20:00,Türkiye,Süper Lig,Kayserispor,Kasımpaşa,1,0,2,0,2.15,2.9,2.5,1/1,1.69,1.73,508448,3562574
+2021-09-11,16:30,Türkiye,TFF 1. Lig,Ümraniyespor,Bandırmaspor,2,0,2,0,1.95,2.95,2.65,1/1,1.59,1.74,507715,3564014
+2021-09-11,17:00,Türkiye,TFF 1. Lig,Eyüpspor,Denizlispor,0,0,0,2,1.36,3.65,4.7,X/2,1.5,1.86,508073,3564017
+2021-09-11,20:00,Türkiye,TFF 1. Lig,Adanaspor,Menemen FK,1,1,6,2,1.9,2.95,2.75,X/1,1.66,1.67,507115,3564016
+2021-09-11,20:00,Türkiye,TFF 1. Lig,Manisa FK,Erzurumspor FK,0,1,0,1,1.77,3.25,2.85,2/2,1.4,2.05,507734,3564015
+2021-09-11,14:30,İngiltere,Premier Lig,Crystal Palace,Tottenham,0,0,3,0,3.3,2.85,1.81,X/1,2.0,1.49,508660,3546373
+2021-09-11,17:00,İngiltere,Premier Lig,Watford,Wolverhampton,0,0,0,2,3.1,2.75,1.92,X/2,2.04,1.47,507135,3546379
+2021-09-11,17:00,İngiltere,Premier Lig,Brentford,Brighton & Hove Albion,0,0,0,1,2.65,2.6,2.22,X/2,2.23,1.39,507356,3546371
+2021-09-11,17:00,İngiltere,Premier Lig,Manchester United,Newcastle United,1,0,4,1,1.1,5.2,9.6,1/1,1.34,2.36,507569,3546377
+2021-09-11,17:00,İngiltere,Premier Lig,Arsenal,Norwich City,0,0,1,0,1.27,4.0,5.8,X/1,1.49,2.0,507828,3546370
+2021-09-11,17:00,İngiltere,Premier Lig,Southampton,West Ham United,0,0,0,0,2.65,3.05,1.98,X/X,1.52,1.95,507892,3546378
+2021-09-11,17:00,İngiltere,Premier Lig,Leicester City,Manchester City,0,0,0,1,4.4,3.45,1.46,X/2,1.64,1.78,508588,3546376
+2021-09-11,19:30,İngiltere,Premier Lig,Chelsea,Aston Villa,1,0,3,0,1.21,4.2,6.8,1/1,1.52,1.94,508397,3546372
+2021-09-11,19:30,İspanya,LaLiga,Levante,Rayo Vallecano,1,0,1,1,1.93,2.8,3.0,1/X,1.89,1.56,508173,3555280
+2021-09-11,22:00,İspanya,LaLiga,Athletic Bilbao,Mallorca,0,0,2,0,1.53,3.05,4.5,X/1,1.98,1.5,508596,3555275
+2021-09-11,16:00,İtalya,Serie A,Empoli,Venezia,0,1,1,2,1.5,3.5,3.95,2/2,1.51,1.97,508525,3564350
+2021-09-11,19:00,İtalya,Serie A,Napoli,Juventus,0,1,2,1,1.85,3.0,3.0,2/1,1.71,1.71,507142,3564352
+2021-09-11,21:45,İtalya,Serie A,Atalanta,Fiorentina,0,1,1,2,1.44,3.55,4.3,2/2,1.49,2.0,508370,3564347
+2021-09-11,18:00,Fransa,Ligue 1,PSG,Clermont,2,0,4,0,1.2,4.4,6.8,1/1,1.45,2.09,508022,3553635
+2021-09-11,22:00,Fransa,Ligue 1,Monaco,Marsilya,0,1,0,2,1.61,3.15,3.7,2/2,1.7,1.72,507805,3553632
+2021-09-11,16:30,Almanya,Bundesliga,Greuther Fürth,Wolfsburg,0,1,0,2,3.8,3.6,1.51,2/2,1.43,2.13,507158,3553316
+2021-09-11,16:30,Almanya,Bundesliga,Freiburg,Köln,0,1,1,1,1.95,3.05,2.7,2/X,1.59,1.85,507425,3553313
+2021-09-11,16:30,Almanya,Bundesliga,Bayer Leverkusen,Borussia Dortmund,2,1,3,4,2.6,3.3,1.92,1/2,1.33,2.4,507728,3553310
+2021-09-11,16:30,Almanya,Bundesliga,Hoffenheim,Mainz 05,0,1,0,2,1.92,3.15,2.75,2/2,1.49,2.0,508342,3553314
+2021-09-11,16:30,Almanya,Bundesliga,Union Berlin,Augsburg,0,0,0,0,1.47,3.4,4.3,X/X,1.65,1.77,508461,3553311
+2021-09-11,19:30,Almanya,Bundesliga,RB Leipzig,Bayern Münih,0,1,1,4,2.65,3.45,1.85,2/2,1.31,2.45,508229,3553308
+2021-09-11,17:30,Hollanda,Eredivisie,Twente,Utrecht,0,0,1,0,3.4,3.2,1.61,X/1,1.54,1.81,507649,3543841
+2021-09-11,19:45,Hollanda,Eredivisie,Cambuur,Go Ahead Eagles,1,1,5,2,1.48,3.35,3.95,X/1,1.47,1.91,508253,3543843
+2021-09-11,19:45,Hollanda,Eredivisie,PEC Zwolle,Ajax,0,1,0,2,7.8,5.0,1.11,2/2,1.29,2.33,508437,3543842
+2021-09-11,22:00,Hollanda,Eredivisie,AZ Alkmaar,PSV Eindhoven,0,1,0,3,2.5,3.1,1.96,2/2,1.43,1.97,507731,3543845
+2021-09-11,17:30,Portekiz,Premier Lig,Paços De Ferreira,Sporting Braga,0,0,0,0,3.6,3.0,1.62,X/X,1.76,1.58,508490,3567282
+2021-09-11,20:00,Portekiz,Premier Lig,Santa Clara,Benfica,0,1,0,5,4.4,3.35,1.43,2/2,1.72,1.61,508299,3567283
+2021-09-11,22:30,Portekiz,Premier Lig,Sporting CP,Porto,1,0,1,1,2.27,2.85,2.7,1/X,1.92,1.6,508739,3567281
+2021-09-11,18:50,Suudi Arabistan,Pro Lig,Damac FC,Al Faisaly,1,0,2,0,2.48,2.8,2.15,1/1,1.67,1.65,507293,3574745
+2021-09-11,20:35,Suudi Arabistan,Pro Lig,Al Ittihad-Jeddah,Abha,3,1,6,1,1.45,3.55,3.95,1/1,1.5,1.86,508689,3574746
+2021-09-11,17:15,Belçika,Pro Lig,AS Eupen,Royal Antwerp,0,0,0,1,2.41,3.15,2.03,X/2,1.38,2.08,508603,3544601
+2021-09-11,19:30,Belçika,Pro Lig,SV Zulte Waregem,Cercle Brugge,1,0,2,4,2.46,2.95,2.09,1/2,1.55,1.79,507119,3544599
+2021-09-11,17:00,İngiltere,Championship,West Bromwich,Millwall,0,0,1,1,1.43,3.4,4.3,X/X,1.62,1.71,507010,3551057
+2021-09-11,17:00,İngiltere,Championship,Sheffield United,Peterborough United,1,1,6,2,1.53,3.05,4.1,X/1,1.76,1.57,507130,3551054
+2021-09-11,17:00,İngiltere,Championship,Stoke City,Huddersfield Town,0,0,2,1,1.72,2.85,3.4,X/1,1.86,1.5,507337,3551055
+2021-09-11,17:00,İngiltere,Championship,Swansea City,Hull City,0,0,0,0,1.98,2.75,2.8,X/X,1.89,1.48,507440,3551056
+2021-09-11,17:00,İngiltere,Championship,Blackburn Rovers,Luton Town,2,0,2,2,1.78,2.9,3.1,1/X,1.72,1.6,507666,3551048
+2021-09-11,17:00,İngiltere,Championship,Blackpool,Fulham,0,0,1,0,3.9,3.35,1.48,X/1,1.56,1.78,507834,3551049
+2021-09-11,17:00,İngiltere,Championship,Bristol City,Preston North End,0,0,0,0,2.14,2.6,2.65,X/X,2.03,1.41,507921,3551050
+2021-09-11,17:00,İngiltere,Championship,Coventry,Middlesbrough,0,0,2,0,1.99,2.75,2.75,X/1,1.91,1.47,508385,3551051
+2021-09-11,17:00,İngiltere,Championship,Bournemouth,Barnsley,1,0,3,0,1.62,2.95,3.7,1/1,1.78,1.56,508400,3551046
+2021-09-11,17:00,İngiltere,Championship,Reading,Queens Park Rangers,1,1,3,3,2.46,2.95,2.09,X/X,1.58,1.75,508598,3551053
+2021-09-11,17:00,İspanya,2.Lig,Real Sociedad II,Eibar,0,1,2,3,2.7,2.6,2.12,2/2,2.04,1.4,507250,3555675
+2021-09-11,17:00,İspanya,2.Lig,Amorebieta,Burgos,1,1,2,2,2.35,2.5,2.5,X/X,2.12,1.37,508720,3555667
+2021-09-11,19:15,İspanya,2.Lig,Las Palmas,UD Ibiza,0,1,1,1,1.97,2.7,2.85,2/X,1.91,1.47,508641,3555669
+2021-09-11,22:00,İspanya,2.Lig,Mirandes,Alcorcon,1,1,1,3,1.94,2.55,3.1,X/2,2.17,1.35,508433,3555672
+2021-09-11,15:00,İtalya,Serie B,Frosinone,Perugia,0,0,0,0,1.73,2.85,3.35,X/X,1.8,1.54,507369,3575191
+2021-09-11,15:00,İtalya,Serie B,Como,Ascoli,0,0,0,1,2.09,2.7,2.6,X/2,1.81,1.53,508323,3575188
+2021-09-11,15:00,İtalya,Serie B,Alessandria,Brescia,0,0,1,3,2.9,2.85,1.89,X/2,1.65,1.68,508492,3575186
+2021-09-11,15:00,İtalya,Serie B,SPAL,Monza,1,0,1,1,2.04,2.65,2.75,1/X,1.93,1.46,508499,3575193
+2021-09-11,17:15,İtalya,Serie B,Ternana,Pisa,1,2,1,4,2.01,2.8,2.7,2/2,1.77,1.57,508201,3575194
+2021-09-11,19:30,İtalya,Serie B,Crotone,Reggina,0,1,1,1,1.99,2.75,2.75,2/X,1.78,1.56,507344,3575190
+2021-09-11,16:00,Fransa,Ligue 2,Paris FC,Guingamp,0,1,0,1,1.65,2.8,3.75,2/2,1.84,1.51,508278,3554865
+2021-09-11,20:00,Fransa,Ligue 2,Auxerre,Niort,1,0,4,0,1.4,3.55,4.4,1/1,1.55,1.79,507527,3554859
+2021-09-11,20:00,Fransa,Ligue 2,Grenoble,Nimes,0,1,2,1,2.19,2.65,2.55,2/1,1.91,1.47,507857,3554863
+2021-09-11,20:00,Fransa,Ligue 2,Dijon,Bastia,0,0,2,1,2.39,2.65,2.33,X/1,1.9,1.48,507917,3554861
+2021-09-11,20:00,Fransa,Ligue 2,Valenciennes,Quevilly,1,0,1,2,1.85,2.9,2.9,1/2,1.7,1.63,507979,3554866
+2021-09-11,20:00,Fransa,Ligue 2,Amiens SC,Rodez,0,1,0,1,2.34,2.49,2.5,2/2,2.27,1.31,508221,3554858
+2021-09-11,20:00,Fransa,Ligue 2,Caen,Pau,1,1,1,2,2.09,2.6,2.75,X/2,2.1,1.37,508289,3554860
+2021-09-11,20:00,Fransa,Ligue 2,Dunkerque,Nancy,0,0,0,0,2.13,2.75,2.5,X/X,1.8,1.54,508331,3554862
+2021-09-11,20:00,Fransa,Ligue 2,Ajaccio,Sochaux,0,0,1,0,2.2,2.55,2.65,X/1,2.21,1.33,508406,3554857
+2021-09-11,14:30,Almanya,2. Bundesliga,Karlsruher SC,Holstein Kiel,1,0,2,2,1.96,3.0,2.6,1/X,1.55,1.79,507398,3554132
+2021-09-11,14:30,Almanya,2. Bundesliga,Hannover 96,St. Pauli,1,0,1,0,2.4,3.2,2.27,1/1,1.5,2.08,507565,3554136
+2021-09-11,14:30,Almanya,2. Bundesliga,Ingolstadt,Werder Bremen,0,2,0,3,2.9,3.1,1.79,2/2,1.51,1.84,508082,3554139
+2021-09-11,21:30,Almanya,2. Bundesliga,Hamburg,Sandhausen,0,0,2,1,1.3,4.0,4.7,X/1,1.31,2.26,508143,3554131
+2021-09-11,14:30,İskoçya,Premiership,St. Johnstone,Rangers,0,0,1,2,5.8,3.6,1.29,X/2,1.74,1.59,508282,3548826
+2021-09-11,17:00,İskoçya,Premiership,Celtic,Ross County,0,0,3,0,1.05,6.0,10.0,X/1,1.2,2.7,507587,3548822
+2021-09-11,17:00,İskoçya,Premiership,Dundee FC,Livingston,0,0,0,0,2.19,2.7,2.5,X/X,1.91,1.47,507691,3548823
+2021-09-11,17:00,İskoçya,Premiership,St. Mirren,Dundee United,0,0,0,0,1.9,2.75,3.0,X/X,1.99,1.42,507942,3548827
+2021-09-11,17:00,İskoçya,Premiership,Motherwell,Aberdeen,1,0,2,0,2.8,2.65,2.0,1/1,2.05,1.4,508258,3548825
+2021-09-11,18:00,Avusturya,Bundesliga,Rapid Wien,Admira Wacker,1,0,1,2,1.28,3.95,5.2,1/2,1.44,1.96,507029,3549805
+2021-09-11,18:00,Avusturya,Bundesliga,Wolfsberger AC,Hartberg,0,2,1,3,1.53,3.45,3.55,2/2,1.43,1.99,507484,3549809
+2021-09-11,18:00,Avusturya,Bundesliga,WSG Tirol,Salzburg,0,1,1,3,7.6,4.9,1.12,2/2,1.3,2.29,508621,3549804
+2021-09-11,18:15,Yunanistan,Süper Lig,Panaitolikos,Asteras Tripolis,0,0,0,0,2.8,2.55,2.09,X/X,2.09,1.38,532704,3591703
+2021-09-11,20:30,Yunanistan,Süper Lig,Panathinaikos,Apollon Smirnis,2,0,4,0,1.4,3.2,5.0,1/1,1.94,1.45,533856,3591704
+2021-09-11,16:00,İsveç,Allsvenskan,IK Sirius,Östersunds FK,1,0,1,0,1.49,3.3,3.95,1/1,1.54,1.8,507269,3510936
+2021-09-11,16:00,İsveç,Allsvenskan,Malmö FF,Norrköping,0,0,1,1,1.44,3.6,3.95,X/X,1.42,2.0,507637,3510938
+2021-09-11,13:30,Polonya,Ekstraklasa,Warta Poznan,Nieciecza,0,0,0,0,2.03,2.7,2.7,X/X,1.94,1.45,507757,3549492
+2021-09-11,16:00,Polonya,Ekstraklasa,Cracovia Krakow,Gornik Zabrze,0,2,2,2,2.09,2.7,2.65,2/X,1.85,1.51,508607,3549487
+2021-09-11,18:30,Polonya,Ekstraklasa,Jagiellonia Bialystok,Stal Mielec,1,1,1,1,1.47,3.25,4.1,X/X,1.59,1.74,508438,3549488
+2021-09-11,21:00,Polonya,Ekstraklasa,Slask Wroclaw,Legia Varşova,0,0,1,0,2.8,2.9,1.9,X/1,1.72,1.61,508506,3549494
+2021-09-11,17:00,Finlandiya,Veikkausliiga,KuPS Kuopio,SJK Seinajoki,2,0,3,0,1.6,3.15,3.5,1/1,1.66,1.66,507150,3506564
+2021-09-11,17:00,Finlandiya,Veikkausliiga,Inter Turku,HJK Helsinki,1,3,1,3,2.85,2.65,2.0,2/2,2.03,1.4,507153,3506563
+2021-09-11,17:00,Finlandiya,Veikkausliiga,Haka,IFK Mariehamn,0,1,1,2,1.89,2.75,3.0,2/2,1.89,1.48,507252,3506568
+2021-09-11,17:00,Finlandiya,Veikkausliiga,HIFK Helsinki,Oulu,3,1,3,1,1.74,2.8,3.4,1/1,1.98,1.43,507401,3506567
+2021-09-11,17:00,Finlandiya,Veikkausliiga,Ilves Tampere,FC Lahti,1,0,1,0,2.06,2.8,2.6,1/1,1.77,1.57,507594,3506566
+2021-09-11,17:00,Finlandiya,Veikkausliiga,Honka,KTP Kotka,0,1,3,1,1.2,4.1,6.6,2/1,1.53,1.82,508231,3506565
+2021-09-11,19:00,İsviçre,Süper Lig,Luzern,Grasshoppers,1,0,1,1,1.6,3.25,3.4,1/X,1.48,1.89,507042,3552702
+2021-09-11,21:30,İsviçre,Süper Lig,Young Boys,Zürich,1,0,4,0,1.21,4.4,5.8,1/1,1.31,2.26,507648,3552703
+2021-09-11,21:30,İrlanda,Premier Lig,Longford Town,Dundalk,1,0,1,0,5.8,3.75,1.26,1/1,1.63,1.69,507198,3515869
+2021-09-11,14:00,Rusya,Premier Lig,Lokomotiv Moscow,Krylya Sovetov,0,0,2,0,1.87,2.85,2.95,X/1,1.74,1.59,508275,3547448
+2021-09-11,16:30,Rusya,Premier Lig,Zenit St. Petersburg,FC Akhmat Grozny,2,0,3,1,1.24,4.1,5.6,1/1,1.44,1.96,507011,3547444
+2021-09-11,19:00,Rusya,Premier Lig,Spartak Moskova,Khimki,1,0,3,1,1.35,3.55,4.9,1/1,1.62,1.71,507490,3547445
+2021-09-11,17:00,Çek Cumhuriyeti,Czech Liga,FK Pardubice,Slovan Liberec,0,2,2,2,2.5,2.75,2.16,2/X,1.89,1.49,507536,3546910
+2021-09-11,17:00,Çek Cumhuriyeti,Czech Liga,FC Fastav Zlin,Bohemians 1905,0,1,1,3,1.93,2.85,2.75,2/2,1.67,1.65,507948,3546911
+2021-09-11,17:00,Çek Cumhuriyeti,Czech Liga,Teplice,Banik Ostrava,0,0,1,2,3.45,3.15,1.62,X/2,1.63,1.69,508151,3546915
+2021-09-11,20:00,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Sparta Prag,2,1,3,2,2.2,2.9,2.35,1/1,1.57,1.76,507407,3546908
+2021-09-11,19:00,Norveç,Eliteserien,Stabaek,Viking,1,1,1,3,2.6,3.1,1.92,X/2,1.45,1.94,507111,3536438
+2021-09-11,19:00,Norveç,Eliteserien,Lilleström,Brann,0,1,2,3,1.48,3.35,3.95,2/2,1.49,1.89,507313,3536434
+2021-09-11,14:00,Ukrayna,Premier Lig,Rukh Vynnyky,Zorya Luhansk,1,0,1,1,3.2,3.0,1.73,1/X,1.63,1.69,507671,3587232
+2021-09-11,17:00,Ukrayna,Premier Lig,FC Kharkiv,Dynamo Kiev,0,0,0,2,6.2,4.3,1.2,X/2,1.39,2.06,507279,3587233
+2021-09-11,19:30,Ukrayna,Premier Lig,Shakhtar Donetsk,Dnipro-1,1,0,2,0,1.31,3.75,5.0,1/1,1.51,1.85,508497,3587231
+2021-09-11,18:00,Romanya,1.Lig,FC Arges,U Craiova 1948,1,0,1,0,2.26,2.55,2.55,1/1,2.26,1.31,507876,3558067
+2021-09-11,21:00,Romanya,1.Lig,Botosani,CFR Cluj,0,0,1,0,3.7,2.85,1.65,X/1,1.99,1.43,508309,3558066
+2021-09-11,17:00,Sırbistan,Süper Lig,Vojvodina,Metalac GM,1,2,2,2,1.6,3.05,3.65,2/X,1.79,1.55,507733,3553093
+2021-09-11,17:00,Sırbistan,Süper Lig,Radnicki 1923 Kragujevac,FK Partizan,1,2,1,3,11.0,5.6,1.05,2/2,1.34,2.2,508595,3553096
+2021-09-11,21:00,Sırbistan,Süper Lig,Kızılyıldız,Proleter Novi Sad,2,0,3,0,1.05,6.2,10.0,1/1,1.23,2.55,507505,3553097
+2021-09-11,16:00,Türkiye,2.Lig Kırmızı Grup,Etimesgut Spor,Kahramanmaraşspor,1,1,3,1,1.32,3.5,4.7,X/1,1.53,1.75,522803,3570624
+2021-09-11,16:30,Türkiye,2.Lig Kırmızı Grup,İnegölspor,1461 Trabzon FK,0,0,0,0,4.5,3.15,1.4,X/X,1.62,1.65,522783,3570628
+2021-09-11,16:00,Türkiye,2.Lig Beyaz Grup,Ankara Demirspor,Kırklarelispor,0,0,1,0,1.89,2.8,2.65,X/1,1.71,1.56,522924,3570282
+2021-09-11,16:30,Türkiye,2.Lig Beyaz Grup,Pendikspor,Zonguldakspor FK,1,0,3,2,1.13,4.1,7.8,1/1,1.5,1.79,522717,3570284
+2021-09-11,15:30,Türkiye,3.Lig 2.Grup,52 Orduspor FK,68 Aksaray Belediyespor,1,0,2,1,1.76,2.95,2.85,1/1,1.6,1.67,522756,3571317
+2021-09-11,10:30,Güney Kore,K Lig 1,Incheon United,Jeju United,0,1,1,2,3.25,2.7,1.81,2/2,2.07,1.39,507069,3509927
+2021-09-11,13:00,Güney Kore,K Lig 1,Suwon Bluewings,Gwangju,1,0,2,2,2.02,2.6,2.85,1/X,2.09,1.38,508538,3509928
+2021-09-11,12:00,Japonya,J1 Lig,Yokohama FC,Urawa Red Diamonds,0,1,0,2,3.15,2.75,1.84,2/2,2.01,1.42,505862,3513737
+2021-09-11,12:00,Japonya,J1 Lig,Kashima Antlers,Avispa Fukuoka,0,2,0,3,1.45,3.3,4.3,2/2,1.72,1.61,507289,3513738
+2021-09-11,12:04,Japonya,J1 Lig,Cerezo Osaka,Consadole Sapporo,0,0,0,2,2.05,3.05,2.46,X/2,1.55,1.79,507086,3513743
+2021-09-11,12:30,Japonya,J1 Lig,Oita Trinita,Shonan Bellmare,1,0,2,0,3.0,2.55,1.97,1/1,2.32,1.29,508546,3513746
+2021-09-11,13:00,Japonya,J1 Lig,Sanfrecce Hiroshima,Yokohama F. Marinos,1,2,1,3,2.85,3.15,1.79,2/2,1.52,1.83,507206,3513744
+2021-09-11,13:00,Japonya,J1 Lig,Sagan Tosu,Shimizu S-Pulse,0,0,2,1,1.74,2.9,3.25,X/1,1.82,1.53,507326,3513745
+2021-09-11,02:00,ABD,MLS,Atlanta United,Orlando City,2,0,3,0,2.1,3.05,2.39,1/1,1.48,1.89,506204,3526222
+2021-09-11,05:00,ABD,MLS,Vancouver Whitecaps,Portland Timbers,0,0,0,1,2.0,3.0,2.55,X/2,1.55,1.79,507579,3526224
+2021-09-11,22:30,ABD,MLS,Colorado Rapids,Los Angeles Galaxy,0,0,1,1,1.53,3.45,3.5,X/X,1.32,2.24,507448,3526225
+2021-09-11,22:00,Brezilya,Serie A,America Mineiro,Atletico Paranaense,0,0,2,0,2.14,2.65,2.6,X/1,1.94,1.45,507463,3539830
+2021-09-11,23:00,Brezilya,Serie A,Juventude,Cuiaba,0,1,1,2,2.1,2.44,2.95,2/2,2.47,1.25,507380,3539835
+2021-09-11,03:00,Meksika,Liga MX Apertura,Puebla,Atletico San Luis,0,1,2,2,2.23,2.65,2.5,2/X,1.92,1.46,508631,3561326
+2021-09-11,05:00,Meksika,Liga MX Apertura,FC Juarez,Cruz Azul,2,1,2,1,2.65,2.5,2.2,1/1,2.28,1.31,508312,3561328
+2021-09-11,05:06,Meksika,Liga MX Apertura,Tijuana,Santos Laguna,1,0,2,1,1.93,2.95,2.7,1/1,1.68,1.64,507155,3561327
+2021-09-11,17:00,Azerbaycan,Premier Lig,Sabah,Qabala,0,0,0,2,1.54,3.05,4.0,X/2,1.9,1.48,533164,3592000
+2021-09-11,19:15,Azerbaycan,Premier Lig,Shamakhi,Zira,0,0,0,2,2.22,2.65,2.5,X/2,1.94,1.45,534506,3592001
+2021-09-11,13:00,Portekiz,Kupa 1.Tur,Uniao Santarem,Loures,0,0,0,0,1.65,2.95,3.55,X/X,1.86,1.5,534197,3580081
+2021-09-11,13:15,Portekiz,Kupa 1.Tur,Gondomar,Salgueiros,1,1,2,3,2.17,2.75,2.49,X/2,1.69,1.64,534451,3580064
+2021-09-11,18:00,Portekiz,Kupa 1.Tur,Mirandela,Fafe,0,0,0,1,4.9,3.1,1.43,X/2,2.01,1.42,533144,3580049
+2021-09-11,18:00,Portekiz,Kupa 1.Tur,Praiense,Ideal,0,0,0,1,1.67,2.95,3.4,X/2,1.6,1.73,533274,3580086
+2021-09-11,18:45,Portekiz,Kupa 1.Tur,O Elvas,Sacavenense,0,1,0,2,2.6,2.85,2.01,2/2,1.75,1.58,533006,3580080
+2021-09-11,19:00,Portekiz,Kupa 1.Tur,Olhanense,Juventude Evora,1,0,1,0,1.32,3.65,5.0,1/1,1.61,1.71,532531,3580091
+2021-09-11,19:00,Portekiz,Kupa 1.Tur,Vila Mea,Amarante,1,1,2,2,2.85,2.8,1.91,X/X,1.89,1.48,533105,3580059
+2021-09-11,19:00,Portekiz,Kupa 1.Tur,Pinhalnovense,Amora FC,0,2,0,2,5.0,3.25,1.38,2/2,1.92,1.46,533270,3580085
+2021-09-11,19:00,Portekiz,Kupa 1.Tur,Marinhense,União Idanhense,0,0,1,2,1.5,3.05,4.2,X/2,1.79,1.55,534222,3580073
+2021-09-11,19:00,Portekiz,Kupa 1.Tur,Lusitano Evora 1911,Oriental Dragon,0,2,1,2,5.2,3.45,1.34,2/2,1.78,1.55,542827,3580083
+2021-09-11,17:00,İngiltere,1.Lig,Rotherham United,Fleetwood Town,2,1,2,4,1.5,3.05,4.3,1/2,1.83,1.52,507394,3551653
+2021-09-11,17:00,İngiltere,1.Lig,Ipswich Town,Bolton Wanderers,2,3,2,5,1.96,2.8,2.75,2/2,1.74,1.59,507428,3551648
+2021-09-11,17:00,İngiltere,1.Lig,Plymouth Argyle,Sheffield Wednesday,2,0,3,0,2.65,2.8,2.03,1/1,1.86,1.5,507449,3551652
+2021-09-11,17:00,İngiltere,1.Lig,Oxford United,Wycombe Wanderers,0,0,0,0,2.09,2.9,2.5,X/X,1.59,1.74,507498,3551651
+2021-09-11,17:00,İngiltere,1.Lig,Milton Keynes Dons,Portsmouth,0,0,1,0,2.16,2.75,2.5,X/1,1.72,1.61,507585,3551649
+2021-09-11,17:00,İngiltere,1.Lig,Wigan Athletic,Doncaster Rovers,1,1,2,1,1.45,3.25,4.4,X/1,1.78,1.56,507591,3551656
+2021-09-11,17:00,İngiltere,1.Lig,Cambridge United,Lincoln City,0,3,1,5,2.8,2.95,1.89,2/2,1.74,1.59,507635,3551646
+2021-09-11,17:00,İngiltere,1.Lig,Sunderland,Accrington Stanley,1,1,2,1,1.57,3.1,3.8,X/1,1.61,1.71,507847,3551655
+2021-09-11,17:00,İngiltere,1.Lig,Shrewsbury,Crewe Alexandra,1,1,1,1,2.1,2.7,2.6,X/X,1.93,1.46,507978,3551654
+2021-09-11,17:00,İngiltere,1.Lig,Charlton Athletic,Cheltenham Town,0,2,1,2,1.82,2.75,3.15,2/2,1.89,1.48,508225,3551647
+2021-09-11,17:00,İngiltere,1.Lig,Burton Albion,Gillingham,0,1,1,1,1.9,2.85,2.85,2/X,1.75,1.58,508369,3551645
+2021-09-11,17:00,İngiltere,1.Lig,Morecambe,AFC Wimbledon,0,1,3,4,2.55,2.85,2.07,2/2,1.72,1.6,508372,3551650
+2021-09-11,13:00,Portekiz,2.Lig,Benfica II,Sporting Covilha,0,0,0,0,1.79,2.9,3.05,X/X,1.69,1.63,507674,3566977
+2021-09-11,13:00,Portekiz,2.Lig,CD Feirense,Academica,0,0,1,0,2.2,2.65,2.5,X/1,1.91,1.47,508552,3566975
+2021-09-11,18:00,CAF Şampiyonlar Ligi,1.Ön Eleme Turu,SONABEL,Stade Malien Bamako,0,1,0,1,2.26,2.6,2.5,2/2,2.22,1.33,525862,3592363
+2021-09-11,19:00,CAF Şampiyonlar Ligi,1.Ön Eleme Turu,Fortune,ES Setif,1,0,3,0,4.3,2.75,1.57,1/1,2.22,1.33,524166,3592366
+2021-09-11,20:00,CAF Şampiyonlar Ligi,1.Ön Eleme Turu,Teungueth,ASEC Mimosas,0,0,0,1,1.52,3.0,4.3,X/2,2.1,1.38,527070,3592368
+2021-09-11,15:00,Almanya,3. Lig,FSV Zwickau,Verl,1,2,1,3,1.89,3.05,2.7,2/2,1.5,1.86,507047,3556937
+2021-09-11,15:00,Almanya,3. Lig,Viktoria Berlin,Wehen Wiesbaden,1,1,3,1,2.19,3.05,2.26,X/1,1.41,2.03,507061,3556936
+2021-09-11,15:00,Almanya,3. Lig,Borussia Dortmund II,Magdeburg,0,0,0,2,2.11,3.0,2.41,X/2,1.57,1.77,507306,3556933
+2021-09-11,15:00,Almanya,3. Lig,Kaiserslautern,Waldhof Mannheim,0,0,0,0,2.48,2.95,2.08,X/X,1.63,1.69,507319,3556932
+2021-09-11,15:00,Almanya,3. Lig,Würzburger Kickers,Havelse,0,0,0,0,1.4,3.35,4.7,X/X,1.75,1.58,508301,3556930
+2021-09-11,15:00,Almanya,3. Lig,Viktoria Köln,Saarbrücken,0,0,0,0,2.45,2.85,2.14,X/X,1.65,1.68,508518,3556938
+2021-09-11,18:30,İtalya,Serie C Grup A,Pergolettese,Pro Sesto,0,1,2,1,2.17,2.7,2.5,2/1,2.03,1.41,522916,3575569
+2021-09-11,18:30,İtalya,Serie C Grup A,Legnago Salus,Padova Calcio,0,1,0,4,3.05,2.9,1.8,2/2,1.99,1.43,527625,3575568
+2021-09-11,21:30,İtalya,Serie C Grup A,GIANA Erminio,Lecco,0,1,0,1,2.9,2.75,1.94,2/2,2.1,1.38,523069,3575567
+2021-09-11,18:30,İtalya,Serie C Grup B,Grosseto,Ancona 1905,0,0,0,0,2.47,2.9,2.11,X/X,1.89,1.49,522687,3575947
+2021-09-11,18:30,İtalya,Serie C Grup C,Taranto,Palermo,1,0,3,1,3.0,2.85,1.85,1/1,2.01,1.41,522899,3576333
+2021-09-11,21:30,İtalya,Serie C Grup C,Foggia Calcio,Torre Neapolis,0,1,0,2,1.8,2.95,3.0,2/2,1.84,1.51,523033,3576328
+2021-09-11,14:00,İsveç,Superettan,Trelleborgs FF,IK Brage,1,0,3,1,1.49,3.3,4.0,1/1,1.6,1.73,507196,3511193
+2021-09-11,14:00,İsveç,Superettan,Örgryte,Akropolis IF,0,1,3,1,1.61,3.1,3.55,2/1,1.7,1.63,508150,3511190
+2021-09-11,16:00,İsveç,Superettan,Vasteras SK FK,Norrby IF,1,0,1,1,2.0,2.95,2.6,1/X,1.65,1.67,507354,3511195
+2021-09-11,16:00,İsveç,Superettan,Landskrona,GAIS,1,0,2,1,1.91,2.75,2.95,1/1,1.84,1.52,507912,3511192
+2021-09-11,16:00,İsveç,Superettan,Jönköpings Södra,Falkenbergs FF,2,0,2,1,2.03,2.95,2.55,1/1,1.52,1.84,508550,3511191
+2021-09-11,18:00,İsveç,Superettan,AFC Eskilstuna,Helsingborgs IF,1,0,2,2,2.35,2.85,2.23,1/X,1.69,1.63,508409,3511189
+2021-09-11,16:00,Finlandiya,Ykkösliiga,VPS,PK-35 ry,2,0,2,0,1.71,3.1,3.1,1/1,1.58,1.75,397782,3506570
+2021-09-11,17:00,Finlandiya,Ykkösliiga,KPV Kokkola,JIPPO,1,0,1,0,1.3,3.5,5.8,1/1,1.82,1.53,397780,3506569
+2021-09-11,17:00,Finlandiya,Ykkösliiga,Jaro,Mikkeli,1,1,2,2,1.57,3.4,3.4,X/X,1.45,1.94,400955,3506572
+2021-09-11,18:00,Hırvatistan,1.HNL,Dinamo Zagreb,Sibenik,0,0,2,0,1.18,4.3,6.8,X/1,1.43,1.98,507050,3545910
+2021-09-11,20:05,Hırvatistan,1.HNL,Rijeka,Slaven Belupo,0,0,2,1,1.41,3.4,4.5,X/1,1.67,1.65,507874,3545908
+2021-09-11,16:30,Galler,Premier Lig 1.Aşama,Flint Town United,Newtown,3,0,4,1,2.16,3.05,2.3,1/1,1.46,1.93,507512,3559581
+2021-09-11,16:30,Galler,Premier Lig 1.Aşama,Bala Town,Haverfordwest County,4,1,6,2,1.35,3.85,4.4,1/1,1.36,2.15,507653,3559579
+2021-09-11,16:30,Galler,Premier Lig 1.Aşama,Barry Town,Connahs Quay,1,0,1,0,4.1,3.25,1.48,1/1,1.53,1.82,508339,3559580
+2021-09-11,16:30,Galler,Premier Lig 1.Aşama,Penybont,The New Saints,0,0,1,1,5.0,4.0,1.27,X/X,1.38,2.09,508453,3559582
+2021-09-11,19:15,Galler,Premier Lig 1.Aşama,Aberystwyth Town,Cardiff MU,0,0,0,1,2.75,3.2,1.82,X/2,1.49,1.88,506100,3559578
+2021-09-11,17:00,Kuzey İrlanda,Premiership,Portadown FC,Linfield FC,2,1,2,3,7.0,4.9,1.14,1/2,1.28,2.38,507986,3582281
+2021-09-11,17:00,Kuzey İrlanda,Premiership,Crusaders FC,Cliftonville,0,0,1,1,2.1,3.0,2.42,X/X,1.53,1.82,508120,3582278
+2021-09-11,17:00,Kuzey İrlanda,Premiership,Larne FC,Warrenpoint Town,1,0,3,0,1.09,5.2,8.6,1/1,1.29,2.33,508507,3582280
+2021-09-11,17:00,Kuzey İrlanda,Premiership,Glenavon FC,Carrick Rangers,0,2,0,4,1.4,3.8,4.0,2/2,1.32,2.23,508610,3582279
+2021-09-11,17:02,Kuzey İrlanda,Premiership,Dungannon Swifts,Coleraine FC,0,2,0,5,4.0,3.65,1.43,2/2,1.42,2.0,537562,3582277
+2021-09-11,16:00,CAF Konfederasyon Kupası,1.Ön Eleme Turu,Red Arrows,Young Buffaloes,0,0,2,1,1.42,3.2,4.8,X/1,1.97,1.44,522894,3592320
+2021-09-11,19:02,CAF Konfederasyon Kupası,1.Ön Eleme Turu,Azam,Horseed,1,1,3,1,1.12,4.6,8.6,X/1,1.53,1.82,522962,3592323
+2021-09-11,19:30,CAF Konfederasyon Kupası,1.Ön Eleme Turu,Binga,MC Breweries,1,0,3,0,1.58,3.05,3.75,1/1,1.85,1.51,522774,3592324
+2021-09-11,21:45,Belçika,Challenger Pro Lig,Excelsior Virton,Lommel United,0,0,2,1,3.2,3.35,1.62,X/1,1.44,1.97,505973,3557726
+2021-09-11,19:00,Fas,Botola Pro,Olympique Khouribga,Mouloudia Oujda,0,0,0,0,2.26,2.5,2.55,X/X,2.17,1.35,538109,3591689
+2021-09-11,21:15,Fas,Botola Pro,Chabab Mohammedia,FUS Rabat,1,0,2,0,2.37,2.34,2.65,1/1,2.42,1.27,538397,3591690
+2021-09-11,23:30,Fas,Botola Pro,Hassania Agadir,Rapide Oued Zem,1,0,1,0,1.89,2.48,3.5,1/1,2.29,1.31,540289,3591691
+2021-09-11,14:00,Rusya,FNL,Veles,Neftekhimik,0,0,1,2,1.97,2.85,2.7,X/2,1.82,1.53,507081,3547735
+2021-09-11,14:00,Rusya,FNL,Spartak Moscow II,Volgar Astrakhan,0,0,1,0,1.67,3.0,3.35,X/1,1.8,1.55,508702,3547728
+2021-09-11,16:00,Rusya,FNL,Rotor Volgograd,Akron,0,2,1,2,1.33,3.35,5.6,2/2,1.93,1.46,507023,3547731
+2021-09-11,16:00,Rusya,FNL,Tekstilshchik,Olimp Dolgoprudny,3,0,3,1,2.43,2.44,2.48,1/1,2.5,1.24,508074,3547730
+2021-09-11,16:30,Rusya,FNL,KAMAZ,FK Orenburg,0,2,0,4,3.85,3.0,1.58,2/2,1.86,1.5,507107,3547732
+2021-09-11,17:00,Rusya,FNL,Torpedo Moscow,Fakel,0,2,2,2,1.77,2.95,3.1,2/X,1.71,1.62,507016,3547734
+2021-09-11,18:00,Rusya,FNL,Alaniya Vladikavkaz,SKA Khabarovsk,2,1,3,1,1.42,3.35,4.5,1/1,1.72,1.61,507650,3547729
+2021-09-11,18:00,Rusya,FNL,Kuban Krasnodar,Metallurg Lipetsk,0,2,0,3,1.44,3.5,4.0,2/2,1.52,1.83,508098,3547727
+2021-09-11,18:00,Rusya,FNL,Krasnodar II,Tom Tomsk,1,0,2,1,1.87,2.75,3.0,1/1,1.9,1.48,508472,3547733
+2021-09-11,16:00,Norveç,1.Lig,Bryne,Aalesund,1,1,2,3,3.0,3.1,1.75,X/2,1.54,1.81,507292,3515321
+2021-09-11,16:00,Norveç,1.Lig,Strommen,Jerv,1,1,2,3,2.75,3.0,1.89,X/2,1.59,1.74,507457,3515327
+2021-09-11,16:00,Norveç,1.Lig,Grorud IL,Stjordals-Blink,0,1,1,2,1.68,3.45,2.95,2/2,1.36,2.13,507532,3515323
+2021-09-11,16:00,Norveç,1.Lig,Start,KFUM Oslo,2,1,2,3,1.96,3.05,2.55,1/2,1.51,1.84,507789,3515326
+2021-09-11,16:00,Norveç,1.Lig,Raufoss,Sandnes Ulf,0,0,1,0,1.89,3.3,2.55,X/1,1.3,2.31,508026,3515325
+2021-09-11,16:00,Norveç,1.Lig,Asane,HamKam,0,1,0,4,2.7,3.15,1.87,2/2,1.39,2.07,508182,3515328
+2021-09-11,16:00,Norveç,1.Lig,Ranheim,Ullensaker / Kisa,3,0,5,1,1.23,4.3,5.6,1/1,1.34,2.19,508556,3515324
+2021-09-11,15:45,Macaristan,NB I,Budapest Honved,Ferencvaros,0,1,0,1,3.1,3.1,1.71,2/2,1.53,1.81,508256,3549273
+2021-09-11,18:45,Macaristan,NB I,Paksi SE,MTK Budapest,2,0,3,2,1.66,3.35,3.05,1/1,1.33,2.2,508467,3549271
+2021-09-11,21:00,Macaristan,NB I,Mezokövesd-Zsory,MOL Fehervar,1,0,2,2,2.9,3.05,1.8,1/X,1.62,1.7,508106,3549276
+2021-09-11,19:00,Slovakya,Süper Lig,Senica,Pohronie,0,0,1,0,1.95,2.85,2.75,X/1,1.81,1.53,507752,3545260
+2021-09-11,19:00,Slovakya,Süper Lig,Zemplin Michalovce,Spartak Trnava,0,1,1,2,3.45,3.15,1.61,2/2,1.68,1.64,508084,3545259
+2021-09-11,19:00,Slovakya,Süper Lig,Sered,Liptovsky Mikulas,2,0,2,0,1.5,3.35,3.8,1/1,1.49,1.88,508188,3545262
+2021-09-11,19:00,Slovakya,Süper Lig,Zilina,Trencin,1,2,1,3,1.62,3.35,3.2,2/2,1.32,2.24,508716,3545258
+2021-09-11,13:40,Polonya,1.Lig,Podbeskidzie Bielsko,Korona Kielce,1,1,2,3,1.82,2.85,3.1,X/2,1.83,1.52,507515,3558621
+2021-09-11,19:00,Polonya,1.Lig,Jastrzebie Zdroj,Sandecja Nowy Sacz,0,1,0,3,2.37,2.65,2.33,2/2,1.94,1.45,537442,3558622
+2021-09-11,21:30,Polonya,1.Lig,Miedz Legnica,Lodzki KS,0,0,0,2,1.71,3.0,3.25,X/2,1.72,1.6,508562,3558620
+2021-09-11,15:00,Litvanya,A Ligi,Dziugas Telsiai,Suduva,1,1,2,3,4.9,3.65,1.34,X/2,1.57,1.77,507298,3548086
+2021-09-11,19:00,Litvanya,A Ligi,Nevezis,FK Panevezys,1,3,1,3,12.0,5.8,1.05,2/2,1.36,2.13,508152,3548087
+2021-09-11,14:50,Belarus,Premier Lig,Isloch Minsk,Neman Grodno,0,0,2,0,2.55,2.85,2.08,X/1,1.74,1.59,508604,3520685
+2021-09-11,16:50,Belarus,Premier Lig,FC Minsk,Torpedo Zhodino,0,0,0,2,3.05,3.1,1.74,X/2,1.62,1.7,508533,3520687
+2021-09-11,18:50,Belarus,Premier Lig,Dinamo Brest,Slutsk,0,0,0,0,1.6,3.25,3.45,X/X,1.57,1.77,508037,3520689
+2021-09-11,20:50,Belarus,Premier Lig,Gomel,Vitebsk,2,1,4,1,1.45,3.3,4.2,1/1,1.71,1.62,508119,3520688
+2021-09-11,17:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Baniyas SC,Al Ain,0,1,0,1,2.7,3.05,1.88,2/2,1.52,1.83,506144,3561928
+2021-09-11,17:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Urooba,Shabab Al Ahli,1,1,1,1,9.0,5.4,1.07,X/X,1.25,2.48,506241,3561929
+2021-09-11,20:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Jazira Abu Dhabi,Al Nasr,0,0,2,1,1.75,3.15,3.0,X/1,1.55,1.79,505884,3561930
+2021-09-11,20:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Ittihad Kalba,Ajman,0,0,1,1,1.8,3.15,2.85,X/X,1.56,1.77,506300,3561927
+2021-09-11,18:05,Katar,Yıldızlar Ligi,Al Gharafa,Al Shamal,2,0,2,0,1.59,3.35,3.35,1/1,1.47,1.91,522696,3581946
+2021-09-11,20:20,Katar,Yıldızlar Ligi,Qatar SC,Al Ahli,0,0,0,0,1.46,3.35,4.1,X/X,1.66,1.66,523043,3581947
+2021-09-11,20:20,Katar,Yıldızlar Ligi,Umm Salal,Al Rayyan,1,0,2,2,3.6,3.25,1.56,1/X,1.61,1.72,523067,3581948
+2021-09-11,18:00,Ürdün,Premier Lig,Al Salt,Al Jalil,1,0,1,1,1.3,3.55,5.6,1/X,1.77,1.56,533972,3592255
+2021-09-11,20:30,Ürdün,Premier Lig,Al Wihdat,Maan,0,0,1,1,1.13,4.5,8.6,X/X,1.57,1.76,532826,3592257
+2021-09-11,20:30,Ürdün,Premier Lig,Sahab,Aqaba,1,2,4,4,2.45,2.55,2.37,2/X,2.11,1.37,533877,3592256
+2021-09-11,17:00,İngiltere,2.Lig,Hartlepool United,Bristol Rovers,0,0,1,0,1.87,2.75,3.05,X/1,1.89,1.48,507178,3552201
+2021-09-11,17:00,İngiltere,2.Lig,Rochdale,Tranmere Rovers,0,0,1,0,1.9,2.8,2.9,X/1,1.93,1.46,507297,3552203
+2021-09-11,17:00,İngiltere,2.Lig,Walsall,Mansfield Town,2,0,3,1,2.8,2.75,1.98,1/1,1.89,1.48,507387,3552208
+2021-09-11,17:00,İngiltere,2.Lig,Salford City,Bradford City,0,0,1,0,1.85,2.9,2.95,X/1,1.84,1.51,507604,3552204
+2021-09-11,17:00,İngiltere,2.Lig,Forest Green Rovers,Northampton Town,0,0,1,0,1.8,2.9,3.05,X/1,1.71,1.61,507683,3552199
+2021-09-11,17:00,İngiltere,2.Lig,Crawley Town,Carlisle United,1,0,2,1,2.42,2.8,2.2,1/1,1.75,1.59,507840,3552198
+2021-09-11,17:00,İngiltere,2.Lig,Sutton United,Stevenage,0,0,2,1,2.33,2.55,2.48,X/1,2.19,1.34,507936,3552206
+2021-09-11,17:00,İngiltere,2.Lig,Scunthorpe United,Exeter City,0,1,0,4,3.05,2.8,1.83,2/2,1.98,1.43,508124,3552205
+2021-09-11,17:00,İngiltere,2.Lig,Leyton Orient,Oldham Athletic,2,0,4,0,1.51,3.2,4.0,1/1,1.69,1.63,508398,3552202
+2021-09-11,17:00,İngiltere,2.Lig,Swindon Town,Port Vale,0,1,1,2,2.34,2.7,2.35,2/2,1.95,1.45,508623,3552207
+2021-09-11,19:00,İsviçre,Challenge Lig,Winterthur,Neuchatel Xamax,2,0,2,1,2.06,2.9,2.5,1/1,1.58,1.76,507332,3552885
+2021-09-11,19:00,İsviçre,Challenge Lig,Wil 1900,Thun,1,1,2,2,2.65,3.2,1.87,X/X,1.41,2.03,508627,3552884
+2021-09-11,16:00,Norveç,2.Lig Grup 1,Baerum,Floro SK,1,2,3,2,1.8,3.3,2.7,2/1,1.32,2.23,508011,3544969
+2021-09-11,17:00,Norveç,2.Lig Grup 1,Senja Silsand,Floya,0,1,1,1,1.59,3.5,3.2,2/X,1.33,2.22,507924,3544970
+2021-09-11,14:00,Norveç,2.Lig Grup 2,Notodden,Sotra SK,2,0,3,0,1.44,3.65,3.9,1/1,1.42,2.01,507844,3545152
+2021-09-11,15:00,Norveç,2.Lig Grup 2,Skeid,Levanger,2,0,2,1,1.73,3.25,2.9,1/1,1.37,2.12,508055,3545153
+2021-09-11,16:00,Norveç,2.Lig Grup 2,Egersunds,Flekkeroy,3,0,4,1,1.46,3.55,3.85,1/1,1.43,1.98,507073,3545154
+2021-09-11,17:00,Norveç,2.Lig Grup 2,Arendal,Kjelsas,0,0,0,0,1.85,3.2,2.65,X/X,1.38,2.09,507004,3545155
+2021-09-11,03:40,Kolombiya,Primera A Clausura,Jaguares De Cordoba,Independiente Medellin,0,0,0,1,2.11,2.5,2.8,X/2,2.31,1.3,527149,3565735
+2021-09-11,22:00,Kolombiya,Primera A Clausura,Patriotas Boyaca,Envigado,0,0,0,0,2.07,2.65,2.75,X/X,2.07,1.39,525678,3565732
+2021-09-11,19:00,Peru,Premier Lig Clausura,Academia Cantolao,Sport Huancayo,0,0,0,0,2.7,2.7,2.04,X/X,1.95,1.44,526430,3564816
+2021-09-11,21:15,Peru,Premier Lig Clausura,Ayacucho FC,Cusco FC,0,1,1,3,1.85,2.8,3.0,2/2,1.63,1.7,526529,3564822
+2021-09-11,23:30,Peru,Premier Lig Clausura,Alianza Universidad,Deportivo Municipal,0,1,0,3,3.0,2.8,1.86,2/2,1.85,1.51,526798,3564819
+2021-09-11,11:30,Çin Halk Cumhuriyeti,1.Lig 2. Aşama,Jiangxi Beidamen,Meizhou Hakka,0,3,0,4,6.8,4.4,1.17,2/2,1.45,1.95,534176,3590766
+2021-09-11,14:35,Çin Halk Cumhuriyeti,1.Lig 2. Aşama,Nanjing City,Liaoning Tieren,0,0,2,1,2.09,2.55,2.8,X/1,2.31,1.3,534778,3590767
+2021-09-11,18:00,Çek Cumhuriyeti,FNL,Prostejov,Chrudim,2,0,2,0,1.68,3.3,3.05,1/1,1.46,1.93,508656,3547155
+2021-09-11,01:10,Arjantin,Ulusal Primera Lig Grup A,Gimnasia Mendoza,Chacarita Juniors,1,1,1,1,1.59,2.95,3.85,X/X,1.89,1.48,541041,3569083
+2021-09-11,02:00,Arjantin,Ulusal Primera Lig Grup A,Estudiantes Rio Cuarto,Atletico Atlanta,1,1,1,2,2.0,2.5,3.1,X/2,2.22,1.33,541038,3569084
+2021-09-11,03:10,Arjantin,Ulusal Primera Lig Grup A,Belgrano Cordoba,Almirante Brown,0,0,0,1,1.62,2.75,4.1,X/2,2.2,1.33,541043,3569081
+2021-09-11,02:35,Arjantin,Ulusal Primera Lig Grup B,Deportivo Moron,Atletico Rafaela,0,0,0,0,1.76,2.85,3.2,X/X,1.9,1.47,541051,3568940
+2021-09-11,17:00,İskoçya,Championship,Ayr United,Dunfermline Athletic,2,1,3,1,2.3,2.8,2.32,1/1,1.7,1.62,507525,3548279
+2021-09-11,17:00,İskoçya,Championship,Kilmarnock,Greenock Morton,0,0,1,0,1.39,3.35,4.8,X/1,1.76,1.57,507700,3548281
+2021-09-11,17:00,İskoçya,Championship,Raith Rovers,Queen Of The South,0,1,0,1,1.53,3.2,3.85,2/2,1.66,1.66,507756,3548282
+2021-09-11,17:00,İskoçya,Championship,Arbroath,Hamilton,1,0,4,0,2.0,2.85,2.65,1/1,1.78,1.56,508076,3548278
+2021-09-11,17:00,İskoçya,Championship,Inverness CT,Partick Thistle,0,1,3,1,1.96,2.75,2.8,2/1,1.86,1.5,508488,3548280
+2021-09-11,15:30,Avusturya,1.Lig,St. Polten,FC Dornbirn 1913,0,1,0,3,1.23,4.2,5.6,2/2,1.33,2.21,505960,3554447
+2021-09-11,15:30,Avusturya,1.Lig,Austria Lustenau,Amstetten,0,0,3,1,2.1,3.2,2.3,X/1,1.36,2.13,506113,3554443
+2021-09-11,01:00,Brezilya,Serie B,Vitoria,Remo,1,0,1,2,1.72,2.65,3.8,1/2,2.35,1.29,508117,3540245
+2021-09-11,03:30,Brezilya,Serie B,Vila Nova,Nautico,1,0,1,0,2.46,2.5,2.37,1/1,2.2,1.34,506035,3540238
+2021-09-11,17:00,Brezilya,Serie B,Cruzeiro,Ponte Preta,0,0,1,0,1.7,2.65,3.8,X/1,2.15,1.35,504899,3540240
+2021-09-11,22:30,Brezilya,Serie B,Sampaio Correa FC,Operario PR,0,0,0,0,1.99,2.55,2.95,X/X,2.19,1.34,507520,3540246
+2021-09-11,22:30,Brezilya,Serie B,Botafogo,Londrina,3,0,4,0,1.46,3.15,4.5,1/1,1.86,1.5,507542,3540237
+2021-09-11,18:00,Slovenya,1.SNL,Celje,Domzale,1,1,3,1,1.93,3.0,2.65,X/1,1.6,1.73,507226,3557868
+2021-09-11,21:15,Slovenya,1.SNL,Mura,Olimpija Ljubljana,1,0,1,0,2.09,2.75,2.6,1/1,1.87,1.5,508025,3557867
+2021-09-11,17:00,Slovakya,2.Lig,Partizan Bardejov,Namestovo,2,1,4,1,1.22,4.3,5.6,1/1,1.36,2.13,508075,3569372
+2021-09-11,17:00,Slovakya,2.Lig,KFC Komarno,Skalica,1,0,2,0,2.5,2.9,2.08,1/1,1.9,1.48,508523,3569375
+2021-09-11,17:00,Slovakya,2.Lig,Samorin,FK Kosice,2,2,4,3,3.3,3.15,1.66,X/1,1.59,1.74,508529,3569371
+2021-09-11,17:02,Slovakya,2.Lig,Puchov,Podbrezova,0,0,0,2,3.95,3.4,1.47,X/2,1.49,1.88,507818,3569376
+2021-09-11,17:02,Slovakya,2.Lig,Slavoj Trebisov,Rohoznik,0,2,1,2,1.24,4.0,5.8,2/2,1.49,1.88,508211,3569374
+2021-09-11,14:08,Polonya,2.Lig,Lech Poznan II,Motor Lublin,0,1,0,3,2.8,3.05,1.84,2/2,1.57,1.77,508296,3558314
+2021-09-11,17:00,Polonya,2.Lig,Sokol Ostroda,Wisla Pulawy,0,1,0,4,4.4,3.55,1.39,2/2,1.57,1.77,507608,3558320
+2021-09-11,17:00,Polonya,2.Lig,Wigry Suwalki,Znicz Pruszkow,0,0,1,1,1.88,2.9,2.85,X/X,1.7,1.62,507773,3558319
+2021-09-11,17:30,Polonya,2.Lig,Pogon Grodzisk Mazowiecki,Hutnik Krakow,0,1,2,1,2.35,2.7,2.33,2/1,1.8,1.54,508724,3558316
+2021-09-11,18:00,Polonya,2.Lig,Chojniczanka Chojnice,Slask Wroclaw II,1,0,2,1,1.62,3.05,3.6,1/1,1.5,1.86,507301,3558317
+2021-09-11,19:00,Polonya,2.Lig,Kalisz,Ruch Chorzow,0,1,1,2,2.11,2.9,2.46,2/2,1.69,1.63,507816,3558318
+2021-09-11,20:01,Polonya,2.Lig,Olimpia Elblag,GKS Belchatow,0,0,2,1,1.86,2.7,3.1,X/1,1.66,1.67,507180,3558313
+2021-09-11,19:15,Uruguay,Premier Lig Clausura,Sud America,Torque,0,2,1,2,3.95,3.3,1.49,2/2,1.65,1.67,533491,3591885
+2021-09-11,21:30,Uruguay,Premier Lig Clausura,CA River Plate,Cerrito,0,0,1,0,1.58,3.1,3.65,X/1,1.69,1.63,532698,3591886
+2021-09-11,02:30,Paraguay,Profesyonel Lig Clausura,Nacional Asuncion,Sol De America,1,1,1,1,2.46,2.7,2.22,X/X,1.8,1.55,522686,3587239
+2021-09-11,12:00,Japonya,J2 Lig,Mito HollyHock,Blaublitz Akita,0,2,0,3,1.55,3.1,3.85,2/2,1.8,1.54,507039,3514155
+2021-09-11,12:00,Japonya,J2 Lig,JEF United,Jubilo Iwata,1,0,1,3,3.0,2.75,1.88,1/2,2.0,1.42,507432,3514156
+2021-09-11,12:00,Japonya,J2 Lig,Tokyo Verdy,Matsumoto Yamaga,1,0,2,0,1.81,2.9,3.0,1/1,1.77,1.56,507488,3514157
+2021-09-11,12:00,Japonya,J2 Lig,Albirex Niigata,Montedio Yamagata,1,1,1,2,2.32,2.9,2.22,X/2,1.64,1.68,507703,3514158
+2021-09-11,12:30,Japonya,J2 Lig,Kyoto Sanga,Ryukyu,1,1,2,1,1.5,3.35,3.85,X/1,1.47,1.91,507149,3514159
+2021-09-11,13:00,Japonya,J2 Lig,Giravanz Kitakyushu,Zweigen Kanazawa,0,0,1,0,2.65,3.0,1.92,X/1,1.63,1.69,507504,3514162
+2021-09-11,13:00,Japonya,J2 Lig,Renofa Yamaguchi,Machida Zelvia,0,0,0,1,3.5,3.0,1.65,X/2,1.83,1.52,507863,3514161
+2021-09-11,13:00,Japonya,J2 Lig,V-Varen Nagasaki,Sagamihara,0,0,0,0,1.49,3.05,4.4,X/X,1.99,1.43,507981,3514163
+2021-09-11,13:00,Japonya,J2 Lig,Fagiano Okayama,Tochigi SC,0,0,0,1,2.06,2.33,3.2,X/2,2.75,1.19,508223,3514160
+2021-09-11,12:30,Singapur,Premier Lig,Albirex Niigata S,Geylang International,1,0,5,0,1.26,4.2,5.0,1/1,1.25,2.47,482168,3521642
+2021-09-11,12:30,Singapur,Premier Lig,Hougang United,Tampines Rovers,4,2,7,3,2.5,3.45,1.85,1/1,1.26,2.44,483053,3521643
+2021-09-11,16:00,Güney Afrika,PSL,Orlando Pirates,Moroka Swallows,0,0,1,0,2.09,2.3,3.2,X/1,2.4,1.27,522737,3582830
+2021-09-11,16:00,Güney Afrika,PSL,TS Galaxy,Golden Arrows,1,1,2,2,2.6,2.29,2.46,X/X,2.37,1.28,523027,3582825
+2021-09-11,18:00,Güney Afrika,PSL,Sekhukhune United,Stellenbosch FC,0,1,1,1,3.05,2.41,2.08,2/X,2.36,1.28,522891,3582827
+2021-09-11,18:00,Güney Afrika,PSL,Baroka,Maritzburg United,0,1,0,1,2.45,2.55,2.35,2/2,1.99,1.42,522956,3582826
+2021-09-11,18:30,Bahreyn,Premier Lig,Manama,Khalidiya,0,1,2,1,2.26,2.65,2.46,2/1,2.11,1.37,522734,3581045
+2021-09-11,18:30,Bahreyn,Premier Lig,Muharraq,East Riffa,1,1,2,3,2.06,2.8,2.6,X/2,1.82,1.53,522796,3581046
+2021-09-11,21:00,Bahreyn,Premier Lig,Al Hala Muharraq,Al Najma,1,0,1,1,2.85,2.8,1.93,1/X,1.83,1.52,523047,3581047
+2021-09-11,13:00,Belarus,1.Lig,Slonim,Lokomotiv Gomel,2,0,2,2,4.0,3.35,1.47,1/X,1.49,1.87,536940,3529579
+2021-09-11,15:00,Belarus,1.Lig,Naftan Novopolotsk,Lida,1,0,3,2,1.25,4.1,5.5,1/1,1.43,1.98,536937,3529581
+2021-09-11,17:00,Belarus,1.Lig,Dnepr Mogilev,Orsha,3,0,6,2,1.13,4.5,8.2,1/1,1.48,1.89,536938,3529580
+2021-09-11,11:15,Endonezya,Süper Lig,Persiraja Banda Aceh,PSS Sleman,1,1,3,2,2.65,2.75,2.08,X/1,1.79,1.55,536128,3587342
+2021-09-11,11:15,Endonezya,Süper Lig,Barito Putera,Bali United,1,2,1,2,2.95,2.9,1.82,2/2,1.72,1.6,536292,3587344
+2021-09-11,14:15,Endonezya,Süper Lig,Persebaya Surabaya,TIRA Persikabo,3,0,3,1,1.63,3.5,3.05,1/1,1.43,1.98,536195,3587349
+2021-09-11,16:45,Endonezya,Süper Lig,Persita Tangerang,Persib Bandung,0,1,1,2,4.4,3.1,1.47,2/2,1.93,1.46,536233,3587345
+2021-09-11,10:00,Güney Kore,K Lig 2,Anyang,Gyeongnam FC,0,0,0,0,2.14,2.75,2.55,X/X,1.89,1.48,508220,3510096
+2021-09-11,12:30,Güney Kore,K Lig 2,Bucheon 1995,Seoul E-Land,0,2,0,3,2.95,2.65,1.95,2/2,1.89,1.49,507919,3510097
+2021-09-11,17:00,Kuzey İrlanda,Championship,Newry City AFC,Ballinamallard United,0,0,0,3,1.34,4.2,4.2,X/2,1.2,2.7,507063,3574149
+2021-09-11,17:00,Kuzey İrlanda,Championship,Knockbreda,Loughgall FC,0,2,1,6,2.38,3.3,1.99,2/2,1.31,2.26,507462,3574148
+2021-09-11,17:00,Kuzey İrlanda,Championship,Ards FC,Dundela,2,0,2,0,1.34,4.1,4.2,1/1,1.24,2.5,507859,3574146
+2021-09-11,17:00,Kuzey İrlanda,Championship,Queens University,Ballyclare Comrades,0,0,1,3,2.6,3.3,1.84,X/2,1.3,2.31,508286,3574150
+2021-09-11,17:00,Kuzey İrlanda,Championship,Institute FC,Harland & Wolff Welders,0,1,0,1,2.55,3.4,1.85,2/2,1.31,2.26,541774,3574261
+2021-09-11,17:00,İngiltere,Ulusal Lig,Aldershot Town,Solihull Moors,1,1,1,2,2.41,2.95,2.13,X/2,1.59,1.75,507026,3583400
+2021-09-11,17:00,İngiltere,Ulusal Lig,Wrexham,Woking,1,0,1,0,1.38,3.55,4.6,1/1,1.57,1.76,507188,3583409
+2021-09-11,17:00,İngiltere,Ulusal Lig,Wealdstone,Altrincham,0,0,1,0,2.65,3.15,1.87,X/1,1.53,1.81,507404,3583407
+2021-09-11,17:00,İngiltere,Ulusal Lig,Weymouth,Notts County,0,0,1,1,5.0,3.75,1.31,X/X,1.53,1.82,507611,3583408
+2021-09-11,17:00,İngiltere,Ulusal Lig,Halifax Town,Southend United,1,0,3,1,2.08,2.8,2.55,1/1,1.82,1.53,507976,3583404
+2021-09-11,17:00,İngiltere,Ulusal Lig,Torquay United,Grimsby Town,1,2,1,3,1.97,3.05,2.55,2/2,1.64,1.68,508015,3583406
+2021-09-11,17:00,İngiltere,Ulusal Lig,Bromley,Boreham Wood,0,1,2,3,2.35,2.8,2.25,2/2,1.76,1.58,508138,3583402
+2021-09-11,17:00,İngiltere,Ulusal Lig,Barnet,Eastleigh,1,0,1,1,2.85,3.0,1.85,1/X,1.75,1.58,508381,3583401
+2021-09-11,17:00,İngiltere,Ulusal Lig,Stockport County,Yeovil,0,1,0,3,1.46,3.35,4.1,2/2,1.62,1.7,508384,3583405
+2021-09-11,17:00,İngiltere,Ulusal Lig,Dover Athletic,Chesterfield,0,0,0,0,5.0,3.8,1.3,X/X,1.5,1.86,508606,3583403
+2021-09-11,19:20,İngiltere,Ulusal Lig,Kings Lynn Town,Dagenham & Redbridge,0,0,1,2,3.6,3.4,1.53,X/2,1.5,1.86,508386,3583410
+2021-09-11,17:00,İzlanda,Urvalsdeild,KA Akureyri,Fylkir,0,0,2,0,1.54,3.45,3.5,X/1,1.39,2.06,507022,3513284
+2021-09-11,17:00,İzlanda,Urvalsdeild,İA Akranes,Leiknir Reykjavik,2,0,3,1,2.03,3.0,2.5,1/1,1.53,1.82,507105,3513283
+2021-09-11,17:00,İzlanda,Urvalsdeild,Keflavik,KR Reykjavik,0,1,0,2,4.5,3.8,1.36,2/2,1.4,2.04,507624,3513285
+2021-09-11,20:00,İzlanda,Urvalsdeild,Vikingur R.,HK Kopavogur,1,0,3,0,1.47,3.4,4.0,1/1,1.47,1.91,508273,3513282
+2021-09-11,23:00,İzlanda,Urvalsdeild,Breidablik,Valur,0,0,3,0,1.57,3.45,3.4,X/1,1.35,2.16,527223,3513287
+2021-09-11,19:00,Kolombiya,Primera B Clausura,Real San Andres,Barranquilla,1,0,1,1,1.52,2.9,4.4,1/X,2.02,1.41,514169,3570210
+2021-09-11,23:00,Kolombiya,Primera B Clausura,Valledupar,Orsomarso,0,0,1,2,1.57,3.05,3.85,X/2,1.89,1.48,514180,3570215
+2021-09-11,15:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,Fortuna Köln,0,0,1,1,2.06,3.0,2.45,X/X,1.55,1.79,507343,3560868
+2021-09-11,15:00,Almanya,Bölgesel Lig Batı,Wegberg-Beeck,Lippstadt 08,1,1,2,3,2.5,2.65,2.19,X/2,1.73,1.59,507643,3560863
+2021-09-11,15:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Uerdingen,0,0,0,0,1.15,4.9,6.5,X/X,1.23,2.55,508208,3560865
+2021-09-11,15:00,Almanya,Bölgesel Lig Batı,SV 1919 Straelen,Fortuna Düsseldorf II,0,0,1,1,2.41,2.95,2.11,X/X,1.51,1.84,508378,3560869
+2021-09-11,15:00,Almanya,Bölgesel Lig Bayern,Unterhaching,1860 Rosenheim,2,2,5,4,1.24,4.3,5.4,X/1,1.33,2.22,505931,3564940
+2021-09-11,15:00,Almanya,Bölgesel Lig Bayern,Schalding-Heining,Bayreuth,0,0,0,1,4.6,4.1,1.3,X/2,1.25,2.48,507597,3565195
+2021-09-11,15:00,Almanya,Bölgesel Lig Bayern,Eichstatt,Rain / Lech,0,0,0,1,1.25,4.5,4.9,X/2,1.2,2.7,508683,3564943
+2021-09-11,15:00,Almanya,Bölgesel Lig Güney Batı,FC Giessen,Balingen,0,1,3,1,2.09,2.8,2.55,2/1,1.68,1.64,508031,3560519
+2021-09-11,15:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,Bahlinger SC,1,0,3,1,1.43,3.7,3.9,1/1,1.42,2.01,508233,3560518
+2021-09-11,15:00,Almanya,Bölgesel Lig Güney Batı,Ulm 1846,TuS RW Koblenz,0,0,1,0,1.24,3.9,6.2,X/1,1.46,1.93,508554,3560520
+2021-09-11,15:00,Almanya,Bölgesel Lig Güney Batı,Elversberg,Hessen Kassel,0,0,0,0,1.2,4.4,5.8,X/X,1.34,2.19,508654,3560522
+2021-09-11,16:30,Almanya,Bölgesel Lig Güney Batı,Stuttgart II,Schott Mainz,2,1,4,2,1.21,4.6,5.2,1/1,1.21,2.65,507937,3560516
+2021-09-11,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Carl Zeiss Jena,Lichtenberg,1,0,3,0,1.12,4.8,7.6,1/1,1.34,2.19,508250,3557330
+2021-09-11,19:00,Guatemala,Ulusal Lig Apertura,Coban Imperial,Santa Lucia,0,0,0,1,1.73,2.9,3.3,X/2,1.94,1.45,507888,3572456
+2021-09-11,21:00,Guatemala,Ulusal Lig Apertura,CSD Comunicaciones,Municipal,1,1,2,1,1.64,2.95,3.55,X/1,1.95,1.45,508174,3572453
+2021-09-11,21:00,Guatemala,Ulusal Lig Apertura,Achuapa,Iztapa,2,0,2,0,2.18,2.75,2.48,1/1,1.92,1.47,508456,3572457
+2021-09-11,08:00,Avustralya,NPL Güney Avustralya,Adelaide United II,Adelaide Comets,0,2,1,2,3.55,3.55,1.51,2/2,1.36,2.12,489462,3528115
+2021-09-11,08:30,Avustralya,NPL Güney Avustralya,Adelaide Blue Eagles,Croydon Kings,0,2,2,4,2.9,3.4,1.7,2/2,1.33,2.21,489903,3528116
+2021-09-11,08:30,Avustralya,NPL Güney Avustralya,Adelaide City,South Adelaide Panthers,0,0,0,0,1.22,4.3,5.6,X/X,1.35,2.16,508019,3528118
+2021-09-11,08:30,Avustralya,NPL Güney Avustralya,Sturt Lions,Cumberland United,2,0,4,0,1.58,3.4,3.35,1/1,1.42,2.0,508146,3528117
+2021-09-11,11:30,Avustralya,NPL Güney Avustralya,Adelaide Olympic,NE MetroStars,1,1,1,1,2.4,3.3,1.98,X/X,1.33,2.2,507593,3528119
+2021-09-11,07:00,Avustralya,NPL Tazmanya,Kingborough Lions,Devonport City,1,1,2,1,3.3,3.85,1.51,X/1,1.26,2.45,501368,3523592
+2021-09-11,07:00,Avustralya,NPL Tazmanya,Clarence Zebras,Riverside Olympic,1,3,1,3,1.31,4.7,4.0,2/2,1.06,3.85,501392,3523593
+2021-09-11,07:00,Avustralya,NPL Tazmanya,Glenorchy Knights,Launceston City,0,0,1,0,1.09,6.4,9.2,X/1,1.14,3.05,501487,3523591
+2021-09-11,07:00,Avustralya,NPL Tazmanya,South Hobart,Olympia Warriors,0,0,2,0,1.14,5.5,6.0,X/1,1.1,3.35,501560,3523590
+2021-09-11,18:00,İspanya,Primera Lig RFEF Grup 1,CD Calahorra,Deportivo La Coruna,0,2,0,3,2.5,2.6,2.24,2/2,2.13,1.36,522013,3587435
+2021-09-11,18:00,İspanya,Primera Lig RFEF Grup 1,Racing Ferrol,Real Valladolid II,1,1,2,1,1.63,2.8,3.95,X/1,2.06,1.39,522046,3587429
+2021-09-11,20:00,İspanya,Primera Lig RFEF Grup 1,Racing Santander,Talavera CF,2,1,5,1,1.88,2.65,3.15,1/1,2.12,1.37,522014,3587430
+2021-09-11,22:00,İspanya,Primera Lig RFEF Grup 1,Zamora CF,UD Logrones,0,2,1,4,2.65,2.55,2.21,2/2,2.21,1.33,522090,3587432
+2021-09-11,18:00,İspanya,Primera Lig RFEF Grup 2,Cornella,Algeciras,3,0,4,0,2.17,2.7,2.55,1/1,2.0,1.42,522089,3587813
+2021-09-11,20:00,İspanya,Primera Lig RFEF Grup 2,Alcoyano,Sabadell,0,1,1,1,2.8,2.75,1.97,2/X,2.17,1.35,522009,3587814
+2021-09-11,20:00,İspanya,Primera Lig RFEF Grup 2,Gimnastic Tarragona,Real Betis II,0,0,2,0,1.53,2.9,4.3,X/1,2.07,1.39,522063,3587812
+2021-09-11,22:00,İspanya,Primera Lig RFEF Grup 2,Albacete,FC Andorra,0,0,1,0,1.92,2.65,3.05,X/1,2.03,1.4,522047,3587820
+2021-09-11,16:30,İsviçre,1.Lig Promotion,Basel II,Chiasso,3,0,3,3,2.85,3.3,1.73,1/X,1.38,2.09,508270,3573910
+2021-09-11,17:00,İsviçre,1.Lig Promotion,Breitenrain,Bavois,0,0,2,0,1.83,3.2,2.7,X/1,1.39,2.06,507272,3573915
+2021-09-11,17:00,İsviçre,1.Lig Promotion,YF Juventus,Cham,0,0,4,2,2.31,3.45,2.0,X/1,1.34,2.19,507559,3573916
+2021-09-11,17:01,İsviçre,1.Lig Promotion,Brühl,Black Stars,1,1,1,3,2.6,3.55,1.79,X/2,1.42,1.99,507374,3573912
+2021-09-11,17:01,İsviçre,1.Lig Promotion,Zürich II,Stade Nyonnais,0,0,0,0,2.24,3.0,2.23,X/X,1.53,1.81,507517,3573914
+2021-09-11,17:01,İsviçre,1.Lig Promotion,Sion II,Young Boys II,0,0,2,0,1.89,3.1,2.65,X/1,1.48,1.9,507938,3573909
+2021-09-11,18:00,İsviçre,1.Lig Promotion,Rapperswil-Jona,Biel-Bienne,1,1,4,3,2.15,3.1,2.3,X/1,1.7,1.63,508657,3573911
+2021-09-11,19:00,İsviçre,1.Lig Promotion,Etoile Carouge,Bellinzona,1,3,2,4,2.12,3.05,2.34,2/2,1.57,1.76,507126,3573913
+2021-09-11,17:00,İskoçya,1.Lig,Queens Park,Airdrieonians,0,0,0,0,1.64,3.05,3.4,X/X,1.71,1.61,507112,3548467
+2021-09-11,17:00,İskoçya,1.Lig,Alloa Athletic,Falkirk,1,0,2,0,3.25,3.1,1.67,1/1,1.63,1.7,507156,3548463
+2021-09-11,17:00,İskoçya,1.Lig,Peterhead,Clyde,3,2,3,2,1.78,3.1,2.9,1/1,1.66,1.66,507446,3548466
+2021-09-11,17:00,İskoçya,1.Lig,Dumbarton,East Fife,2,0,5,0,2.31,2.9,2.24,1/1,1.69,1.64,507534,3548465
+2021-09-11,17:00,İskoçya,1.Lig,Cove Rangers,Montrose,0,0,1,1,1.79,3.1,2.9,X/X,1.56,1.78,508008,3548464
+2021-09-11,17:00,İskoçya,2.Lig,Albion Rovers,Cowdenbeath,1,1,2,1,2.19,3.1,2.25,X/1,1.56,1.78,507353,3548643
+2021-09-11,17:00,İskoçya,2.Lig,Stirling Albion,Forfar Athletic,0,0,1,0,2.09,2.95,2.47,X/1,1.63,1.7,507600,3548646
+2021-09-11,17:00,İskoçya,2.Lig,Stranraer,Edinburgh City,0,0,0,1,2.3,3.15,2.11,X/2,1.59,1.74,508293,3548647
+2021-09-11,17:00,İskoçya,2.Lig,Kelty Hearts,Elgin City,0,1,1,1,1.23,4.2,5.6,2/X,1.38,2.08,508424,3548645
+2021-09-11,17:00,İskoçya,2.Lig,Annan Athletic,Stenhousemuir,0,0,1,2,1.79,3.1,2.9,X/2,1.59,1.74,508736,3548644
+2021-09-11,17:00,İzlanda,1.Lig,Kordrengir,Fram Reykjavik,1,1,2,2,2.75,3.1,1.84,X/X,1.54,1.81,507028,3513422
+2021-09-11,17:00,İzlanda,1.Lig,Afturelding,Grindavik,1,2,1,3,2.07,3.5,2.2,2/2,1.2,2.7,507385,3513425
+2021-09-11,17:00,İzlanda,1.Lig,Fjölnir,Vestri,1,1,2,1,1.54,3.45,3.45,X/1,1.36,2.13,507669,3513427
+2021-09-11,17:00,İzlanda,1.Lig,Thor Akureyri,UMF Selfoss,1,2,1,2,2.16,3.2,2.24,2/2,1.33,2.21,507941,3513424
+2021-09-11,17:00,İzlanda,1.Lig,İB Vestmannaeyjar,Throttur Reykjavik,1,0,3,2,1.19,4.6,5.8,1/1,1.25,2.48,507966,3513423
+2021-09-11,17:00,İzlanda,1.Lig,Vikingur Olafsvik,Grotta,0,4,3,5,3.85,4.3,1.36,2/2,1.15,3.0,508090,3513426
+2021-09-11,14:00,İsveç,1.Lig Güney,Torns,Österlen,1,1,1,2,2.3,3.15,2.13,X/2,1.43,1.98,507219,3511433
+2021-09-11,14:00,İsveç,1.Lig Güney,IFK Malmö FK,Tvaaker,0,2,0,3,2.16,3.1,2.29,2/2,1.52,1.83,507361,3511436
+2021-09-11,14:00,İsveç,1.Lig Güney,Utsiktens BK,Qviding FIF,0,0,1,0,1.57,3.35,3.45,X/1,1.48,1.89,507781,3511429
+2021-09-11,15:00,İsveç,1.Lig Güney,Vanersborgs IF,Lunds BK,3,1,5,1,2.65,3.15,1.86,1/1,1.43,1.98,507191,3511431
+2021-09-11,17:00,İsveç,1.Lig Güney,Skövde AIK,Oskarshamns AIK,1,0,2,0,2.06,3.05,2.41,1/1,1.59,1.74,507413,3511434
+2021-09-11,17:00,İsveç,1.Lig Güney,Linköping City,Assyriska Turab,0,0,0,1,2.65,3.45,1.77,X/2,1.31,2.28,507985,3511430
+2021-09-11,14:00,İsveç,1.Lig Kuzey,Hudiksvalls FF,Brommapojkarna,1,0,1,3,10.0,5.2,1.07,1/2,1.4,2.03,508615,3525736
+2021-09-11,17:00,İsveç,1.Lig Kuzey,Taby,Assyriska,0,0,1,1,1.67,3.7,2.8,X/X,1.2,2.7,507048,3525738
+2021-09-11,17:00,İsveç,1.Lig Kuzey,Gefle,IF Sylvia,1,0,3,2,2.16,3.0,2.32,1/1,1.39,2.07,507159,3525731
+2021-09-11,17:00,İsveç,1.Lig Kuzey,Haninge,IF Karlstad,0,0,2,0,3.25,3.45,1.6,X/1,1.37,2.11,508303,3525734
+2021-09-11,18:00,İsveç,1.Lig Kuzey,Sandvikens IF,Hammarby Talang,0,0,0,0,1.29,4.1,4.8,X/X,1.3,2.29,508306,3525735
+2021-09-11,13:00,Estonya,Premium Lig,Trans Narva,Viljandi JK Tulevik,0,0,1,0,1.91,3.05,2.65,X/1,1.49,1.88,478083,3506237
+2021-09-11,16:00,Estonya,Premium Lig,Nomme JK Kalju,FC Kuressaare,0,2,0,3,1.22,4.4,5.6,2/2,1.33,2.21,479120,3506239
+2021-09-11,17:30,Bosna-Hersek,Premier Lig,Leotar Trebinje,Zrinjski Mostar,0,1,0,1,4.8,3.25,1.4,2/2,1.92,1.46,523062,3560076
+2021-09-11,20:00,Bosna-Hersek,Premier Lig,Radnik Bijeljina,Tuzla City,1,1,1,3,3.9,2.9,1.59,X/2,1.85,1.51,523066,3560078
+2021-09-11,22:00,Bosna-Hersek,Premier Lig,Sloboda Tuzla,Borac Banja Luka,1,0,1,1,3.0,2.8,1.87,1/X,1.87,1.5,523051,3560079
+2021-09-11,18:00,İspanya,2. Lig RFEF Grup 1,CD Leganes II,Salamanca,0,1,0,1,2.65,2.65,2.13,2/2,2.11,1.37,524157,3588182
+2021-09-11,19:00,İspanya,2. Lig RFEF Grup 1,Coruxo,Union Adarve,0,1,1,2,1.9,2.8,2.9,2/2,2.01,1.42,527005,3588188
+2021-09-11,18:00,İspanya,2. Lig RFEF Grup 2,Mutilvera,Naxara,2,1,3,2,1.71,2.9,3.4,1/1,1.98,1.43,526033,3588494
+2021-09-11,19:30,İspanya,2. Lig RFEF Grup 2,San Juan,Rayo Cantabria,0,0,0,0,2.08,2.75,2.6,X/X,2.06,1.39,525057,3588490
+2021-09-11,19:30,İspanya,2. Lig RFEF Grup 2,CD Laredo,Osasuna II,0,0,0,1,2.46,2.75,2.2,X/2,2.06,1.39,526018,3588488
+2021-09-11,19:00,İspanya,2. Lig RFEF Grup 5,Granada II,Real Murcia,0,0,0,0,2.6,2.6,2.17,X/X,2.03,1.41,524026,3589404
+2021-09-11,12:04,Kazakistan,Premier Lig,Kyzyl-Zhar,Kaisar,0,0,2,0,1.6,3.0,3.75,X/1,1.86,1.5,507622,3519639
+2021-09-11,15:00,Kazakistan,Premier Lig,Akzhayik,FC Astana,0,1,0,1,4.3,3.1,1.49,2/2,1.94,1.45,507610,3519637
+2021-09-11,15:00,Kazakistan,Premier Lig,Atyrau,FK Turan,0,0,2,2,1.69,2.9,3.45,X/X,1.96,1.44,508457,3519641
+2021-09-11,09:00,Güney Kore,K3 Ligi,Gyeongju HNP,Hwaseong,0,0,1,0,1.88,2.8,2.95,X/1,1.91,1.47,508252,3523460
+2021-09-11,09:00,Güney Kore,K3 Ligi,Busan Transportation,Yangju Citizen,1,0,2,1,1.45,3.35,4.2,1/1,1.87,1.49,508355,3523459
+2021-09-11,00:00,Paraguay,Intermedia Lig,3 de Febrero,General Diaz,2,1,4,2,1.88,3.15,2.65,1/1,1.9,1.48,532012,3535622
+2021-09-11,17:00,Paraguay,Intermedia Lig,General Caballero JLM,Guaraní de Trinidad,0,0,2,0,2.18,2.65,2.55,X/1,1.93,1.46,532295,3535620
+2021-09-11,17:01,Paraguay,Intermedia Lig,Sportivo Ameliano,Independiente FBC,1,1,1,2,2.34,2.7,2.33,X/2,1.96,1.44,532296,3535623
+2021-09-11,21:45,Paraguay,Intermedia Lig,Rubio Nu,Deportivo Capiata,0,0,0,0,2.06,2.8,2.6,X/X,1.95,1.45,532298,3535618
+2021-09-11,04:00,ABD,USL,Austin Bold,New Mexico United,0,0,1,0,2.14,2.75,2.5,X/1,1.79,1.55,505783,3526719
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Leamington,Boston United,0,0,2,0,3.25,3.2,1.64,X/1,1.6,1.73,507090,3577426
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Southport,1,0,1,0,1.41,3.55,4.3,1/1,1.52,1.83,507192,3577420
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Blyth Spartans,Darlington 1883,2,1,2,2,1.87,3.0,2.8,1/X,1.58,1.75,507201,3577419
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Curzon Ashton,1,1,1,2,2.42,3.1,2.05,X/2,1.53,1.81,507379,3577423
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Spennymoor Town,Farsley AFC,3,0,6,0,1.41,3.7,4.0,1/1,1.42,2.01,507389,3577427
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Guiseley,Kettering Town,0,0,0,2,2.31,3.05,2.17,X/2,1.52,1.84,507677,3577424
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,AFC Telford United,1,0,3,1,2.22,3.05,2.24,1/1,1.57,1.76,507704,3577418
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chorley,Chester,3,1,4,1,1.59,3.35,3.4,1/1,1.55,1.78,507772,3577422
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Bradford Park Avenue,AFC Fylde,0,0,0,2,4.2,3.6,1.4,X/2,1.46,1.93,508363,3577421
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Gateshead,1,2,2,3,2.32,2.95,2.21,2/2,1.59,1.74,508395,3577425
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Chippenham Town,Chelmsford City,1,2,2,3,2.01,3.05,2.5,2/2,1.59,1.74,507417,3576995
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Dartford,Tonbridge Angels,1,1,1,1,1.31,3.8,5.0,X/X,1.52,1.84,507478,3576996
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Concord Rangers,0,0,2,2,1.36,3.8,4.5,X/X,1.45,1.95,507613,3577002
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Bath City,0,1,1,3,2.8,3.1,1.82,2/2,1.52,1.83,507681,3576994
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Havant & Waterlooville,Oxford City,0,2,1,2,1.64,3.3,3.2,2/2,1.46,1.93,508108,3577000
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Hampton & Richmond,Ebbsfleet United,2,0,3,0,2.55,3.05,1.97,1/1,1.55,1.79,508455,3576999
+2021-09-11,17:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,St. Albans City,2,2,2,3,2.5,3.15,1.96,X/2,1.51,1.85,508742,3577003
+2021-09-11,17:01,İngiltere,Ulusal Lig N / S Güney,Dorking Wanderers,Billericay Town,2,0,2,1,1.19,4.4,6.2,1/1,1.33,2.21,507588,3576997
+2021-09-11,17:01,İngiltere,Ulusal Lig N / S Güney,Hemel Hempstead Town,Eastbourne Borough,0,1,2,2,2.14,3.15,2.27,2/X,1.4,2.05,508194,3577001
+2021-09-11,11:45,Malezya,Premier Lig,Kelantan,Johor DT II,0,2,0,3,3.6,3.15,1.59,2/2,1.6,1.73,469298,3519881
+2021-09-11,14:00,İsveç,2.Lig Norra Svealand,Sandvikens AIK,Gamla Upsala SK,0,1,5,2,2.29,3.1,2.16,2/1,1.39,2.06,507184,3512129
+2021-09-11,15:00,İsveç,2.Lig Norra Svealand,Kungsangen,Arlanda,2,0,3,0,1.36,4.1,4.1,1/1,1.2,2.7,507214,3512132
+2021-09-11,15:00,İsveç,2.Lig Norra Svealand,Enköpings SK,Stocksund,1,1,2,3,2.47,3.25,1.95,X/2,1.33,2.2,507768,3512134
+2021-09-11,15:00,İsveç,2.Lig Norra Svealand,Karlbergs BK,FC Gute,1,0,3,1,1.06,6.2,8.2,1/1,1.12,3.25,508147,3512131
+2021-09-11,15:00,İsveç,2.Lig Norra Svealand,Kvarnsveden,Enskede IK,0,1,2,1,2.37,3.15,2.06,2/1,1.39,2.06,508298,3512130
+2021-09-11,15:00,İsveç,2.Lig Norra Svealand,Stockholm Internazionale,IFK Österaker,0,0,0,0,1.09,5.6,7.6,X/X,1.16,2.9,508580,3512133
+2021-09-11,14:30,İsveç,2.Lig Vastra Götaland,Ullared,Dalstorps IF,0,0,2,1,1.83,3.3,2.65,X/1,1.43,1.98,508149,3512971
+2021-09-11,14:30,İsveç,2.Lig Vastra Götaland,Savedalen,Husqvarna FF,0,0,0,1,1.82,3.0,2.9,X/2,1.47,1.91,508632,3512973
+2021-09-11,15:00,İsveç,2.Lig Vastra Götaland,Eskilsminne,IK Tord,0,0,4,1,1.19,4.6,5.8,X/1,1.24,2.5,507265,3512974
+2021-09-11,15:00,İsveç,2.Lig Vastra Götaland,Angelholm,Höganas BK,0,0,2,0,1.1,5.6,6.8,X/1,1.11,3.3,507471,3512972
+2021-09-11,15:00,İsveç,2.Lig Vastra Götaland,Astrio,Assyriska BK,2,1,4,3,1.51,3.9,3.2,1/1,1.18,2.8,508230,3512968
+2021-09-11,15:00,İsveç,2.Lig Vastra Götaland,Torslanda IK,Onsala,2,1,3,4,2.65,3.35,1.82,1/2,1.29,2.34,508713,3512970
+2021-09-11,17:00,İsveç,2.Lig Vastra Götaland,Vastra Frolunda IF,Vinbergs,0,0,0,0,1.89,3.2,2.6,X/X,1.4,2.04,508568,3512969
+2021-09-11,14:00,İsveç,2.Lig Södra Götaland,Eslovs,Kristianstads FF,2,0,2,1,1.88,3.05,2.7,1/1,1.44,1.97,505916,3512553
+2021-09-11,14:00,İsveç,2.Lig Södra Götaland,Balkan,Nosaby IF,0,0,3,1,1.92,3.05,2.65,X/1,1.52,1.84,508210,3512551
+2021-09-11,15:00,İsveç,2.Lig Södra Götaland,FK Karlskrona,IFK Berga ,0,1,1,1,2.36,3.25,2.03,2/X,1.44,1.97,506025,3512554
+2021-09-11,15:00,İsveç,2.Lig Södra Götaland,Asarums IF FK,BK Olympic,1,0,2,1,2.9,3.2,1.75,1/1,1.44,1.97,541566,3512550
+2021-09-11,16:00,İsveç,2.Lig Södra Götaland,Hassleholms IF,Rosengard,0,0,1,1,2.27,3.15,2.13,X/X,1.45,1.95,508477,3512549
+2021-09-11,16:00,İsveç,2.Lig Södra Götaland,Karlshamn,IFK Hassleholm,0,1,2,3,4.2,3.6,1.41,2/2,1.49,1.87,508651,3512548
+2021-09-11,13:00,İsveç,2.Lig Norraland,Frösö,Storfors,0,1,2,2,2.13,3.2,2.27,2/X,1.44,1.96,507676,3512339
+2021-09-11,13:00,İsveç,2.Lig Norraland,Ytterhogdal,Bodens BK,1,0,2,0,3.2,3.35,1.63,1/1,1.56,1.78,507893,3512341
+2021-09-11,14:00,İsveç,2.Lig Norraland,IFK Östersund,Skelleftea,1,0,2,0,2.7,3.25,1.82,1/1,1.41,2.03,508195,3512340
+2021-09-11,15:00,İsveç,2.Lig Norraland,Taftea,Notvikens IK,1,0,1,0,1.36,3.95,4.2,1/1,1.31,2.26,508236,3512344
+2021-09-11,15:00,İsveç,2.Lig Norraland,Friska Viljor FC,Stöde,1,1,2,1,1.54,3.55,3.4,X/1,1.41,2.03,508294,3512343
+2021-09-11,16:00,İsveç,2.Lig Norraland,Sandviks IK,Bergnasets AIK,1,0,1,0,1.36,3.75,4.5,1/1,1.44,1.96,508078,3512342
+2021-09-11,14:00,İsveç,2.Lig Norra Götaland,Stenungsund,IFK Skövde,2,1,3,1,1.46,3.75,3.7,1/1,1.26,2.43,507074,3511924
+2021-09-11,14:00,İsveç,2.Lig Norra Götaland,Ahlafors IF,IK Gauthiod,1,2,1,2,1.43,3.9,3.7,2/2,1.26,2.44,507415,3511922
+2021-09-11,15:00,İsveç,2.Lig Norra Götaland,IFK Kumla,Grebbestads IF,1,0,3,3,2.01,3.25,2.39,1/X,1.39,2.07,507416,3511920
+2021-09-11,15:00,İsveç,2.Lig Norra Götaland,IK Oddevold,Lidköpings FK,0,0,1,0,1.24,4.4,5.0,X/1,1.23,2.5,507509,3511919
+2021-09-11,15:00,İsveç,2.Lig Norra Götaland,BK Forward,Angered BK,2,3,6,5,1.7,3.55,2.8,2/1,1.2,2.7,508730,3511921
+2021-09-11,16:00,İsveç,2.Lig Norra Götaland,Nordvarmland FF,Yxhult,0,0,1,2,2.55,3.45,1.84,X/2,1.36,2.13,507362,3511923
+2021-09-11,16:00,İsveç,2.Lig Norra Götaland,IFK Tidaholm,Vanersborgs FK,0,0,2,2,6.5,5.0,1.14,X/X,1.21,2.65,508264,3511918
+2021-09-11,03:30,Venezuela,Premier Lig Central,Carabobo,Gran Valencia,0,0,1,0,2.07,2.75,2.6,X/1,1.92,1.47,523048,3573757
+2021-09-11,23:00,Venezuela,Premier Lig Central,Aragua,Deportivo La Guaira,0,0,0,1,2.6,2.55,2.22,X/2,2.05,1.4,523057,3573756
+2021-09-11,23:00,Kosta Rika,Liga De Ascenso Apertura Grup A,Carmelita,Marineros de Puntarenas,2,2,4,3,1.85,3.1,2.75,X/1,1.54,1.8,537565,3574491
+2021-09-11,02:00,Peru,2.Lig Clausura,Deportivo Coopsol,Sport Chavelines Juniors,0,0,0,0,3.75,3.4,1.5,X/X,1.48,1.9,541086,3591177
+2021-09-11,00:15,El Salvador,Primera Lig Apertura,Alianza,Once Deportivo,1,0,1,0,1.53,3.4,3.6,1/1,1.51,1.85,538587,3574934
+2021-09-11,23:00,Brezilya,Serie C Grup A,Santa Cruz,Altos,0,0,0,1,1.7,2.85,3.5,X/2,2.07,1.39,507575,3540475
+2021-09-11,17:00,Brezilya,Serie C Grup B,EC Sao Jose,Figueirense,1,0,1,2,1.9,2.55,3.25,1/2,2.48,1.25,508444,3540566
+2021-09-11,21:00,Brezilya,Serie C Grup B,Ituano,Oeste,1,0,2,1,1.3,3.5,5.8,1/1,1.87,1.5,507257,3540565
+2021-09-11,23:00,Brezilya,Serie C Grup B,Novorizontino,Ypiranga Erechim,0,0,1,0,1.95,2.6,3.05,X/1,2.09,1.38,508178,3540562
+2021-09-11,10:00,Japonya,J3 Lig,FC Gifu,Gainare Tottori,0,0,0,3,1.59,3.15,3.55,X/2,1.7,1.63,508413,3514435
+2021-09-11,12:00,Japonya,J3 Lig,Kataller Toyama,Parceiro Nagano,3,0,3,0,2.3,2.65,2.42,1/1,2.09,1.38,507144,3514434
+2021-09-11,13:00,Japonya,J3 Lig,Kagoshima United,Grulla Morioka,0,1,1,2,2.24,2.8,2.38,2/2,1.87,1.49,508042,3514436
+2021-09-11,10:00,Avustralya,NPL Batı Avustralya Ön Eleme Yarı Final,Sorrento,Perth Glory II,1,1,1,1,2.28,3.15,2.14,X/X,1.4,2.05,541534,3592254
+2021-09-11,10:00,Avustralya,NPL Batı Avustralya Ön Eleme Yarı Final,Perth,Floreat Athena,2,0,4,0,2.0,3.1,2.5,1/1,1.51,1.84,541550,3592253
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Radcliffe Borough,Nantwich Town,1,1,3,1,2.42,2.85,2.17,X/1,1.78,1.56,507098,3578382
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Ashton United,Buxton,1,1,1,1,3.3,2.95,1.71,X/X,1.82,1.53,507254,3578374
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Matlock Town,Stalybridge Celtic,0,1,2,1,1.34,3.75,4.6,2/1,1.46,1.92,507282,3578379
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Hyde United,South Shields,1,0,1,2,3.75,3.2,1.54,1/2,1.59,1.74,507443,3578378
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Morpeth Town,Witton Albion,1,1,1,2,2.01,3.15,2.46,X/2,1.54,1.81,507726,3578381
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Atherton Collieries,Grantham Town,0,0,1,0,1.67,3.45,2.95,X/1,1.51,1.85,507755,3578375
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Scarborough Athletic,Bamber Bridge,1,2,2,4,1.92,3.0,2.7,2/2,1.64,1.69,507771,3578383
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Basford United,Lancaster City,1,0,1,0,2.27,3.05,2.18,1/1,1.56,1.78,508038,3578376
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Mickleover Sports,Whitby Town,1,0,1,2,2.11,2.95,2.41,1/2,1.69,1.64,508200,3578380
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,Warrington Town,Gainsborough Trinity,0,0,1,0,1.35,3.75,4.6,X/1,1.47,1.91,508243,3578384
+2021-09-11,17:00,İngiltere,Non League Premier Kuzey,United of Manchester,Stafford Rangers,0,1,1,3,1.88,2.9,2.85,2/2,1.9,1.47,508605,3578377
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Truro City,Beaconsfield SYCOB,0,1,0,1,1.51,3.4,3.75,2/2,1.51,1.84,507025,3579243
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Dorchester Town,Walton Casuals,2,0,2,0,2.34,3.05,2.13,1/1,1.61,1.72,507101,3579234
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Hayes & Yeading,Hartley Wintney,0,1,6,1,1.21,4.4,5.8,2/1,1.32,2.25,507212,3579238
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Wimborne Town,Chesham United,1,0,1,2,2.25,3.15,2.17,1/2,1.57,1.76,507434,3579244
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Farnborough,Taunton Town,2,0,3,2,2.36,3.2,2.05,1/1,1.42,2.01,507747,3579235
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Tiverton Town,Swindon Supermarine,0,0,1,1,2.22,3.4,2.08,X/X,1.4,2.04,507819,3579242
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Gosport Borough,Yate Town,1,1,2,1,1.5,3.4,3.8,X/1,1.51,1.85,507996,3579236
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Kings Langley,Salisbury,1,0,1,2,2.9,3.15,1.78,1/2,1.65,1.68,508041,3579239
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Metropolitan Police,Poole Town,0,0,1,1,1.98,3.1,2.5,X/X,1.54,1.8,508052,3579241
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Harrow Borough,Weston-super-Mare,0,0,1,0,3.1,3.1,1.72,X/1,1.58,1.75,508383,3579237
+2021-09-11,17:00,İngiltere,Non League Premier Güney,Merthyr Town,Hendon,0,2,0,2,2.32,3.2,2.08,2/2,1.41,2.01,508601,3579240
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Lowestoft Town,Rushall Olympic,0,1,2,3,2.9,3.45,1.69,2/2,1.42,2.01,507183,3578813
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Peterborough Sports,Leiston,1,1,1,2,1.19,4.7,5.8,X/2,1.22,2.6,507333,3578815
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Banbury United,Needham Market,3,2,3,3,1.52,3.35,3.65,1/X,1.53,1.82,507436,3578809
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Royston Town,Alvechurch,0,0,0,0,1.57,3.3,3.5,X/X,1.55,1.79,507487,3578817
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,St Ives Town,Tamworth,0,1,1,2,3.3,3.65,1.54,2/2,1.3,2.29,507618,3578818
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Bromsgrove Sporting,Hitchin Town,0,0,1,0,1.8,3.5,2.6,X/1,1.4,2.04,507758,3578810
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Hednesford Town,Barwell,0,1,1,1,1.98,3.2,2.46,2/X,1.43,1.97,508089,3578812
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Redditch United,Biggleswade Town,1,0,1,0,1.9,3.25,2.55,1/1,1.42,2.01,508189,3578816
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Coalville Town,Stourbridge,2,0,3,0,1.55,3.5,3.35,1/1,1.35,2.15,508412,3578811
+2021-09-11,17:00,İngiltere,Non League Premier Güney Merkez,Nuneaton Town,AFC Rushden & Diamonds,0,0,0,1,2.03,3.05,2.45,X/2,1.54,1.8,508508,3578814
+2021-09-11,18:20,Kuveyt,Emir Kupası Son 16 Turu,Khaitan,Al Fahaheel,1,1,2,1,2.26,3.2,2.14,X/1,1.49,1.89,541766,3592401
+2021-09-11,21:00,Kuveyt,Emir Kupası Son 16 Turu,Al Qadsia,Al Tadhamon,0,0,0,0,1.14,4.6,7.5,X/X,1.42,1.99,541769,3592402
+2021-09-11,12:13,Avustralya,Brisbane Premier Lig,The Lakes,Centenary Stormers,0,0,1,1,1.33,4.2,4.2,X/X,1.19,2.75,542825,3505585
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig CFL A,Benesov,Admira Praha,0,0,0,0,2.65,3.35,1.81,X/X,1.32,2.24,507846,3572612
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig CFL A,Banik Sokolov,Rakovník,4,1,5,2,1.86,3.65,2.43,1/1,1.31,2.28,508006,3572613
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig CFL A,Motorlet Praha,Slavoj Vysehrad,0,0,0,0,2.5,3.15,1.96,X/X,1.36,2.14,508145,3572611
+2021-09-11,11:30,Çek Cumhuriyeti,3.Lig CFL A,Kraluv Dvur,Povltava FA,1,1,2,1,1.52,3.6,3.4,X/1,1.31,2.27,507419,3572614
+2021-09-11,15:30,Çek Cumhuriyeti,3.Lig CFL A,Jiskra Domazlice,Viktoria Plzen II,2,3,3,3,1.27,4.4,4.6,2/X,1.15,2.95,508634,3572615
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig CFL B,Jablonec II,Mlada Boleslav II,0,1,1,2,1.34,4.0,4.2,2/2,1.24,2.5,507922,3572732
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig CFL B,Prepere,Zbuzany,3,0,7,0,1.38,3.9,4.0,1/1,1.29,2.34,508308,3572731
+2021-09-11,17:00,Çek Cumhuriyeti,3.Lig CFL B,Slovan Velvary,Dukla Prag II,1,1,3,3,1.51,3.65,3.45,X/X,1.26,2.45,507646,3572734
+2021-09-11,17:01,Çek Cumhuriyeti,3.Lig CFL B,Usti Nad Orlici,Sokol Zivanice,1,1,1,2,1.92,3.45,2.42,X/2,1.41,2.03,507552,3572733
+2021-09-11,15:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Teutonia Hamburg,Weiche Flensburg,0,0,1,0,3.4,3.25,1.6,X/1,1.42,2.0,507145,3576716
+2021-09-11,15:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Heider SV,Altona 93,0,2,1,2,2.44,3.0,2.08,2/2,1.46,1.93,507661,3576715
+2021-09-11,15:00,Almanya,Bölgesel Lig Kuzey Güney Grubu,Werder Bremen II,Oberneuland,1,0,3,0,1.27,4.0,5.2,1/1,1.41,2.02,507410,3576815
+2021-09-11,16:00,Almanya,Bölgesel Lig Kuzey Güney Grubu,SW Rehden,Borussia Hildesheim,2,0,3,0,1.63,3.2,3.35,1/1,1.54,1.8,507827,3576816
+2021-09-11,10:00,Avustralya,NPL Queensland,Peninsula Power,Gold Coast Knights,0,1,2,3,1.87,3.3,2.55,2/2,1.34,2.18,508405,3562480
+2021-09-11,11:00,Avustralya,NPL Queensland,Moreton Bay United Jets,Capalaba,1,0,4,0,1.19,5.0,5.4,1/1,1.13,3.1,507794,3562481
+2021-09-11,12:30,Avustralya,NPL Queensland,Eastern Suburbs Brisbane,Brisbane Strikers,0,0,1,0,1.23,4.5,5.2,X/1,1.22,2.55,507903,3562483
+2021-09-11,12:30,Avustralya,NPL Queensland,Redlands United,Magpies Crusaders,0,1,1,1,1.46,3.9,3.5,2/X,1.17,2.85,508414,3562482
+2021-09-11,14:30,Avusturya,Regionalliga Orta,Wolfsberger AC II,Kalsdorf,0,2,0,4,1.68,3.5,2.9,2/2,1.35,2.16,507322,3568189
+2021-09-11,19:00,Avusturya,Regionalliga Orta,Allerheiligen,Bad Gleichenberg,2,2,3,2,2.25,3.2,2.13,X/1,1.37,2.11,505790,3568188
+2021-09-11,20:00,Avusturya,Regionalliga Orta,St. Anna,Gurten,1,1,3,2,1.74,3.3,2.9,X/1,1.43,1.99,508326,3568190
+2021-09-11,18:30,Avusturya,Regionalliga Doğu,Mauerwerk,Leobendorf,0,1,0,2,2.42,3.25,1.98,2/2,1.3,2.31,507027,3568438
+2021-09-11,18:30,Avusturya,Regionalliga Doğu,Stripfing,Wiener SC,0,0,1,1,1.76,3.15,2.9,X/X,1.44,1.96,508701,3568437
+2021-09-11,17:00,Avusturya,Regionalliga Salzburg,USK Anif,Seekirchen 1945,1,0,5,1,1.73,3.45,2.8,1/1,1.34,2.19,508426,3568621
+2021-09-11,18:00,Avusturya,Regionalliga Tirol,SV Hall,Obi Worgl,0,0,0,2,5.2,4.5,1.23,X/2,1.22,2.6,508329,3568713
+2021-09-11,14:00,Finlandiya,Kakkonen Grup A,NJS,Miki Mikkeli,1,0,2,1,1.23,4.3,5.5,1/1,1.33,2.22,507511,3537295
+2021-09-11,16:00,Finlandiya,Kakkonen Grup A,PKKU,Kiffen,1,1,2,1,2.44,3.0,2.07,X/1,1.54,1.81,507300,3537291
+2021-09-11,16:00,Finlandiya,Kakkonen Grup A,Atlantis,JaPS,0,2,1,3,2.8,3.55,1.71,2/2,1.28,2.38,507529,3537294
+2021-09-11,16:00,Finlandiya,Kakkonen Grup A,KaPa,Reipas Lahti,1,0,2,0,1.98,3.0,2.55,1/1,1.61,1.72,507639,3537293
+2021-09-11,17:00,Finlandiya,Kakkonen Grup A,MyPa,PEPO,1,2,3,2,7.2,5.0,1.12,2/1,1.24,2.5,508066,3537292
+2021-09-11,13:00,Finlandiya,Kakkonen Grup B,VJS,I-Kissat,1,0,3,1,2.18,3.2,2.2,1/1,1.36,2.13,490092,3537426
+2021-09-11,15:00,Finlandiya,Kakkonen Grup B,HJS Akatemia,FC Jazz,0,0,2,1,1.99,3.1,2.49,X/1,1.45,1.95,507742,3537424
+2021-09-11,15:00,Finlandiya,Kakkonen Grup B,PIF,SalPa Salo,0,0,3,1,1.51,3.5,3.65,X/1,1.51,1.85,508132,3537425
+2021-09-11,13:00,Finlandiya,Kakkonen Grup C,RoPS II,JBK,0,0,3,1,1.47,3.75,3.6,X/1,1.29,2.33,507644,3537572
+2021-09-11,14:00,Finlandiya,Kakkonen Grup C,OTP,VIFK Vaasa,0,0,0,2,1.14,4.9,6.8,X/2,1.27,2.4,507596,3537573
+2021-09-11,16:00,Finlandiya,Kakkonen Grup C,Vaajakoski,PS Kemi,3,0,5,0,1.13,5.0,7.0,1/1,1.27,2.42,507018,3537575
+2021-09-11,18:00,Finlandiya,Kakkonen Grup C,JS Hercules,JJK Jyvaskyla,0,1,1,1,1.7,3.15,3.1,2/X,1.56,1.78,508046,3537576
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig MSFL,Velke Mezirici,Uhersky Brod,0,2,0,2,1.73,3.6,2.7,2/2,1.32,2.25,507304,3572222
+2021-09-11,11:15,Çek Cumhuriyeti,3.Lig MSFL,Vratimov,Znojmo,1,0,2,2,1.52,4.0,3.15,1/X,1.12,3.2,508354,3572215
+2021-09-11,17:00,Çek Cumhuriyeti,3.Lig MSFL,Blansko,Slovacko II,1,2,1,3,1.71,3.5,2.8,2/2,1.45,1.95,507659,3572216
+2021-09-11,17:00,Çek Cumhuriyeti,3.Lig MSFL,Hanacka,Sigma Olomouc II,0,1,0,2,1.63,3.35,3.15,2/2,1.39,2.06,507962,3572217
+2021-09-11,13:00,Estonya,Esiliiga A,FC Elva,Tartu Welco,2,1,4,2,1.4,3.9,3.9,1/1,1.3,2.29,508171,3537113
+2021-09-11,13:00,Estonya,Esiliiga A,Tallinna Kalev,FC Levadia II,1,1,2,2,1.15,5.0,6.2,X/X,1.19,2.75,508463,3537114
+2021-09-11,14:45,Özbekistan,Super League,Surkhon,Sogdiana Jizzax,0,1,0,1,3.15,2.85,1.79,2/2,1.84,1.51,522862,3572023
+2021-09-11,17:00,Özbekistan,Super League,Turan,Nasaf Qarshi,0,1,0,2,4.1,3.45,1.44,2/2,1.53,1.82,522740,3572025
+2021-09-11,17:00,Özbekistan,Super League,Qizilqum Zarafshon,Lokomotiv Tashkent,0,0,0,0,2.18,2.6,2.6,X/X,1.99,1.43,522833,3572024

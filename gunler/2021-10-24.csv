@@ -1,0 +1,425 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2021-10-24,13:30,Türkiye,Süper Lig,Fatih Karagümrük,Hatayspor,1,1,1,1,1.87,3.15,2.65,X/X,1.37,2.11,548364,3562590
+2021-10-24,16:00,Türkiye,Süper Lig,Antalyaspor,Başakşehir FK,0,1,1,2,2.55,2.75,2.11,2/2,1.78,1.56,548361,3562593
+2021-10-24,16:00,Türkiye,Süper Lig,Sivasspor,Adana Demirspor,1,0,1,1,1.79,2.9,3.05,1/X,1.7,1.62,548366,3562594
+2021-10-24,19:00,Türkiye,Süper Lig,Fenerbahçe,Alanyaspor,0,0,1,2,1.66,3.15,3.35,X/2,1.52,1.84,548362,3562596
+2021-10-24,13:30,Türkiye,TFF 1. Lig,Altınordu,Ümraniyespor,0,2,0,2,3.15,3.05,1.73,2/2,1.57,1.76,548357,3564073
+2021-10-24,16:00,Türkiye,TFF 1. Lig,Balıkesirspor,Bursaspor,0,1,0,2,4.2,3.3,1.47,2/2,1.61,1.72,548352,3564067
+2021-10-24,19:00,Türkiye,TFF 1. Lig,Kocaelispor,Gençlerbirliği,1,0,1,2,1.92,2.85,2.8,1/2,1.66,1.66,548356,3564069
+2021-10-24,16:00,İngiltere,Premier Lig,Brentford,Leicester City,0,1,1,2,2.39,2.9,2.18,2/2,1.61,1.71,547873,3546421
+2021-10-24,16:00,İngiltere,Premier Lig,West Ham United,Tottenham,0,0,1,0,1.91,3.0,2.7,X/1,1.52,1.84,547875,3546429
+2021-10-24,18:30,İngiltere,Premier Lig,Manchester United,Liverpool,0,4,0,5,2.5,3.1,1.97,2/2,1.33,2.21,547872,3546427
+2021-10-24,15:00,İspanya,LaLiga,Sevilla,Levante,3,1,5,3,1.27,3.75,6.0,1/1,1.77,1.58,548224,3555342
+2021-10-24,17:15,İspanya,LaLiga,Barcelona,Real Madrid,0,1,1,2,2.17,3.1,2.3,2/2,1.39,2.07,548231,3555337
+2021-10-24,19:30,İspanya,LaLiga,Real Betis,Rayo Vallecano,2,1,3,2,1.51,3.2,3.95,1/1,1.6,1.73,548227,3555338
+2021-10-24,22:00,İspanya,LaLiga,Atletico Madrid,Real Sociedad,0,1,2,2,1.42,3.25,4.8,2/X,1.83,1.53,548225,3555336
+2021-10-24,16:00,İtalya,Serie A,Hellas Verona,Lazio,2,0,4,1,2.5,2.95,2.05,1/1,1.51,1.85,548069,3564410
+2021-10-24,16:00,İtalya,Serie A,Fiorentina,Cagliari,2,0,3,0,1.39,3.45,4.6,1/1,1.51,1.85,548070,3564409
+2021-10-24,19:00,İtalya,Serie A,Roma,Napoli,0,0,0,0,2.5,3.0,2.01,X/X,1.45,1.94,548072,3564412
+2021-10-24,21:45,İtalya,Serie A,Inter,Juventus,1,0,1,1,1.76,3.05,3.0,1/X,1.54,1.81,548067,3564411
+2021-10-24,14:00,Fransa,Ligue 1,Nice,Lyon,0,1,3,2,2.5,3.05,1.98,2/1,1.42,2.01,547954,3553693
+2021-10-24,16:00,Fransa,Ligue 1,Reims,Troyes,1,1,1,2,1.96,2.6,3.0,X/2,2.04,1.4,547948,3553694
+2021-10-24,16:00,Fransa,Ligue 1,Rennes,RC Strasbourg,0,0,1,0,1.45,3.2,4.4,X/1,1.67,1.65,547950,3553695
+2021-10-24,16:00,Fransa,Ligue 1,Lorient,Bordeaux,0,0,1,1,1.86,2.8,3.0,X/X,1.77,1.57,547952,3553689
+2021-10-24,16:00,Fransa,Ligue 1,Lens,Metz,2,1,4,1,1.28,3.7,5.6,1/1,1.59,1.74,547955,3553687
+2021-10-24,18:00,Fransa,Ligue 1,Monaco,Montpellier,2,0,3,1,1.3,3.9,5.0,1/1,1.39,2.07,547949,3553691
+2021-10-24,21:45,Fransa,Ligue 1,Marsilya,PSG,0,0,0,0,4.3,3.95,1.36,X/X,1.32,2.27,547947,3553690
+2021-10-24,16:30,Almanya,Bundesliga,Köln,Bayer Leverkusen,0,2,2,2,2.6,3.3,1.85,2/X,1.32,2.24,547965,3553360
+2021-10-24,18:30,Almanya,Bundesliga,Stuttgart,Union Berlin,0,1,1,1,1.98,2.9,2.65,2/X,1.62,1.71,547962,3553356
+2021-10-24,20:30,Almanya,Bundesliga,Bochum,Eintracht Frankfurt,1,0,2,0,3.0,3.1,1.75,1/1,1.51,1.84,547963,3553361
+2021-10-24,13:15,Hollanda,Eredivisie,Twente,NEC Nijmegen,0,0,1,2,1.5,3.15,4.1,X/2,1.68,1.64,548008,3543897
+2021-10-24,15:30,Hollanda,Eredivisie,Vitesse,Go Ahead Eagles,1,0,1,2,1.54,3.3,3.7,1/2,1.5,1.87,548004,3543902
+2021-10-24,15:30,Hollanda,Eredivisie,Cambuur,Feyenoord,1,2,2,3,3.95,3.8,1.41,2/2,1.3,2.31,548006,3543900
+2021-10-24,17:45,Hollanda,Eredivisie,Ajax,PSV Eindhoven,1,0,5,0,1.3,4.1,4.7,1/1,1.23,2.55,548010,3543903
+2021-10-24,21:00,Hollanda,Eredivisie,Groningen,AZ Alkmaar,1,0,2,0,3.45,3.0,1.66,1/1,1.7,1.63,548007,3543901
+2021-10-24,17:30,Portekiz,Premier Lig,Paços De Ferreira,Arouca,0,0,0,0,1.74,2.8,3.4,X/X,1.86,1.5,548171,3567318
+2021-10-24,20:00,Portekiz,Premier Lig,Vizela,Benfica,0,0,0,1,6.0,4.1,1.23,X/2,1.45,1.95,548173,3567325
+2021-10-24,22:30,Portekiz,Premier Lig,Portimonense,Estoril,0,0,0,2,2.08,2.6,2.75,X/2,2.02,1.41,548172,3567324
+2021-10-24,18:00,Suudi Arabistan,Pro Lig,Al Nassr,Al Ettifaq,0,0,0,1,1.35,3.8,4.5,X/2,1.41,2.03,548188,3574791
+2021-10-24,14:30,Belçika,Pro Lig,Royal Antwerp,Club Brugge,1,1,1,1,3.8,3.4,1.5,X/X,1.44,1.97,547744,3544640
+2021-10-24,17:00,Belçika,Pro Lig,Anderlecht,Beerschot VA,1,0,4,2,1.15,4.6,7.0,1/1,1.32,2.23,547750,3544638
+2021-10-24,19:30,Belçika,Pro Lig,Genk,Gent,0,1,0,3,2.12,2.95,2.4,2/2,1.47,1.91,547748,3544639
+2021-10-24,22:00,Belçika,Pro Lig,OH Leuven,St. Truidense,0,0,4,1,2.12,2.8,2.5,X/1,1.69,1.64,547745,3544641
+2021-10-24,14:30,İngiltere,Championship,Barnsley,Sheffield United,0,0,2,3,3.35,3.0,1.68,X/2,1.72,1.61,546944,3551143
+2021-10-24,17:00,İngiltere,Championship,Nottingham Forest,Fulham,0,1,0,4,3.2,3.0,1.71,2/2,1.63,1.7,547871,3551151
+2021-10-24,15:00,İspanya,2.Lig,Amorebieta,Real Sociedad II,0,1,1,2,1.87,2.75,3.05,2/2,1.85,1.51,548240,3555750
+2021-10-24,15:00,İspanya,2.Lig,Mirandes,Almeria,0,3,1,4,2.9,2.95,1.84,2/2,1.62,1.7,548241,3555747
+2021-10-24,19:15,İspanya,2.Lig,Burgos,Huesca,1,1,3,1,2.5,2.6,2.23,X/1,1.98,1.43,548239,3555751
+2021-10-24,19:15,İspanya,2.Lig,Ponferradina,Real Oviedo,0,1,1,2,2.38,2.48,2.5,2/2,2.24,1.32,548243,3555748
+2021-10-24,22:00,İspanya,2.Lig,Las Palmas,Alcorcon,1,0,3,0,1.52,2.95,4.4,1/1,1.95,1.45,548238,3555745
+2021-10-24,15:00,İtalya,Serie B,Pisa,Pordenone Calcio,0,0,1,1,1.48,3.2,4.1,X/X,1.71,1.62,547076,3575251
+2021-10-24,17:15,İtalya,Serie B,Reggina,Parma,1,0,2,1,2.42,2.7,2.27,1/1,1.78,1.56,547077,3575252
+2021-10-24,21:30,İtalya,Serie B,SPAL,Como,0,1,1,1,1.73,2.85,3.35,2/X,1.77,1.57,547079,3575253
+2021-10-24,14:30,Almanya,2. Bundesliga,Sandhausen,Werder Bremen,1,1,2,2,4.0,3.4,1.46,X/X,1.44,1.97,547969,3554184
+2021-10-24,14:30,Almanya,2. Bundesliga,Jahn Regensburg,Hannover 96,2,0,3,1,1.95,2.9,2.7,1/1,1.61,1.72,547970,3554183
+2021-10-24,14:30,Almanya,2. Bundesliga,St. Pauli,Hansa Rostock,2,0,4,0,1.41,3.55,4.2,1/1,1.47,1.91,547971,3554180
+2021-10-24,14:00,İskoçya,Premiership,St. Mirren,Rangers,1,2,1,2,5.8,3.75,1.27,2/2,1.58,1.76,548194,3548857
+2021-10-24,15:30,Avusturya,Bundesliga,LASK Linz,Rheindorf Altach,0,0,0,1,1.3,3.9,4.9,X/2,1.4,2.04,547736,3549837
+2021-10-24,15:30,Avusturya,Bundesliga,Hartberg,Rapid Wien,0,1,1,1,3.35,3.35,1.59,2/X,1.39,2.06,547737,3549834
+2021-10-24,18:00,Avusturya,Bundesliga,Salzburg,Sturm Graz,2,0,4,1,1.17,4.5,6.6,1/1,1.32,2.23,547735,3549835
+2021-10-24,15:00,Danimarka,Süperlig,Brondby,Kopenhag,1,0,2,1,2.65,2.9,1.99,1/1,1.67,1.65,547844,3542642
+2021-10-24,15:00,Danimarka,Süperlig,Silkeborg IF,Odense,0,0,1,1,1.89,3.15,2.65,X/X,1.4,2.05,547847,3542647
+2021-10-24,17:00,Danimarka,Süperlig,Randers FC,AGF Aarhus,1,0,1,0,2.13,2.75,2.55,1/1,1.73,1.6,547845,3542646
+2021-10-24,19:00,Danimarka,Süperlig,Midtjylland,SonderjyskE,1,1,3,2,1.3,3.75,5.2,X/1,1.48,1.89,547843,3542643
+2021-10-24,16:00,Yunanistan,Süper Lig,Volos NFC,AEK Atina,0,2,1,3,3.4,3.25,1.59,2/2,1.5,1.86,539405,3591868
+2021-10-24,16:00,Yunanistan,Süper Lig,Aris Saloniki,Panaitolikos,4,0,5,1,1.32,3.3,6.0,1/1,1.88,1.49,539501,3591865
+2021-10-24,18:15,Yunanistan,Süper Lig,OFI,Lamia,0,0,0,0,1.9,2.7,3.0,X/X,1.93,1.46,539652,3591870
+2021-10-24,20:30,Yunanistan,Süper Lig,Olympiakos,PAOK,2,0,2,1,1.52,3.1,4.0,1/1,1.77,1.57,539375,3591869
+2021-10-24,00:00,Hazırlık,Ülkeler,Meksika (K),Arjantin (K),2,1,6,1,1.51,3.4,3.75,1/1,1.39,2.06,582219,3603779
+2021-10-24,16:00,İsveç,Allsvenskan,Hammarby,Östersunds FK,2,3,4,3,1.09,5.2,8.2,2/1,1.21,2.6,548310,3510984
+2021-10-24,16:00,İsveç,Allsvenskan,Elfsborg,IK Sirius,3,0,3,0,1.26,4.1,5.2,1/1,1.36,2.14,548315,3510985
+2021-10-24,16:00,İsveç,Allsvenskan,Mjallby,Göteborg,0,1,1,3,1.91,2.65,3.1,2/2,2.05,1.4,548316,3510986
+2021-10-24,18:30,İsveç,Allsvenskan,Varbergs,Malmö FF,1,1,1,1,4.7,3.3,1.41,X/X,1.76,1.58,548311,3510987
+2021-10-24,18:30,İsveç,Allsvenskan,AIK,Norrköping,1,0,1,0,1.62,3.05,3.55,1/1,1.7,1.63,548314,3510981
+2021-10-24,16:00,Polonya,Ekstraklasa,Zaglebie Lubin,Cracovia Krakow,0,0,1,1,2.26,2.7,2.44,X/X,1.8,1.54,548161,3549527
+2021-10-24,18:30,Polonya,Ekstraklasa,Warta Poznan,Stal Mielec,0,0,0,0,1.96,2.75,2.8,X/X,1.83,1.52,548157,3549533
+2021-10-24,21:00,Polonya,Ekstraklasa,Piast Gliwice,Legia Varşova,2,1,4,1,2.6,2.8,2.07,1/1,1.73,1.6,548159,3549530
+2021-10-24,15:15,İsviçre,Süper Lig,Luzern,St. Gallen,1,0,2,0,1.95,3.25,2.49,1/1,1.33,2.22,548348,3552729
+2021-10-24,17:30,İsviçre,Süper Lig,Basel,Lugano,2,0,2,0,1.65,3.1,3.3,1/1,1.52,1.83,548347,3552727
+2021-10-24,17:30,İsviçre,Süper Lig,Servette,Sion,0,1,1,2,1.38,3.75,4.2,2/2,1.35,2.17,548351,3552730
+2021-10-24,16:00,İrlanda,Premier Lig,Drogheda United,Derry City,1,0,1,0,2.44,2.7,2.25,1/1,1.88,1.49,548032,3515892
+2021-10-24,14:00,Rusya,Premier Lig,FK Ufa,Rubin Kazan,1,0,1,1,2.36,2.65,2.35,1/X,1.91,1.47,548182,3547491
+2021-10-24,16:30,Rusya,Premier Lig,FC Akhmat Grozny,Ural,0,0,1,0,1.5,3.0,4.4,X/1,1.98,1.43,548186,3547489
+2021-10-24,19:00,Rusya,Premier Lig,Zenit St. Petersburg,Spartak Moskova,4,0,7,1,1.37,3.65,4.5,1/1,1.47,1.91,548183,3547484
+2021-10-24,17:00,Çek Cumhuriyeti,Czech Liga,Hradec Kralove,Teplice,2,0,3,0,1.61,3.05,3.6,1/1,1.64,1.69,547826,3546948
+2021-10-24,17:00,Çek Cumhuriyeti,Czech Liga,Ceske Budejovice,Slavia Prag,2,0,2,2,4.7,3.7,1.34,1/X,1.46,1.93,547828,3546951
+2021-10-24,17:00,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Jablonec,2,0,5,0,1.38,3.6,4.5,1/1,1.49,1.88,547831,3546950
+2021-10-24,20:00,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Mlada Boleslav,0,0,1,0,1.27,4.2,4.8,X/1,1.24,2.5,547833,3546949
+2021-10-24,18:00,Norveç,Eliteserien,Stromsgodset,Bodo/Glimt,0,1,1,1,3.4,3.5,1.55,2/X,1.31,2.26,548123,3536516
+2021-10-24,18:00,Norveç,Eliteserien,Rosenborg,Sandefjord,3,0,4,1,1.28,4.0,5.0,1/1,1.32,2.24,548125,3536514
+2021-10-24,18:00,Norveç,Eliteserien,Tromsö,Mjondalen,1,0,1,0,1.36,3.55,4.8,1/1,1.58,1.75,548129,3536517
+2021-10-24,18:00,Norveç,Eliteserien,Kristiansund BK,Sarpsborg 08,0,1,1,3,1.69,3.1,3.2,2/2,1.47,1.9,548130,3536512
+2021-10-24,18:00,Norveç,Eliteserien,Valerenga,Haugesund,0,1,2,1,1.63,3.2,3.3,2/1,1.47,1.91,548132,3536519
+2021-10-24,20:00,Norveç,Eliteserien,Odds BK,Brann,2,2,3,3,2.41,3.0,2.1,X/X,1.48,1.89,548128,3536513
+2021-10-24,18:30,Finlandiya,Veikkausliiga Şampiyonluk Grubu,HJK Helsinki,Inter Turku,1,0,2,1,1.47,3.25,4.2,1/1,1.63,1.7,563526,3601647
+2021-10-24,14:00,Ukrayna,Premier Lig,Rukh Vynnyky,Minai,0,1,2,2,2.35,2.41,2.6,2/X,2.21,1.33,547339,3590287
+2021-10-24,17:00,Ukrayna,Premier Lig,Dynamo Kiev,Dnipro-1,0,0,2,0,1.26,3.9,5.6,X/1,1.48,1.89,547337,3590294
+2021-10-24,19:30,Ukrayna,Premier Lig,Zorya Luhansk,Kolos Kovalivka,1,0,1,0,1.63,3.15,3.4,1/1,1.6,1.73,547334,3590293
+2021-10-24,14:30,Sırbistan,Süper Lig,Backa Topola,FK Partizan,1,3,1,3,5.8,4.1,1.23,2/2,1.46,1.94,548202,3553147
+2021-10-24,19:45,Sırbistan,Süper Lig,Kızılyıldız,Radnicki Nis,0,0,1,0,1.06,6.8,11.0,X/1,1.19,2.75,548198,3553142
+2021-10-24,09:00,Güney Kore,K Lig 1,Daegu,Suwon Bluewings,0,0,0,2,2.11,2.75,2.55,X/2,1.85,1.51,480085,3509898
+2021-10-24,09:00,Güney Kore,K Lig 1,Jeju United,Jeonbuk Motors,0,0,2,2,2.5,2.85,2.1,X/X,1.71,1.62,480192,3509896
+2021-10-24,09:00,Güney Kore,K Lig 1,Seongnam,Ulsan Hyundai,1,0,2,1,3.9,2.8,1.63,1/1,2.06,1.39,480372,3509897
+2021-10-24,09:00,Güney Kore,K Lig 1,Suwon City,Gwangju,0,2,1,3,1.52,3.25,3.85,2/2,1.6,1.72,481124,3509900
+2021-10-24,09:00,Güney Kore,K Lig 1,Gangwon,FC Seoul,1,1,1,4,2.29,2.7,2.37,X/2,1.85,1.51,481149,3509899
+2021-10-24,09:00,Güney Kore,K Lig 1,Pohang Steelers,Incheon United,0,0,0,1,1.37,3.45,4.9,X/2,1.68,1.65,481151,3509901
+2021-10-24,08:00,Japonya,J1 Lig,Consadole Sapporo,Avispa Fukuoka,0,0,0,0,1.55,3.15,3.8,X/X,1.6,1.73,548075,3513788
+2021-10-24,09:00,Japonya,J1 Lig,Nagoya Grampus,Vissel Kobe,2,0,2,2,2.07,2.6,2.8,1/X,2.2,1.34,544410,3513793
+2021-10-24,11:00,Japonya,J1 Lig,Kawasaki Frontale,Shimizu S-Pulse,0,0,1,0,1.33,3.75,4.9,X/1,1.47,1.92,548074,3513791
+2021-10-24,13:00,Japonya,J1 Lig,Cerezo Osaka,Yokohama F. Marinos,2,1,2,1,2.8,3.25,1.77,1/1,1.39,2.07,548076,3513795
+2021-10-24,10:30,Çin Halk Cumhuriyeti,FA Kupası Çeyrek Final,Shanghai Shenhua,Shenzhen FC,1,0,1,0,1.75,2.9,3.2,1/1,1.72,1.6,584577,3618225
+2021-10-24,14:30,Çin Halk Cumhuriyeti,FA Kupası Çeyrek Final,Dalian Pro,Shanghai Port,0,1,0,3,5.5,3.55,1.31,2/2,1.7,1.63,584575,3618226
+2021-10-24,08:30,Avustralya,FFA Kupası Son 16 Turu,Queensland Lions,Brisbane Roar,0,1,0,4,4.5,4.5,1.28,2/2,1.29,2.34,571717,3606003
+2021-10-24,01:00,ABD,MLS,Columbus Crew,New York Red Bulls,1,1,1,2,2.28,2.65,2.43,X/2,1.89,1.48,548387,3526329
+2021-10-24,02:30,ABD,MLS,Toronto FC,CF Montreal,0,0,1,1,2.35,2.9,2.19,X/X,1.55,1.8,548379,3526327
+2021-10-24,02:30,ABD,MLS,New York City FC,DC United,4,0,6,0,1.71,3.05,3.2,1/1,1.57,1.77,548380,3526330
+2021-10-24,02:30,ABD,MLS,Philadelphia Union,Nashville SC,1,0,1,0,1.69,2.8,3.6,1/1,2.1,1.37,548382,3526331
+2021-10-24,03:00,ABD,MLS,Minnesota United,Los Angeles FC,0,1,1,1,2.05,2.95,2.5,2/X,1.55,1.79,548378,3526333
+2021-10-24,03:00,ABD,MLS,Inter Miami,FC Cincinnati,1,1,5,1,1.4,3.6,4.3,X/1,1.49,1.87,548381,3526326
+2021-10-24,03:00,ABD,MLS,Chicago Fire,Real Salt Lake,1,0,1,0,1.78,3.2,2.85,1/1,1.39,2.06,548384,3526334
+2021-10-24,04:00,ABD,MLS,Colorado Rapids,Portland Timbers,1,0,2,0,1.42,3.6,4.1,1/1,1.43,1.98,548389,3526335
+2021-10-24,05:00,ABD,MLS,San Jose Earthquakes,Vancouver Whitecaps,0,0,1,1,2.12,2.95,2.43,X/X,1.56,1.78,548383,3526337
+2021-10-24,01:00,Brezilya,Serie A,Fluminense,Flamengo,1,0,3,1,3.7,2.8,1.66,1/1,1.97,1.43,547757,3539907
+2021-10-24,01:15,Brezilya,Serie A,Fortaleza,Atletico Paranaense,2,0,3,0,1.41,3.25,4.8,1/1,1.86,1.5,547762,3539912
+2021-10-24,22:00,Brezilya,Serie A,Internacional,Corinthians,1,0,2,2,1.9,2.65,3.1,1/X,1.96,1.44,547761,3539911
+2021-10-24,22:00,Brezilya,Serie A,Atletico Mineiro,Cuiaba,2,1,2,1,1.18,4.0,7.6,1/1,1.64,1.68,547764,3539910
+2021-10-24,00:00,Arjantin,Premier Lig 2. Aşama,Defensa y Justicia,Platense,0,0,2,1,1.69,2.85,3.5,X/1,1.95,1.45,547704,3561795
+2021-10-24,21:45,Arjantin,Premier Lig 2. Aşama,Godoy Cruz,Banfield,1,0,2,1,1.76,2.95,3.15,1/1,1.64,1.68,547709,3561789
+2021-10-24,21:45,Arjantin,Premier Lig 2. Aşama,Colon,Estudiantes,1,1,2,1,2.06,2.65,2.75,X/1,1.94,1.45,547711,3561793
+2021-10-24,14:00,Letonya,Kupa Final,Rigas Skola,Liepaja,1,0,1,0,2.12,3.0,2.38,1/1,1.61,1.71,554678,3603115
+2021-10-24,01:00,Meksika,Liga MX Apertura,Puebla,Leon,0,0,0,1,2.5,2.8,2.12,X/2,1.81,1.54,548099,3561391
+2021-10-24,01:06,Meksika,Liga MX Apertura,Monterrey,Necaxa,0,0,0,1,1.51,3.2,4.0,X/2,1.73,1.6,548101,3561392
+2021-10-24,03:00,Meksika,Liga MX Apertura,Club America,Tigres UANL,0,0,1,0,1.88,2.7,3.1,X/1,2.0,1.42,548096,3561388
+2021-10-24,20:00,Meksika,Liga MX Apertura,Pumas UNAM,Tijuana,1,0,3,1,1.63,2.9,3.7,1/1,1.79,1.55,548098,3561390
+2021-10-24,16:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,Simba,Galaxy FC,1,0,1,3,1.07,4.5,13.0,1/2,1.74,1.59,553024,3605607
+2021-10-24,19:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,ES Tunis,Al Ittihad (LIB),0,0,1,0,1.14,4.3,8.6,X/1,1.64,1.68,553016,3605608
+2021-10-24,20:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,ES Setif,Nouadhibou,1,0,2,0,1.05,4.9,13.0,1/1,1.59,1.74,553017,3605604
+2021-10-24,20:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,Al Hilal Omdurman,Rivers United,1,0,1,0,1.89,2.7,3.1,1/1,2.11,1.37,553030,3605617
+2021-10-24,21:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,Belouizdad,ASEC Mimosas,1,0,2,0,1.07,4.6,14.0,1/1,1.7,1.62,553026,3605605
+2021-10-24,17:30,CAF Konfederasyon Kupası,2.Ön Eleme Turu,Enyimba,ASC Diambars,2,0,3,0,1.31,3.4,5.8,1/1,1.94,1.46,557631,3605639
+2021-10-24,18:00,CAF Konfederasyon Kupası,2.Ön Eleme Turu,1 De Agosto,Red Arrows,0,0,0,0,1.76,2.7,3.45,X/X,2.03,1.4,557630,3605644
+2021-10-24,21:00,CAF Konfederasyon Kupası,2.Ön Eleme Turu,RSB Berkane,Ben Guerdane,1,0,4,0,1.49,3.15,4.2,1/1,1.84,1.51,557628,3605649
+2021-10-24,21:00,CAF Konfederasyon Kupası,2.Ön Eleme Turu,JS Kabylie,FAR Rabat,0,0,2,1,2.37,2.55,2.42,X/1,2.08,1.38,557635,3605640
+2021-10-24,14:00,Almanya,3. Lig,Borussia Dortmund II,Viktoria Köln,0,1,0,1,1.65,3.1,3.35,2/2,1.54,1.81,547968,3556987
+2021-10-24,15:00,Almanya,3. Lig,Havelse,Braunschweig,0,1,0,4,4.0,3.3,1.48,2/2,1.61,1.72,547966,3556983
+2021-10-24,15:30,İtalya,Serie C Grup A,Juventus II,Pro Sesto,0,1,1,1,1.66,2.95,3.45,2/X,1.9,1.48,548039,3575647
+2021-10-24,15:30,İtalya,Serie C Grup A,Piacenza,GIANA Erminio,1,0,1,1,1.85,2.7,3.15,1/X,2.17,1.35,548043,3575651
+2021-10-24,18:30,İtalya,Serie C Grup A,AlbinoLeffe,Seregno,0,1,0,1,1.58,3.1,3.7,2/2,1.75,1.59,548037,3575645
+2021-10-24,18:30,İtalya,Serie C Grup A,Renate,Triestina,2,0,2,1,2.23,2.65,2.49,1/1,1.91,1.47,548040,3575653
+2021-10-24,18:30,İtalya,Serie C Grup A,Pergolettese,Lecco,1,0,1,0,2.6,2.8,2.04,1/1,1.89,1.49,548041,3575650
+2021-10-24,18:30,İtalya,Serie C Grup A,Legnago Salus,Trento AC,1,0,1,0,2.37,2.7,2.31,1/1,1.88,1.49,548042,3575648
+2021-10-24,18:30,İtalya,Serie C Grup A,Mantova,Südtirol,0,0,0,1,3.1,2.6,1.91,X/2,2.21,1.33,548044,3575649
+2021-10-24,18:30,İtalya,Serie C Grup A,Pro Patria,Pro Vercelli,0,0,1,1,2.5,2.75,2.15,X/X,1.95,1.45,548045,3575652
+2021-10-24,18:30,İtalya,Serie C Grup A,Virtus Verona,Fiorenzuola,2,0,2,1,1.87,2.85,2.9,1/1,1.87,1.5,548046,3575654
+2021-10-24,15:30,İtalya,Serie C Grup B,Olbia 1905,Modena,0,2,0,3,2.95,2.75,1.9,2/2,1.88,1.49,548048,3576029
+2021-10-24,18:30,İtalya,Serie C Grup B,Pistoiese,Aquila Montevarchi,1,0,2,0,1.91,2.9,2.8,1/1,1.74,1.59,548052,3576034
+2021-10-24,18:30,İtalya,Serie C Grup B,Carrarese,Virtus Entella,0,0,1,1,2.65,2.75,2.06,X/X,1.79,1.55,548054,3576026
+2021-10-24,15:30,İtalya,Serie C Grup C,Vibonese,Palermo,1,0,1,3,2.85,2.7,1.98,1/2,1.97,1.44,548057,3576413
+2021-10-24,15:30,İtalya,Serie C Grup C,Campobasso,Picerno,1,0,1,1,2.45,2.48,2.43,1/X,2.24,1.32,548058,3576406
+2021-10-24,15:30,İtalya,Serie C Grup C,Foggia Calcio,Taranto,0,1,1,1,1.75,2.9,3.25,2/X,1.91,1.47,548060,3576409
+2021-10-24,15:30,İtalya,Serie C Grup C,Juve Stabia,ACR Messina,0,0,1,0,1.82,3.0,2.9,X/1,1.64,1.68,548061,3576410
+2021-10-24,15:30,İtalya,Serie C Grup C,Fidelis Andria,Torre Neapolis,1,0,1,0,2.35,2.7,2.31,1/1,1.85,1.51,548062,3576408
+2021-10-24,15:30,İtalya,Serie C Grup C,Avellino,Paganese,0,0,3,0,1.5,3.1,4.2,X/1,1.86,1.5,548063,3576405
+2021-10-24,15:30,İtalya,Serie C Grup C,Catanzaro,SS Monopoli,0,2,1,2,1.76,2.85,3.2,2/2,1.94,1.45,548064,3576407
+2021-10-24,15:30,İtalya,Serie C Grup C,Rossoblu Potenza,US Latina,0,0,2,1,2.0,2.65,2.85,X/1,2.13,1.36,548065,3576412
+2021-10-24,15:30,İtalya,Serie C Grup C,Nuova Monterosi,Catania,0,1,1,4,2.6,2.65,2.12,2/2,2.01,1.41,548066,3576411
+2021-10-24,18:30,İtalya,Serie C Grup C,Virtus Francavilla,FC Bari 1908,2,0,3,0,4.9,3.2,1.41,1/1,1.88,1.49,548059,3576414
+2021-10-24,14:00,İsveç,Superettan,Akropolis IF,Landskrona,1,0,1,0,2.8,2.75,1.97,1/1,1.85,1.51,548317,3511237
+2021-10-24,16:00,İsveç,Superettan,IK Brage,GIF Sundsvall,0,0,0,0,2.36,2.95,2.17,X/X,1.47,1.91,548319,3511240
+2021-10-24,15:00,Danimarka,1.Lig,Vendsyssel FF,FC Helsingor,2,2,2,2,3.35,3.25,1.6,X/X,1.51,1.85,547853,3548219
+2021-10-24,16:00,Danimarka,1.Lig,Nykobing,Fremad Amager,0,2,0,3,1.44,3.4,4.2,2/2,1.53,1.82,547849,3548220
+2021-10-24,16:00,Hırvatistan,1.HNL,Dinamo Zagreb,Istra 1961,0,0,1,1,1.06,5.2,10.0,X/X,1.31,2.26,547814,3545936
+2021-10-24,18:30,Hırvatistan,1.HNL,Lokomotiva Zagreb,Rijeka,0,1,0,2,2.38,2.85,2.22,2/2,1.55,1.78,547817,3545935
+2021-10-24,15:30,İran,Persian Gulf Pro Lig,Naft Masjed Soleyman,Sepahan,0,3,0,3,5.6,3.0,1.4,2/2,2.21,1.33,572270,3606542
+2021-10-24,17:00,Belçika,Challenger Pro Lig,Westerlo,Excelsior Virton,1,0,2,0,1.28,3.85,5.4,1/1,1.49,1.88,547752,3557749
+2021-10-24,21:00,Belçika,Challenger Pro Lig,Waasland-Beveren,Lommel United,1,0,2,1,1.79,3.25,2.75,1/1,1.33,2.22,547753,3557747
+2021-10-24,18:00,Fas,Botola Pro,Olympic Safi,Chabab Mohammedia,0,0,0,0,2.38,2.36,2.65,X/X,2.05,1.4,573661,3606408
+2021-10-24,16:00,Norveç,1.Lig,Grorud IL,Fredrikstad,1,1,1,2,3.2,3.4,1.61,X/2,1.32,2.23,548145,3515387
+2021-10-24,16:00,Norveç,1.Lig,Aalesund,Sandnes Ulf,1,1,2,2,1.21,4.5,5.6,X/X,1.25,2.49,548146,3515385
+2021-10-24,16:00,Norveç,1.Lig,Bryne,Raufoss,1,1,3,1,1.99,3.15,2.49,X/1,1.39,2.07,548147,3515386
+2021-10-24,16:00,Norveç,1.Lig,HamKam,Ranheim,2,0,3,0,1.36,3.9,4.2,1/1,1.32,2.25,548148,3515388
+2021-10-24,16:00,Norveç,1.Lig,Asane,KFUM Oslo,0,0,3,0,2.2,3.1,2.23,X/1,1.41,2.03,548149,3515392
+2021-10-24,16:00,Norveç,1.Lig,Stjordals-Blink,Ullensaker / Kisa,0,0,0,0,1.97,2.9,2.65,X/X,1.65,1.67,548150,3515390
+2021-10-24,16:00,Norveç,1.Lig,Strommen,Sogndal,0,1,0,2,3.1,3.05,1.74,2/2,1.62,1.71,548151,3515391
+2021-10-24,14:30,Macaristan,NB I,Debrecen,Puskas FC,0,2,0,3,2.45,3.05,2.05,2/2,1.45,1.95,548019,3549300
+2021-10-24,16:45,Macaristan,NB I,Budapest Honved,Mezokövesd-Zsory,0,1,2,3,1.61,3.1,3.5,2/2,1.59,1.74,548020,3549299
+2021-10-24,19:00,Macaristan,NB I,Ferencvaros,MTK Budapest,0,0,0,0,1.19,4.4,6.0,X/X,1.3,2.31,548018,3549295
+2021-10-24,16:00,Slovakya,Süper Lig,Slovan Bratislava,Liptovsky Mikulas,0,0,4,0,1.06,5.8,8.8,X/1,1.17,2.85,548212,3545287
+2021-10-24,18:00,Slovakya,Süper Lig,Dunajska Streda,Zemplin Michalovce,1,0,1,0,1.2,4.2,6.4,1/1,1.41,2.02,548210,3545291
+2021-10-24,13:40,Polonya,1.Lig,Zaglebie Sosnowiec,Podbeskidzie Bielsko,1,1,2,2,2.6,2.95,1.99,X/X,1.68,1.64,547176,3558674
+2021-10-24,16:00,Polonya,1.Lig,Odra Opole,Jastrzebie Zdroj,2,0,2,2,1.84,2.85,3.0,1/X,1.77,1.57,547175,3558679
+2021-10-24,19:00,Polonya,1.Lig,Widzew Lodz,Lodzki KS,1,2,2,2,1.95,2.85,2.75,2/X,1.66,1.66,548165,3558677
+2021-10-24,17:00,Litvanya,A Ligi,FK Dainava Alytus,Dziugas Telsiai,1,1,3,2,2.31,2.9,2.23,X/1,1.49,1.88,551266,3548071
+2021-10-24,13:30,Belarus,Premier Lig,FC Minsk,Slavia Mozyr,0,2,0,6,2.05,2.9,2.55,2/2,1.58,1.75,546896,3520722
+2021-10-24,15:30,Belarus,Premier Lig,Torpedo Zhodino,Rukh Brest,0,2,3,3,2.55,2.9,2.02,2/X,1.53,1.81,546890,3520727
+2021-10-24,13:30,Gürcistan,Erovnuli Liga,Shukura Kobuleti,Lokomotiv Tbilisi,0,1,0,1,2.9,3.1,1.79,2/2,1.67,1.66,547959,3538519
+2021-10-24,13:30,Gürcistan,Erovnuli Liga,Samtredia,Dinamo Batumi,0,0,1,0,8.2,4.5,1.13,X/1,1.49,1.88,547961,3538523
+2021-10-24,15:30,Gürcistan,Erovnuli Liga,Dila Gori,Samgurali,0,0,2,0,1.55,3.25,3.6,X/1,1.68,1.64,547957,3538520
+2021-10-24,17:30,Gürcistan,Erovnuli Liga,Telavi,Torpedo Kutaisi,1,3,1,3,1.86,2.95,2.85,2/2,1.88,1.49,547958,3538521
+2021-10-24,19:30,Gürcistan,Erovnuli Liga,FC Iberia 1999,Dinamo Tbilisi,0,1,0,1,2.6,2.95,1.98,2/2,1.76,1.57,547960,3538522
+2021-10-24,00:00,Kolombiya,Primera A Clausura,Atletico Bucaramanga,Deportivo Pasto,1,0,2,1,1.73,2.85,3.4,1/1,1.93,1.46,547798,3565790
+2021-10-24,02:05,Kolombiya,Primera A Clausura,Independiente Medellin,Deportes Tolima,1,1,2,2,2.75,2.42,2.24,X/X,2.55,1.23,547791,3565795
+2021-10-24,04:10,Kolombiya,Primera A Clausura,Millonarios,Junior,1,1,4,1,1.45,3.1,4.6,X/1,1.89,1.48,547793,3565794
+2021-10-24,19:00,Peru,Premier Lig Clausura,Deportivo Municipal,Melgar,1,2,1,3,3.9,3.25,1.51,2/2,1.65,1.67,551292,3564874
+2021-10-24,21:15,Peru,Premier Lig Clausura,Cesar Vallejo,Alianza Universidad,2,1,3,1,1.54,3.15,3.9,1/1,1.79,1.55,551287,3564878
+2021-10-24,23:30,Peru,Premier Lig Clausura,Alianza Lima,Sporting Cristal,0,2,1,3,2.8,2.95,1.88,2/2,1.62,1.71,551288,3564870
+2021-10-24,00:00,Şili,Premier Lig,Nublense,CD Everton,1,1,1,1,1.87,2.8,3.0,X/X,1.81,1.53,547780,3525226
+2021-10-24,18:00,Şili,Premier Lig,Melipilla,Universidad Chile,1,0,3,0,2.8,2.9,1.9,1/1,1.67,1.65,547776,3525227
+2021-10-24,22:30,Şili,Premier Lig,Colo Colo,Universidad Catolica,0,1,2,1,1.65,3.15,3.3,2/1,1.52,1.84,547777,3525225
+2021-10-24,16:30,Çek Cumhuriyeti,FNL,MAS Taborsko,Prostejov,1,0,1,0,1.95,2.85,2.75,1/1,1.73,1.59,547825,3547195
+2021-10-24,01:00,Arjantin,Ulusal Primera Lig Grup A,Alvarado,Atletico Atlanta,1,0,1,0,1.89,2.6,3.2,1/1,2.17,1.35,551177,3569135
+2021-10-24,01:10,Arjantin,Ulusal Primera Lig Grup A,Atletico Tigre,Chacarita Juniors,1,0,1,0,1.33,3.5,5.2,1/1,1.73,1.6,551178,3569134
+2021-10-24,03:10,Arjantin,Ulusal Primera Lig Grup A,Agropecuario Argentino,Almirante Brown,1,1,3,1,2.22,2.5,2.65,X/1,2.33,1.29,586876,3569132
+2021-10-24,21:30,Arjantin,Ulusal Primera Lig Grup B,Gimnasia Jujuy,San Martin San Juan,0,0,1,0,2.16,2.55,2.65,X/1,2.21,1.33,551185,3568994
+2021-10-24,11:30,Avusturya,1.Lig,Kapfenberger SV,St. Polten,1,0,2,0,3.95,3.4,1.47,1/1,1.52,1.83,544329,3554486
+2021-10-24,01:00,Brezilya,Serie B,CSA Alagoano,Operario PR,2,1,2,4,1.68,2.8,3.6,1/2,2.09,1.38,547770,3540322
+2021-10-24,22:00,Brezilya,Serie B,Nautico,Vasco da Gama,1,2,2,2,2.18,2.75,2.47,2/X,1.65,1.67,547768,3540320
+2021-10-24,22:00,Brezilya,Serie B,Remo,Ponte Preta,0,1,0,1,2.09,2.65,2.65,2/2,1.9,1.48,547771,3540326
+2021-10-24,16:00,Slovenya,1.SNL,Tabor Sezana,Maribor,0,0,0,1,3.1,2.95,1.77,X/2,1.63,1.69,547229,3557898
+2021-10-24,18:00,Slovenya,1.SNL,Radomlje,Mura,1,0,2,2,3.6,3.3,1.55,1/X,1.6,1.73,547228,3557894
+2021-10-24,16:00,Slovenya,2.SNL,Beltinci,Jadran Dekani,1,0,2,2,1.9,3.05,2.7,1/X,1.53,1.82,556881,3595369
+2021-10-24,16:00,Slovenya,2.SNL,Fuzinar,Rudar Velenje,0,1,3,1,2.33,3.15,2.1,2/1,1.47,1.91,556914,3595364
+2021-10-24,12:00,Slovakya,2.Lig,Rohoznik,Namestovo,2,1,2,1,1.19,4.4,6.2,1/1,1.37,2.1,548206,3569426
+2021-10-24,15:00,Polonya,2.Lig,Radunia Stezyca,Hutnik Krakow,4,1,5,2,1.45,3.55,3.9,1/1,1.45,1.95,548155,3558373
+2021-10-24,01:00,Uruguay,Premier Lig Clausura,Villa Espanola,CA Penarol,0,2,1,3,6.8,4.1,1.19,2/2,1.58,1.76,582225,3618005
+2021-10-24,16:15,Uruguay,Premier Lig Clausura,Deportivo Maldonado,Torque,0,0,2,1,2.75,3.0,1.88,X/1,1.61,1.71,582335,3618006
+2021-10-24,21:15,Uruguay,Premier Lig Clausura,Liverpool FC (Montevideo),Boston River,0,0,2,2,1.56,3.35,3.5,X/X,1.45,1.94,582337,3618007
+2021-10-24,23:30,Uruguay,Premier Lig Clausura,Cerrito,Montevideo Wanderers,0,0,2,2,2.35,2.8,2.27,X/X,1.65,1.67,582338,3618008
+2021-10-24,00:00,Paraguay,Profesyonel Lig Clausura,Club River Plate,Sol De America,0,1,0,2,2.65,2.9,1.98,2/2,1.78,1.56,582223,3617787
+2021-10-24,02:15,Paraguay,Profesyonel Lig Clausura,Sportivo Luqueno,12 de Octubre,0,0,0,0,2.05,2.8,2.6,X/X,1.79,1.55,582224,3617788
+2021-10-24,08:00,Japonya,J2 Lig,Mito HollyHock,Fagiano Okayama,0,0,1,1,2.5,2.65,2.25,X/X,1.98,1.43,548077,3514226
+2021-10-24,08:00,Japonya,J2 Lig,Kyoto Sanga,Renofa Yamaguchi,0,0,1,1,1.36,3.6,4.7,X/X,1.55,1.79,548078,3514231
+2021-10-24,08:00,Japonya,J2 Lig,Machida Zelvia,Tochigi SC,0,0,0,0,1.95,2.45,3.3,X/X,2.55,1.23,548079,3514228
+2021-10-24,08:00,Japonya,J2 Lig,Tokyo Verdy,JEF United,1,3,1,5,3.2,2.85,1.79,2/2,1.87,1.49,548080,3514227
+2021-10-24,09:00,Japonya,J2 Lig,Sagamihara,Zweigen Kanazawa,1,0,1,1,2.9,2.6,1.99,1/X,2.24,1.32,548081,3514229
+2021-10-24,09:00,Japonya,J2 Lig,Matsumoto Yamaga,Ryukyu,0,0,1,2,2.06,2.7,2.7,X/2,1.96,1.44,548082,3514230
+2021-10-24,10:30,Hong Kong,Premier Lig,Southern District RSA,Hong Kong FC,3,0,3,0,1.35,4.5,3.85,1/1,1.34,2.2,572257,3606468
+2021-10-24,13:00,Belarus,1.Lig,Belshina,Arsenal Dzyarzhynsk,0,2,0,3,1.9,3.1,2.65,2/2,1.56,1.78,567848,3529616
+2021-10-24,15:00,Belarus,1.Lig,Naftan Novopolotsk,NFK Minsk,0,0,0,0,2.65,3.05,1.93,X/X,1.57,1.77,567854,3529617
+2021-10-24,17:00,Belarus,1.Lig,Dnepr Mogilev,Slonim,0,0,1,0,1.12,4.8,7.8,X/1,1.35,2.15,567852,3529618
+2021-10-24,18:15,Suudi Arabistan,1.Lig,Al Jabalain,Al Shoalah,1,1,2,1,1.46,3.25,4.2,X/1,1.83,1.52,548192,3591038
+2021-10-24,14:00,Tayland,1.Lig,Thai Port FC,Prachuap,0,0,2,0,1.29,3.85,5.2,X/1,1.47,1.9,575454,3584311
+2021-10-24,14:00,Tayland,1.Lig,Ratchaburi,Buriram United,0,0,1,2,3.35,3.15,1.63,X/2,1.57,1.76,575456,3584307
+2021-10-24,14:30,Tayland,1.Lig,Nong Bua Pitchaya,Suphanburi,0,1,2,1,2.05,2.8,2.6,2/1,1.78,1.56,575460,3584312
+2021-10-24,15:00,Tayland,1.Lig,BG Pathum United,Bangkok United,0,0,1,0,2.36,2.8,2.25,X/1,1.63,1.69,575455,3584314
+2021-10-24,00:00,Kosta Rika,Premier Lig Apertura,Sporting San Jose,Guadalupe,1,0,2,0,1.95,2.9,2.7,1/1,1.67,1.66,547809,3570110
+2021-10-24,04:00,Kosta Rika,Premier Lig Apertura,Alajuelense,Guanacasteca,2,1,4,1,1.32,3.8,4.9,1/1,1.48,1.89,547811,3570108
+2021-10-24,23:00,Kosta Rika,Premier Lig Apertura,Santos de Guapiles,ADR Jicaral,1,2,2,3,1.34,3.75,4.7,2/2,1.47,1.91,547808,3570106
+2021-10-24,22:00,Kolombiya,Primera B Clausura,Leones FC,Bogota,0,0,1,0,1.81,2.7,3.25,X/1,1.97,1.44,547806,3570257
+2021-10-24,23:00,Kolombiya,Primera B Clausura,Real San Andres,Fortaleza CEIF,1,0,1,1,3.15,3.35,1.64,1/X,1.82,1.53,547801,3570258
+2021-10-24,23:00,Kolombiya,Primera B Clausura,Llaneros,Barranquilla,1,1,4,2,1.27,3.45,6.6,X/1,1.97,1.44,547802,3570252
+2021-10-24,23:30,Kolombiya,Primera B Clausura,Union Magdalena,Valledupar,2,1,3,1,1.23,3.8,6.5,1/1,1.73,1.6,547807,3570255
+2021-10-24,14:00,Almanya,Bölgesel Lig Kuzey Doğu,BFC Dynamo,VfB Auerbach,2,0,5,0,1.17,4.8,6.2,1/1,1.23,2.55,547975,3557382
+2021-10-24,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Chemie Leipzig,Union Fürstenwalde,1,0,2,1,1.35,3.9,4.3,1/1,1.35,2.15,547976,3557384
+2021-10-24,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Tasmania Berlin,Energie Cottbus,0,0,2,1,5.5,4.6,1.21,X/1,1.23,2.55,547984,3557388
+2021-10-24,14:30,Almanya,Bölgesel Lig Kuzey Doğu,Meuselwitz,Eilenburg,1,1,1,1,1.35,3.9,4.4,X/X,1.35,2.16,547981,3557380
+2021-10-24,05:00,Guatemala,Ulusal Lig Apertura,Xelaju MC,Santa Lucia,0,0,0,0,1.78,2.7,3.35,X/X,2.19,1.34,548002,3572491
+2021-10-24,20:00,Guatemala,Ulusal Lig Apertura,CSD Comunicaciones,Malacateco,0,0,2,1,1.38,3.35,4.8,X/1,1.76,1.57,547999,3572494
+2021-10-24,20:30,Guatemala,Ulusal Lig Apertura,Nueva Concepcion,Antigua GFC,0,0,1,0,3.65,3.0,1.61,X/1,1.99,1.43,547998,3572492
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 1,Celta Vigo II,CF Internacional,0,2,1,2,1.89,2.7,3.05,2/2,2.0,1.42,548245,3587489
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 1,SS Reyes,CD Badajoz,0,0,0,0,3.05,2.65,1.92,X/X,2.12,1.37,548249,3587497
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 1,Racing Santander,Deportivo La Coruna,0,0,0,0,2.37,2.55,2.43,X/X,2.09,1.38,548250,3587491
+2021-10-24,19:30,İspanya,Primera Lig RFEF Grup 1,Zamora CF,CD Calahorra,1,0,1,0,2.1,2.65,2.65,1/1,2.02,1.41,548254,3587493
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 2,Gimnastic Tarragona,Linares Deportivo,0,0,3,1,1.57,2.8,4.3,X/1,2.11,1.37,548257,3587872
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 2,Atletico Sanluqueno,Real Madrid II,2,1,3,1,2.5,2.75,2.16,1/1,1.81,1.53,548262,3587878
+2021-10-24,13:00,İspanya,Primera Lig RFEF Grup 2,Atletico Baleares,Sabadell,2,0,3,1,1.77,2.65,3.5,1/1,2.24,1.32,548264,3587879
+2021-10-24,19:30,İspanya,Primera Lig RFEF Grup 2,Cornella,Albacete,0,0,1,0,3.2,2.7,1.83,X/1,2.0,1.42,548256,3587873
+2021-10-24,01:30,Ekvador,Pro Lig 2. Tur,9 de Octubre,Orense,1,1,3,1,2.07,2.75,2.65,X/1,1.9,1.48,540113,3541995
+2021-10-24,04:00,Ekvador,Pro Lig 2. Tur,LDU Quito,Independiente Del Valle,0,0,0,2,2.17,3.0,2.31,X/2,1.48,1.89,540116,3541996
+2021-10-24,21:30,Ekvador,Pro Lig 2. Tur,Olmedo,Delfin,0,0,1,3,4.0,3.75,1.41,X/2,1.37,2.11,585110,3542000
+2021-10-24,17:00,İskoçya,1.Lig,Queens Park,Alloa Athletic,1,1,3,4,1.36,3.5,4.8,X/2,1.59,1.74,548195,3548492
+2021-10-24,15:00,İsveç,1.Lig Güney,Skövde AIK,IFK Malmö FK,0,0,3,0,1.33,3.8,4.7,X/1,1.45,1.94,548329,3511479
+2021-10-24,16:00,İsveç,1.Lig Güney,Linköping City,FC Trollhattan,0,1,0,2,6.0,4.4,1.19,2/2,1.32,2.23,548328,3511482
+2021-10-24,14:00,İsveç,1.Lig Kuzey,Pitea IF,IF Karlstad,1,1,1,2,4.0,3.7,1.42,X/2,1.39,2.06,548331,3525782
+2021-10-24,16:00,İsveç,1.Lig Kuzey,Haninge,Umea FC,1,2,2,3,2.29,3.1,2.16,2/2,1.51,1.85,548332,3525785
+2021-10-24,17:00,İsveç,1.Lig Kuzey,IF Sylvia,IFK Lulea,0,0,2,1,1.3,4.1,4.7,X/1,1.29,2.33,548330,3525783
+2021-10-24,14:00,Macaristan,NB II,Györi ETO,Pecsi MFC,0,1,0,1,2.06,2.85,2.55,2/2,1.72,1.61,548022,3558985
+2021-10-24,14:00,Macaristan,NB II,Budafoki MTE,Budaörs,0,0,0,0,1.72,3.25,3.0,X/X,1.45,1.95,548023,3558991
+2021-10-24,14:00,Macaristan,NB II,III. Kerületi TUE,Siofok,2,0,2,0,3.15,2.95,1.75,1/1,1.77,1.57,548024,3558982
+2021-10-24,14:00,Macaristan,NB II,Nyiregyhaza Spartacus,Szolnoki MAV,1,0,2,0,1.83,2.95,2.9,1/1,1.66,1.67,548025,3558984
+2021-10-24,14:00,Macaristan,NB II,Dorogi FC,Csakvari TK,0,2,0,2,2.11,2.9,2.47,2/2,1.78,1.56,548029,3558989
+2021-10-24,14:00,Macaristan,NB II,Tiszakecske,Diosgyor,0,1,1,2,5.8,4.3,1.21,2/2,1.32,2.23,548030,3558988
+2021-10-24,14:00,Macaristan,NB II,Soroksar,Szentlorinc SE,0,1,0,1,2.02,2.95,2.55,2/2,1.64,1.68,582316,3559176
+2021-10-24,18:00,Macaristan,NB II,Szeged 2011,Budapest Vasas,0,0,0,0,3.25,3.1,1.69,X/X,1.66,1.66,548021,3558990
+2021-10-24,18:00,Macaristan,NB II,Bekescsaba,Kecskemeti TE,1,0,1,1,2.47,3.05,2.04,1/X,1.52,1.83,548027,3558983
+2021-10-24,18:00,Macaristan,NB II,Szombathelyi Haladas,Ajka,1,0,2,1,1.51,3.35,3.75,1/1,1.63,1.7,548028,3558987
+2021-10-24,15:00,Estonya,Premium Lig,FC Flora Tallinn,FC Kuressaare,1,0,2,2,1.07,5.6,8.8,1/X,1.21,2.6,480388,3506145
+2021-10-24,14:00,Bosna-Hersek,Premier Lig,Posusje,Zeljeznicar,1,0,2,0,2.65,2.8,2.05,1/1,1.76,1.58,571719,3602490
+2021-10-24,14:00,Bosna-Hersek,Premier Lig,Radnik Bijeljina,Siroki Brijeg,0,2,1,2,2.8,2.7,2.01,2/2,2.01,1.42,571729,3602488
+2021-10-24,20:30,Bosna-Hersek,Premier Lig,Tuzla City,Borac Banja Luka,0,1,1,1,2.36,2.85,2.22,2/X,1.8,1.54,571725,3602489
+2021-10-24,12:00,İspanya,2. Lig RFEF Grup 1,Union Adarve,Ceares,1,1,2,1,1.37,3.45,4.8,X/1,1.71,1.62,548265,3588240
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 1,Marino De Luanco,Mostoles,0,1,0,1,2.03,2.85,2.6,2/2,1.94,1.46,548267,3588236
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 1,Navalcarnero,Langreo,1,0,1,0,2.07,2.8,2.6,1/1,1.95,1.45,548272,3588241
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 1,Real Aviles,Arosa,1,1,2,1,1.74,2.9,3.3,X/1,2.06,1.39,548273,3588242
+2021-10-24,18:00,İspanya,2. Lig RFEF Grup 1,Gimnastica Segoviana,Pontevedra,0,2,0,2,2.5,2.85,2.11,2/2,1.89,1.48,548271,3588238
+2021-10-24,17:45,İspanya,2. Lig RFEF Grup 2,Cayon,Rayo Cantabria,0,0,1,1,2.18,2.65,2.55,X/X,2.16,1.35,548279,3588548
+2021-10-24,18:00,İspanya,2. Lig RFEF Grup 2,Arenas de Getxo,Mutilvera,1,2,1,3,1.83,2.7,3.2,2/2,1.99,1.43,548274,3588543
+2021-10-24,18:00,İspanya,2. Lig RFEF Grup 2,Racing Rioja,Gernika,2,0,4,3,1.94,3.0,2.65,1/1,1.74,1.59,548277,3588545
+2021-10-24,19:00,İspanya,2. Lig RFEF Grup 2,Real Sociedad III,Tropezon,3,0,5,0,1.67,3.15,3.2,1/1,1.62,1.7,548276,3588541
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Numancia,Formentera,1,1,2,1,1.49,3.2,4.0,X/1,1.81,1.53,548283,3588846
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Ibiza Islas Pitiusas,Terrassa,1,0,3,0,2.0,2.75,2.75,1/1,1.98,1.43,548286,3588851
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Teruel,Espanyol II,1,1,3,2,1.84,2.8,3.05,X/1,2.04,1.4,548287,3588853
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Andratx,Pena Deportiva,1,2,4,3,2.31,2.75,2.33,2/1,2.01,1.42,548288,3588850
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,AE Prat,Brea,1,0,1,1,2.0,2.65,2.85,1/X,2.19,1.34,548289,3588847
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Europa,Ejea,1,2,2,3,2.11,2.75,2.6,2/2,1.95,1.45,548290,3588849
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 3,Tarazona,Cerdanyola del Valles,0,0,2,0,1.86,2.95,2.85,X/1,1.75,1.58,548291,3588852
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 4,Ceuta,Cadiz II,1,0,2,0,2.6,2.9,2.01,1/1,1.9,1.47,548293,3589159
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 4,Velez,Xerez Deportivo,2,2,5,2,2.41,2.7,2.26,X/1,2.07,1.39,548294,3589160
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 4,Villanovense,UD San Fernando,0,0,2,0,1.55,3.05,3.9,X/1,1.99,1.42,548295,3589155
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 4,Cacereno,Mensajero,1,0,1,1,1.45,3.25,4.4,1/X,1.78,1.56,548296,3589154
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 4,Merida AD,Tamaraceite,3,0,6,1,1.74,2.9,3.3,1/1,2.02,1.41,548297,3589156
+2021-10-24,14:00,İspanya,2. Lig RFEF Grup 4,Las Palmas II,Don Benito,1,1,1,4,2.24,2.7,2.45,X/2,2.05,1.39,548292,3589157
+2021-10-24,14:00,İspanya,2. Lig RFEF Grup 4,Panaderia Pulido,CD Coria,0,0,0,1,2.95,2.37,2.14,X/2,2.04,1.4,548299,3589158
+2021-10-24,12:30,İspanya,2. Lig RFEF Grup 5,Intercity Alicante,Marchamalo,0,0,3,0,1.45,3.15,4.5,X/1,1.91,1.47,548309,3589459
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 5,Granada II,Calvo Sotelo,0,1,2,1,1.6,3.1,3.55,2/1,1.82,1.53,548301,3589458
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 5,Socuellamos,CD Aguilas,0,2,1,3,2.5,2.75,2.15,2/2,1.98,1.43,548302,3589462
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 5,Atletico Pulpileno,Melilla,0,1,1,3,2.25,2.75,2.39,2/2,2.0,1.42,548303,3589463
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 5,El Ejido,Hercules,0,0,0,1,2.55,2.9,2.06,X/2,1.82,1.53,548307,3589465
+2021-10-24,13:00,İspanya,2. Lig RFEF Grup 5,Levante II,Real Murcia,1,0,1,1,2.3,2.8,2.3,1/X,1.98,1.43,548308,3589464
+2021-10-24,19:00,İspanya,2. Lig RFEF Grup 5,La Nucia,Eldense,0,0,1,0,1.42,3.2,4.7,X/1,1.91,1.47,548304,3589466
+2021-10-24,19:00,İspanya,2. Lig RFEF Grup 5,Mar Menor CF,Toledo,1,0,2,0,1.78,2.85,3.2,1/1,2.17,1.34,548306,3589460
+2021-10-24,19:30,İspanya,2. Lig RFEF Grup 5,UD Alzira,Atletico Mancha Real,0,0,0,0,1.6,3.05,3.65,X/X,2.01,1.42,548305,3589461
+2021-10-24,12:00,Kazakistan,Premier Lig,FK Turan,Aktobe,1,1,1,2,2.39,2.75,2.25,X/2,1.72,1.61,548088,3519675
+2021-10-24,12:00,Kazakistan,Premier Lig,Kairat,FC Astana,1,0,1,0,2.04,2.9,2.55,1/1,1.59,1.74,548092,3519676
+2021-10-24,12:00,Kazakistan,Premier Lig,FK Taraz,Ordabasy Shymkent,0,2,1,2,2.8,2.95,1.88,2/2,1.67,1.65,548093,3519671
+2021-10-24,12:00,Kazakistan,Premier Lig,Atyrau,Kyzyl-Zhar,0,0,0,0,2.6,2.8,2.08,X/X,1.89,1.48,548094,3519672
+2021-10-24,14:00,Kazakistan,Premier Lig,Kaspyi,Akzhayik,2,0,2,2,1.63,2.9,3.75,1/X,1.94,1.45,548091,3519674
+2021-10-24,16:00,Kazakistan,Premier Lig,Kaisar,Zhetysu,0,1,0,1,2.04,2.9,2.55,2/2,1.68,1.65,548090,3519677
+2021-10-24,21:00,Kanada,Premier Lig,Atletico Ottawa,Inter Toronto,1,0,1,1,2.27,2.85,2.3,1/X,1.76,1.58,556160,3581810
+2021-10-24,08:30,Hong Kong,HKFA 1.Lig,Central & Western,Citizen AA,0,1,1,1,1.97,3.5,2.33,2/X,1.28,2.38,556196,3596893
+2021-10-24,02:30,Bolivya,Premier Lig,Nacional Potosi,Blooming,3,0,4,0,1.27,4.2,5.0,1/1,1.35,2.16,582208,3606336
+2021-10-24,22:00,Bolivya,Premier Lig,Independiente Petrolero,Real Tomayapo,0,0,1,0,1.34,3.8,4.6,X/1,1.4,2.04,582292,3606333
+2021-10-24,02:00,ABD,USL,Pittsburgh Riverhounds,Charleston Battery,1,0,2,1,1.42,3.6,4.1,1/1,1.46,1.94,548397,3526841
+2021-10-24,02:00,ABD,USL,Loudoun United,Tampa Bay Rowdies,0,1,0,1,5.8,4.3,1.22,2/2,1.34,2.18,548400,3526844
+2021-10-24,02:00,ABD,USL,Indy Eleven,FC Tulsa,0,0,1,1,2.18,2.75,2.5,X/X,1.87,1.5,548401,3526842
+2021-10-24,02:30,ABD,USL,Louisville City,Memphis 901,2,1,3,1,1.29,3.95,5.0,1/1,1.4,2.05,548396,3526843
+2021-10-24,03:30,ABD,USL,Rio Grande Valley,New Mexico United,0,0,2,0,1.85,2.95,2.85,X/1,1.63,1.7,548402,3526847
+2021-10-24,03:30,ABD,USL,San Antonio,Austin Bold,0,0,0,0,1.42,3.5,4.2,X/X,1.55,1.8,548404,3526848
+2021-10-24,05:00,ABD,USL,Orange County SC,Las Vegas Lights,0,0,2,1,1.21,4.5,5.6,X/1,1.25,2.48,548405,3526845
+2021-10-24,05:30,ABD,USL,Phoenix Rising,Sacramento Republic,0,1,1,1,1.28,4.0,5.0,2/X,1.36,2.12,548399,3526846
+2021-10-24,00:00,Nikaragua,Premier Lig Apertura,Export Sebaco,Juventus FC Managua,1,1,3,3,1.95,3.05,2.6,X/X,1.65,1.67,575487,3606253
+2021-10-24,04:00,Nikaragua,Premier Lig Apertura,Jalapa,Real Esteli,1,1,2,1,6.8,4.1,1.19,X/1,1.54,1.8,575483,3606254
+2021-10-24,16:00,Malta,Premier Lig Açılış,Santa Lucia,Sliema Wanderers,0,0,0,0,2.33,2.9,2.21,X/X,1.7,1.63,567877,3607267
+2021-10-24,18:00,Malta,Premier Lig Açılış,Hibernians FC,Valletta,1,0,1,1,1.31,3.8,4.9,1/X,1.51,1.85,567879,3607268
+2021-10-24,20:00,Malta,Premier Lig Açılış,Sirens,Birkirkara,0,2,3,2,3.2,3.25,1.65,2/1,1.51,1.85,567878,3607269
+2021-10-24,16:00,İsveç,2.Lig Norra Svealand,Stockholm Internazionale,Stocksund,2,0,5,2,1.34,4.1,4.2,1/1,1.23,2.55,547266,3512173
+2021-10-24,14:30,İsveç,2.Lig Vastra Götaland,Ullared,Eskilsminne,0,1,1,2,3.85,3.5,1.47,2/2,1.35,2.15,548320,3513011
+2021-10-24,17:00,İsveç,2.Lig Vastra Götaland,Savedalen,IK Tord,1,1,2,3,1.34,4.0,4.3,X/2,1.27,2.4,547251,3513013
+2021-10-24,15:00,İsveç,2.Lig Södra Svealand,Eskilstuna City FK,United Nordic,0,2,1,3,4.4,3.85,1.35,2/2,1.29,2.32,548324,3512801
+2021-10-24,15:00,İsveç,2.Lig Södra Svealand,Huddinge,Karlslunds IF HFK,0,0,2,1,2.25,3.15,2.16,X/1,1.39,2.06,548325,3512803
+2021-10-24,15:00,İsveç,2.Lig Södra Svealand,Varmbols FC,Nyköpings BIS,0,2,2,7,3.5,3.7,1.49,2/2,1.27,2.4,548326,3512805
+2021-10-24,15:00,İsveç,2.Lig Norra Götaland,BK Forward,Stenungsund,2,0,3,1,1.21,4.7,5.4,1/1,1.17,2.8,548321,3511961
+2021-10-24,15:00,İsveç,2.Lig Norra Götaland,Yxhult,IF Karlstad II,0,1,2,2,1.73,3.55,2.7,2/X,1.27,2.41,548322,3511964
+2021-10-24,15:00,İsveç,2.Lig Norra Götaland,IK Oddevold,Grebbestads IF,3,0,3,1,1.05,5.8,10.0,1/1,1.25,2.48,548323,3511960
+2021-10-24,21:00,Şili,Primera B,Deportes Temuco,Fernandez Vial,0,0,2,1,1.76,2.8,3.3,X/1,1.87,1.49,547788,3601611
+2021-10-24,04:00,Honduras,Ulusal Lig Apertura,CD Victoria,Vida,1,1,1,2,3.9,2.95,1.58,X/2,1.73,1.6,548014,3574388
+2021-10-24,20:00,Kosta Rika,Liga De Ascenso Apertura Grup A,Puntarenas FC,Marineros de Puntarenas,0,1,2,1,1.85,2.9,2.95,2/1,1.64,1.68,579121,3574511
+2021-10-24,00:00,Kosta Rika,Liga De Ascenso Apertura Grup B,Barrio Mexico,Consultants Desamparados,2,0,2,0,1.85,2.9,2.9,1/1,1.76,1.57,579119,3574466
+2021-10-24,15:50,AFC U23 Şampiyonası,Eleme Turu Grup E,BAE U23,Kırgızistan U23,1,0,1,2,1.1,4.7,9.6,1/2,1.49,1.87,551235,3618269
+2021-10-24,19:30,AFC U23 Şampiyonası,Eleme Turu Grup E,Umman U23,Hindistan U23,0,2,1,2,1.35,3.5,4.9,2/2,1.66,1.66,551236,3618270
+2021-10-24,17:30,Faroe Adaları,Master Lig,IF Fuglafjordur,NSI Runavik,1,1,2,5,5.0,4.3,1.26,X/2,1.26,2.43,547932,3510263
+2021-10-24,17:30,Faroe Adaları,Master Lig,B68 Toftir,TB Tvoroyri,3,0,6,1,1.4,4.0,3.85,1/1,1.23,2.5,547933,3510265
+2021-10-24,17:30,Faroe Adaları,Master Lig,KI Klaksvik,EB Streymur,1,0,2,1,1.05,6.4,8.8,1/1,1.11,3.3,547936,3510262
+2021-10-24,14:00,Tayland,2.Lig,Ayutthaya United,Raj Pracha,1,0,2,0,2.7,2.95,1.92,1/1,1.59,1.74,569252,3596495
+2021-10-24,14:30,Tayland,2.Lig,Chiangmai,Chainat Hornbill,0,2,1,3,2.44,2.95,2.1,2/2,1.58,1.75,569254,3596494
+2021-10-24,15:00,Tayland,2.Lig,Udon Thani,Rayong FC,0,1,0,2,1.78,3.05,3.0,2/2,1.56,1.78,569251,3596497
+2021-10-24,15:00,Tayland,2.Lig,Lamphun Warrior,Phrae United,0,0,1,1,2.04,2.85,2.55,X/X,1.85,1.51,569258,3596496
+2021-10-24,02:00,ABD,USL Lig 1,Greenville Triumph,Chattanooga Red Wolves,0,0,0,0,2.04,2.85,2.55,X/X,1.76,1.57,548390,3527036
+2021-10-24,02:00,ABD,USL Lig 1,Union Omaha,Richmond Kickers,0,0,2,0,1.51,3.1,4.1,X/1,1.81,1.54,548392,3527037
+2021-10-24,02:00,ABD,USL Lig 1,North Carolina,Tormenta,0,0,1,0,2.45,3.05,2.04,X/1,1.45,1.95,548393,3527035
+2021-10-24,03:00,ABD,USL Lig 1,Forward Madison,Tucson,0,2,2,2,1.86,2.85,2.9,2/X,1.72,1.61,548394,3527038
+2021-10-24,03:30,ABD,USL Lig 1,North Texas,New England II,1,1,4,1,1.74,3.0,3.1,X/1,1.67,1.66,548391,3527039
+2021-10-24,07:00,Japonya,J3 Lig,Yokohama SCC,Vanraure Hachinohe,2,1,2,1,2.06,2.9,2.5,1/1,1.78,1.56,548085,3514478
+2021-10-24,07:00,Japonya,J3 Lig,Imabari,Kataller Toyama,1,1,4,2,2.55,2.85,2.07,X/1,1.85,1.51,548086,3514522
+2021-10-24,07:00,Japonya,J3 Lig,Fukushima United,Tegevajaro Miyazaki,0,0,2,1,2.13,2.9,2.43,X/1,1.75,1.58,548087,3514477
+2021-10-24,08:00,Japonya,J3 Lig,Roasso Kumamoto,Kamatamare Sanuki,0,0,0,0,1.46,3.2,4.4,X/X,1.77,1.56,548083,3514480
+2021-10-24,08:00,Japonya,J3 Lig,FC Gifu,Parceiro Nagano,0,1,3,2,2.5,2.65,2.22,2/1,1.95,1.44,548084,3514479
+2021-10-24,13:00,Kenya,Süper Lig,Nzoia United,Mathare United,1,1,1,2,1.98,2.65,2.9,X/2,1.98,1.43,567858,3596199
+2021-10-24,13:00,Kenya,Süper Lig,Kariobangi Sharks,Wazito,0,1,1,1,2.14,2.75,2.55,2/X,2.01,1.41,567863,3596196
+2021-10-24,13:00,Kenya,Süper Lig,Homeboyz,Posta Rangers,0,0,2,0,2.15,2.5,2.75,X/1,2.09,1.38,567873,3596200
+2021-10-24,15:00,Kenya,Süper Lig,Bandari,Leopards SC,2,1,2,1,1.84,2.7,3.15,1/1,2.1,1.38,567862,3596202
+2021-10-24,15:15,Kenya,Süper Lig,Sofapaka,KCB Nairobi,0,0,1,2,4.1,2.65,1.63,X/2,2.0,1.42,567857,3596195
+2021-10-24,11:30,Çek Cumhuriyeti,3.Lig CFL A,Karlovy Vary,Benesov,0,1,3,2,1.58,3.3,3.45,2/1,1.41,2.02,547838,3572673
+2021-10-24,15:30,Çek Cumhuriyeti,3.Lig CFL A,Sokol Hostoun,Pribram II,0,4,3,4,1.69,3.45,2.9,2/2,1.33,2.21,547837,3572674
+2021-10-24,11:30,Çek Cumhuriyeti,3.Lig CFL B,Slovan Liberec II,Hradec Kralove II,3,0,3,1,1.17,4.7,6.2,1/1,1.26,2.46,547839,3572792
+2021-10-24,12:00,Çek Cumhuriyeti,3.Lig CFL B,Bohemians 1905 II,Prepere,2,1,2,2,2.27,3.35,2.06,1/X,1.25,2.46,547840,3572793
+2021-10-24,15:30,Çek Cumhuriyeti,3.Lig CFL B,Sokol Brozany,Dukla Prag II,1,1,2,1,1.5,3.75,3.4,X/1,1.25,2.49,547842,3572794
+2021-10-24,14:30,Andorra,1.Lig,Engordany,Atletic Club DEscaldes,0,2,0,2,2.19,2.95,2.34,2/2,1.71,1.62,556124,3569594
+2021-10-24,19:30,Andorra,1.Lig,FC Santa Coloma,UE Sant Julia,0,2,1,3,2.08,3.05,2.38,2/2,1.67,1.66,556120,3569592
+2021-10-24,14:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Hamburg II,St. Pauli II,2,0,2,2,1.92,3.2,2.55,1/X,1.33,2.2,547987,3576746
+2021-10-24,15:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Holstein Kiel II,Heider SV,1,0,3,0,1.2,4.6,5.6,1/1,1.22,2.55,547985,3576749
+2021-10-24,15:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Eintracht Norderstedt,Drochtersen / Assel,0,0,0,0,2.11,2.9,2.44,X/X,1.55,1.79,547986,3576747
+2021-10-24,15:00,Almanya,Bölgesel Lig Kuzey Kuzey Grubu,Teutonia Hamburg,Phönix Lübeck,2,1,2,2,1.47,3.55,3.75,1/X,1.35,2.16,547988,3576748
+2021-10-24,16:00,Almanya,Bölgesel Lig Kuzey Güney Grubu,SW Rehden,Werder Bremen II,1,0,1,1,2.41,3.2,2.01,1/X,1.34,2.19,547073,3576846
+2021-10-24,16:00,Almanya,Bölgesel Lig Kuzey Güney Grubu,LSK Hansa,HSC Hannover,1,0,1,0,2.01,3.1,2.48,1/1,1.54,1.81,547989,3576849
+2021-10-24,16:00,Almanya,Bölgesel Lig Kuzey Güney Grubu,VfB Oldenburg,Oberneuland,2,0,3,1,1.11,4.8,8.6,1/1,1.43,1.98,547990,3576848
+2021-10-24,10:00,Avustralya,NPL Queensland,Capalaba,Redlands United,0,0,1,0,2.01,3.45,2.29,X/1,1.17,2.8,583719,3562457
+2021-10-24,10:00,Avustralya,NPL Queensland,Brisbane Roar II,Logan Lightning,0,1,2,2,1.16,5.2,5.8,2/X,1.11,3.25,583720,3562462
+2021-10-24,10:00,Avustralya,NPL Queensland,Brisbane Strikers,Brisbane Olympic FC,0,1,0,2,8.6,5.8,1.07,2/2,1.18,2.8,583723,3562461
+2021-10-24,11:00,Avustralya,NPL Queensland,Sunshine Coast Wanderers,Peninsula Power,0,1,1,1,2.15,3.6,2.07,2/X,1.14,3.05,583721,3562459
+2021-10-24,17:00,Avusturya,Regionalliga Vorarlberg,Rot-Weiss Rankweil,Austria Lustenau II,0,0,5,0,1.21,4.7,5.2,X/1,1.18,2.8,547743,3568093
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,KaaPo Kaarina,I-Kissat,1,0,1,0,1.23,4.6,5.0,1/1,1.18,2.75,507693,3537457
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,HJS Akatemia,PIF,2,1,4,3,1.9,3.35,2.49,1/1,1.23,2.5,529029,3537453
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,Honka Akatemia,Ilves II,1,1,4,2,1.28,4.2,4.8,X/1,1.26,2.45,529146,3537455
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,SalPa Salo,EPS,0,1,0,2,1.38,3.85,4.2,2/2,1.3,2.31,529418,3537452
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,FC Jazz,GrIFK,2,0,3,3,1.48,3.75,3.55,1/X,1.23,2.55,529659,3537456
+2021-10-24,14:00,Finlandiya,Kakkonen Grup B,TPV Tampere,VJS,0,1,0,3,4.1,4.2,1.34,2/2,1.2,2.7,530202,3537454
+2021-10-24,14:00,Finlandiya,Kakkonen Grup C,GBK,OLS,2,1,3,3,3.25,3.65,1.55,1/X,1.24,2.5,528588,3537600
+2021-10-24,14:00,Finlandiya,Kakkonen Grup C,SJK Akatemia,RoPS II,1,0,2,1,1.19,5.0,5.2,1/1,1.11,3.3,529591,3537604
+2021-10-24,14:00,Finlandiya,Kakkonen Grup C,OTP,Vaajakoski,0,1,0,1,1.88,3.35,2.55,2/2,1.27,2.39,529638,3537605
+2021-10-24,14:00,Finlandiya,Kakkonen Grup C,VIFK Vaasa,JS Hercules,0,1,1,4,3.55,3.95,1.45,2/2,1.17,2.8,530132,3537601
+2021-10-24,14:00,Finlandiya,Kakkonen Grup C,JJK Jyvaskyla,JBK,2,0,4,0,1.09,5.6,7.6,1/1,1.15,2.95,530173,3537602
+2021-10-24,11:15,Çek Cumhuriyeti,3.Lig MSFL,Unicov,Hlucin,0,1,0,4,1.71,3.25,3.0,2/2,1.4,2.05,547834,3572273
+2021-10-24,11:15,Çek Cumhuriyeti,3.Lig MSFL,Znojmo,Slovacko II,3,1,4,2,3.75,4.4,1.37,1/1,1.1,3.35,547835,3572272
+2021-10-24,11:30,Çek Cumhuriyeti,3.Lig MSFL,FASTAV Zlin II,Hanacka,0,1,1,2,3.05,3.4,1.65,2/2,1.35,2.15,547836,3572274
+2021-10-24,22:00,Brezilya,Serie C Yükselme Turu Grup 2,Novorizontino,Tombense,0,0,0,1,1.79,2.8,3.2,X/2,2.05,1.39,575407,3603723
+2021-10-24,17:00,Brezilya,Paulista Kupası Çeyrek Final,EC Sao Bernardo,Sao Bernardo FC,0,0,0,0,3.95,3.0,1.56,X/X,1.85,1.51,585785,3618237
+2021-10-24,21:00,Brezilya,Paulista Kupası Çeyrek Final,Noroeste,Botafogo SP B,0,1,1,2,3.0,2.75,1.89,2/2,2.05,1.4,585781,3618238
+2021-10-24,14:00,Özbekistan,Super League,Sogdiana Jizzax,Pakhtakor Tashkent,0,0,1,0,2.7,3.0,1.9,X/1,1.57,1.77,544044,3572061
+2021-10-24,22:00,Arjantin,Torneo Federal A Grup A,Estudiantes De San Luis,Olimpo,0,1,0,1,3.6,2.8,1.69,2/2,2.08,1.38,582277,3603444
+2021-10-24,23:00,Arjantin,Torneo Federal A Grup A,Independiente Chivilcoy,Deportivo Madryn,0,0,1,0,1.68,2.85,3.55,X/1,1.98,1.43,582270,3603445
+2021-10-24,22:00,Arjantin,Torneo Federal A Grup B,Boca Unidos,Union Sunchales,3,1,5,1,2.5,2.65,2.22,1/1,2.01,1.42,582203,3603658
+2021-10-24,22:00,Arjantin,Torneo Federal A Grup B,Sarmiento Resistencia,Sportivo Belgrano,1,0,1,0,1.33,3.35,5.6,1/1,1.92,1.46,582278,3603661
+2021-10-24,22:00,Arjantin,Torneo Federal A Grup B,Juventud Unida Gualeguaychu,Defensores Belgrano VR,0,0,1,1,1.89,2.8,2.9,X/X,1.95,1.45,582281,3603659
+2021-10-24,22:30,Arjantin,Torneo Federal A Grup B,Gimnasia Y Tiro,DD Pronunciamiento,0,0,1,0,1.51,3.05,4.2,X/1,1.92,1.47,582279,3603660
+2021-10-24,22:00,Brezilya,Serie D Yarı Final,Aparecidense,ABC FC,1,1,4,2,2.16,2.55,2.7,X/1,2.06,1.39,583724,3618232

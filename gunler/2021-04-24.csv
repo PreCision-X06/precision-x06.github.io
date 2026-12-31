@@ -1,0 +1,394 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2021-04-24,13:30,Türkiye,Süper Lig,Konyaspor,Hatayspor,0,0,0,0,2.15,2.9,2.5,X/X,1.75,1.62,408458,3455013
+2021-04-24,16:00,Türkiye,Süper Lig,Trabzonspor,Fatih Karagümrük,1,0,2,0,1.42,3.6,4.25,1/1,1.62,1.8,408456,3455015
+2021-04-24,20:30,Türkiye,Süper Lig,Denizlispor,Sivasspor,0,1,1,1,3.1,3.1,1.75,2/X,1.65,1.75,408459,3455010
+2021-04-24,20:30,Türkiye,Süper Lig,Beşiktaş,Kayserispor,2,1,3,1,1.32,3.9,5.0,1/1,1.52,1.9,408461,3455011
+2021-04-24,20:30,Türkiye,Süper Lig,Antalyaspor,Galatasaray,0,0,0,1,4.0,3.4,1.5,X/2,1.52,1.9,408465,3455014
+2021-04-24,14:30,İngiltere,Premier Lig,Liverpool,Newcastle United,1,0,1,1,1.12,5.5,7.25,1/X,1.22,2.7,196292,3450620
+2021-04-24,19:30,İngiltere,Premier Lig,West Ham United,Chelsea,0,1,0,1,4.0,3.4,1.5,2/2,1.67,1.72,196496,3450623
+2021-04-24,22:00,İngiltere,Premier Lig,Sheffield United,Brighton & Hove Albion,1,0,1,0,4.75,3.4,1.42,1/1,1.85,1.58,196463,3450622
+2021-04-24,15:00,İspanya,LaLiga,Elche,Levante,1,0,1,0,2.45,2.85,2.25,1/1,1.8,1.6,209327,3460235
+2021-04-24,17:15,İspanya,LaLiga,Valladolid,Cadiz,1,0,1,1,1.55,3.1,4.0,1/X,1.95,1.5,209459,3460233
+2021-04-24,19:30,İspanya,LaLiga,Valencia,Deportivo Alaves,0,0,1,1,1.8,3.0,3.0,X/X,1.65,1.75,209475,3460232
+2021-04-24,22:00,İspanya,LaLiga,Real Madrid,Real Betis,0,0,0,0,1.38,3.75,4.5,X/X,1.52,1.9,209556,3460230
+2021-04-24,16:00,İtalya,Serie A,Genoa,Spezia,0,0,2,0,2.1,2.75,2.7,X/1,1.75,1.62,408277,3467399
+2021-04-24,19:00,İtalya,Serie A,Parma,Crotone,1,3,3,4,1.72,3.3,3.1,2/2,1.42,2.05,408276,3467393
+2021-04-24,21:45,İtalya,Serie A,Sassuolo,Sampdoria,0,0,1,0,1.75,3.4,2.9,X/1,1.38,2.2,408278,3467398
+2021-04-24,14:00,Fransa,Ligue 1,Saint-Etienne,Brest,1,0,1,2,1.85,3.0,2.9,1/2,1.67,1.72,209098,3424518
+2021-04-24,18:00,Fransa,Ligue 1,Metz,PSG,0,1,1,3,8.0,5.5,1.1,2/2,1.32,2.3,209111,3424514
+2021-04-24,16:30,Almanya,Bundesliga,Mainz 05,Bayern Münih,2,0,2,1,6.25,5.5,1.15,1/1,1.18,3.0,196660,3445251
+2021-04-24,16:30,Almanya,Bundesliga,Union Berlin,Werder Bremen,0,0,3,1,1.8,2.95,3.1,X/1,1.8,1.6,196716,3445249
+2021-04-24,16:30,Almanya,Bundesliga,Freiburg,Hoffenheim,0,1,1,1,2.6,3.25,1.9,2/X,1.42,2.05,196786,3445248
+2021-04-24,16:30,Almanya,Bundesliga,Wolfsburg,Borussia Dortmund,0,1,0,2,2.7,3.5,1.8,2/2,1.32,2.35,196850,3445247
+2021-04-24,19:30,Almanya,Bundesliga,Bayer Leverkusen,Eintracht Frankfurt,0,0,3,1,1.9,3.3,2.6,X/1,1.35,2.25,196830,3445246
+2021-04-24,17:30,Hollanda,Eredivisie,Heerenveen,PEC Zwolle,0,1,0,2,1.7,3.1,3.0,2/2,1.45,1.9,207097,3420860
+2021-04-24,19:45,Hollanda,Eredivisie,PSV Eindhoven,Groningen,0,0,1,0,1.18,5.0,8.0,X/1,1.4,2.35,207091,3420859
+2021-04-24,19:45,Hollanda,Eredivisie,Sparta Rotterdam,VVV-Venlo,1,0,2,0,1.45,3.3,4.0,1/1,1.5,1.85,207154,3420861
+2021-04-24,15:00,Yunanistan,Süper Lig Küme Düşme Turu,PAS Giannina,Panaitolikos,0,1,0,1,2.65,2.55,2.2,2/2,2.15,1.35,408146,3522731
+2021-04-24,17:15,Yunanistan,Süper Lig Küme Düşme Turu,AE Larissa,OFI,0,1,0,1,2.25,2.55,2.55,2/2,2.1,1.35,408149,3522732
+2021-04-24,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Atromitos,Lamia,0,0,0,0,2.2,2.35,2.8,X/X,2.15,1.3,408148,3522733
+2021-04-24,14:30,İngiltere,Championship,Bournemouth,Brentford,0,0,0,1,2.05,3.0,2.8,X/2,1.75,1.75,196145,3462239
+2021-04-24,17:00,İngiltere,Championship,Barnsley,Rotherham United,1,0,1,0,1.55,3.0,4.0,1/1,1.7,1.6,195755,3462240
+2021-04-24,17:00,İngiltere,Championship,Queens Park Rangers,Norwich City,0,1,1,3,3.5,3.4,1.5,2/2,1.35,2.1,195812,3462248
+2021-04-24,17:00,İngiltere,Championship,Watford,Millwall,1,0,1,0,1.4,3.3,5.0,1/1,1.75,1.6,195867,3462250
+2021-04-24,17:00,İngiltere,Championship,Middlesbrough,Sheffield Wednesday,1,1,3,1,2.4,2.7,2.25,X/1,1.8,1.5,195979,3462246
+2021-04-24,17:00,İngiltere,Championship,Coventry,Preston North End,0,0,0,1,2.0,2.7,2.75,X/2,1.9,1.5,195996,3462244
+2021-04-24,17:00,İngiltere,Championship,Derby County,Birmingham,1,0,1,2,1.9,2.6,3.1,1/2,2.05,1.4,196114,3462245
+2021-04-24,17:00,İngiltere,Championship,Nottingham Forest,Stoke City,0,1,1,1,2.05,2.65,2.7,2/X,1.95,1.4,196115,3462247
+2021-04-24,17:00,İngiltere,Championship,Cardiff City,Wycombe Wanderers,1,1,2,1,1.5,3.2,4.0,X/1,1.65,1.67,196117,3462243
+2021-04-24,17:00,İngiltere,Championship,Blackburn Rovers,Huddersfield Town,2,1,5,2,1.9,2.95,2.75,1/1,1.65,1.67,196188,3462241
+2021-04-24,17:00,İspanya,2.Lig,UD Logrones,Cartagena,0,0,0,1,2.4,2.4,2.5,X/2,2.2,1.3,408413,3460683
+2021-04-24,17:00,İspanya,2.Lig,Malaga,Fuenlabrada,0,1,0,1,2.75,2.5,2.15,2/2,2.05,1.4,408419,3460684
+2021-04-24,19:15,İspanya,2.Lig,Espanyol,Las Palmas,3,0,4,0,1.25,3.75,5.75,1/1,1.55,1.75,408421,3460682
+2021-04-24,21:30,İspanya,2.Lig,Ponferradina,Lugo,1,0,2,0,2.05,2.55,2.85,1/1,2.1,1.35,408420,3460686
+2021-04-24,17:00,İtalya,Serie B,Pordenone Calcio,Pisa,1,2,2,2,2.35,2.5,2.45,2/X,1.95,1.4,430184,3468925
+2021-04-24,16:00,Fransa,Ligue 2,Troyes,Grenoble,2,1,3,1,1.6,3.0,3.75,1/1,1.67,1.62,190818,3424912
+2021-04-24,21:00,Fransa,Ligue 2,Valenciennes,Niort,0,0,1,1,2.35,2.8,2.2,X/X,1.6,1.7,190776,3424913
+2021-04-24,21:00,Fransa,Ligue 2,Auxerre,Dunkerque,1,1,2,1,1.5,3.1,4.0,X/1,1.65,1.67,190779,3424905
+2021-04-24,21:00,Fransa,Ligue 2,Chambly,Nancy,0,0,1,1,2.25,2.7,2.4,X/X,1.75,1.55,190831,3424906
+2021-04-24,21:00,Fransa,Ligue 2,Ajaccio,Amiens SC,1,1,2,2,1.67,2.75,3.6,X/X,2.0,1.4,190895,3424904
+2021-04-24,21:00,Fransa,Ligue 2,Rodez,Le Havre,1,0,1,1,2.25,2.45,2.65,1/X,2.0,1.4,190958,3424909
+2021-04-24,21:00,Fransa,Ligue 2,Guingamp,Paris FC,0,0,0,0,2.65,2.6,2.15,X/X,1.9,1.45,190967,3424908
+2021-04-24,21:00,Fransa,Ligue 2,Sochaux,Caen,0,0,1,0,1.95,2.6,3.0,X/1,2.05,1.4,190988,3424910
+2021-04-24,22:00,AFC Şampiyonlar Ligi Elite,Grup A,Istiqlol,Al Hilal Riyadh,2,1,4,1,8.25,4.75,1.1,1/1,1.35,2.15,404637,3528608
+2021-04-24,22:00,AFC Şampiyonlar Ligi Elite,Grup A,Shabab Al Ahli,AGMK,3,1,3,1,1.75,3.0,3.0,1/1,1.55,1.75,419795,3528607
+2021-04-24,14:00,Almanya,2. Bundesliga,Osnabrück,Holstein Kiel,0,3,1,3,3.6,3.1,1.6,2/2,1.6,1.7,404266,3445686
+2021-04-24,14:00,Almanya,2. Bundesliga,Nürnberg,Heidenheim,2,1,3,1,2.3,2.85,2.25,1/1,1.62,1.7,404267,3445687
+2021-04-24,14:00,Almanya,2. Bundesliga,Paderborn,Fortuna Düsseldorf,0,0,2,1,2.75,3.1,1.8,X/1,1.4,1.95,404268,3445682
+2021-04-24,19:00,İskoçya,FA Cup Çeyrek Final,Hibernian,Motherwell,0,0,2,2,1.4,3.3,4.75,X/X,1.75,1.6,432714,3534316
+2021-04-24,16:00,İsveç,Allsvenskan,Hacken,IK Sirius,0,1,1,2,1.5,3.1,4.0,2/2,1.62,1.7,408427,3510814
+2021-04-24,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Admira Wacker,Austria Wien,0,1,0,2,2.6,3.0,1.95,2/2,1.5,1.8,411193,3524939
+2021-04-24,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Rheindorf Altach,Hartberg,2,1,2,2,2.4,2.85,2.15,1/X,1.65,1.65,411202,3524938
+2021-04-24,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Ried,St. Polten,0,0,2,1,2.0,2.95,2.5,X/1,1.6,1.7,411204,3524937
+2021-04-24,16:00,Polonya,Ekstraklasa,Gornik Zabrze,Wisla Plock,0,0,0,2,1.95,2.75,2.85,X/2,1.65,1.65,411689,3441863
+2021-04-24,18:30,Polonya,Ekstraklasa,Zaglebie Lubin,Piast Gliwice,2,1,2,2,2.35,2.85,2.2,1/X,1.55,1.75,411690,3441858
+2021-04-24,21:00,Polonya,Ekstraklasa,Wisla Krakow,Cracovia Krakow,0,0,0,0,2.35,2.75,2.25,X/X,1.65,1.65,411693,3441860
+2021-04-24,15:00,Finlandiya,Veikkausliiga,HJK Helsinki,Honka,1,1,4,2,1.4,3.4,4.4,X/1,1.6,1.75,411464,3506479
+2021-04-24,17:00,Finlandiya,Veikkausliiga,Inter Turku,KuPS Kuopio,0,0,1,0,2.7,2.75,2.0,X/1,1.85,1.5,411466,3506480
+2021-04-24,19:15,İsviçre,Süper Lig,St. Gallen,Vaduz,1,0,1,0,1.6,3.2,3.5,1/1,1.5,1.85,404788,3502057
+2021-04-24,21:30,İsviçre,Süper Lig,Lausanne Sports,Basel,2,1,3,3,1.9,3.2,2.5,1/X,1.4,2.05,404785,3502054
+2021-04-24,20:00,İrlanda,Premier Lig,Waterford FC,Longford Town,1,0,1,0,2.85,2.8,1.9,1/1,1.9,1.45,404290,3515767
+2021-04-24,20:00,İrlanda,Premier Lig,Dundalk,Drogheda United,1,0,2,1,1.4,3.4,4.6,1/1,1.62,1.7,404292,3515766
+2021-04-24,20:00,İrlanda,Premier Lig,Sligo Rovers,Derry City,0,0,0,1,1.7,2.75,3.5,X/2,2.0,1.4,404875,3515770
+2021-04-24,14:00,Rusya,Premier Lig,Ural,FC Akhmat Grozny,0,1,1,1,2.4,2.65,2.3,2/X,1.9,1.45,178186,3429101
+2021-04-24,16:30,Rusya,Premier Lig,Zenit St. Petersburg,Rotor Volgograd,1,0,6,0,1.05,6.0,10.0,1/1,1.18,2.75,178011,3429094
+2021-04-24,19:00,Rusya,Premier Lig,FK Tambov,Lokomotiv Moscow,1,1,2,5,9.0,5.0,1.08,X/2,1.28,2.35,178131,3429098
+2021-04-24,19:00,Rusya,Premier Lig,Dinamo Moscow,Khimki,0,0,0,1,1.25,3.75,5.5,X/2,1.5,1.8,178135,3429097
+2021-04-24,15:00,Çek Cumhuriyeti,Czech Liga,Ceske Budejovice,Jablonec,0,2,0,2,3.25,3.0,1.7,2/2,1.6,1.75,192683,3442876
+2021-04-24,15:00,Çek Cumhuriyeti,Czech Liga,Sigma Olomouc,Banik Ostrava,0,1,0,2,2.45,2.65,2.2,2/2,1.9,1.5,436513,3442873
+2021-04-24,17:00,Çek Cumhuriyeti,Czech Liga,Mlada Boleslav,Slovan Liberec,0,1,0,1,2.2,2.75,2.4,2/2,1.65,1.67,436508,3442871
+2021-04-24,19:30,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Slovacko,1,1,2,1,1.5,3.25,3.9,X/1,1.6,1.7,436511,3442877
+2021-04-24,17:00,Ukrayna,Premier Lig,Kolos Kovalivka,Vorskla Poltava,0,0,3,0,2.35,2.65,2.35,X/1,2.0,1.4,404795,3449810
+2021-04-24,17:00,Ukrayna,Premier Lig,Dnipro-1,Minai,3,0,3,0,1.45,3.3,4.25,1/1,1.62,1.7,404796,3449809
+2021-04-24,19:30,Ukrayna,Premier Lig,FC Lviv,Desna,1,0,1,0,3.75,3.5,1.45,1/1,1.4,2.0,404800,3449811
+2021-04-24,16:00,Sırbistan,Süper Lig,Napredak Krusevac,Proleter Novi Sad,1,0,5,0,1.35,3.3,5.25,1/1,1.75,1.55,404707,3428437
+2021-04-24,16:00,Sırbistan,Süper Lig,Rad Beograd,Backa Palanka,1,0,3,0,1.28,3.6,5.75,1/1,1.67,1.62,404708,3428431
+2021-04-24,16:00,Sırbistan,Süper Lig,Vozdovac,Cukaricki Stankom,1,1,2,1,2.95,3.0,1.8,X/1,1.67,1.62,404710,3428439
+2021-04-24,16:00,Sırbistan,Süper Lig,Mladost Lucani,Backa Topola,0,1,2,1,1.75,3.0,3.0,2/1,1.55,1.75,404712,3428438
+2021-04-24,16:00,Sırbistan,Süper Lig,Javor Ivanjica,Macva Sabac,2,0,2,0,1.12,4.6,7.25,1/1,1.38,2.05,404714,3428435
+2021-04-24,10:05,Avustralya,A-Lig,Central Coast Mariners,Sydney,2,1,2,2,2.8,3.1,1.8,1/X,1.45,1.9,418329,3491121
+2021-04-24,12:10,Avustralya,A-Lig,Macarthur,Melbourne City,0,0,1,1,3.75,3.6,1.45,X/X,1.4,2.1,418324,3491025
+2021-04-24,08:00,Güney Kore,K Lig 1,Pohang Steelers,Jeju United,0,0,0,0,2.4,2.7,2.25,X/X,1.8,1.52,428300,3509824
+2021-04-24,10:30,Güney Kore,K Lig 1,Gwangju,Daegu,0,0,0,1,2.55,2.65,2.15,X/2,1.9,1.45,428305,3509825
+2021-04-24,13:00,Güney Kore,K Lig 1,Gangwon,Jeonbuk Motors,1,0,1,1,3.6,3.0,1.62,1/X,1.7,1.62,428297,3509826
+2021-04-24,07:00,Japonya,J1 Lig,Consadole Sapporo,Vegalta Sendai,0,1,2,1,1.5,3.5,3.5,2/1,1.35,2.1,404308,3513569
+2021-04-24,08:00,Japonya,J1 Lig,Yokohama F. Marinos,Yokohama FC,2,0,5,0,1.2,4.4,5.5,1/1,1.2,2.5,404310,3513571
+2021-04-24,08:00,Japonya,J1 Lig,FC Tokyo,Sagan Tosu,0,2,1,2,2.05,2.65,2.7,2/2,1.95,1.4,404311,3513570
+2021-04-24,08:00,Japonya,J1 Lig,Sanfrecce Hiroshima,Avispa Fukuoka,1,1,1,2,1.6,2.85,4.0,X/2,1.95,1.45,404313,3513572
+2021-04-24,10:00,Japonya,J1 Lig,Kashiwa Reysol,Tokushima Vortis,3,0,5,1,2.1,2.6,2.7,1/1,2.05,1.4,404312,3513573
+2021-04-24,11:00,Japonya,J1 Lig,Kashima Antlers,Vissel Kobe,0,1,1,1,1.75,3.0,3.0,2/X,1.62,1.7,404309,3513574
+2021-04-24,20:45,AFC Şampiyonlar Ligi Elite,Grup C,Al Ahli Jeddah,Al Shorta,1,1,2,1,1.75,3.0,3.0,X/1,1.5,1.8,404635,3528631
+2021-04-24,23:15,AFC Şampiyonlar Ligi Elite,Grup C,Esteghlal FC,Al Duhail SC,1,1,2,2,2.35,2.9,2.15,X/X,1.6,1.7,404636,3528632
+2021-04-24,02:30,ABD,MLS,Sporting Kansas City,Orlando City,1,0,1,1,1.8,3.0,2.8,1/X,1.5,1.85,404352,3525935
+2021-04-24,20:00,ABD,MLS,New York City FC,FC Cincinnati,1,0,5,0,1.25,4.0,5.25,1/1,1.35,2.1,404847,3525936
+2021-04-24,21:00,ABD,MLS,Nashville SC,CF Montreal,0,2,2,2,1.4,3.4,4.25,2/X,1.5,1.85,413903,3525937
+2021-04-24,22:00,ABD,MLS,Toronto FC,Vancouver Whitecaps,1,0,2,2,1.62,3.25,3.3,1/X,1.45,1.9,404879,3525938
+2021-04-24,22:30,ABD,MLS,San Jose Earthquakes,FC Dallas,1,0,3,1,1.9,3.0,2.65,1/1,1.45,1.95,404880,3525939
+2021-04-24,14:35,Çin Halk Cumhuriyeti,1.Lig Grup A,Zibo Sunday,Zhejiang G. FC,0,1,0,4,9.0,5.0,1.08,2/2,1.3,2.2,433709,3528853
+2021-04-24,14:30,Çin Halk Cumhuriyeti,1.Lig Grup C,Wuhan Three Towns,BIT Beijing,2,0,3,1,1.05,6.0,10.0,1/1,1.25,2.45,433707,3528902
+2021-04-24,02:00,Brezilya,Paulista A1,Sao Paulo,Santo Andre,1,0,2,0,1.25,3.6,6.25,1/1,1.67,1.62,431838,3516969
+2021-04-24,02:00,Brezilya,Paulista A1,Guarani FC,Palmeiras,1,1,1,2,3.75,2.9,1.62,X/2,1.8,1.5,434361,3516972
+2021-04-24,04:15,Brezilya,Paulista A1,Novorizontino,Santos,0,0,1,0,2.0,2.75,2.7,X/1,1.8,1.5,434150,3516975
+2021-04-24,03:30,Meksika,Liga MX Clausura,Puebla,Pumas UNAM,0,0,0,0,1.67,2.9,3.4,X/X,1.75,1.55,404326,3495799
+2021-04-24,05:06,Meksika,Liga MX Clausura,Tijuana,Necaxa,0,0,1,0,1.7,3.2,2.95,X/1,1.45,1.9,404327,3495800
+2021-04-24,05:35,Meksika,Liga MX Clausura,Mazatlan,Leon,1,2,4,3,3.3,3.2,1.62,2/1,1.5,1.8,404325,3495801
+2021-04-24,03:15,Arjantin,Premier Lig,Godoy Cruz,Central Cordoba Santiago,1,0,1,0,2.15,2.9,2.35,1/1,1.5,1.8,407909,3509045
+2021-04-24,21:45,Arjantin,Premier Lig,Argentinos Juniors,Banfield,0,0,1,1,2.45,2.6,2.3,X/X,2.05,1.4,407905,3509047
+2021-04-24,15:30,Slovakya,Süper Lig Şampiyonluk Grubu,Zlate Moravce,Dunajska Streda,0,0,0,1,3.6,3.5,1.5,X/2,1.35,2.1,413876,3520461
+2021-04-24,18:00,Slovakya,Süper Lig Şampiyonluk Grubu,Spartak Trnava,Trencin,2,0,2,0,1.6,3.25,3.4,1/1,1.6,1.7,413872,3520459
+2021-04-24,16:30,Slovakya,Süper Lig Küme Düşme Grubu,Ruzomberok,Sered,0,0,2,1,1.8,2.75,3.1,X/1,1.85,1.5,413879,3520771
+2021-04-24,18:00,Slovakya,Süper Lig Küme Düşme Grubu,Senica,Zemplin Michalovce,1,1,1,1,1.75,2.75,3.3,X/X,1.95,1.45,413878,3520769
+2021-04-24,18:00,Slovakya,Süper Lig Küme Düşme Grubu,Pohronie,Nitra,0,0,0,0,1.3,3.75,5.0,X/X,1.45,1.9,413881,3520770
+2021-04-24,15:00,İngiltere,1.Lig,Portsmouth,Bristol Rovers,1,0,1,0,1.4,3.4,4.25,1/1,1.55,1.75,404524,3462800
+2021-04-24,17:00,İngiltere,1.Lig,Crewe Alexandra,Rochdale,0,0,1,1,2.4,2.8,2.2,X/X,1.67,1.65,404513,3462793
+2021-04-24,17:00,İngiltere,1.Lig,Sunderland,Accrington Stanley,2,0,3,3,1.4,3.4,4.0,1/X,1.5,1.85,404514,3462801
+2021-04-24,17:00,İngiltere,1.Lig,Charlton Athletic,Peterborough United,0,1,0,1,2.5,2.75,2.15,2/2,1.75,1.6,404515,3462792
+2021-04-24,17:00,İngiltere,1.Lig,Milton Keynes Dons,Swindon Town,3,0,5,0,1.4,3.5,4.0,1/1,1.4,1.95,404516,3462798
+2021-04-24,17:00,İngiltere,1.Lig,Gillingham,Northampton Town,1,0,2,2,1.85,2.85,2.95,1/X,1.7,1.6,404517,3462795
+2021-04-24,17:00,İngiltere,1.Lig,Blackpool,Shrewsbury,0,0,0,1,1.7,2.75,3.6,X/2,1.95,1.4,404518,3462791
+2021-04-24,17:00,İngiltere,1.Lig,Wigan Athletic,Burton Albion,1,1,1,1,1.9,2.85,2.85,X/X,1.7,1.6,404519,3462802
+2021-04-24,17:00,İngiltere,1.Lig,Doncaster Rovers,Fleetwood Town,0,0,0,1,2.4,2.75,2.2,X/2,1.75,1.55,404521,3462794
+2021-04-24,17:00,İngiltere,1.Lig,Lincoln City,Hull City,0,1,1,2,2.7,2.75,2.0,2/2,1.8,1.5,404522,3462797
+2021-04-24,17:00,İngiltere,1.Lig,Oxford United,Plymouth Argyle,1,0,3,1,1.4,3.6,4.25,1/1,1.4,2.05,404523,3462799
+2021-04-24,17:00,İngiltere,1.Lig,Ipswich Town,AFC Wimbledon,0,0,0,0,2.55,2.7,2.1,X/X,1.85,1.5,436514,3462796
+2021-04-24,13:00,Portekiz,2.Lig,Academica,Chaves,0,1,2,1,2.55,2.6,2.2,2/1,1.9,1.45,408362,3459542
+2021-04-24,17:00,Portekiz,2.Lig,Leixoes,CD Feirense,0,1,1,4,2.95,2.65,1.9,2/2,2.0,1.4,408361,3459538
+2021-04-24,19:30,Portekiz,2.Lig,Varzim,Vizela,0,3,0,3,3.1,2.75,1.8,2/2,1.95,1.4,408359,3459541
+2021-04-24,22:30,Portekiz,2.Lig,Mafra,Sporting Covilha,2,2,2,2,2.15,2.45,2.8,X/X,2.05,1.4,408363,3459543
+2021-04-24,16:30,Galler,Premier Lig 2.Aşama Şampiyonluk Grubu,Bala Town,Barry Town,0,0,1,0,1.5,3.4,3.5,X/1,1.35,2.1,422778,3527480
+2021-04-24,16:30,Galler,Premier Lig 2.Aşama Şampiyonluk Grubu,Penybont,Caernarfon Town,1,0,2,0,1.65,3.2,3.25,1/1,1.4,2.0,422799,3527482
+2021-04-24,19:15,Galler,Premier Lig 2.Aşama Şampiyonluk Grubu,The New Saints,Connahs Quay,1,3,1,4,1.45,3.4,3.9,2/2,1.5,1.8,422788,3527481
+2021-04-24,16:30,Galler,Premier Lig 2.Aşama Küme Düşme Grubu,Haverfordwest County,Flint Town United,0,0,0,0,2.15,3.25,2.2,X/X,1.3,2.25,436524,3527512
+2021-04-24,16:30,Galler,Premier Lig 2.Aşama Küme Düşme Grubu,Newtown,Cefn Druids,2,0,5,0,1.35,3.9,4.0,1/1,1.25,2.4,436525,3527511
+2021-04-24,15:00,Almanya,3. Lig,Ingolstadt,FSV Zwickau,1,1,3,2,1.5,3.0,4.4,X/1,1.75,1.55,404618,3466759
+2021-04-24,15:00,Almanya,3. Lig,Kaiserslautern,Unterhaching,2,1,3,2,1.55,3.3,3.5,1/1,1.5,1.8,404619,3466761
+2021-04-24,15:00,Almanya,3. Lig,Türkgücü München,Uerdingen,0,0,0,2,2.7,2.8,2.0,X/2,1.75,1.6,404620,3466762
+2021-04-24,15:00,Almanya,3. Lig,Waldhof Mannheim,1860 München,0,1,0,2,3.4,3.1,1.62,2/2,1.6,1.75,404622,3466764
+2021-04-24,15:00,Almanya,3. Lig,Dynamo Dresden,Hallescher FC,0,1,0,3,1.65,3.0,3.4,2/2,1.6,1.7,404625,3466758
+2021-04-24,15:00,Almanya,3. Lig,Meppen,Hansa Rostock,0,2,2,3,3.25,2.9,1.7,2/2,1.7,1.6,404626,3466760
+2021-04-24,21:00,Fransa,Ligue 3,Lyon-Duchere,Boulogne,0,2,2,2,3.25,2.6,1.85,2/X,2.0,1.4,191112,3425219
+2021-04-24,21:00,Fransa,Ligue 3,Stade Lavallois,Concarneau,0,0,1,0,2.5,2.35,2.45,X/1,2.35,1.3,191290,3425221
+2021-04-24,21:00,Fransa,Ligue 3,Creteil,Sete,1,0,1,2,2.4,2.55,2.35,1/2,2.0,1.4,191291,3425217
+2021-04-24,14:00,İsveç,Superettan,Trelleborgs FF,Örgryte,1,1,1,1,1.75,2.8,3.3,X/X,1.8,1.5,408438,3511053
+2021-04-24,16:00,İsveç,Superettan,GIF Sundsvall,Norrby IF,0,0,2,0,1.75,3.0,3.1,X/1,1.5,1.85,408433,3511054
+2021-04-24,16:00,İsveç,Superettan,IFK Varnamo,IK Brage,0,0,1,0,2.1,2.8,2.5,X/1,1.7,1.6,408437,3511055
+2021-04-24,18:00,İsveç,Superettan,Östers,Falkenbergs FF,0,0,2,1,1.95,2.8,2.7,X/1,1.7,1.6,408436,3511056
+2021-04-24,18:00,Hırvatistan,1.HNL,Sibenik,Slaven Belupo,2,0,2,0,2.7,2.75,2.0,1/1,1.85,1.5,436518,3444943
+2021-04-24,20:05,Hırvatistan,1.HNL,HNK Gorica,Lokomotiva Zagreb,2,1,4,2,1.8,2.85,3.0,1/1,1.8,1.5,436516,3444944
+2021-04-24,17:30,Romanya,1.Lig Küme Düşme Grubu,Astra Giurgiu,FC Arges,0,0,0,1,2.45,2.5,2.35,X/2,2.15,1.3,430271,3528954
+2021-04-24,20:30,Romanya,1.Lig Şampiyonluk Grubu,CFR Cluj,Universitatea Craiova,0,1,1,2,1.75,2.65,3.6,2/2,2.2,1.3,430153,3528828
+2021-04-24,17:00,Kuzey İrlanda,Premiership,Cliftonville,Carrick Rangers,4,0,5,0,1.2,4.0,5.75,1/1,1.4,1.95,404648,3472914
+2021-04-24,17:00,Kuzey İrlanda,Premiership,Warrenpoint Town,Portadown FC,1,1,1,3,1.75,3.2,2.85,X/2,1.45,1.9,404650,3472918
+2021-04-24,17:00,Kuzey İrlanda,Premiership,Ballymena United,Coleraine FC,0,1,1,2,2.65,2.9,2.0,2/2,1.67,1.62,404652,3472913
+2021-04-24,17:00,Kuzey İrlanda,Premiership,Dungannon Swifts,Crusaders FC,0,1,0,2,6.5,4.25,1.18,2/2,1.4,2.05,404653,3472915
+2021-04-24,19:30,Kuzey İrlanda,Premiership,Glenavon FC,Linfield FC,2,1,3,2,3.75,3.5,1.45,1/1,1.4,1.95,404651,3472916
+2021-04-24,21:00,Belçika,Challenger Pro Lig,Lommel United,RFC Seraing,0,0,1,3,1.85,3.3,2.5,X/2,1.25,2.4,404242,3470098
+2021-04-24,21:00,Belçika,Challenger Pro Lig,Westerlo,Club Brugge II,1,0,1,1,1.25,4.0,5.25,1/X,1.3,2.2,404244,3470100
+2021-04-24,22:30,Mısır,Premier Lig,Al Ittihad Sakandary,Pyramids,0,1,0,2,3.1,2.45,1.95,2/2,2.05,1.4,404872,3518805
+2021-04-24,22:30,Mısır,Premier Lig,ENPPI,Al Ahly,0,3,1,3,6.75,3.75,1.2,2/2,1.67,1.62,404873,3507154
+2021-04-24,01:00,Fas,Botola Pro,CR Khemis Zemamra,Maghreb Fes,1,1,1,1,2.3,2.45,2.55,X/X,2.05,1.4,426654,3527351
+2021-04-24,01:00,Fas,Botola Pro,FAR Rabat,Hassania Agadir,0,0,0,2,2.15,2.45,2.8,X/2,2.15,1.3,426658,3527352
+2021-04-24,08:00,Rusya,FNL,SKA Khabarovsk,Tom Tomsk,1,1,1,1,1.85,2.65,3.2,X/X,2.15,1.35,177995,3429507
+2021-04-24,13:00,Rusya,FNL,FK Orenburg,Pari Nizhny Novgorod,2,0,2,1,2.0,2.6,2.9,1/1,2.1,1.35,177702,3429509
+2021-04-24,13:00,Rusya,FNL,Yenisey Krasnoyarsk,Spartak Moscow II,1,1,4,2,1.55,3.1,3.6,X/1,1.7,1.62,177810,3429510
+2021-04-24,14:00,Rusya,FNL,Shinnik,Krylya Sovetov,1,1,2,2,8.25,4.5,1.12,X/X,1.45,1.95,177988,3429501
+2021-04-24,14:00,Rusya,FNL,Veles,Irtysh OMSK,0,0,2,1,1.75,2.9,3.1,X/1,1.8,1.5,436609,3429506
+2021-04-24,15:00,Rusya,FNL,Akron,Alaniya Vladikavkaz,0,0,1,2,3.75,2.85,1.62,X/2,1.9,1.45,177736,3429503
+2021-04-24,16:00,Rusya,FNL,Fakel,Volgar Astrakhan,1,0,1,1,1.55,3.0,3.9,1/X,1.85,1.5,177683,3429500
+2021-04-24,16:00,Rusya,FNL,Krasnodar II,Neftekhimik,0,1,1,1,3.0,3.0,1.75,2/X,1.7,1.6,177840,3429504
+2021-04-24,16:00,Rusya,FNL,Torpedo Moscow,Tekstilshchik,1,0,2,1,1.2,3.75,7.5,1/1,1.75,1.55,177860,3429502
+2021-04-24,16:00,Rusya,FNL,Chayka,Chertanovo,1,0,1,1,1.35,3.4,5.0,1/X,1.65,1.67,178002,3429508
+2021-04-24,19:00,Rusya,FNL,Baltika FK Kaliningrad,Dinamo Bryansk,1,0,2,0,1.2,3.6,8.25,1/1,1.85,1.5,177634,3429505
+2021-04-24,14:30,Danimarka,1.Lig Yükselme Grubu,HB Koge,FC Fredericia,1,1,1,2,2.75,3.0,1.85,X/2,1.55,1.75,433892,3527195
+2021-04-24,15:00,Danimarka,1.Lig Küme Düşme Grubu,Hobro IK,Hvidovre,0,1,1,1,2.2,2.7,2.45,2/X,1.75,1.55,433886,3527224
+2021-04-24,15:45,Macaristan,NB I,Puskas FC,Zalaegerszegi TE,1,1,1,4,1.55,3.3,3.5,X/2,1.4,1.95,408173,3435316
+2021-04-24,18:00,Macaristan,NB I,Kisvarda,Diosgyor,0,0,0,1,2.65,2.75,2.05,X/2,1.75,1.55,411523,3435320
+2021-04-24,20:30,Macaristan,NB I,Ujpest,MTK Budapest,1,1,1,3,1.8,3.25,2.65,X/2,1.4,2.05,408169,3435319
+2021-04-24,21:00,İrlanda,1.Lig,Cobh Ramblers,Bray Wanderers,0,0,1,1,3.0,2.95,1.8,X/X,1.67,1.62,404845,3515647
+2021-04-24,13:40,Polonya,1.Lig,Korona Kielce,Lodzki KS,0,0,1,2,2.85,2.75,1.95,X/2,1.9,1.5,404686,3442118
+2021-04-24,17:00,Polonya,1.Lig,Chrobry Glogow,Tychy 71,0,0,1,0,2.25,2.6,2.5,X/1,2.0,1.4,404684,3442121
+2021-04-24,17:00,Polonya,1.Lig,Jastrzebie Zdroj,Nieciecza,0,0,0,0,3.6,3.0,1.6,X/X,1.7,1.6,404685,3442117
+2021-04-24,17:00,Polonya,1.Lig,Resovia Rzeszow,Zaglebie Sosnowiec,1,1,1,2,1.85,2.8,2.95,X/2,1.85,1.5,404688,3442113
+2021-04-24,20:10,Polonya,1.Lig,Radomiak Radom,Odra Opole,0,0,1,0,1.4,3.25,4.75,X/1,1.75,1.55,404683,3442114
+2021-04-24,17:00,Litvanya,A Ligi,Hegelmann Litauen,Dziugas Telsiai,0,0,1,1,1.7,2.75,3.4,X/X,1.85,1.5,404322,3519450
+2021-04-24,19:00,Litvanya,A Ligi,Nevezis,FK Dainava Alytus,0,0,0,1,2.15,3.1,2.25,X/2,1.4,1.95,404641,3519452
+2021-04-24,14:00,Belarus,Premier Lig,Dinamo Brest,Vitebsk,0,0,0,0,1.7,2.9,3.3,X/X,1.8,1.5,404479,3520555
+2021-04-24,16:00,Belarus,Premier Lig,Energetik-BGU Minsk,Neman Grodno,1,0,1,1,2.2,2.75,2.45,1/X,1.75,1.55,404482,3520558
+2021-04-24,18:00,Belarus,Premier Lig,FC Minsk,Dinamo Minsk,0,2,1,3,4.6,3.2,1.4,2/2,1.75,1.55,404480,3520557
+2021-04-24,22:30,Ürdün,Premier Lig,Maan,Al Buqaa,1,0,2,0,1.8,2.55,3.4,1/1,1.9,1.45,424269,3527905
+2021-04-24,13:00,Gürcistan,Erovnuli Liga,Shukura Kobuleti,Dila Gori,0,0,1,1,3.4,2.75,1.7,X/X,1.85,1.5,404441,3510414
+2021-04-24,15:00,Gürcistan,Erovnuli Liga,Samtredia,Telavi,2,0,2,1,1.95,2.8,2.8,1/1,1.85,1.5,404444,3510413
+2021-04-24,17:00,Gürcistan,Erovnuli Liga,Lokomotiv Tbilisi,FC Iberia 1999,0,1,0,1,1.85,2.95,2.85,2/2,1.65,1.67,404442,3510412
+2021-04-24,17:00,İngiltere,2.Lig,Southend United,Leyton Orient,1,1,2,1,3.0,2.8,1.85,X/1,1.85,1.5,404525,3463353
+2021-04-24,17:00,İngiltere,2.Lig,Scunthorpe United,Walsall,0,2,0,2,2.65,2.6,2.15,2/2,2.0,1.4,404526,3463352
+2021-04-24,17:00,İngiltere,2.Lig,Cambridge United,Stevenage,0,0,0,1,1.6,2.8,4.0,X/2,2.0,1.4,404527,3463343
+2021-04-24,17:00,İngiltere,2.Lig,Crawley Town,Forest Green Rovers,0,0,0,0,2.65,2.8,2.0,X/X,1.8,1.5,404528,3463346
+2021-04-24,17:00,İngiltere,2.Lig,Port Vale,Bradford City,2,1,2,1,1.95,2.75,2.75,1/1,1.8,1.5,404529,3463350
+2021-04-24,17:00,İngiltere,2.Lig,Tranmere Rovers,Barrow,0,0,1,0,1.75,2.8,3.3,X/1,1.95,1.4,404530,3463354
+2021-04-24,17:00,İngiltere,2.Lig,Morecambe,Bolton Wanderers,0,1,0,1,2.35,2.7,2.3,2/2,1.75,1.55,404531,3463348
+2021-04-24,17:00,İngiltere,2.Lig,Exeter City,Newport County,0,0,0,0,1.9,2.7,3.0,X/X,2.0,1.4,404532,3463347
+2021-04-24,17:00,İngiltere,2.Lig,Oldham Athletic,Grimsby Town,1,1,1,2,2.0,3.0,2.5,X/2,1.5,1.85,404533,3463349
+2021-04-24,17:00,İngiltere,2.Lig,Salford City,Mansfield Town,1,0,2,0,1.8,2.8,3.1,1/1,1.8,1.5,404534,3463351
+2021-04-24,17:00,İngiltere,2.Lig,Cheltenham Town,Colchester,0,0,1,0,1.4,3.25,4.6,X/1,1.75,1.55,404535,3463345
+2021-04-24,17:00,İngiltere,2.Lig,Carlisle United,Harrogate Town,0,1,1,1,1.62,3.1,3.4,2/X,1.62,1.7,404536,3463344
+2021-04-24,19:15,İsviçre,Challenge Lig,Kriens,Wil 1900,2,1,2,2,1.85,2.9,2.85,1/X,1.75,1.55,404349,3506765
+2021-04-24,02:00,Peru,Premier Lig Apertura,Ayacucho FC,Cienciano,0,0,1,1,2.7,2.95,1.9,X/X,1.7,1.6,428280,3522186
+2021-04-24,19:00,Peru,Premier Lig Apertura,Alianza Universidad,Sport Boys,1,0,1,0,2.6,2.55,2.2,1/1,1.75,1.6,428285,3522226
+2021-04-24,21:15,Peru,Premier Lig Apertura,Melgar,Universidad San Martin,0,1,0,2,1.85,2.8,2.95,2/2,1.7,1.62,428283,3522187
+2021-04-24,23:30,Peru,Premier Lig Apertura,Alianza Lima,Cesar Vallejo,0,1,2,2,2.85,2.9,1.85,2/X,1.65,1.67,428284,3522227
+2021-04-24,03:01,Şili,Premier Lig,Curico Unido,CD Everton,0,1,1,1,2.25,2.7,2.4,2/X,1.8,1.5,433183,3525093
+2021-04-24,19:00,Şili,Premier Lig,Antofagasta,Cobresal,1,0,2,1,2.0,3.0,2.45,1/1,1.5,1.85,433306,3534741
+2021-04-24,22:30,Şili,Premier Lig,La Serena,Union Espanola,0,0,0,0,2.0,3.0,2.5,X/X,1.5,1.8,433220,3525095
+2021-04-24,17:00,Çek Cumhuriyeti,FNL,Usti Nad Labem,Hradec Kralove,0,1,0,3,3.25,2.8,1.75,2/2,1.75,1.55,404488,3443062
+2021-04-24,18:00,Çek Cumhuriyeti,FNL,Trinec,Slavoj Vysehrad,1,0,3,0,1.25,3.75,5.5,1/1,1.5,1.8,404487,3443063
+2021-04-24,18:00,Çek Cumhuriyeti,FNL,Blansko,Jihlava,1,1,1,3,3.75,3.6,1.45,X/2,1.35,2.1,404489,3443064
+2021-04-24,18:00,Çek Cumhuriyeti,FNL,Dukla Prag,Graffin Vlasim,1,0,1,1,1.6,3.25,3.5,1/X,1.4,1.95,404491,3443061
+2021-04-24,18:00,Çek Cumhuriyeti,FNL,Prostejov,Chrudim,1,0,1,1,1.5,3.3,3.75,1/X,1.6,1.7,404493,3443059
+2021-04-24,21:30,Arjantin,Ulusal Primera Lig Grup A,Temperley,Estudiantes Caseros,0,1,3,2,2.8,2.45,2.15,2/1,2.25,1.3,436676,3520988
+2021-04-24,20:00,Arjantin,Ulusal Primera Lig Grup B,All Boys,Gimnasia Jujuy,1,0,1,0,2.0,2.5,2.95,1/1,2.15,1.32,436682,3521128
+2021-04-24,21:00,Arjantin,Ulusal Primera Lig Grup B,Ramon Santamarina,Brown De Adrogue,0,0,0,0,2.45,2.4,2.45,X/X,2.25,1.3,436679,3521134
+2021-04-24,21:00,Arjantin,Ulusal Primera Lig Grup B,Almagro,Guillermo Brown,0,0,2,2,1.8,2.45,3.6,X/X,2.25,1.3,436683,3521133
+2021-04-24,21:00,Arjantin,Ulusal Primera Lig Grup B,Tristan Suarez,Instituto Cordoba,1,2,2,2,2.5,2.35,2.45,2/X,2.4,1.25,436684,3521129
+2021-04-24,21:30,Arjantin,Ulusal Primera Lig Grup B,Ferro Carril Oeste,Barracas Central,0,1,2,1,2.15,2.45,2.75,2/1,2.25,1.3,436680,3521130
+2021-04-24,22:00,Arjantin,Ulusal Primera Lig Grup B,Defensores De Belgrano,San Martin San Juan,1,0,1,1,2.05,2.5,2.9,1/X,2.3,1.28,436678,3521135
+2021-04-24,17:00,İskoçya,Championship,Greenock Morton,Alloa Athletic,0,0,1,1,1.6,3.1,3.6,X/X,1.7,1.6,404690,3429915
+2021-04-24,17:00,İskoçya,Championship,Hearts,Inverness CT,3,0,3,0,1.55,3.2,3.6,1/1,1.6,1.7,404691,3429914
+2021-04-24,17:00,İskoçya,Championship,Dundee FC,Raith Rovers,2,0,2,1,1.75,3.0,3.0,1/1,1.6,1.75,404692,3429912
+2021-04-24,17:00,İskoçya,Championship,Dunfermline Athletic,Arbroath,2,2,4,3,2.1,2.7,2.65,X/1,1.95,1.4,404693,3429913
+2021-04-24,17:00,İskoçya,Championship,Ayr United,Queen Of The South,0,0,0,0,2.35,2.85,2.2,X/X,1.62,1.67,404694,3429911
+2021-04-24,15:30,Avusturya,1.Lig,FC Dornbirn 1913,FC Juniors OÖ,0,1,0,3,2.95,3.2,1.7,2/2,1.4,2.05,404232,3464276
+2021-04-24,17:15,Slovenya,1.SNL,NK Bravo,Maribor,0,0,0,1,4.25,3.2,1.45,X/2,1.75,1.55,401768,3440940
+2021-04-24,19:00,Slovenya,1.SNL,Domzale,Celje,1,1,3,1,1.5,3.1,3.75,X/1,1.55,1.75,401766,3440941
+2021-04-24,21:00,Slovenya,1.SNL,Koper,Gorica,0,0,0,0,1.9,3.0,2.7,X/X,1.7,1.62,401767,3440944
+2021-04-24,17:30,Slovakya,2.Lig,Dukla Banska Bystrica,FK Kosice,1,0,2,0,1.45,3.5,3.75,1/1,1.35,2.15,408366,3430511
+2021-04-24,17:30,Slovakya,2.Lig,Zilina II,Liptovsky Mikulas,0,0,2,2,2.85,3.2,1.75,X/X,1.5,1.9,408367,3430512
+2021-04-24,17:30,Slovakya,2.Lig,Slavoj Trebisov,Poprad,2,0,3,0,1.05,6.25,10.0,1/1,1.15,2.9,408368,3430506
+2021-04-24,17:30,Slovakya,2.Lig,Dubnica,Partizan Bardejov,0,0,2,2,1.8,3.0,2.9,X/X,1.7,1.6,408369,3430510
+2021-04-24,17:30,Slovakya,2.Lig,Podbrezova,Puchov,1,0,4,2,1.2,4.25,6.0,1/1,1.35,2.1,408373,3430508
+2021-04-24,14:00,Polonya,2.Lig,Polkowice,Olimpia Elblag,0,0,2,1,1.15,4.4,6.75,X/1,1.4,2.0,404668,3442447
+2021-04-24,17:00,Polonya,2.Lig,Hutnik Krakow,Garbarnia Krakow,0,0,2,0,2.6,2.7,2.1,X/1,1.8,1.5,404673,3442450
+2021-04-24,18:00,Polonya,2.Lig,Pogon Siedlce,Znicz Pruszkow,2,0,2,2,1.95,2.95,2.65,1/X,1.65,1.67,404669,3442446
+2021-04-24,18:00,Polonya,2.Lig,Sokol Ostroda,Slask Wroclaw II,3,1,4,1,2.3,3.0,2.15,1/1,1.5,1.85,404672,3442451
+2021-04-24,19:00,Polonya,2.Lig,Bytovia Bytow,Motor Lublin,0,0,0,1,2.1,2.8,2.5,X/2,1.8,1.5,404670,3442454
+2021-04-24,19:30,Polonya,2.Lig,Katowice,SKRA Czestochowa,0,1,2,1,1.3,3.6,5.0,2/1,1.6,1.75,404667,3442449
+2021-04-24,02:00,Paraguay,Profesyonel Lig Apertura,Sol De America,12 de Octubre,0,0,0,3,1.95,2.9,2.65,X/2,1.7,1.62,428331,3506852
+2021-04-24,08:00,Japonya,J2 Lig,Ehime FC,Albirex Niigata,0,1,0,2,3.0,3.0,1.75,2/2,1.67,1.65,404314,3513946
+2021-04-24,15:30,Singapur,Premier Lig,Hougang United,Lion City Sailors FC,0,0,0,1,4.75,4.25,1.25,X/2,1.18,2.75,435000,3521610
+2021-04-24,15:30,Singapur,Premier Lig,Tanjong Pagar,Tampines Rovers,1,2,2,2,5.0,4.4,1.25,2/X,1.2,2.6,435945,3521611
+2021-04-24,16:00,Güney Afrika,PSL,Stellenbosch FC,Royal AM,0,1,1,1,1.95,2.55,3.1,2/X,2.05,1.4,404726,3481057
+2021-04-24,16:00,Güney Afrika,PSL,Black Leopards FC,SuperSport United,1,1,1,1,2.65,2.6,2.1,X/X,1.9,1.45,404727,3481056
+2021-04-24,18:00,Güney Afrika,PSL,Cape Town City,Marumo Gallants,0,0,3,0,1.95,2.65,2.9,X/1,1.85,1.5,404725,3481058
+2021-04-24,18:00,Güney Afrika,PSL,AmaZulu,TS Galaxy,2,0,2,1,1.8,2.55,3.5,1/1,2.1,1.35,404877,3481059
+2021-04-24,18:00,Güney Afrika,PSL,Moroka Swallows,Orlando Pirates,1,0,1,1,2.8,2.5,2.1,1/X,2.15,1.35,404878,3481060
+2021-04-24,10:00,Hong Kong,Premier Lig,Pegasus FC,Eastern Sports,0,0,0,1,4.0,3.75,1.4,X/2,1.3,2.2,385847,3489377
+2021-04-24,12:30,Hong Kong,Premier Lig,Resources Capital FC,Happy Valley AA,3,0,3,0,2.6,3.2,1.85,1/1,1.4,1.95,386398,3489379
+2021-04-24,22:00,Bahreyn,Premier Lig,Al Hadd,Al Riffa,0,0,0,2,3.4,3.1,1.62,X/2,1.7,1.62,404841,3517331
+2021-04-24,22:00,Bahreyn,Premier Lig,Muharraq,Al Ahli Manama,1,0,3,1,1.4,3.3,5.0,1/1,1.8,1.5,404870,3517332
+2021-04-24,14:00,Belarus,1.Lig,Orsha,NFK Minsk,0,0,0,0,6.75,4.25,1.18,X/X,1.42,2.0,430187,3529457
+2021-04-24,16:00,Belarus,1.Lig,Belshina,Naftan Novopolotsk,1,0,1,1,1.9,2.95,2.7,1/X,1.65,1.67,430276,3529458
+2021-04-24,18:00,Belarus,1.Lig,Dnepr Mogilev,Baranovichi,0,0,1,0,1.1,5.0,8.25,X/1,1.28,2.35,430162,3529459
+2021-04-24,22:00,Kosta Rika,Liga De Ascenso Clausura Yarı Final,Puntarenas FC,Carmelita,2,3,2,3,2.0,2.8,2.65,2/2,1.85,1.48,434458,3534849
+2021-04-24,22:00,Kuveyt,Premier Lig Şampiyonluk Grubu,Al Arabi,Al Shabab,1,0,1,0,1.3,3.9,4.75,1/1,1.4,2.0,430278,3525026
+2021-04-24,07:30,Güney Kore,K Lig 2,Gyeongnam FC,Bucheon 1995,0,0,3,0,1.5,3.0,4.0,X/1,1.75,1.55,404340,3509991
+2021-04-24,10:01,Güney Kore,K Lig 2,Ansan Greeners,Daejeon Citizen,0,0,1,0,3.9,2.95,1.6,X/1,1.8,1.5,404339,3509992
+2021-04-24,12:30,Güney Kore,K Lig 2,Busan I Park,Jeonnam Dragons,0,0,0,1,2.25,2.65,2.45,X/2,1.8,1.5,404341,3509993
+2021-04-24,17:00,İngiltere,Ulusal Lig,Maidenhead United,Woking,2,0,2,1,1.7,2.9,3.3,1/1,1.8,1.5,404429,3463855
+2021-04-24,17:00,İngiltere,Ulusal Lig,Altrincham,Barnet,2,1,2,3,1.67,3.0,3.3,1/2,1.67,1.65,404431,3463848
+2021-04-24,17:00,İngiltere,Ulusal Lig,Kings Lynn Town,Dagenham & Redbridge,0,2,0,3,2.8,3.1,1.8,2/2,1.5,1.85,404433,3463854
+2021-04-24,17:00,İngiltere,Ulusal Lig,Torquay United,Notts County,0,1,2,2,2.05,2.75,2.6,2/X,1.75,1.55,404434,3463857
+2021-04-24,17:00,İngiltere,Ulusal Lig,Boreham Wood,Stockport County,0,2,0,3,3.25,2.75,1.8,2/2,2.0,1.4,404435,3463849
+2021-04-24,17:00,İngiltere,Ulusal Lig,Aldershot Town,Wealdstone,1,0,2,0,1.3,4.0,5.0,1/1,1.3,2.2,404436,3463847
+2021-04-24,17:00,İngiltere,Ulusal Lig,Solihull Moors,Yeovil,1,0,5,1,2.1,2.75,2.55,1/1,1.9,1.5,404437,3463856
+2021-04-24,17:00,İngiltere,Ulusal Lig,Wrexham,Chesterfield,0,0,0,0,2.45,2.6,2.3,X/X,2.0,1.4,404439,3463858
+2021-04-24,19:20,İngiltere,Ulusal Lig,Eastleigh,Sutton United,1,0,1,0,3.1,2.7,1.8,1/1,2.05,1.4,404432,3463852
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Wiedenbrück,SV 1919 Straelen,1,0,2,0,1.85,2.9,2.85,1/1,1.75,1.55,404445,3446555
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Wegberg-Beeck,Fortuna Köln,1,1,1,3,3.3,2.8,1.75,X/2,1.85,1.5,404446,3446551
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Bonner SC,Bergisch Gladbach,1,1,1,2,1.7,3.1,3.0,X/2,1.55,1.75,404450,3446556
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Sportfreunde Lotte,Wuppertaler SV,1,0,1,0,2.4,2.7,2.25,1/1,1.8,1.5,404451,3446553
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Borussia Dortmund II,Schalke 04 II,3,1,3,3,1.15,4.25,7.5,1/X,1.5,1.8,404452,3446557
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Essen,Homberg,2,0,4,1,1.08,5.0,9.5,1/1,1.35,2.15,404453,3446554
+2021-04-24,15:00,Almanya,Bölgesel Lig Batı,Rot Weiss Ahlen,Rot-Weiss Oberhausen,1,0,1,1,2.95,2.95,1.8,1/X,1.62,1.7,404454,3446558
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Kickers Offenbach,Eintracht Stadtallendorf,0,0,4,0,1.05,5.5,10.0,X/1,1.3,2.25,404455,3446099
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Bayern Alzenau,Pirmasens,1,2,2,5,3.0,2.85,1.8,2/2,1.8,1.5,404456,3446090
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Sonnenhof Grossaspach,Hessen Kassel,2,2,2,3,1.5,3.5,3.5,X/2,1.5,1.85,404457,3446098
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Hoffenheim II,Schott Mainz,1,0,3,1,1.3,4.25,4.75,1/1,1.2,2.55,404460,3446100
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Astoria Walldorf,FSV Frankfurt,1,0,3,1,2.45,2.85,2.15,1/1,1.67,1.62,404461,3446094
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Balingen,Stuttgart II,0,0,1,3,2.5,2.9,2.05,X/2,1.62,1.67,404462,3446091
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,FC Giessen,4,0,4,0,1.4,3.3,4.5,1/1,1.65,1.67,404464,3446092
+2021-04-24,15:00,Almanya,Bölgesel Lig Güney Batı,Bahlinger SC,Homburg,0,2,1,2,2.35,3.0,2.1,2/2,1.4,1.95,404465,3446097
+2021-04-24,08:00,Avustralya,NPL Başkent Bölgesi,Belconnen United,Monaro Panthers,1,0,2,1,1.85,3.3,2.55,1/1,1.3,2.25,404223,3505616
+2021-04-24,08:00,Avustralya,NPL Başkent Bölgesi,Canberra Olympic,Gungahlin,1,0,2,2,2.6,3.4,1.8,1/X,1.3,2.15,404224,3505617
+2021-04-24,08:00,Avustralya,NPL Başkent Bölgesi,Canberra FC,West Canberra Wanderers ,0,0,0,1,1.1,5.5,7.0,X/2,1.12,3.1,404225,3505615
+2021-04-24,11:00,Avustralya,NPL Yeni Güney Galler,Marconi Stallions,Mt Druitt Town,0,0,0,2,1.62,3.4,3.2,X/2,1.4,2.0,404228,3505741
+2021-04-24,08:00,Avustralya,NPL Victoria,Avondale Heights,Dandenong Thunder,1,0,2,1,1.4,3.75,4.0,1/1,1.32,2.15,404219,3505972
+2021-04-24,08:00,Avustralya,NPL Victoria,Heidelberg United,Port Melbourne,2,0,3,1,1.85,3.0,2.75,1/1,1.48,1.85,407943,3505975
+2021-04-24,10:30,Avustralya,NPL Victoria,Hume City,St. Albans Saints,3,0,6,0,1.38,3.75,4.0,1/1,1.35,2.1,404218,3505973
+2021-04-24,11:30,Avustralya,NPL Victoria,Altona Magic,Bentleigh Greens,0,2,0,2,2.6,3.1,1.9,2/2,1.45,1.95,404222,3505974
+2021-04-24,07:15,Avustralya,NPL Tazmanya,Clarence Zebras,Kingborough Lions,0,1,1,2,3.9,4.0,1.38,2/2,1.2,2.65,407924,3523528
+2021-04-24,07:15,Avustralya,NPL Tazmanya,Devonport City,Olympia Warriors,0,0,2,2,1.22,4.5,4.75,X/X,1.15,2.9,407926,3523527
+2021-04-24,09:30,Avustralya,NPL Tazmanya,Glenorchy Knights,South Hobart,0,0,1,1,2.0,3.3,2.3,X/X,1.22,2.6,407929,3523529
+2021-04-24,17:00,İskoçya,1.Lig Yükselme Turu,Falkirk,Cove Rangers,1,1,2,2,2.25,2.7,2.4,X/X,1.85,1.5,436546,3534758
+2021-04-24,17:00,İskoçya,1.Lig Yükselme Turu,Partick Thistle,Airdrieonians,1,0,1,0,1.55,3.2,3.6,1/1,1.55,1.75,436547,3534757
+2021-04-24,17:00,İskoçya,1.Lig Küme Düşme Turu,East Fife,Dumbarton,1,0,2,1,1.62,3.1,3.5,1/1,1.8,1.52,436548,3534747
+2021-04-24,17:00,İskoçya,1.Lig Küme Düşme Turu,Peterhead,Clyde,0,0,3,0,2.05,2.8,2.55,X/1,1.72,1.6,436549,3534748
+2021-04-24,17:00,İsviçre,1.Lig Promotion,YF Juventus,Etoile Carouge,0,2,0,2,1.55,3.0,3.9,2/2,1.4,2.0,426695,3449174
+2021-04-24,17:00,İsviçre,1.Lig Promotion,Cham,Yverdon,0,2,1,3,2.05,3.1,2.3,2/2,1.4,2.0,426712,3449172
+2021-04-24,14:00,İsveç,1.Lig Güney,Qviding FIF,IFK Malmö FK,0,0,0,0,1.85,3.0,2.75,X/X,1.5,1.8,404471,3511301
+2021-04-24,14:00,İsveç,1.Lig Güney,Österlen,Tvaaker,0,1,0,1,1.85,3.1,2.65,2/2,1.4,2.0,404761,3511303
+2021-04-24,14:00,İsveç,1.Lig Güney,Lindome GIF,Linköping City,3,2,3,2,1.2,4.4,5.5,1/1,1.3,2.3,404763,3511305
+2021-04-24,15:00,İsveç,1.Lig Güney,Vanersborgs IF,Torns,0,2,1,2,1.85,3.3,2.6,2/2,1.5,1.85,404764,3511302
+2021-04-24,16:00,İsveç,1.Lig Güney,Atvidaberg,Oskarshamns AIK,0,1,1,1,3.25,3.4,1.6,2/X,1.3,2.2,404767,3511306
+2021-04-24,17:00,İsveç,1.Lig Güney,Utsiktens BK,Assyriska Turab,2,1,2,2,1.12,4.6,7.0,1/X,1.3,2.2,404762,3511307
+2021-04-24,17:00,İsveç,1.Lig Güney,Ljungskile,Skövde AIK,1,0,2,1,1.95,3.0,2.55,1/1,1.5,1.85,404765,3511304
+2021-04-24,17:00,İsveç,1.Lig Güney,FC Trollhattan,Lunds BK,1,0,2,2,1.4,3.5,4.25,1/X,1.45,1.9,404766,3511308
+2021-04-24,14:00,İsveç,1.Lig Kuzey,Sollen Utd,Brommapojkarna,0,0,0,0,4.0,3.6,1.4,X/X,1.45,1.9,404472,3525604
+2021-04-24,16:00,Estonya,Premium Lig,TJK Legion,Viljandi JK Tulevik,1,0,2,1,1.67,3.1,3.1,1/1,1.6,1.7,404601,3506168
+2021-04-24,16:00,Bosna-Hersek,Premier Lig,Sloboda Tuzla,Mladost Doboj Kakanj,1,0,1,0,1.4,3.1,4.75,1/1,1.67,1.62,413648,3523031
+2021-04-24,16:00,Bosna-Hersek,Premier Lig,Velez Mostar,Krupa FK,1,0,2,1,1.2,3.6,7.25,1/1,1.8,1.5,413654,3523033
+2021-04-24,20:00,Bosna-Hersek,Premier Lig,Zrinjski Mostar,FK Sarajevo,1,0,1,1,2.1,2.7,2.6,1/X,2.05,1.4,413664,3523029
+2021-04-24,12:00,Kazakistan,Premier Lig,Kyzyl-Zhar,Zhetysu,2,0,3,0,1.6,2.9,3.75,1/1,1.8,1.5,404315,3519549
+2021-04-24,13:00,Kazakistan,Premier Lig,Akzhayik,Aktobe,1,0,1,0,2.15,2.7,2.5,1/1,1.8,1.5,404317,3519551
+2021-04-24,14:00,Kazakistan,Premier Lig,Ordabasy Shymkent,Kaisar,1,2,4,2,1.2,4.0,6.25,2/1,1.5,1.8,404320,3519548
+2021-04-24,09:00,Güney Kore,K3 Ligi,Daejeon Korail,Gimpo Citizen,1,0,2,0,2.7,2.75,2.0,1/1,1.9,1.45,426682,3523336
+2021-04-24,09:00,Güney Kore,K3 Ligi,Cheonan City,Gyeongju HNP,0,0,0,2,2.85,2.7,1.95,X/2,1.85,1.5,426684,3523338
+2021-04-24,09:00,Güney Kore,K3 Ligi,Gangneung City,Busan Transportation,0,0,0,1,2.35,2.65,2.3,X/2,1.95,1.4,426689,3523337
+2021-04-24,09:00,Güney Kore,K3 Ligi,Cheongju FC,Changwon City,2,0,3,0,2.3,2.9,2.25,1/1,1.75,1.6,426692,3523339
+2021-04-24,17:00,İskoçya,2.Lig Yükselme Turu,Edinburgh City,Stirling Albion,0,1,0,1,1.95,3.1,2.5,2/2,1.5,1.85,436575,3534732
+2021-04-24,17:00,İskoçya,2.Lig Küme Düşme Turu,Albion Rovers,Annan Athletic,0,0,1,0,2.5,3.0,2.0,X/1,1.62,1.7,436576,3534722
+2021-04-24,17:00,İskoçya,2.Lig Küme Düşme Turu,Stenhousemuir,Cowdenbeath,0,0,0,2,1.85,2.95,2.75,X/2,1.67,1.62,436577,3534721
+2021-04-24,21:00,Guatemala,Ulusal Lig Clausura,Iztapa,Municipal,0,0,0,0,2.4,2.8,2.2,X/X,1.67,1.62,404843,3510349
+2021-04-24,17:00,Malezya,Süper Lig,UiTM,Petaling Jaya,0,0,0,1,4.0,3.3,1.45,X/2,1.6,1.7,419839,3519332
+2021-04-24,17:00,Malezya,Süper Lig,Pulau Pinang,Pahang,2,0,3,0,1.55,3.4,3.5,1/1,1.35,2.1,419840,3519331
+2021-04-24,17:00,Malezya,Süper Lig,Johor DT,Terengganu,0,0,0,1,1.2,4.25,5.75,X/2,1.3,2.15,419841,3519334
+2021-04-24,17:00,Malezya,Premier Lig,Negeri Sembilan,Sarawak United,0,1,1,1,2.05,3.0,2.45,2/X,1.55,1.75,404643,3519827
+2021-04-24,17:00,Malezya,Premier Lig,Kelantan United,Kuching FA,0,0,1,0,1.75,3.1,2.95,X/1,1.55,1.75,404644,3519829
+2021-04-24,17:00,Malezya,Premier Lig,Terengganu II,Selangor II,1,0,2,2,1.6,3.3,3.3,1/X,1.35,2.1,430198,3519828
+2021-04-24,19:00,İspanya,2.Lig B Grup 1 2. Aşama Yükselme Play Off Grubu,Langreo,Racing Ferrol,1,1,2,3,2.8,2.3,2.25,X/2,2.15,1.3,432614,3534396
+2021-04-24,17:30,İspanya,2.Lig B Grup 2 2. Aşama Yükselme Play Off Grubu,Osasuna II,CD Laredo,1,0,3,1,1.7,2.8,3.4,1/1,1.9,1.45,432476,3534463
+2021-04-24,20:00,İspanya,2.Lig B Grup 3 2. Aşama Yükselme Play Off Grubu,La Nucia,Lleida Esportiu,0,0,1,0,2.45,2.45,2.4,X/1,2.15,1.3,432596,3534537
+2021-04-24,18:00,İspanya,2.Lig B Grup 3 2. Aşama Küme Düşme Grubu,Atzeneta,Espanyol II,1,0,2,0,1.95,2.55,3.0,1/1,2.05,1.4,432475,3534564
+2021-04-24,19:00,İspanya,2.Lig B Grup 5 2. Aşama Şampiyonluk Grubu,Extremadura UD,Real Madrid II,1,0,2,0,1.6,2.95,3.75,1/1,1.95,1.4,432223,3534658
+2021-04-24,18:00,İspanya,2.Lig B Grup 5 2. Aşama Küme Düşme Grubu,CP Villarrobledo,Atletico Madrid II,0,1,0,2,2.4,2.7,2.25,2/2,2.0,1.4,432506,3534696
+2021-04-24,19:30,İspanya,2.Lig B Grup 5 2. Aşama Küme Düşme Grubu,Villarrubia,Getafe II,0,0,1,0,1.95,2.55,2.95,X/1,2.05,1.4,432668,3534697
+2021-04-24,14:00,Danimarka,2.Lig Grup 1,Sydvest,Holbaek,0,0,0,0,2.0,3.1,2.45,X/X,1.4,2.0,404415,3522748
+2021-04-24,15:00,Danimarka,2.Lig Grup 1,Dalum,SfB-Oure,1,0,1,0,1.4,3.6,4.0,1/1,1.35,2.15,404414,3464048
+2021-04-24,15:00,Danimarka,2.Lig Grup 1,Aarhus Fremad,Brabrand,1,0,4,1,1.62,3.25,3.2,1/1,1.55,1.75,404416,3484180
+2021-04-24,16:00,Danimarka,2.Lig Grup 1,B93 Kopenhag,Middelfart,1,0,1,0,1.75,3.25,2.8,1/1,1.4,2.0,404508,3484181
+2021-04-24,16:00,Danimarka,2.Lig Grup 1,Frem,Naesby,0,0,1,1,1.6,3.4,3.3,X/X,1.4,1.95,404509,3460790
+2021-04-24,14:00,Danimarka,2.Lig Grup 2,Vanlose,Hillerod,1,0,1,0,2.2,2.8,2.35,1/1,1.65,1.67,404419,3489303
+2021-04-24,14:45,Danimarka,2.Lig Grup 2,FA 2000,Nykobing,2,1,2,3,3.75,3.4,1.5,1/2,1.45,1.95,404420,3464073
+2021-04-24,15:00,Danimarka,2.Lig Grup 2,AB Tarnby,Slagelse B&I,0,1,0,2,3.3,3.4,1.55,2/2,1.5,1.8,404418,3489304
+2021-04-24,16:00,Danimarka,2.Lig Grup 2,Skovshoved,AB Gladsaxe,0,1,1,4,5.0,3.9,1.3,2/2,1.4,1.95,404510,3455140
+2021-04-24,16:00,Danimarka,2.Lig Grup 2,Bronshoj BK,KFUM Roskilde,0,0,2,0,1.8,3.1,2.8,X/1,1.4,2.0,404511,3489305
+2021-04-24,23:30,Kolombiya,Primera A Apertura Çeyrek Final,America de Cali,Millonarios,0,1,1,2,2.25,2.55,2.5,2/2,2.05,1.4,433752,3534713
+2021-04-24,11:30,Vietnam,Kupa 1.Tur,Dak Lak,Thanh Hoa,2,0,3,0,3.4,3.0,1.62,1/1,1.7,1.6,393680,3522375
+2021-04-24,13:00,Vietnam,Kupa 1.Tur,Quy Nhon Utd,Dongtam Long An,0,0,1,2,1.3,3.6,5.0,X/2,1.5,1.8,393685,3522376
+2021-04-24,13:00,Vietnam,Kupa 1.Tur,Quang Nam,Sai Gon,1,1,3,2,1.67,3.4,2.95,X/1,1.65,1.65,393690,3522377
+2021-04-24,14:00,Vietnam,Kupa 1.Tur,Xi Mang Hai Phong,Binh Phuoc,0,0,0,0,1.5,3.0,4.4,X/X,1.9,1.45,393688,3522378
+2021-04-24,17:00,Cezayir,2.Lig Orta,MO Bejaia,RC Kouba,0,0,1,1,1.6,2.75,4.0,X/X,2.35,1.25,431855,3529117
+2021-04-24,17:00,Cezayir,2.Lig Orta,ES Ben Aknoun,CR Beni Thour,0,1,1,2,1.35,3.25,5.25,2/2,1.85,1.5,431868,3529119
+2021-04-24,17:00,Cezayir,2.Lig Orta,Blida,JSM Bejaia,0,1,0,1,2.6,2.55,2.2,2/2,2.1,1.35,431873,3529116
+2021-04-24,23:00,Brezilya,Alagoano 1.Aşama,ASA,Coruripe,2,0,5,1,1.3,4.0,4.6,1/1,1.3,2.15,436688,3534841
+2021-04-24,21:30,Brezilya,Brasiliense 3.Aşama,Ceilandia,Luziania,0,1,1,1,1.85,2.85,2.95,2/X,1.8,1.52,437292,3534829
+2021-04-24,22:00,Brezilya,Sergipano 1.Aşama,Itabaiana,Confiança,0,2,1,4,5.75,2.5,1.52,2/2,1.75,1.55,418352,3520399
+2021-04-24,22:00,Brezilya,Carioca 1 Taça Guanabara,Resende,Vasco da Gama,1,1,1,3,7.5,4.5,1.15,X/2,1.42,2.0,408010,3519021
+2021-04-24,23:45,Brezilya,Pernambucano 1-1.Aşama,Retro,Sport Recife,0,0,0,1,3.5,3.2,1.62,X/2,1.7,1.65,411222,3518116
+2021-04-24,23:00,Brezilya,Paraense 1.Aşama,Paysandu,Tuna Luso,1,0,2,0,1.5,3.4,3.9,1/1,1.5,1.85,434220,3528233
+2021-04-24,22:00,Brezilya,Paraibano 1.Tur,Atletico Cajazeirense,Sao Paulo Crystal,0,0,1,1,5.25,5.0,1.2,X/X,1.1,3.4,382447,3528761
+2021-04-24,21:45,Brezilya,Piauiense 1.Aşama,Fluminense PI,Parnahyba,3,0,4,0,2.35,2.9,2.2,1/1,1.7,1.6,392752,3517453
+2021-04-24,22:00,Brezilya,Paranaense 1,Coritiba,Parana,1,0,5,0,1.45,3.3,4.0,1/1,1.8,1.52,437442,3516472
+2021-04-24,23:05,Brezilya,Amazonense 1.Aşama Çeyrek Final,Amazonas,Sao Raimundo AM,0,1,1,3,1.6,3.25,3.3,2/2,1.5,1.85,433872,3534287
+2021-04-24,23:01,Brezilya,Matogrossense Çeyrek Final,Grêmio Sorriso,CEOV Operario,2,2,2,2,3.4,2.85,1.7,X/X,1.6,1.7,437150,3534861
+2021-04-24,21:00,Brezilya,Capixaba 1.Aşama,Estrela Do Norte,Rio Branco-VN,1,1,2,2,3.3,3.0,1.67,X/X,1.7,1.6,434039,3516209
+2021-04-24,22:00,Brezilya,Sul-Matogrossense 2. Tur,Uniao ABC,Aquidauanense,1,0,1,0,3.4,2.95,1.67,1/1,1.8,1.52,437092,3534872
+2021-04-24,22:00,Brezilya,Copa Do Nordeste Yarı Final,Ceara,Vitoria,2,0,2,0,1.3,3.5,5.5,1/1,1.7,1.6,433774,3534827
+2021-04-24,00:00,Kolombiya,Primera B Cuadrangulares Yarı Final Grup A,Cortulua Tulua,Atletico Huila,2,0,3,1,2.55,2.65,2.15,1/1,1.75,1.55,436550,3534011
+2021-04-24,17:00,Cezayir,2.Lig Batı,ASM Oran,JSM Tiaret,1,0,1,1,1.55,2.7,4.6,1/X,2.05,1.38,431852,3529142
+2021-04-24,17:00,Cezayir,2.Lig Batı,Temouchent,El Kerma,0,1,2,1,1.4,3.1,5.0,2/1,1.85,1.5,431862,3529139
+2021-04-24,17:00,Cezayir,2.Lig Doğu,El Eulma,Teleghma,1,0,2,2,1.75,2.45,3.75,1/X,2.45,1.25,431844,3529131
+2021-04-24,17:00,Cezayir,2.Lig Doğu,CA Batna,Tadjenant,1,0,1,0,1.45,3.0,4.6,1/1,2.0,1.42,431845,3529130
+2021-04-24,17:00,Cezayir,2.Lig Doğu,AS Khroub,USM Khenchela,0,1,0,1,1.85,2.4,3.6,2/2,2.25,1.32,431848,3529129
+2021-04-24,17:00,Cezayir,2.Lig Doğu,Annaba,MO Constantine,0,1,2,1,1.72,2.65,3.75,2/1,2.35,1.28,431849,3529128
+2021-04-24,17:00,Cezayir,2.Lig Doğu,US Chaouia,MSP Batna,0,0,3,1,1.5,2.9,4.6,X/1,2.1,1.35,431850,3529127
+2021-04-24,15:30,Tunus,2.Lig Yükselme Turu Grup 1,EGS Gafsa,CO Medenine,1,2,1,2,2.25,2.4,2.7,2/2,2.6,1.2,433838,3534276
+2021-04-24,15:30,Tunus,2.Lig Yükselme Turu Grup 1,Hammam-Lif,Jerba,1,0,2,0,1.3,3.6,5.25,1/1,1.65,1.65,433842,3534275
