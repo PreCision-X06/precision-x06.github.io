@@ -1,0 +1,389 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2023-04-08,16:00,Türkiye,Süper Lig,MKE Ankaragücü,İstanbulspor,2,0,3,2,1.54,3.41,3.86,1/1,1.5,1.9,1002836,3689608
+2023-04-08,20:30,Türkiye,Süper Lig,Kasımpaşa,Trabzonspor,1,0,2,0,2.37,3.03,2.22,1/1,1.58,1.78,1002839,3689605
+2023-04-08,16:00,Türkiye,TFF 1. Lig,Sakaryaspor,Manisa FK,1,0,2,0,1.9,3.26,2.71,1/1,1.58,1.8,1010216,3690057
+2023-04-08,20:30,Türkiye,TFF 1. Lig,Altınordu,Eyüpspor,0,1,1,2,3.88,3.37,1.54,2/2,1.7,1.66,1010217,3690055
+2023-04-08,14:30,İngiltere,Premier Lig,Manchester United,Everton,1,0,2,0,1.41,3.67,4.58,1/1,1.51,1.89,1027326,3675881
+2023-04-08,17:00,İngiltere,Premier Lig,Leicester City,Bournemouth,0,1,0,1,1.82,3.03,3.11,2/2,1.7,1.66,1027320,3675879
+2023-04-08,17:00,İngiltere,Premier Lig,Wolverhampton,Chelsea,1,0,1,0,4.29,3.14,1.54,1/1,1.91,1.5,1027321,3675884
+2023-04-08,17:00,İngiltere,Premier Lig,Tottenham,Brighton & Hove Albion,1,1,2,1,2.41,2.97,2.22,X/1,1.61,1.75,1027322,3675883
+2023-04-08,17:00,İngiltere,Premier Lig,Brentford,Newcastle United,1,0,1,2,3.51,3.05,1.7,1/2,1.86,1.53,1027324,3675876
+2023-04-08,17:00,İngiltere,Premier Lig,Aston Villa,Nottingham Forest,0,0,2,0,1.39,3.6,4.87,X/1,1.66,1.71,1027325,3675875
+2023-04-08,17:00,İngiltere,Premier Lig,Fulham,West Ham United,0,1,0,1,2.56,2.81,2.19,2/2,1.88,1.51,1027327,3675877
+2023-04-08,19:30,İngiltere,Premier Lig,Southampton,Manchester City,0,1,1,4,9.39,5.05,1.11,2/2,1.44,2.01,1028992,3675882
+2023-04-08,15:00,İspanya,LaLiga,Osasuna,Elche,0,1,2,1,1.59,3.06,4.04,2/1,1.98,1.45,1029128,3686640
+2023-04-08,17:15,İspanya,LaLiga,Espanyol,Athletic Bilbao,0,1,1,2,3.42,2.8,1.81,2/2,2.15,1.38,1029123,3686637
+2023-04-08,19:30,İspanya,LaLiga,Real Sociedad,Getafe,1,0,2,0,1.52,2.93,4.89,1/1,2.39,1.29,1029121,3686642
+2023-04-08,22:00,İspanya,LaLiga,Real Madrid,Villarreal,1,1,2,3,1.3,4.21,5.14,X/2,1.33,2.31,1029127,3686636
+2023-04-08,13:30,İtalya,Serie A,Udinese,Monza,1,0,2,2,1.7,3.0,3.57,1/X,1.86,1.53,1027509,3687051
+2023-04-08,15:30,İtalya,Serie A,Fiorentina,Spezia,1,1,1,1,1.25,4.12,6.35,X/X,1.54,1.85,1027504,3687044
+2023-04-08,17:30,İtalya,Serie A,Sampdoria,Cremonese,1,1,2,3,1.99,2.83,2.87,X/2,1.97,1.47,1027503,3687047
+2023-04-08,17:30,İtalya,Serie A,Atalanta,Bologna,0,0,0,2,1.44,3.44,4.58,X/2,1.65,1.72,1027506,3687043
+2023-04-08,19:30,İtalya,Serie A,Torino,Roma,0,1,0,1,2.87,2.51,2.2,2/2,2.58,1.25,1027507,3687052
+2023-04-08,19:30,İtalya,Serie A,Hellas Verona,Sassuolo,0,1,2,1,2.12,2.88,2.61,2/1,1.76,1.6,1027508,3687045
+2023-04-08,21:45,İtalya,Serie A,Lazio,Juventus,1,1,2,1,2.48,2.54,2.47,X/1,2.36,1.3,1027505,3687050
+2023-04-08,18:00,Fransa,Ligue 1,Angers,Lille,0,0,1,0,6.36,4.38,1.23,X/1,1.42,2.06,1028999,3676632
+2023-04-08,22:00,Fransa,Ligue 1,Nice,PSG,0,1,0,2,3.56,3.28,1.62,2/2,1.56,1.82,1028998,3676636
+2023-04-08,16:30,Almanya,Bundesliga,Freiburg,Bayern Münih,0,0,0,1,5.23,4.16,1.3,X/2,1.36,2.18,1027392,3676966
+2023-04-08,16:30,Almanya,Bundesliga,Augsburg,Köln,1,2,1,3,2.98,2.9,1.91,2/2,1.85,1.54,1027393,3676971
+2023-04-08,16:30,Almanya,Bundesliga,Mainz 05,Werder Bremen,0,0,2,2,1.48,3.44,4.23,X/X,1.59,1.77,1027395,3676967
+2023-04-08,16:30,Almanya,Bundesliga,Borussia Dortmund,Union Berlin,1,0,2,1,1.46,3.55,4.25,1/1,1.52,1.87,1027396,3676964
+2023-04-08,16:30,Almanya,Bundesliga,Bayer Leverkusen,Eintracht Frankfurt,2,0,3,1,1.66,3.33,3.37,1/1,1.5,1.9,1027400,3676965
+2023-04-08,19:30,Almanya,Bundesliga,Hertha Berlin,RB Leipzig,0,1,0,1,4.31,3.38,1.49,2/2,1.68,1.67,1027394,3676972
+2023-04-08,19:45,Hollanda,Eredivisie,Vitesse,Go Ahead Eagles,1,0,2,0,1.88,2.95,3.02,1/1,1.65,1.71,1027460,3675479
+2023-04-08,21:00,Hollanda,Eredivisie,AZ Alkmaar,Sparta Rotterdam,0,1,0,1,1.4,3.6,4.85,2/2,1.62,1.74,1029027,3675472
+2023-04-08,22:00,Hollanda,Eredivisie,Heerenveen,Volendam,2,1,2,1,1.35,3.82,5.01,1/1,1.45,2.0,1027459,3675478
+2023-04-08,17:30,Portekiz,Premier Lig,Arouca,Maritimo,1,0,1,0,2.01,2.79,2.88,1/1,1.98,1.46,1027580,3699588
+2023-04-08,20:00,Portekiz,Premier Lig,Paços De Ferreira,Famalicao,1,1,1,3,2.44,2.7,2.38,X/2,2.13,1.39,1027579,3699587
+2023-04-08,20:00,Portekiz,Premier Lig,Portimonense,Rio Ave,0,1,2,2,2.22,2.69,2.64,2/X,2.14,1.38,1027581,3699584
+2023-04-08,22:30,Portekiz,Premier Lig,Sporting Braga,Estoril,1,0,4,1,1.12,4.97,9.12,1/1,1.45,1.99,1027574,3699585
+2023-04-08,17:00,Belçika,Pro Lig,OH Leuven,Mechelen,2,0,4,1,1.8,3.25,2.96,1/1,1.42,2.06,1026223,3682424
+2023-04-08,17:00,Belçika,Pro Lig,Kortrijk,AS Eupen,0,0,0,0,2.04,3.09,2.57,X/X,1.46,1.98,1026226,3682425
+2023-04-08,19:15,Belçika,Pro Lig,Sporting Charleroi,SV Zulte Waregem,0,1,3,2,1.59,3.43,3.54,2/1,1.35,2.2,1026222,3682427
+2023-04-08,21:45,Belçika,Pro Lig,Gent,Union Saint-Gilloise,0,1,1,1,2.25,2.96,2.38,2/X,1.66,1.71,1026219,3682422
+2023-04-08,17:00,Yunanistan,Süper Lig Küme Düşme Turu,Atromitos,PAS Giannina,1,1,1,1,2.14,2.69,2.52,X/X,1.98,1.38,1042710,3824224
+2023-04-08,17:30,Yunanistan,Süper Lig Küme Düşme Turu,OFI,Lamia,2,1,4,1,1.83,2.81,3.01,1/1,1.79,1.5,1042713,3824225
+2023-04-08,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Panaitolikos,Ionikos,0,1,0,1,2.24,2.49,2.57,2/2,2.27,1.28,1042711,3824226
+2023-04-08,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Asteras Tripolis,Levadiakos,0,1,0,1,1.95,2.4,3.24,2/2,2.85,1.14,1042712,3824223
+2023-04-08,17:15,İspanya,2.Lig,Real Zaragoza,Granada,1,0,1,0,2.08,2.66,2.88,1/1,2.33,1.32,1029137,3753294
+2023-04-08,19:30,İspanya,2.Lig,UD Ibiza,Sporting Gijon,0,2,1,3,2.62,2.47,2.41,2/2,2.53,1.25,1029129,3753290
+2023-04-08,22:00,İspanya,2.Lig,Racing Santander,Albacete,3,1,4,1,2.82,2.6,2.15,1/1,2.37,1.3,1029139,3753297
+2023-04-08,16:00,Fransa,Ligue 2,Bordeaux,Bastia,1,0,2,0,1.84,2.85,3.24,1/1,1.96,1.47,1027382,3698208
+2023-04-08,20:00,Fransa,Ligue 2,Amiens SC,Nimes,0,0,1,0,1.7,3.08,3.45,X/1,1.75,1.61,1027377,3677978
+2023-04-08,20:00,Fransa,Ligue 2,Paris FC,Saint-Etienne,2,2,2,4,2.55,2.93,2.14,X/2,1.66,1.7,1027378,3677977
+2023-04-08,20:00,Fransa,Ligue 2,Dijon,Rodez,0,0,1,0,1.74,2.95,3.44,X/1,2.04,1.43,1027379,3677980
+2023-04-08,20:00,Fransa,Ligue 2,Pau,Metz,0,0,1,1,3.06,2.79,1.93,X/X,2.01,1.44,1027380,3677981
+2023-04-08,20:00,Fransa,Ligue 2,Quevilly,Caen,2,0,2,1,2.48,2.59,2.42,1/1,2.32,1.32,1027381,3677974
+2023-04-08,20:00,Fransa,Ligue 2,Le Havre,Guingamp,0,0,0,0,1.72,2.82,3.76,X/X,2.17,1.37,1027383,3677982
+2023-04-08,20:00,Fransa,Ligue 2,Niort,Sochaux,0,3,0,3,4.77,3.41,1.43,2/2,1.74,1.62,1027384,3677979
+2023-04-08,20:00,Fransa,Ligue 2,Stade Lavallois,Grenoble,0,1,0,1,1.99,2.71,3.02,2/2,2.3,1.33,1027386,3677976
+2023-04-08,14:00,Almanya,2. Bundesliga,Nürnberg,Karlsruher SC,0,1,1,1,2.73,2.87,2.05,2/X,1.78,1.59,1027411,3677274
+2023-04-08,14:00,Almanya,2. Bundesliga,Hamburg,Hannover 96,2,0,6,1,1.19,4.78,6.39,1/1,1.24,2.63,1027412,3677271
+2023-04-08,14:00,Almanya,2. Bundesliga,Braunschweig,Kaiserslautern,0,0,1,0,2.17,2.9,2.52,X/1,1.8,1.58,1027418,3677278
+2023-04-08,21:30,Almanya,2. Bundesliga,Heidenheim,St. Pauli,0,1,0,1,2.11,2.77,2.72,2/2,1.88,1.52,1027417,3677273
+2023-04-08,14:30,İskoçya,Premiership,Celtic,Rangers,1,1,3,2,1.51,3.55,3.86,X/1,1.4,2.11,1027612,3678236
+2023-04-08,17:00,İskoçya,Premiership,Motherwell,Livingston,3,0,3,0,1.98,2.81,2.93,1/1,1.94,1.48,1027610,3678239
+2023-04-08,17:00,İskoçya,Premiership,St. Johnstone,Ross County,0,1,0,2,2.1,2.74,2.77,2/2,2.05,1.42,1027611,3678240
+2023-04-08,17:00,İskoçya,Premiership,Aberdeen,Kilmarnock,1,0,2,0,1.7,2.98,3.6,1/1,1.84,1.55,1027613,3678235
+2023-04-08,17:00,İskoçya,Premiership,Hearts,St. Mirren,0,0,0,2,1.96,2.94,2.84,X/2,1.71,1.66,1027614,3678238
+2023-04-08,15:00,Hazırlık,Ülkeler,Azerbaycan (K),Türkiye (K),0,1,0,1,4.43,3.39,1.39,2/2,1.56,1.71,1068455,3825511
+2023-04-08,16:00,İsveç,Allsvenskan,Degerfors,Halmstad,1,1,3,1,2.17,2.91,2.51,X/1,1.66,1.7,1027671,3791562
+2023-04-08,16:00,İsveç,Allsvenskan,Brommapojkarna,Malmö FF,1,0,1,2,5.57,4.14,1.28,1/2,1.36,2.19,1027672,3791561
+2023-04-08,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Austria Lustenau,Rheindorf Altach,0,0,1,0,2.1,2.86,2.43,X/1,1.56,1.71,1049547,3825805
+2023-04-08,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Ried,Hartberg,0,1,1,3,2.07,2.79,2.54,2/2,1.7,1.57,1049548,3825804
+2023-04-08,13:30,Polonya,Ekstraklasa,Wisla Plock,Zaglebie Lubin,0,0,2,0,2.35,2.85,2.17,X/1,1.53,1.75,1027561,3670795
+2023-04-08,16:00,Polonya,Ekstraklasa,Widzew Lodz,Stal Mielec,0,1,0,2,1.5,3.21,3.91,2/2,1.61,1.66,1027557,3670794
+2023-04-08,18:30,Polonya,Ekstraklasa,Pogon Szczecin,Cracovia Krakow,2,1,3,2,1.52,3.2,3.76,1/1,1.54,1.74,1027560,3670792
+2023-04-08,21:00,Polonya,Ekstraklasa,Lech Poznan,Warta Poznan,1,0,2,0,1.44,3.15,4.51,1/1,1.91,1.43,1027562,3670789
+2023-04-08,19:00,İsviçre,Süper Lig,Zürich,Basel,1,1,1,1,1.94,2.98,2.84,X/X,1.59,1.77,1027693,3681295
+2023-04-08,21:30,İsviçre,Süper Lig,Sion,Servette,1,1,2,2,3.59,3.23,1.63,X/X,1.58,1.78,1027694,3681292
+2023-04-08,14:35,Çin Halk Cumhuriyeti,Süper Kupa,Wuhan Three Towns,Shandong Taishan,1,0,2,0,2.13,2.85,2.4,1/1,1.56,1.71,1074672,3824361
+2023-04-08,14:00,Rusya,Premier Lig,Torpedo Moscow,Fakel,1,0,2,0,2.91,2.92,1.94,1/1,1.88,1.52,1027604,3682753
+2023-04-08,16:30,Rusya,Premier Lig,FC Akhmat Grozny,Ural,1,0,2,0,2.03,2.93,2.72,1/1,1.81,1.57,1027607,3682751
+2023-04-08,19:30,Rusya,Premier Lig,Spartak Moskova,Dinamo Moscow,2,2,3,3,1.95,3.02,2.79,X/X,1.57,1.81,1027605,3682747
+2023-04-08,17:00,Çek Cumhuriyeti,Czech Liga,Slovan Liberec,FC Fastav Zlin,0,0,2,1,1.64,3.12,3.24,X/1,1.54,1.74,1027286,3683413
+2023-04-08,17:00,Çek Cumhuriyeti,Czech Liga,Slovacko,Banik Ostrava,0,1,0,1,1.63,3.11,3.33,2/2,1.6,1.67,1027290,3683414
+2023-04-08,17:00,Çek Cumhuriyeti,Czech Liga,Zbrojovka Brno,Hradec Kralove,1,1,1,2,1.86,3.03,2.71,X/2,1.45,1.85,1027292,3683418
+2023-04-08,20:00,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Jablonec,1,0,3,2,1.25,3.97,5.45,1/1,1.37,2.03,1027289,3683415
+2023-04-08,13:00,Ukrayna,Premier Lig,Dynamo Kiev,Minai,1,0,2,0,1.07,4.72,10.8,1/1,1.58,1.69,1027707,3764373
+2023-04-08,13:00,Ukrayna,Premier Lig,Kryvbas KR,Zorya Luhansk,0,0,1,0,3.11,3.11,1.68,X/1,1.52,1.76,1027709,3764372
+2023-04-08,15:00,Ukrayna,Premier Lig,Rukh Vynnyky,Veres Rivne,0,0,0,0,1.97,2.81,2.67,X/X,1.74,1.53,1027712,3764367
+2023-04-08,10:00,Avustralya,A-Lig,Brisbane Roar,Newcastle Jets,1,0,3,0,1.92,3.03,2.83,1/1,1.6,1.76,1027250,3707152
+2023-04-08,12:45,Avustralya,A-Lig,Macarthur,Western Sydney Wanderers,0,1,2,2,4.26,3.47,1.47,2/X,1.43,2.04,1027249,3707153
+2023-04-08,13:00,Türkiye,3.Lig 3.Grup,Bursa Yıldırımspor,Siirt İl Özel İdare,0,1,1,1,2.3,2.61,2.38,2/X,1.99,1.38,1008615,3762321
+2023-04-08,15:00,Türkiye,3.Lig 3.Grup,Akhisarspor,Çankaya SK,1,1,1,4,4.35,3.11,1.46,X/2,1.69,1.58,1008607,3762314
+2023-04-08,15:00,Türkiye,3.Lig 3.Grup,Kepezspor FAŞ,Fatsa Belediyespor,1,0,1,0,1.12,4.36,9.26,1/1,1.58,1.69,1008609,3762319
+2023-04-08,15:00,Türkiye,3.Lig 3.Grup,Söke 1970 SK,Sapancaspor,0,0,0,0,1.55,2.94,4.0,X/X,1.89,1.44,1008614,3762317
+2023-04-08,08:00,Güney Kore,K Lig 1,Ulsan Hyundai,Suwon Bluewings,2,0,2,1,1.31,3.56,5.09,1/1,1.58,1.68,1027655,3803737
+2023-04-08,10:30,Güney Kore,K Lig 1,FC Seoul,Daegu,3,0,3,0,1.89,2.79,2.85,1/1,1.84,1.46,1027654,3803738
+2023-04-08,13:00,Güney Kore,K Lig 1,Pohang Steelers,Gwangju,0,0,2,0,2.19,2.66,2.47,X/1,1.89,1.44,1027656,3803739
+2023-04-08,13:00,Japonya,J1 Lig,Yokohama F. Marinos,Yokohama FC,0,0,5,0,1.21,4.33,5.63,X/1,1.23,2.44,1027511,3815546
+2023-04-08,01:00,Arjantin,Premier Lig 1. Aşama,Lanus,Arsenal Sarandi,2,0,3,0,1.33,3.27,5.51,1/1,1.83,1.47,1028915,3798313
+2023-04-08,01:00,Arjantin,Premier Lig 1. Aşama,Platense,Instituto Cordoba,0,0,1,0,2.25,2.53,2.52,X/1,2.22,1.29,1028921,3798302
+2023-04-08,03:30,Arjantin,Premier Lig 1. Aşama,Velez Sarsfield,Banfield,3,1,3,3,1.83,2.5,3.46,1/X,2.57,1.19,1028914,3798308
+2023-04-08,03:30,Arjantin,Premier Lig 1. Aşama,Talleres Cordoba,Barracas Central,0,0,3,0,1.14,4.29,7.75,X/1,1.51,1.78,1028916,3798311
+2023-04-08,21:30,Arjantin,Premier Lig 1. Aşama,CA Sarmiento,Argentinos Juniors,0,0,2,0,3.16,2.62,1.85,X/1,2.13,1.32,1028925,3798314
+2023-04-08,04:05,Meksika,Liga MX Clausura,Puebla,Toluca,0,2,1,2,3.16,3.3,1.62,2/2,1.37,2.02,1027542,3795720
+2023-04-08,06:10,Meksika,Liga MX Clausura,Tijuana,Queretaro,0,1,1,2,1.31,3.69,4.81,2/2,1.42,1.93,1027540,3795721
+2023-04-08,16:30,Azerbaycan,Premier Lig,Sabail,Sabah,1,0,2,1,6.68,4.0,1.19,1/1,1.61,1.66,1026205,3709467
+2023-04-08,19:00,Azerbaycan,Premier Lig,Sumqayıt,Neftçi PFK,0,1,0,4,4.58,3.57,1.36,2/2,1.49,1.81,1026206,3709465
+2023-04-08,19:00,Slovakya,Süper Lig Şampiyonluk Grubu,Dukla Banska Bystrica,Spartak Trnava,0,0,2,0,3.3,3.05,1.65,X/1,1.59,1.68,1033119,3822943
+2023-04-08,19:00,Slovakya,Süper Lig Küme Düşme Grubu,Skalica,Ruzomberok,0,1,1,1,2.38,2.72,2.23,2/X,1.83,1.47,1033123,3822974
+2023-04-08,19:00,Slovakya,Süper Lig Küme Düşme Grubu,Trencin,Zemplin Michalovce,1,1,3,3,1.66,2.92,3.43,X/X,1.63,1.63,1033124,3822972
+2023-04-08,01:00,Kolombiya,Primera A Apertura,Aguilas Doradas,Atletico Huila,1,1,2,1,1.31,3.44,5.41,X/1,1.75,1.53,1028964,3804464
+2023-04-08,22:00,Kolombiya,Primera A Apertura,Once Caldas,Union Magdalena,0,0,1,1,1.53,2.96,4.07,X/X,2.03,1.37,1028963,3804459
+2023-04-08,13:00,Portekiz,2.Lig,Academico Viseu,Vilafranquense,2,0,2,0,1.8,2.89,2.98,1/1,1.72,1.55,1027588,3699901
+2023-04-08,13:00,Portekiz,2.Lig,Benfica II,Belenenses,0,0,0,1,1.79,3.06,2.85,X/2,1.45,1.86,1027591,3699900
+2023-04-08,16:00,Portekiz,2.Lig,Tondela,Leixoes,0,1,2,3,1.95,2.84,2.71,2/2,1.8,1.5,1027585,3699904
+2023-04-08,17:30,Portekiz,2.Lig,Porto II,Trofense,2,1,4,2,1.51,3.21,3.83,1/1,1.56,1.71,1027584,3699896
+2023-04-08,17:30,Portekiz,2.Lig,CD Feirense,Penafiel,1,0,2,1,2.21,2.73,2.39,1/1,1.94,1.41,1027587,3699903
+2023-04-08,17:30,Portekiz,2.Lig,Torreense,Sporting Covilha,1,0,3,1,1.5,3.14,4.02,1/1,1.87,1.44,1027592,3699902
+2023-04-08,20:00,Bulgaristan,1.Lig,Levski Sofia,Lokomotiv Sofia 1929,1,0,1,0,1.05,5.52,13.25,1/1,1.45,1.86,1040194,3710186
+2023-04-08,16:30,Galler,Premier Lig 2.Aşama Şampiyonluk Grubu,Cardiff MU,Connahs Quay,0,1,0,2,3.01,2.98,1.76,2/2,1.67,1.59,1027753,3817484
+2023-04-08,15:00,Almanya,3. Lig,MSV Duisburg,Borussia Dortmund II,0,1,0,5,2.17,2.92,2.51,2/2,1.58,1.79,1027401,3687994
+2023-04-08,15:00,Almanya,3. Lig,VfB Oldenburg,Wehen Wiesbaden,0,2,1,2,4.09,3.63,1.47,2/2,1.42,2.07,1027403,3687993
+2023-04-08,15:00,Almanya,3. Lig,Hallescher FC,Erzgebirge Aue,1,2,5,2,1.94,3.08,2.76,2/1,1.5,1.9,1027404,3687999
+2023-04-08,15:00,Almanya,3. Lig,Dynamo Dresden,Rot-Weiss Essen,1,1,2,1,1.5,3.38,4.15,X/1,1.53,1.85,1027405,3688000
+2023-04-08,15:00,Almanya,3. Lig,Waldhof Mannheim,Freiburg II,0,1,2,1,2.34,2.9,2.32,2/1,1.65,1.72,1027408,3687996
+2023-04-08,15:00,Almanya,3. Lig,1860 München,Osnabrück,1,0,3,0,2.25,2.98,2.37,1/1,1.43,2.04,1027410,3687995
+2023-04-08,15:30,İtalya,Serie C Grup A,Piacenza,Pro Sesto,0,0,1,0,2.66,2.72,2.02,X/1,1.97,1.39,1027471,3766909
+2023-04-08,15:30,İtalya,Serie C Grup A,Mantova,Renate,0,0,3,1,1.86,2.8,2.92,X/1,1.83,1.47,1027474,3766911
+2023-04-08,15:30,İtalya,Serie C Grup A,Arzignano Valchiampo,Novara,1,0,1,1,2.33,2.6,2.38,1/X,2.08,1.35,1027477,3766906
+2023-04-08,15:30,İtalya,Serie C Grup A,Trento AC,Padova Calcio,0,0,0,1,2.73,2.53,2.1,X/2,2.31,1.26,1027478,3766907
+2023-04-08,18:30,İtalya,Serie C Grup A,FeralpiSalo,Triestina,0,0,1,0,1.46,3.07,4.45,X/1,1.89,1.44,1027473,3766912
+2023-04-08,18:30,İtalya,Serie C Grup A,Pordenone Calcio,Pro Vercelli,0,1,0,1,1.32,3.29,5.61,2/2,1.94,1.41,1027475,3766910
+2023-04-08,18:30,İtalya,Serie C Grup A,Lecco,Pro Patria,1,0,2,1,1.67,2.72,3.68,1/1,2.31,1.26,1027476,3766908
+2023-04-08,18:30,İtalya,Serie C Grup A,Virtus Verona,AlbinoLeffe,0,0,2,1,1.75,2.68,3.41,X/1,2.14,1.32,1027479,3766903
+2023-04-08,15:30,İtalya,Serie C Grup C,Taranto,Pescara,2,0,3,0,2.8,2.77,1.93,1/1,1.86,1.45,1027491,3767671
+2023-04-08,15:30,İtalya,Serie C Grup C,Crotone,Audace Cerignola,0,0,0,1,1.53,3.08,3.88,X/2,1.89,1.44,1027492,3767664
+2023-04-08,15:30,İtalya,Serie C Grup C,US Latina,Gelbison,0,0,2,0,1.7,2.64,3.68,X/1,2.38,1.25,1027495,3767667
+2023-04-08,18:30,İtalya,Serie C Grup C,Juve Stabia,Fidelis Andria,0,0,1,1,1.93,2.77,2.8,X/X,1.92,1.42,1027493,3767666
+2023-04-08,18:30,İtalya,Serie C Grup C,Foggia Calcio,SSC Giugliano,1,0,3,0,1.77,3.03,2.93,1/1,1.54,1.73,1027496,3767668
+2023-04-08,18:30,İtalya,Serie C Grup C,Avellino,Torre Neapolis,0,0,0,1,1.51,3.1,4.03,X/2,1.69,1.57,1027497,3767672
+2023-04-08,18:30,İtalya,Serie C Grup C,Rossoblu Potenza,SS Monopoli,0,1,1,2,2.0,2.65,2.79,2/2,1.89,1.44,1027499,3767669
+2023-04-08,18:30,İtalya,Serie C Grup C,Picerno,ACR Messina,0,0,0,0,1.64,2.89,3.53,X/X,1.85,1.45,1027500,3767663
+2023-04-08,21:30,İtalya,Serie C Grup C,Viterbese Castrense,Nuova Monterosi,0,1,0,1,2.01,2.66,2.75,2/2,2.12,1.32,1027498,3767670
+2023-04-08,16:00,Hırvatistan,1.HNL,HNK Gorica,Osijek,0,0,2,0,2.26,2.75,2.33,X/1,1.89,1.44,1027273,3673829
+2023-04-08,18:05,Hırvatistan,1.HNL,Lokomotiva Zagreb,Dinamo Zagreb,1,0,1,2,4.2,3.3,1.44,1/2,1.6,1.67,1027274,3673828
+2023-04-08,20:10,Hırvatistan,1.HNL,Rijeka,Sibenik,0,0,1,0,1.33,3.57,4.81,X/1,1.56,1.72,1027272,3673830
+2023-04-08,15:00,Romanya,1.Lig Küme Düşme Grubu,Voluntari,UTA Arad,1,1,1,1,1.9,2.72,2.92,X/X,2.0,1.38,1045382,3825226
+2023-04-08,17:30,Romanya,1.Lig Küme Düşme Grubu,Universitatea Cluj,U Craiova 1948,0,3,1,3,1.87,2.85,2.85,2/2,1.81,1.49,1045383,3825224
+2023-04-08,20:30,Romanya,1.Lig Şampiyonluk Grubu,SSC Farul,Universitatea Craiova,1,1,3,2,1.89,2.89,2.74,X/1,1.85,1.45,1045377,3825148
+2023-04-08,02:30,Venezuela,Premier Lig,Hermanos Colmenarez,UCV,0,0,1,1,1.77,2.77,3.2,X/X,1.86,1.45,1027743,3813688
+2023-04-08,23:00,Venezuela,Premier Lig,Metropolitanos,Carabobo,1,0,1,0,2.52,2.6,2.21,1/1,2.02,1.38,1027739,3813687
+2023-04-08,01:00,Fas,Botola Pro,Olympic Safi,UTS Rabat,2,1,3,2,1.88,2.51,3.27,1/1,2.4,1.24,1055991,3829031
+2023-04-08,01:00,Fas,Botola Pro,Maghreb Fes,Ittihad Tanger,0,0,0,1,1.95,2.49,3.09,X/2,2.53,1.2,1055995,3829033
+2023-04-08,01:00,Fas,Botola Pro,JS Soualem,Difaa El Jadida,1,1,2,1,1.92,2.45,3.25,X/1,2.68,1.18,1055997,3829032
+2023-04-08,01:00,Fas,Botola Pro,Olympique Khouribga,RSB Berkane,1,1,1,1,2.27,2.33,2.72,X/X,2.76,1.16,1055998,3829034
+2023-04-08,10:00,Rusya,FNL,SKA Khabarovsk,Neftekhimik,0,0,0,0,1.89,2.77,2.87,X/X,1.87,1.45,1027595,3683048
+2023-04-08,14:00,Rusya,FNL,Veles,Alaniya Vladikavkaz,0,1,1,2,3.08,2.77,1.82,2/2,1.89,1.44,1027598,3683044
+2023-04-08,16:00,Rusya,FNL,Akron,Yenisey Krasnoyarsk,1,0,1,1,2.15,2.74,2.45,1/X,1.89,1.44,1027594,3683050
+2023-04-08,16:00,Rusya,FNL,Shinnik,Volga Ulyanovsk,2,1,2,2,1.93,2.77,2.8,1/X,1.89,1.44,1027596,3683046
+2023-04-08,16:00,Rusya,FNL,Arsenal Tula,Kuban Krasnodar,0,1,1,2,1.6,3.04,3.53,2/2,1.63,1.63,1027599,3683047
+2023-04-08,16:30,Rusya,FNL,Makhachkala,KAMAZ,0,0,1,0,1.77,2.67,3.34,X/1,2.17,1.31,1027601,3683052
+2023-04-08,15:30,Macaristan,NB I,Puskas FC,Kecskemeti TE,0,1,0,3,1.76,2.94,3.04,2/2,1.6,1.66,1027467,3694779
+2023-04-08,18:00,Macaristan,NB I,MOL Fehervar,Ujpest,0,0,0,0,1.86,3.0,2.73,X/X,1.57,1.7,1027466,3694777
+2023-04-08,20:30,Macaristan,NB I,Paksi SE,Ferencvaros,1,1,3,2,4.12,3.53,1.41,X/1,1.31,2.15,1027465,3694776
+2023-04-08,13:40,Polonya,1.Lig,SKRA Czestochowa,Resovia Rzeszow,0,2,0,5,2.57,2.81,2.03,2/2,1.85,1.46,1027572,3674354
+2023-04-08,16:00,Polonya,1.Lig,Tychy 71,Arka Gdynia,0,1,2,2,2.79,2.97,1.84,2/X,1.6,1.67,1027570,3674355
+2023-04-08,18:30,Polonya,1.Lig,Puszcza Niepolomice,Wisla Krakow,2,0,2,1,3.37,2.94,1.66,1/1,1.76,1.52,1027566,3674352
+2023-04-08,21:00,Polonya,1.Lig,Stal Rzeszow,Zaglebie Sosnowiec,2,0,6,0,1.94,2.9,2.66,1/1,1.63,1.63,1027568,3674351
+2023-04-08,15:00,Litvanya,A Ligi,FK Panevezys,Zalgiris Vilnius,0,0,0,0,2.34,2.82,2.2,X/X,1.67,1.59,1027539,3815120
+2023-04-08,17:00,Litvanya,A Ligi,FK Dainava Alytus,FA Siauliai,0,0,0,0,3.24,3.12,1.64,X/X,1.63,1.63,1027538,3815121
+2023-04-08,15:00,Belarus,Premier Lig,FC Minsk,BATE Borisov,0,1,2,2,7.64,4.18,1.15,2/X,1.58,1.68,1026214,3821272
+2023-04-08,17:00,Belarus,Premier Lig,Belshina,Torpedo Zhodino,0,0,0,0,4.21,3.3,1.44,X/X,1.63,1.63,1026216,3821276
+2023-04-08,19:00,Belarus,Premier Lig,Dinamo Minsk,Slutsk,0,0,3,1,1.13,4.2,8.46,X/1,1.61,1.65,1026213,3821273
+2023-04-08,00:30,Cezayir,1.Lig,MC Alger,CS Constantine,0,0,0,0,1.58,2.7,4.27,X/X,2.34,1.25,1045349,3827438
+2023-04-08,15:00,Gürcistan,Erovnuli Liga,Samtredia,Shukura Kobuleti,0,2,0,2,1.95,2.79,2.72,2/2,1.64,1.62,1027391,3812578
+2023-04-08,17:00,Gürcistan,Erovnuli Liga,Telavi,Dinamo Batumi,1,1,1,4,7.02,4.23,1.17,X/2,1.61,1.65,1027390,3812579
+2023-04-08,19:00,Gürcistan,Erovnuli Liga,Dinamo Tbilisi,Torpedo Kutaisi,1,0,2,1,1.43,3.32,4.3,1/1,1.63,1.63,1027389,3812576
+2023-04-08,19:00,İsviçre,Challenge Lig,Wil 1900,Thun,1,1,1,2,2.21,2.95,2.25,X/2,1.34,2.09,1027683,3681474
+2023-04-08,19:00,İsviçre,Challenge Lig,Stade Ouchy,Aarau,1,3,3,4,1.95,2.91,2.62,2/2,1.32,2.12,1027684,3681472
+2023-04-08,01:00,Uruguay,Premier Lig Apertura,Montevideo Wanderers,Deportivo Maldonado,0,1,0,1,2.04,2.68,2.68,2/2,1.91,1.43,1070254,3815044
+2023-04-08,16:00,Uruguay,Premier Lig Apertura,Centro Atletico Fenix,CA River Plate,0,0,0,0,2.16,2.71,2.47,X/X,1.78,1.51,1070575,3815038
+2023-04-08,22:00,Uruguay,Premier Lig Apertura,Defensor Sporting,Cerro,1,1,1,1,1.48,3.1,4.2,X/X,1.75,1.53,1071095,3815041
+2023-04-08,21:00,Peru,Premier Lig Apertura,Sport Boys,Deportivo Municipal,0,2,0,2,2.79,2.82,1.91,2/2,1.67,1.6,1056007,3803022
+2023-04-08,23:30,Peru,Premier Lig Apertura,UTC Cajamarca,ADT,0,0,1,0,1.83,2.8,3.01,X/1,1.84,1.46,1056009,3803016
+2023-04-08,17:00,Belçika,Challenger Pro Lig Yükselme Turu,Club Brugge II,Lierse Kempenzonen,0,0,0,1,2.25,2.98,2.2,X/2,1.39,1.97,1027258,3818231
+2023-04-08,21:00,Belçika,Challenger Pro Lig Yükselme Turu,Waasland-Beveren,RSC Anderlecht II,0,0,4,1,1.23,4.12,5.53,X/1,1.29,2.23,1027259,3818232
+2023-04-08,11:15,Çek Cumhuriyeti,FNL,Trinec,Sigma Olomouc II,0,0,1,1,1.88,2.92,2.77,X/X,1.63,1.63,1027278,3683614
+2023-04-08,15:00,Çek Cumhuriyeti,FNL,Dukla Prag,Pribram,1,2,1,2,1.4,3.41,4.35,2/2,1.54,1.73,1027283,3683613
+2023-04-08,16:00,Çek Cumhuriyeti,FNL,Opava,Jihlava,1,0,1,1,1.55,3.13,3.67,1/X,1.74,1.54,1027284,3683619
+2023-04-08,17:30,Çek Cumhuriyeti,FNL,Prostejov,Graffin Vlasim,0,1,0,4,2.41,2.95,2.07,2/2,1.46,1.85,1027280,3683620
+2023-04-08,23:00,Arjantin,Ulusal Primera Lig Grup A,All Boys,Alvarado,0,1,2,1,1.79,2.71,3.23,2/1,2.17,1.31,1027206,3798954
+2023-04-08,21:30,Arjantin,Ulusal Primera Lig Grup B,Deportivo Madryn,Brown De Adrogue,0,0,0,0,2.02,2.61,2.77,X/X,2.16,1.31,1068381,3799111
+2023-04-08,22:00,Arjantin,Ulusal Primera Lig Grup B,Atletico Aldosivi,Tristan Suarez,1,1,1,1,1.91,2.73,2.86,X/X,1.96,1.4,1068384,3799104
+2023-04-08,23:00,Arjantin,Ulusal Primera Lig Grup B,Independiente Rivadavia,Ferro Carril Oeste,1,0,2,1,1.63,3.05,3.35,1/1,1.8,1.49,1068380,3799108
+2023-04-08,23:00,Arjantin,Ulusal Primera Lig Grup B,Chacarita Juniors,Atletico Atlanta,1,0,1,1,1.63,2.87,3.6,1/X,2.04,1.36,1068382,3799105
+2023-04-08,17:00,İskoçya,Championship,Arbroath,Dundee FC,0,0,0,0,3.86,3.18,1.51,X/X,1.7,1.57,1027615,3680771
+2023-04-08,17:00,İskoçya,Championship,Ayr United,Greenock Morton,0,0,1,1,1.85,2.95,2.79,X/X,1.58,1.68,1027616,3680772
+2023-04-08,17:00,İskoçya,Championship,Inverness CT,Raith Rovers,2,0,2,0,2.02,2.85,2.56,1/1,1.7,1.57,1027617,3680774
+2023-04-08,17:00,İskoçya,Championship,Hamilton,Cove Rangers,0,0,1,1,1.84,2.96,2.81,X/X,1.6,1.66,1027618,3680773
+2023-04-08,15:30,Avusturya,1.Lig,Blau-Weiss Linz,Admira Wacker,2,1,3,1,1.16,4.35,7.04,1/1,1.42,1.92,1026190,3693670
+2023-04-08,15:30,Avusturya,1.Lig,Grazer AK,Vorwarts Steyr,2,1,3,2,1.24,3.96,5.73,1/1,1.43,1.89,1027251,3693674
+2023-04-08,16:00,Slovenya,1.SNL,Tabor Sezana,Domzale,1,1,1,1,2.47,2.68,2.18,X/X,1.97,1.39,1027637,3691326
+2023-04-08,18:30,Slovenya,1.SNL,Radomlje,Gorica,1,0,2,0,2.0,2.78,2.66,1/1,1.83,1.47,1027638,3691323
+2023-04-08,21:15,Slovenya,1.SNL,Maribor,Koper,1,0,3,1,1.42,3.51,4.08,1/1,1.44,1.89,1027636,3691324
+2023-04-08,17:00,Slovenya,2.SNL,Bilje,Krka,0,1,1,1,3.41,3.04,1.63,2/X,1.57,1.7,1027639,3697082
+2023-04-08,17:00,Slovenya,2.SNL,Dob,Krsko,0,1,0,1,1.53,3.3,3.57,2/2,1.42,1.92,1027645,3697083
+2023-04-08,17:00,Slovenya,2.SNL,Jadran Dekani,Ilirija,1,0,1,0,2.08,2.76,2.55,1/1,1.87,1.44,1027646,3697084
+2023-04-08,16:30,Slovakya,2.Lig,Puchov,Tatran Presov,0,1,2,1,2.82,2.95,1.84,2/1,1.54,1.74,1027630,3692915
+2023-04-08,16:30,Slovakya,2.Lig,Dubnica,Pohronie,0,0,0,0,2.85,3.02,1.8,X/X,1.43,1.9,1027632,3692917
+2023-04-08,16:30,Slovakya,2.Lig,Slavoj Trebisov,KFC Komarno,0,0,0,1,3.3,2.95,1.69,X/2,1.67,1.59,1027633,3692918
+2023-04-08,16:30,Slovakya,2.Lig,Zilina II,FK Kosice,1,1,2,2,3.62,3.48,1.49,X/X,1.42,1.91,1029104,3692919
+2023-04-08,13:00,Polonya,2.Lig,Siarka Tarnobrzeg,Polonia Warszawa,0,1,1,3,2.66,2.96,1.91,2/2,1.66,1.6,1027547,3680399
+2023-04-08,13:00,Polonya,2.Lig,Slask Wroclaw II,Kalisz,1,0,2,0,2.94,3.11,1.74,1/1,1.5,1.8,1027554,3680404
+2023-04-08,14:00,Polonya,2.Lig,Hutnik Krakow,Garbarnia Krakow,1,0,1,0,1.7,3.15,3.04,1/1,1.41,1.94,1027552,3680400
+2023-04-08,15:45,Polonya,2.Lig,Znicz Pruszkow,Motor Lublin,0,1,1,2,2.72,2.91,1.9,2/2,1.57,1.7,1027548,3680403
+2023-04-08,16:00,Polonya,2.Lig,Stomil Olsztyn,Pogon Siedlce,3,0,4,0,1.68,3.04,3.22,1/1,1.63,1.63,1027549,3680405
+2023-04-08,16:00,Polonya,2.Lig,Wisla Pulawy,Olimpia Elblag,0,0,1,0,1.89,2.85,2.81,X/1,1.7,1.57,1027550,3680401
+2023-04-08,16:00,Polonya,2.Lig,Lech Poznan II,Polkowice,2,1,2,2,1.75,2.99,3.02,1/X,1.51,1.78,1027553,3680402
+2023-04-08,17:00,Polonya,2.Lig,Radunia Stezyca,Zaglebie Lubin II,0,0,1,1,1.26,3.96,5.16,X/X,1.27,2.27,1027551,3680398
+2023-04-08,00:00,Şili,Kupa Bölgesel Son 16 Turu,Real San Joaquín,Santiago Wanderers,0,1,0,3,3.03,3.08,1.72,2/2,1.57,1.7,1068398,3830514
+2023-04-08,22:00,Şili,Kupa Bölgesel Son 16 Turu,Melipilla,Deportes Santa Cruz,0,0,0,0,4.86,3.21,1.39,X/X,1.92,1.42,1068406,3830518
+2023-04-08,22:00,Şili,Kupa Bölgesel Son 16 Turu,Deportes Valdivia,Provincial Osorno,0,1,2,2,2.08,2.74,2.53,2/X,1.92,1.42,1068416,3830519
+2023-04-08,23:00,Şili,Kupa Bölgesel Son 16 Turu,San Antonio Unido,Santiago Morning,0,0,0,0,3.42,2.85,1.69,X/X,1.83,1.48,1068411,3830522
+2023-04-08,23:00,Şili,Kupa Bölgesel Son 16 Turu,Deportes Linares,CSD Rangers,0,1,1,2,4.95,3.68,1.31,2/2,1.44,1.88,1068415,3830520
+2023-04-08,23:00,Şili,Kupa Bölgesel Son 16 Turu,Provincial Ovalle,Copiapo,0,1,1,2,10.55,5.26,1.05,2/2,1.38,2.0,1068421,3830521
+2023-04-08,07:00,Japonya,J2 Lig,Ventforet Kofu,Vegalta Sendai,0,2,0,3,1.89,2.83,2.8,2/2,1.76,1.52,1027519,3815864
+2023-04-08,08:00,Japonya,J2 Lig,Shimizu S-Pulse,Tokyo Verdy,1,1,2,1,2.03,2.73,2.64,X/1,1.83,1.47,1027512,3815870
+2023-04-08,08:00,Japonya,J2 Lig,Renofa Yamaguchi,Tochigi SC,0,1,1,1,2.14,2.57,2.63,2/X,2.27,1.28,1027513,3815872
+2023-04-08,08:00,Japonya,J2 Lig,Iwaki,Oita Trinita,0,1,1,3,1.76,2.81,3.18,2/2,1.8,1.49,1027514,3815865
+2023-04-08,08:00,Japonya,J2 Lig,JEF United,Tokushima Vortis,1,1,2,2,1.44,2.95,4.9,X/X,2.11,1.33,1027515,3815868
+2023-04-08,08:00,Japonya,J2 Lig,Fujieda MYFC,Fagiano Okayama,0,1,2,2,2.4,2.7,2.21,2/X,1.72,1.55,1027516,3815871
+2023-04-08,08:00,Japonya,J2 Lig,ThespaKusatsu Gunma,V-Varen Nagasaki,1,0,1,0,2.55,2.67,2.12,1/1,2.01,1.38,1027517,3815866
+2023-04-08,08:00,Japonya,J2 Lig,Machida Zelvia,Blaublitz Akita,0,0,0,1,1.67,2.49,4.2,X/2,2.69,1.17,1027518,3815869
+2023-04-08,08:00,Japonya,J2 Lig,Omiya Ardija,Montedio Yamagata,1,1,2,1,2.3,2.79,2.26,X/1,1.67,1.59,1027521,3815867
+2023-04-08,11:00,Japonya,J2 Lig,Mito HollyHock,Jubilo Iwata,0,3,1,5,2.46,2.75,2.15,2/2,1.71,1.56,1027520,3815873
+2023-04-08,16:00,Güney Afrika,PSL,Richards Bay,Golden Arrows,0,1,0,1,2.35,2.75,2.22,2/2,1.83,1.47,1027647,3706742
+2023-04-08,18:30,Güney Afrika,PSL,Sekhukhune United,Maritzburg United,0,0,1,0,1.76,2.72,3.3,X/1,2.21,1.3,1027649,3706743
+2023-04-08,18:30,Güney Afrika,PSL,Chippa United,Orlando Pirates,0,2,0,2,4.26,3.11,1.47,2/2,1.97,1.39,1030492,3706748
+2023-04-08,21:00,Güney Afrika,PSL,Kaizer Chiefs,Marumo Gallants,1,1,1,1,1.62,2.94,3.57,X/X,1.92,1.42,1027648,3706744
+2023-04-08,02:00,Meksika,Ascenso MX Clausura,Alebrijes de Oaxaca,Cancun FC,1,0,1,0,1.76,2.88,3.13,1/1,1.85,1.46,1026350,3794315
+2023-04-08,17:00,Belarus,1.Lig,Arsenal Dzyarzhynsk,Osipovichy,3,0,4,0,5.69,4.33,1.2,1/1,1.22,2.48,1045354,3829385
+2023-04-08,07:30,Güney Kore,K Lig 2,Cheonan City,Gimcheon Sangmu,0,1,0,2,4.53,3.36,1.39,2/2,1.58,1.68,1027657,3816717
+2023-04-08,10:00,Güney Kore,K Lig 2,Bucheon 1995,Anyang,1,2,2,4,2.57,2.72,2.08,2/2,1.97,1.39,1027659,3816718
+2023-04-08,12:30,Güney Kore,K Lig 2,Jeonnam Dragons,Seongnam,0,1,2,2,2.09,2.76,2.52,2/X,1.76,1.52,1027658,3816719
+2023-04-08,17:00,Kuzey İrlanda,Championship Şampiyonluk Turu,Ballyclare Comrades,Annagh United,1,0,2,1,2.65,3.24,1.82,1/1,1.36,2.05,1077219,3830645
+2023-04-08,17:00,Kuzey İrlanda,Championship Şampiyonluk Turu,Loughgall FC,Ards FC,2,0,5,0,1.37,3.71,4.27,1/1,1.3,2.2,1077220,3830646
+2023-04-08,17:00,Kuzey İrlanda,Championship Şampiyonluk Turu,Warrenpoint Town,Dundela,0,1,1,1,1.43,3.49,4.01,2/X,1.33,2.1,1077221,3830647
+2023-04-08,15:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,Kaan-Marienborn,2,0,4,1,1.55,3.34,3.41,1/1,1.42,1.92,1027437,3692016
+2023-04-08,15:00,Almanya,Bölgesel Lig Batı,Wiedenbrück,Lippstadt 08,0,0,3,0,1.79,3.02,2.89,X/1,1.55,1.72,1027438,3692019
+2023-04-08,15:00,Almanya,Bölgesel Lig Batı,Wattenscheid 09,Rödinghausen,0,0,0,2,5.3,4.18,1.24,X/2,1.38,2.01,1027441,3692018
+2023-04-08,15:00,Almanya,Bölgesel Lig Batı,Fortuna Düsseldorf II,Düren Merzenich,0,0,0,0,2.25,2.99,2.18,X/X,1.43,1.9,1027442,3692014
+2023-04-08,15:00,Almanya,Bölgesel Lig Batı,Preussen Münster,Rot-Weiss Oberhausen,2,0,2,0,1.26,4.0,5.16,1/1,1.36,2.05,1027443,3692015
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Aalen,Steinbach,0,0,0,0,4.31,3.63,1.37,X/X,1.4,1.95,1027445,3692613
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,FSV Frankfurt,Bahlinger SC,1,1,3,2,1.59,3.48,3.1,X/1,1.41,1.94,1027447,3692611
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Balingen,Ulm 1846,1,0,2,1,3.73,3.16,1.53,1/1,1.68,1.59,1027448,3692605
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Lehnerz,Kickers Offenbach,3,1,3,1,3.39,3.17,1.59,1/1,1.63,1.64,1027449,3692608
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Hoffenheim II,Wormatia Worms,1,0,5,0,1.08,5.05,8.52,1/1,1.36,2.03,1027450,3692609
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,SGV Freiberg,Mainz 05 II,3,0,4,0,2.36,3.11,2.02,1/1,1.49,1.82,1027451,3692612
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Homburg,Stuttgart II,0,0,2,0,1.67,3.36,2.94,X/1,1.41,1.95,1027452,3692606
+2023-04-08,15:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,Astoria Walldorf,2,0,3,0,1.72,3.11,2.99,1/1,1.62,1.64,1027453,3692607
+2023-04-08,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Chemnitzer FC,Lichtenberg,1,0,1,1,1.19,4.01,6.75,1/X,1.56,1.71,1029012,3692304
+2023-04-08,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Greifswalder SV,VfB Germania Halberstadt,1,2,2,2,1.19,4.37,6.11,2/X,1.38,2.01,1029013,3692301
+2023-04-08,17:00,Portekiz,3.Lig Küme Düşme Turu Grup 4,Anadia,Canelas 2010,0,2,1,2,2.04,2.83,2.54,2/2,1.79,1.5,1061163,3830545
+2023-04-08,17:00,Portekiz,3.Lig Küme Düşme Turu Grup 4,Vitoria Guimaraes II,Paredes,0,1,0,1,1.85,2.77,2.98,2/2,2.07,1.35,1061172,3830544
+2023-04-08,21:00,Portekiz,3.Lig Küme Düşme Turu Grup 6,Academica,Caldas,0,1,2,1,2.46,2.91,2.06,2/1,1.71,1.56,1061214,3830557
+2023-04-08,19:00,Portekiz,3.Lig Yükselme Turu Grup 2,Vilaverdense,Sanjoanense,1,0,2,0,1.61,2.82,3.85,1/1,2.15,1.31,1061222,3830689
+2023-04-08,08:00,Avustralya,NPL Yeni Güney Galler,Sydney United,Blacktown City Demons,0,0,1,0,2.88,3.24,1.72,X/1,1.37,2.03,1028941,3799348
+2023-04-08,08:30,Avustralya,NPL Güney Avustralya,Sturt Lions,Adelaide Olympic,1,1,1,1,2.41,3.03,2.02,X/X,1.37,2.02,1027235,3820406
+2023-04-08,10:30,Avustralya,NPL Victoria,Port Melbourne,St. Albans Saints,1,0,2,1,1.28,3.91,4.98,1/1,1.37,2.02,1027245,3799692
+2023-04-08,11:30,Avustralya,NPL Victoria,Hume City,South Melbourne,0,0,0,0,2.67,3.04,1.88,X/X,1.49,1.81,1027243,3799693
+2023-04-08,12:15,Avustralya,NPL Victoria,Dandenong Thunder,Avondale Heights,0,1,1,3,3.81,4.06,1.38,2/2,1.38,1.99,1027244,3799694
+2023-04-08,10:00,Avustralya,NPL Batı Avustralya,Inglewood United,Bayswater City,0,1,1,3,2.05,2.96,2.43,2/2,1.4,1.95,1027238,3824588
+2023-04-08,18:00,İspanya,Primera Lig RFEF Grup 1,Linense,Talavera CF,2,1,2,2,1.6,2.95,3.65,1/X,1.98,1.38,1027667,3753680
+2023-04-08,20:00,İspanya,Primera Lig RFEF Grup 1,Deportivo La Coruna,Fuenlabrada,2,2,4,2,1.31,3.38,5.69,X/1,1.79,1.51,1027665,3753675
+2023-04-08,20:00,İspanya,Primera Lig RFEF Grup 1,Linares Deportivo,Cordoba,0,0,2,1,2.58,2.82,2.02,X/1,1.69,1.58,1027666,3753682
+2023-04-08,18:00,İspanya,Primera Lig RFEF Grup 2,CD Castellon,CD Calahorra,1,1,1,2,1.25,3.61,6.37,X/2,1.82,1.48,1027670,3754062
+2023-04-08,20:00,İspanya,Primera Lig RFEF Grup 2,Amorebieta,Eldense,0,0,1,0,2.23,2.73,2.36,X/1,1.99,1.38,1027668,3754056
+2023-04-08,20:15,İspanya,Primera Lig RFEF Grup 2,Sabadell,Gimnastic Tarragona,0,1,0,1,2.08,2.7,2.59,2/2,2.04,1.36,1027669,3754058
+2023-04-08,03:00,Ekvador,Pro Lig,Orense,Deportivo Cuenca,2,0,2,0,1.47,3.14,4.23,1/1,1.86,1.45,1020596,3817653
+2023-04-08,21:00,Ekvador,Pro Lig,Gualaceo,Tecnico Universitario,1,1,1,1,2.44,2.76,2.15,X/X,1.85,1.45,1020594,3817651
+2023-04-08,23:30,Ekvador,Pro Lig,El Nacional,Universidad Catolica,1,1,1,2,2.86,2.95,1.83,X/2,1.56,1.71,1020599,3817649
+2023-04-08,17:00,İsviçre,1.Lig Promotion,Brühl,St. Gallen II,1,0,1,1,1.23,4.37,5.22,1/X,1.17,2.71,1027687,3756355
+2023-04-08,17:00,İskoçya,1.Lig,Falkirk,Dunfermline Athletic,2,2,2,2,2.09,2.73,2.54,X/X,1.84,1.46,1027619,3680953
+2023-04-08,17:00,İskoçya,1.Lig,Alloa Athletic,Queen Of The South,0,2,1,2,2.3,2.91,2.18,2/2,1.55,1.73,1027620,3680952
+2023-04-08,17:00,İskoçya,1.Lig,Kelty Hearts,Clyde,0,0,0,0,1.58,3.16,3.48,X/X,1.51,1.77,1027622,3680954
+2023-04-08,17:00,İskoçya,1.Lig,Airdrieonians,Montrose,0,0,3,0,1.42,3.5,4.08,X/1,1.4,1.95,1027623,3680951
+2023-04-08,14:00,Vietnam,V-Lig 1,Hong Linh Ha Tinh,Da Nang,0,0,0,0,1.69,2.91,3.34,X/X,1.84,1.46,1027751,3817974
+2023-04-08,14:00,Vietnam,V-Lig 1,Quy Nhon Utd,Thanh Hoa,0,1,0,1,1.66,2.97,3.36,2/2,1.84,1.46,1027752,3817975
+2023-04-08,15:15,Vietnam,V-Lig 1,Cong An Nhan Dan,Xi Mang Hai Phong,0,0,1,1,1.61,3.1,3.42,X/X,1.63,1.63,1027750,3817976
+2023-04-08,15:15,Vietnam,V-Lig 1,Ho Chi Minh,Ha Noi T&T,0,1,1,3,5.5,3.78,1.26,2/2,1.57,1.7,1029268,3817977
+2023-04-08,12:00,Vietnam,V-Lig 2,Huda Hue,Dongtam Long An,0,0,2,1,2.56,2.78,2.06,X/1,1.7,1.57,1076616,3829984
+2023-04-08,17:00,İskoçya,2.Lig,Stenhousemuir,Bonnyrigg Rose Athletic,0,0,0,0,1.79,3.04,2.86,X/X,1.57,1.7,1027624,3681133
+2023-04-08,17:00,İskoçya,2.Lig,Stranraer,Forfar Athletic,0,0,0,0,2.2,2.87,2.3,X/X,1.65,1.62,1027625,3681135
+2023-04-08,17:00,İskoçya,2.Lig,Albion Rovers,Elgin City,0,0,3,0,1.86,2.98,2.75,X/1,1.58,1.68,1027626,3681131
+2023-04-08,17:00,İskoçya,2.Lig,Stirling Albion,East Fife,2,1,2,2,1.51,3.39,3.62,1/X,1.47,1.83,1027627,3681134
+2023-04-08,17:00,İskoçya,2.Lig,Annan Athletic,Dumbarton,3,0,3,1,1.75,2.99,3.03,1/1,1.51,1.76,1027628,3681132
+2023-04-08,14:00,İsveç,1.Lig Güney,Ariana,Lunds BK,0,0,0,0,2.54,2.99,1.96,X/X,1.4,1.95,1026379,3800512
+2023-04-08,14:00,İsveç,1.Lig Güney,BK Olympic,Eskilsminne,0,0,1,0,1.76,3.13,2.85,X/1,1.44,1.89,1026380,3800513
+2023-04-08,17:00,İsveç,1.Lig Güney,Atvidaberg,Ahlafors IF,0,0,0,0,1.7,3.11,3.06,X/X,1.51,1.77,1026376,3800519
+2023-04-08,14:30,Estonya,Premium Lig,Harju Jalgpallikool,Trans Narva,1,1,1,2,2.72,3.13,1.82,X/2,1.51,1.78,1027374,3803934
+2023-04-08,17:00,Estonya,Premium Lig,FC Kuressaare,FC Flora Tallinn,1,3,1,4,7.57,4.73,1.12,2/2,1.31,2.17,1027373,3803935
+2023-04-08,19:30,Estonya,Premium Lig,Parnu JK Vaprus,JK Tammeka Tartu,0,0,1,0,2.89,2.92,1.83,X/1,1.7,1.57,1027372,3803936
+2023-04-08,16:00,Bosna-Hersek,Premier Lig,Posusje,Sloboda Tuzla,2,0,2,0,1.78,2.7,3.27,1/1,1.98,1.38,1039851,3825271
+2023-04-08,17:00,Bosna-Hersek,Premier Lig,Velez Mostar,Leotar Trebinje,1,0,2,0,1.24,3.68,6.4,1/1,1.76,1.52,1039852,3825274
+2023-04-08,21:00,Bosna-Hersek,Premier Lig,Zeljeznicar,Tuzla City,0,1,0,1,1.6,3.02,3.55,2/2,1.73,1.54,1039853,3825273
+2023-04-08,17:30,İspanya,2. Lig RFEF Grup 1,Real Valladolid II,Rayo Cantabria,0,0,1,0,1.92,2.97,2.64,X/1,1.76,1.52,1029154,3759142
+2023-04-08,17:45,İspanya,2. Lig RFEF Grup 1,Arenteiro,Burgos Promesas 2000,1,0,2,1,1.08,4.46,11.55,1/1,1.79,1.5,1029161,3759145
+2023-04-08,17:00,İspanya,2. Lig RFEF Grup 2,Beasain,Arenas de Getxo,2,0,3,0,2.09,2.6,2.67,1/1,2.13,1.32,1029166,3759447
+2023-04-08,17:00,İspanya,2. Lig RFEF Grup 2,Real Sociedad III,Racing Rioja,2,1,2,1,1.42,3.4,4.19,1/1,1.7,1.57,1029167,3759455
+2023-04-08,17:00,İspanya,2. Lig RFEF Grup 2,UD Logrones II,Gernika,0,0,1,0,2.85,2.79,1.89,X/1,1.98,1.38,1029169,3759448
+2023-04-08,18:00,İspanya,2. Lig RFEF Grup 2,Tudelano,Brea,0,0,3,1,1.8,2.72,3.2,X/1,2.08,1.34,1029171,3759453
+2023-04-08,19:30,İspanya,2. Lig RFEF Grup 2,Sestao River,Arnedo,2,0,3,0,1.05,6.3,18.5,1/1,1.42,1.91,1029168,3759454
+2023-04-08,18:30,İspanya,2. Lig RFEF Grup 3,Saguntino,Zaragoza II,0,0,1,0,1.7,2.84,3.37,X/1,2.16,1.31,1029180,3759753
+2023-04-08,19:00,İspanya,2. Lig RFEF Grup 3,Valencia II,Espanyol II,1,2,1,3,1.86,2.8,2.92,2/2,2.08,1.34,1029179,3759759
+2023-04-08,18:00,İspanya,2. Lig RFEF Grup 4,Velez,Cartagena II,0,0,1,0,1.79,2.79,3.12,X/1,1.89,1.43,1029185,3760065
+2023-04-08,12:30,İspanya,2. Lig RFEF Grup 5,Melilla,CD Coria,0,0,2,1,1.21,3.69,7.07,X/1,1.86,1.45,1029191,3760342
+2023-04-08,17:00,İspanya,2. Lig RFEF Grup 5,Alcorcon II,Cerdanyola del Valles,0,0,0,0,1.95,2.81,2.71,X/X,1.97,1.39,1029196,3760344
+2023-04-08,17:30,İspanya,2. Lig RFEF Grup 5,CD Leganes II,CD Guadalajara,1,0,3,3,2.97,2.75,1.87,1/X,2.08,1.34,1029197,3760337
+2023-04-08,11:00,Kazakistan,Premier Lig,Okzhetpes,FK Aksu,1,0,3,0,2.05,2.95,2.44,1/1,1.57,1.7,1027533,3815240
+2023-04-08,13:00,Kazakistan,Premier Lig,Maqtaaral,Kaspyi,1,1,3,1,1.89,2.77,2.9,X/1,1.8,1.5,1027527,3815239
+2023-04-08,13:00,Kazakistan,Premier Lig,Kyzyl-Zhar,Atyrau,0,0,1,0,1.66,2.94,3.39,X/1,1.91,1.42,1027528,3815241
+2023-04-08,17:00,Kazakistan,Premier Lig,Kaisar,Shakhter Karagandy,2,1,2,1,1.75,2.84,3.19,1/1,1.99,1.38,1027532,3815238
+2023-04-08,07:00,Güney Kore,K3 Ligi,Yangju Citizen,Busan Transportation,0,0,1,1,2.86,2.8,1.89,X/X,1.82,1.48,1027660,3816954
+2023-04-08,08:00,Güney Kore,K3 Ligi,Yangpyeong,Gimhae City,0,0,1,2,3.55,2.54,1.78,X/2,2.17,1.31,1027661,3816955
+2023-04-08,08:00,Güney Kore,K3 Ligi,Pocheon,Paju Citizen,1,0,1,0,2.44,2.51,2.34,1/1,2.12,1.33,1027662,3816956
+2023-04-08,09:00,Güney Kore,K3 Ligi,Gyeongju HNP,Gangneung City,0,0,0,1,1.73,2.9,3.17,X/2,1.83,1.48,1027663,3816957
+2023-04-08,13:00,Güney Kore,K3 Ligi,Ulsan Citizen,Daejeon Korail,1,1,2,1,2.0,2.62,2.81,X/1,2.15,1.31,1027664,3816958
+2023-04-08,17:00,Paraguay,Intermedia Lig,Rubio Nu,Sol De America,0,1,1,2,2.57,2.93,1.97,2/2,1.86,1.45,1044796,3828712
+2023-04-08,17:00,Paraguay,Intermedia Lig,Sportivo Carapegua,3 de Febrero,1,1,1,2,2.34,2.68,2.29,X/2,1.87,1.45,1044800,3828713
+2023-04-08,22:00,Bolivya,Premier Lig,Royal Pari,The Strongest,0,1,0,2,2.04,2.99,2.43,2/2,1.48,1.82,1071088,3813912
+2023-04-08,22:00,ABD,USL,Louisville City,Detroit City,0,0,1,0,1.49,3.3,3.84,X/1,1.71,1.56,1027735,3822430
+2023-04-08,20:00,Guatemala,Ulusal Lig Clausura,Santa Lucia,Antigua GFC,1,0,1,1,2.24,2.82,2.29,1/X,1.64,1.63,1036044,3805390
+2023-04-08,15:00,Malta,Premier Lig Açılış,Gzira United,Birkirkara,0,1,1,3,2.25,2.79,2.31,2/2,1.68,1.59,1040923,3786907
+2023-04-08,17:15,Malta,Premier Lig Açılış,Sirens,Marsaxlokk FC,2,2,3,2,1.76,2.85,3.14,X/1,1.86,1.45,1040926,3786910
+2023-04-08,14:01,İsveç,2.Lig Södra Götaland,Rosengard,FK Karlskrona,1,0,2,0,1.98,3.13,2.42,1/1,1.37,2.03,1027681,3828019
+2023-04-08,16:00,Güney Afrika,1.Lig,University Of Pretoria,JDR Stars,0,0,0,0,1.86,2.59,3.19,X/X,2.16,1.31,1027652,3766397
+2023-04-08,17:00,Letonya,1.Lig,Skanste,Progress / AFA Olaine,2,0,4,0,1.53,3.43,3.43,1/1,1.45,1.86,1052405,3830321
+2023-04-08,14:00,Litvanya,1.Lig,Marijampole City,Ekranas,0,0,2,0,2.04,2.97,2.44,X/1,1.51,1.79,1030424,3823031
+2023-04-08,22:00,Brezilya,Alagoano 1.Aşama Final,CRB,ASA,1,0,1,0,1.62,2.92,3.6,1/1,1.81,1.49,1049572,3829371
+2023-04-08,22:30,Brezilya,Gaucho 1 Final,Gremio,Caxias,0,0,1,0,1.12,4.43,8.25,X/1,1.51,1.77,1054608,3827403
+2023-04-08,22:00,Brezilya,Cearense 1 Final,Ceara,Fortaleza,2,1,2,2,2.39,2.75,2.2,1/X,1.89,1.44,1047798,3827401
+2023-04-08,22:30,Brezilya,Pernambucano 1 Yarı Final,Retro,Salgueiro AC,1,1,3,1,1.19,3.89,7.27,X/1,1.64,1.63,1077507,3830133
+2023-04-08,07:00,Japonya,J3 Lig,Yokohama SCC,Kagoshima United,0,0,1,1,3.92,3.19,1.5,X/X,1.53,1.75,1027522,3816299
+2023-04-08,08:00,Japonya,J3 Lig,Grulla Morioka,Sagamihara,1,0,1,1,1.5,3.15,4.0,1/X,1.79,1.5,1027524,3816300
+2023-04-08,08:00,Japonya,J3 Lig,Azul Claro Numazu,Fukushima United,0,0,1,1,1.99,2.66,2.79,X/X,2.14,1.32,1027525,3816301
+2023-04-08,09:00,Japonya,J3 Lig,Ehime FC,FC Gifu,1,0,2,1,2.18,2.76,2.41,1/1,1.7,1.57,1027523,3816302
+2023-04-08,11:00,Japonya,J3 Lig,Ryukyu,Nara Club,0,2,0,2,1.87,2.84,2.86,2/2,1.76,1.52,1027526,3816303
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Matlock Town,Atherton Collieries,1,0,1,0,1.55,3.01,3.87,1/1,1.76,1.52,1027360,3708076
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Stafford Rangers,Whitby Town,1,0,1,0,1.84,2.92,2.85,1/1,1.73,1.55,1027361,3708078
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Lancaster City,Gainsborough Trinity,1,2,1,2,2.3,2.88,2.2,2/2,1.65,1.61,1027362,3708073
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,United of Manchester,Bamber Bridge,3,1,5,2,1.92,2.96,2.65,1/1,1.51,1.78,1027363,3708070
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,South Shields,Nantwich Town,1,0,3,2,1.22,3.87,6.29,1/1,1.52,1.76,1027364,3708077
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Marske United,Marine,0,0,0,1,2.98,3.13,1.72,X/2,1.48,1.83,1027365,3708075
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Warrington Town,Ashton United,2,0,3,0,1.4,3.49,4.2,1/1,1.45,1.87,1027367,3708080
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Liversedge,Radcliffe Borough,0,0,1,1,3.09,3.3,1.64,X/X,1.41,1.94,1027368,3708074
+2023-04-08,17:00,İngiltere,Non League Premier Kuzey,Guiseley,Stalybridge Celtic,0,1,1,1,1.57,3.11,3.54,2/X,1.56,1.72,1027369,3708071
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Tiverton Town,Gosport Borough,0,0,1,0,1.79,2.98,2.92,X/1,1.45,1.86,1027339,3709002
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Yate Town,Metropolitan Police,1,0,2,1,2.79,3.33,1.73,1/1,1.36,2.04,1027340,3709004
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Hartley Wintney,Weston-super-Mare,0,0,0,0,4.95,3.77,1.3,X/X,1.45,1.86,1027341,3708997
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Plymouth Parkway,Hanwell Town,0,0,1,1,1.68,3.28,2.98,X/X,1.41,1.93,1027345,3708999
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Swindon Supermarine,Bracknell Town,0,1,1,2,2.41,3.24,1.94,2/2,1.37,2.02,1027346,3709001
+2023-04-08,17:00,İngiltere,Non League Premier Güney,Winchester City,Hayes & Yeading,1,0,3,0,3.36,3.65,1.51,1/1,1.41,1.93,1027347,3709003
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Hitchin Town,Royston Town,0,0,1,0,1.92,3.17,2.49,X/1,1.41,1.95,1027328,3708535
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Nuneaton Town,Kings Langley,1,0,1,1,1.31,3.68,5.02,1/X,1.47,1.84,1027329,3708538
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Rushall Olympic,Basford United,0,1,0,1,1.35,3.55,4.66,2/2,1.51,1.77,1027330,3708539
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Stourbridge,AFC Rushden & Diamonds,0,0,0,2,1.28,4.0,4.88,X/2,1.37,2.02,1027332,3708541
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,St Ives Town,Tamworth,2,0,2,0,3.88,3.34,1.47,1/1,1.44,1.89,1027334,3708540
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Leiston,Barwell,2,0,2,0,1.52,3.34,3.55,1/1,1.57,1.7,1027335,3708537
+2023-04-08,17:00,İngiltere,Non League Premier Güney Merkez,Stratford Town,Mickleover Sports,1,0,2,1,2.3,3.13,2.08,1/1,1.44,1.87,1027336,3708542
+2023-04-08,22:30,Brezilya,Paraibano Final,Sousa,Treze,0,0,1,0,1.69,2.69,3.67,X/1,2.12,1.32,1055966,3829314
+2023-04-08,17:00,Kuzey İrlanda,Championship Küme Düşme Turu,Knockbreda,Institute FC,1,2,3,2,2.72,3.16,1.81,2/1,1.37,2.02,1072778,3830660
+2023-04-08,17:00,Kuzey İrlanda,Championship Küme Düşme Turu,Newington Youth,Ballinamallard United,2,1,4,1,2.24,3.23,2.08,1/1,1.31,2.18,1072780,3830662
+2023-04-08,17:00,Kuzey İrlanda,Championship Küme Düşme Turu,Dergview FC,Harland & Wolff Welders,1,0,2,0,2.4,3.07,2.02,1/1,1.39,1.96,1072783,3830661
+2023-04-08,22:00,Arjantin,Torneo Federal A Grup 1,Sansinena,Olimpo,0,1,0,2,2.53,2.66,2.15,2/2,1.68,1.59,1077457,3823401
+2023-04-08,22:00,Arjantin,Torneo Federal A Grup 2,Argentino Monte Maíz,San Martin Mendoza,0,0,2,0,1.87,2.63,3.11,X/1,2.1,1.33,1028931,3823546
+2023-04-08,22:00,Arjantin,Torneo Federal A Grup 2,Ciudad de Bolívar,Juventud Unida Universitario,2,0,2,0,1.48,2.92,4.57,1/1,2.15,1.31,1028932,3823545
+2023-04-08,22:30,Brezilya,Amazonense 1.Aşama Yarı Final,Manauara,Princesa Solimoes,2,0,3,0,1.82,2.91,2.92,1/1,1.65,1.61,1047760,3827040
+2023-04-08,22:12,Brezilya,Brasiliense 1.Aşama Final,Brasiliense,Real Futebol Clube,2,0,3,2,1.61,2.93,3.67,1/1,1.82,1.48,1072747,3830738
+2023-04-08,21:00,Brezilya,Capixaba Yarı Final,Vitoria ES,Nova Venécia,0,0,2,0,1.83,2.86,2.92,X/1,1.6,1.67,1054604,3828709
+2023-04-08,16:00,Brezilya,Paraense 1.Aşama Çeyrek Final,Castanhal,Aguia de Maraba,0,1,1,2,2.15,2.59,2.6,2/2,1.89,1.44,1068392,3829662
+2023-04-08,22:00,Brezilya,Sergipano 1.Aşama Yarı Final,Sergipe,Itabaiana,0,0,2,1,1.42,3.16,4.69,X/1,1.84,1.46,1054607,3829374
+2023-04-08,22:30,Brezilya,Catarinense 1 Final,Brusque,Criciuma,0,0,0,1,2.27,2.59,2.45,X/2,2.15,1.31,1067295,3829284
+2023-04-08,22:30,Brezilya,Matogrossense Final,Cuiaba,Uniao Rondonopolis,1,0,1,0,1.14,4.26,7.81,1/1,1.51,1.76,1072745,3829945
+2023-04-08,00:00,Uruguay,2.Lig 1.Aşama Seri A,Albion,Atenas,1,1,1,1,1.7,2.92,3.26,X/X,1.83,1.47,1052786,3826945
+2023-04-08,21:30,Uruguay,2.Lig 1.Aşama Seri A,Oriental,Progreso,0,0,0,0,2.83,2.88,1.87,X/X,1.81,1.49,1052782,3826943
+2023-04-08,18:30,Uruguay,2.Lig 1.Aşama Seri B,Potencia,Tacuarembo,2,1,2,2,2.02,2.75,2.66,1/X,1.93,1.41,1051800,3826966
+2023-04-08,16:00,Yunanistan,Süper Lig 2 Grup B,Ilioupoli,Olympiakos Piraeus II,1,0,1,0,2.17,2.46,2.72,1/1,2.21,1.3,1051922,3826842

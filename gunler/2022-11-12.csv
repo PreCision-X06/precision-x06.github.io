@@ -1,0 +1,376 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2022-11-12,14:30,Türkiye,Süper Lig,Sivasspor,Ümraniyespor,1,1,2,2,1.75,3.05,3.28,X/X,1.74,1.63,877198,3689480
+2022-11-12,17:00,Türkiye,Süper Lig,Fenerbahçe,Giresunspor,1,0,1,2,1.2,4.52,6.74,1/2,1.39,2.12,882847,3689484
+2022-11-12,20:00,Türkiye,Süper Lig,Başakşehir FK,Galatasaray,0,3,0,7,2.82,2.92,1.98,2/2,1.76,1.6,882848,3689482
+2022-11-12,13:30,Türkiye,TFF 1. Lig,Pendikspor,Bodrum FK,3,0,3,0,2.13,2.87,2.61,1/1,1.77,1.6,921766,3689893
+2022-11-12,16:00,Türkiye,TFF 1. Lig,Erzurumspor FK,Adanaspor,0,0,3,2,1.67,3.07,3.6,X/1,1.72,1.65,921764,3689898
+2022-11-12,19:00,Türkiye,TFF 1. Lig,Boluspor,Yeni Malatyaspor,0,0,1,0,1.42,3.6,4.49,X/1,1.73,1.63,921770,3689891
+2022-11-12,18:00,İngiltere,Premier Lig,Liverpool,Southampton,3,1,3,1,1.12,5.41,8.1,1/1,1.22,2.68,882001,3675738
+2022-11-12,18:00,İngiltere,Premier Lig,Bournemouth,Everton,2,0,3,0,2.46,2.8,2.28,1/1,1.95,1.48,882002,3675735
+2022-11-12,18:00,İngiltere,Premier Lig,Nottingham Forest,Crystal Palace,0,0,1,0,2.9,2.73,2.03,X/1,2.0,1.44,882008,3675741
+2022-11-12,18:00,İngiltere,Premier Lig,West Ham United,Leicester City,0,1,0,2,1.81,3.04,3.12,2/2,1.66,1.7,882010,3675743
+2022-11-12,18:00,İngiltere,Premier Lig,Tottenham,Leeds United,1,2,4,3,1.42,3.76,4.31,2/1,1.39,2.12,882011,3675742
+2022-11-12,20:30,İngiltere,Premier Lig,Newcastle United,Chelsea,0,0,1,0,1.87,2.95,3.04,X/1,1.83,1.55,882005,3675740
+2022-11-12,22:45,İngiltere,Premier Lig,Wolverhampton,Arsenal,0,0,0,2,5.22,3.6,1.36,X/2,1.68,1.67,882003,3675744
+2022-11-12,17:00,İtalya,Serie A,Napoli,Udinese,2,0,3,2,1.33,4.06,4.9,1/1,1.35,2.22,882449,3686910
+2022-11-12,20:00,İtalya,Serie A,Sampdoria,Lecce,0,1,0,2,2.55,2.46,2.47,2/2,2.55,1.25,882447,3686912
+2022-11-12,22:45,İtalya,Serie A,Bologna,Sassuolo,1,0,3,0,1.98,2.97,2.77,1/1,1.66,1.69,882450,3686904
+2022-11-12,19:00,Fransa,Ligue 1,Lens,Clermont,0,1,2,1,1.28,3.95,5.86,2/1,1.58,1.79,882125,3676487
+2022-11-12,23:00,Fransa,Ligue 1,Rennes,Toulouse,1,0,2,1,1.41,3.77,4.41,1/1,1.39,2.12,882126,3676490
+2022-11-12,17:30,Almanya,Bundesliga,Hertha Berlin,Köln,1,0,2,0,2.2,2.97,2.43,1/1,1.64,1.73,882177,3676862
+2022-11-12,17:30,Almanya,Bundesliga,Bayer Leverkusen,Stuttgart,1,0,2,0,1.59,3.33,3.66,1/1,1.52,1.88,882178,3676856
+2022-11-12,17:30,Almanya,Bundesliga,Augsburg,Bochum,0,0,0,1,2.15,2.9,2.55,X/2,1.65,1.71,882180,3676861
+2022-11-12,17:30,Almanya,Bundesliga,Hoffenheim,Wolfsburg,1,1,1,2,1.85,3.17,2.89,X/2,1.54,1.85,882181,3676859
+2022-11-12,17:30,Almanya,Bundesliga,Werder Bremen,RB Leipzig,0,1,1,2,3.19,3.37,1.69,2/2,1.42,2.07,882184,3676864
+2022-11-12,20:30,Almanya,Bundesliga,Schalke 04,Bayern Münih,0,1,0,2,8.94,5.87,1.09,2/2,1.18,2.91,882179,3676863
+2022-11-12,18:30,Hollanda,Eredivisie,Volendam,Utrecht,0,1,0,4,3.07,3.53,1.68,2/2,1.24,2.6,910184,3675347
+2022-11-12,20:45,Hollanda,Eredivisie,Emmen,Ajax,1,3,3,3,7.54,4.84,1.16,2/X,1.31,2.33,910185,3675345
+2022-11-12,23:00,Hollanda,Eredivisie,PSV Eindhoven,AZ Alkmaar,0,1,0,1,1.32,4.08,5.06,2/2,1.31,2.33,910186,3675351
+2022-11-12,21:00,Portekiz,Premier Lig,Arouca,Rio Ave,0,0,0,1,2.06,2.75,2.84,X/2,2.05,1.42,909946,3699464
+2022-11-12,23:30,Portekiz,Premier Lig,Boavista,Porto,0,1,1,4,10.0,5.01,1.1,2/2,1.5,1.91,909953,3699462
+2022-11-12,18:00,Belçika,Pro Lig,Westerlo,KV Oostende,3,0,6,0,1.67,3.36,3.27,1/1,1.38,2.15,909709,3682291
+2022-11-12,20:15,Belçika,Pro Lig,St. Truidense,Cercle Brugge,0,0,0,1,2.23,2.9,2.45,X/2,1.81,1.57,909710,3682290
+2022-11-12,20:15,Belçika,Pro Lig,SV Zulte Waregem,AS Eupen,2,3,5,5,1.96,3.28,2.58,2/X,1.38,2.14,909711,3682289
+2022-11-12,18:00,İngiltere,Championship,Bristol City,Watford,0,0,0,0,2.54,2.93,2.14,X/X,1.75,1.61,909822,3683958
+2022-11-12,18:00,İngiltere,Championship,Cardiff City,Sheffield United,0,0,0,1,2.52,2.81,2.23,X/2,1.9,1.5,909823,3683960
+2022-11-12,18:00,İngiltere,Championship,Coventry,Queens Park Rangers,1,0,2,0,2.06,2.87,2.72,1/1,1.89,1.51,909824,3683961
+2022-11-12,18:00,İngiltere,Championship,Huddersfield Town,Swansea City,0,0,0,0,2.72,2.87,2.06,X/X,1.92,1.5,909825,3683962
+2022-11-12,18:00,İngiltere,Championship,Hull City,Reading,1,1,1,2,2.09,2.74,2.79,X/2,2.11,1.4,909826,3683963
+2022-11-12,18:00,İngiltere,Championship,Luton Town,Rotherham United,0,1,1,1,1.43,3.37,4.83,2/X,1.72,1.64,909827,3683964
+2022-11-12,18:00,İngiltere,Championship,Norwich City,Middlesbrough,1,0,1,2,2.01,2.95,2.73,1/2,1.69,1.66,909828,3683965
+2022-11-12,18:00,İngiltere,Championship,Preston North End,Millwall,2,2,2,4,2.37,2.61,2.52,X/2,2.37,1.3,909829,3683966
+2022-11-12,18:00,İngiltere,Championship,West Bromwich,Stoke City,1,0,2,0,1.73,2.99,3.47,1/1,1.83,1.55,909830,3683967
+2022-11-12,18:00,İngiltere,Championship,Wigan Athletic,Blackpool,0,1,2,1,2.13,2.87,2.62,2/1,1.9,1.5,909831,3683968
+2022-11-12,18:00,İspanya,Kral Kupası 1.Tur,Manacor,FC Andorra,0,1,1,3,4.79,3.49,1.42,2/2,1.67,1.68,902283,3782781
+2022-11-12,19:00,İspanya,Kral Kupası 1.Tur,UE Olot,Levante,0,4,0,4,8.39,4.29,1.17,2/2,1.67,1.68,902284,3782787
+2022-11-12,19:00,İspanya,Kral Kupası 1.Tur,Saguntino,Amorebieta,0,0,0,0,2.51,2.74,2.28,X/X,2.02,1.43,902324,3782806
+2022-11-12,19:00,İspanya,Kral Kupası 1.Tur,Guijuelo,Deportivo La Coruna,0,0,2,0,2.76,2.8,2.06,X/1,1.94,1.48,902329,3782801
+2022-11-12,19:00,İspanya,Kral Kupası 1.Tur,Navalcarnero,UD Logrones,0,0,1,1,3.39,2.98,1.74,X/X,1.95,1.48,902335,3782813
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Sestao River,Racing Ferrol,0,0,1,0,2.58,2.86,2.15,X/1,1.85,1.54,902288,3782817
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Gernika,Leganes,0,0,0,0,5.6,3.6,1.34,X/X,1.76,1.6,902302,3782793
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Huetor Tajar,Albacete,0,0,0,0,6.38,4.08,1.25,X/X,1.57,1.82,902304,3782783
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,CD Guadalajara,Ponferradina,2,0,2,1,3.45,3.0,1.73,1/1,1.79,1.58,902309,3782789
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Utrera,Ceuta,0,0,0,1,2.23,2.8,2.53,X/2,2.01,1.44,902312,3782819
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Arenas de Getxo,Lugo,0,0,1,0,3.07,2.96,1.82,X/1,1.89,1.51,902320,3782797
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Racing Rioja,Gimnastic Tarragona,0,2,0,2,3.2,2.96,1.82,2/2,1.9,1.5,902322,3782815
+2022-11-12,20:00,İspanya,Kral Kupası 1.Tur,Beasain,Sporting Gijon,1,1,2,2,4.74,3.43,1.43,X/X,1.75,1.61,902333,3782799
+2022-11-12,22:00,İspanya,Kral Kupası 1.Tur,Cacereno,Cordoba,2,0,3,0,3.92,3.19,1.58,1/1,1.78,1.58,902311,3782805
+2022-11-12,22:00,İspanya,Kral Kupası 1.Tur,CD Coria,Fuenlabrada,1,0,2,0,3.15,2.91,1.85,1/1,1.9,1.5,902321,3782808
+2022-11-12,22:00,İspanya,Kral Kupası 1.Tur,Cristo Atletico,UD Ibiza,0,0,0,0,3.39,3.19,1.68,X/X,1.7,1.66,902326,3782798
+2022-11-12,16:00,İtalya,Serie B,Cagliari,Pisa,0,0,1,1,1.9,2.8,3.13,X/X,1.89,1.51,909718,3754290
+2022-11-12,16:00,İtalya,Serie B,Cosenza Calcio,Palermo,1,1,3,2,2.67,2.68,2.21,X/1,1.98,1.45,909719,3754291
+2022-11-12,16:00,İtalya,Serie B,Modena,Perugia,1,1,1,1,1.85,2.95,3.1,X/X,1.75,1.61,909720,3754293
+2022-11-12,16:00,İtalya,Serie B,Parma,Cittadella,1,0,3,1,1.95,2.69,3.15,1/1,2.06,1.42,909721,3754294
+2022-11-12,16:00,İtalya,Serie B,SPAL,Benevento,1,0,1,2,2.4,2.66,2.44,1/2,1.99,1.45,909722,3754295
+2022-11-12,16:00,İtalya,Serie B,FC Bari 1908,Südtirol,1,2,2,2,1.79,2.8,3.49,2/X,1.98,1.46,909723,3754289
+2022-11-12,16:00,İtalya,Serie B,Venezia,Reggina,1,0,1,2,2.36,2.7,2.46,1/2,2.05,1.42,909865,3754297
+2022-11-12,18:15,İtalya,Serie B,Ternana,Brescia,0,0,0,0,1.95,2.87,2.92,X/X,1.71,1.65,909864,3754296
+2022-11-12,17:00,Fransa,Ligue 2,Saint-Etienne,Rodez,0,0,0,2,1.33,3.69,5.68,X/2,1.68,1.68,909852,3677839
+2022-11-12,21:00,Fransa,Ligue 2,Amiens SC,Quevilly,0,1,0,2,1.83,2.77,3.37,2/2,2.09,1.4,909848,3677844
+2022-11-12,21:00,Fransa,Ligue 2,Paris FC,Metz,1,2,1,4,1.82,2.98,3.12,2/2,1.81,1.57,909849,3677842
+2022-11-12,21:00,Fransa,Ligue 2,Stade Lavallois,Valenciennes,1,0,1,0,1.9,2.83,3.08,1/1,1.98,1.46,909850,3677840
+2022-11-12,21:00,Fransa,Ligue 2,Sochaux,Bastia,1,0,1,0,1.65,2.95,3.9,1/1,1.95,1.48,909851,3677841
+2022-11-12,21:00,Fransa,Ligue 2,Caen,Annecy,0,0,0,0,1.6,2.92,4.25,X/X,2.14,1.38,909853,3677846
+2022-11-12,21:00,Fransa,Ligue 2,Grenoble,Dijon,0,0,0,0,2.21,2.6,2.75,X/X,2.37,1.3,909854,3677843
+2022-11-12,21:00,Fransa,Ligue 2,Bordeaux,Pau,0,1,1,1,1.51,3.18,4.39,2/X,1.77,1.6,909855,3698193
+2022-11-12,21:00,Fransa,Ligue 2,Guingamp,Le Havre,0,0,0,1,2.72,2.7,2.15,X/2,2.04,1.43,909856,3677847
+2022-11-12,21:00,Fransa,Ligue 2,Niort,Nimes,0,1,1,1,2.04,2.79,2.84,2/X,2.01,1.44,909857,3677845
+2022-11-12,15:00,Almanya,2. Bundesliga,Hamburg,Sandhausen,1,0,4,2,1.34,3.96,4.98,1/1,1.39,2.13,909841,3677181
+2022-11-12,15:00,Almanya,2. Bundesliga,Heidenheim,Jahn Regensburg,3,2,5,4,1.59,3.26,3.76,1/1,1.66,1.71,909842,3677183
+2022-11-12,15:15,Almanya,2. Bundesliga,Karlsruher SC,St. Pauli,3,3,4,4,1.96,2.95,2.83,X/X,1.7,1.66,909843,3677187
+2022-11-12,22:30,Almanya,2. Bundesliga,Braunschweig,Hansa Rostock,0,0,0,1,2.24,2.76,2.53,X/2,1.89,1.51,909844,3677188
+2022-11-12,22:00,Hollanda,Eerste Divisie,Roda,Helmond Sport,0,0,0,1,1.27,3.88,5.18,X/2,1.38,2.02,913797,3677485
+2022-11-12,15:30,İskoçya,Premiership,St. Mirren,Rangers,0,0,1,1,6.41,4.2,1.24,X/X,1.45,1.98,910270,3678150
+2022-11-12,18:00,İskoçya,Premiership,Hearts,Livingston,0,0,1,1,1.6,3.22,3.72,X/X,1.7,1.66,910272,3678147
+2022-11-12,18:00,İskoçya,Premiership,Kilmarnock,Hibernian,0,0,1,0,3.1,2.95,1.85,X/1,1.83,1.55,910273,3678148
+2022-11-12,18:00,İskoçya,Premiership,St. Johnstone,Motherwell,1,1,1,1,2.43,2.76,2.33,X/X,1.94,1.48,910274,3678149
+2022-11-12,21:00,İskoçya,Premiership,Aberdeen,Dundee United,1,0,1,0,1.58,3.34,3.72,1/1,1.53,1.87,910275,3678145
+2022-11-12,19:00,Avusturya,Bundesliga,Austria Lustenau,Rheindorf Altach,2,0,3,0,2.25,3.05,2.32,1/1,1.48,1.94,909990,3693835
+2022-11-12,19:00,Avusturya,Bundesliga,Hartberg,Rapid Wien,1,1,1,2,4.42,3.64,1.42,X/2,1.39,2.12,909991,3693836
+2022-11-12,19:00,Avusturya,Bundesliga,WSG Tirol,Ried,2,0,2,0,1.7,3.28,3.22,1/1,1.43,2.04,909992,3693837
+2022-11-12,18:00,Danimarka,Süperlig,Silkeborg IF,Lyngby,0,0,0,2,1.45,3.6,4.24,X/2,1.48,1.94,910032,3673960
+2022-11-12,21:30,Hazırlık,Ülkeler,Galler (K),Finlandiya (K),1,0,1,1,2.02,2.72,2.66,1/X,2.01,1.38,914899,3782992
+2022-11-12,14:30,Polonya,Ekstraklasa,Korona Kielce,Widzew Lodz,0,0,0,1,2.67,2.9,1.94,X/2,1.61,1.66,910218,3670700
+2022-11-12,17:00,Polonya,Ekstraklasa,Gornik Zabrze,Miedz Legnica,0,2,0,3,1.44,3.29,4.13,2/2,1.57,1.7,910222,3670702
+2022-11-12,19:30,Polonya,Ekstraklasa,Jagiellonia Bialystok,Lech Poznan,1,1,1,2,3.09,2.99,1.73,X/2,1.56,1.72,910212,3670698
+2022-11-12,22:00,Polonya,Ekstraklasa,Zaglebie Lubin,Rakow Czestochowa,0,2,1,2,5.69,3.84,1.25,2/2,1.44,1.87,910213,3670699
+2022-11-12,20:00,İsviçre,Süper Lig,Sion,St. Gallen,1,5,2,7,2.69,3.18,1.94,2/2,1.37,2.17,910337,3681232
+2022-11-12,22:30,İsviçre,Süper Lig,Grasshoppers,Basel,1,0,1,0,3.23,3.25,1.71,1/1,1.42,2.04,910338,3681231
+2022-11-12,12:00,Rusya,Premier Lig,Ural,Fakel,1,0,2,0,1.72,3.01,3.48,1/1,1.7,1.66,909897,3682713
+2022-11-12,14:00,Rusya,Premier Lig,Krylya Sovetov,Rostov,0,2,1,3,2.21,2.89,2.47,2/2,1.68,1.67,909898,3682707
+2022-11-12,19:30,Rusya,Premier Lig,Lokomotiv Moscow,Spartak Moskova,0,2,1,2,3.77,3.37,1.56,2/2,1.51,1.88,909900,3682709
+2022-11-12,17:00,Çek Cumhuriyeti,Czech Liga,Teplice,Slovan Liberec,1,1,2,1,2.18,2.72,2.43,X/1,1.73,1.54,916964,3683335
+2022-11-12,17:00,Çek Cumhuriyeti,Czech Liga,Jablonec,Mlada Boleslav,1,1,1,2,1.97,3.01,2.51,X/2,1.49,1.81,916965,3683338
+2022-11-12,17:00,Çek Cumhuriyeti,Czech Liga,Banik Ostrava,Bohemians 1905,2,0,4,1,1.82,3.23,2.66,1/1,1.36,2.05,916966,3683339
+2022-11-12,20:00,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Ceske Budejovice,1,0,1,0,1.05,5.8,9.64,1/1,1.18,2.69,916963,3683333
+2022-11-12,18:30,Romanya,1.Lig,Chindia Targoviste,SSC Farul,0,0,1,1,2.89,2.49,2.04,X/X,2.34,1.25,882695,3691079
+2022-11-12,21:30,Romanya,1.Lig,Rapid Bucarest,Universitatea Craiova,1,2,2,2,2.6,2.67,2.09,2/X,1.89,1.44,882689,3691076
+2022-11-12,17:00,Sırbistan,Süper Lig,Mladost Lucani,Kolubara,1,0,2,0,1.7,3.09,3.04,1/1,1.51,1.76,882765,3680083
+2022-11-12,19:00,Sırbistan,Süper Lig,Backa Topola,Radnicki Nis,1,0,2,0,1.39,3.41,4.45,1/1,1.57,1.71,882761,3680076
+2022-11-12,21:00,Sırbistan,Süper Lig,Vojvodina,Radnicki 1923 Kragujevac,0,0,2,1,1.48,3.06,4.3,X/1,1.89,1.43,882760,3680081
+2022-11-12,09:00,Avustralya,A-Lig,Newcastle Jets,Melbourne City,1,1,1,2,4.5,3.81,1.4,X/2,1.36,2.18,909961,3707049
+2022-11-12,11:45,Avustralya,A-Lig,Sydney,Western Sydney Wanderers,0,0,0,1,1.66,3.16,3.55,X/2,1.58,1.79,909962,3707050
+2022-11-12,14:00,Türkiye,3.Lig 2.Grup,Ofspor,Kırıkkale FK ,0,0,0,0,2.16,2.8,2.4,X/X,1.9,1.43,882882,3761889
+2022-11-12,14:00,Türkiye,3.Lig 2.Grup,Darıca Gençlerbirliği,Bulvarspor,0,0,0,0,2.0,2.64,2.8,X/X,2.02,1.38,882884,3761888
+2022-11-12,14:00,Türkiye,3.Lig 2.Grup,Bayrampaşa,Gümüşhanespor,0,0,0,0,2.03,2.77,2.6,X/X,1.95,1.4,882885,3761891
+2022-11-12,14:00,Türkiye,3.Lig 2.Grup,Turgutluspor,Amber Çay Eynesil Bld.,0,0,0,1,1.78,2.87,3.06,X/2,1.87,1.45,882886,3761890
+2022-11-12,14:00,Çin Halk Cumhuriyeti,Süper Lig,Changchun YaTai,Tianjin Teda,2,1,2,3,2.21,2.85,2.31,1/2,1.67,1.59,913717,3706437
+2022-11-12,14:30,Çin Halk Cumhuriyeti,Süper Lig,Guangzhou R&F,Meizhou Hakka,0,0,0,1,4.12,3.43,1.42,X/2,1.57,1.7,913718,3706439
+2022-11-12,14:30,Çin Halk Cumhuriyeti,Süper Lig,Chengdu Rongcheng,Shanghai Shenhua,1,2,3,2,1.65,2.79,3.65,2/1,2.06,1.35,913720,3706333
+2022-11-12,22:00,Brezilya,Serie A,Flamengo,Avai,1,1,1,2,1.05,6.29,12.75,X/2,1.19,2.58,910021,3661545
+2022-11-12,15:00,Azerbaycan,Premier Lig,Zira,Sabail,0,0,1,0,1.9,2.93,2.71,X/1,1.72,1.55,881831,3709393
+2022-11-12,17:30,Azerbaycan,Premier Lig,Neftçi PFK,Qabala,1,0,2,0,1.51,3.07,4.04,1/1,1.76,1.52,881832,3709394
+2022-11-12,12:00,Kazakistan,Kupa Final,Akzhayik,Ordabasy Shymkent,2,1,4,4,3.7,3.06,1.57,1/X,1.62,1.64,898438,3784215
+2022-11-12,18:00,İngiltere,1.Lig,Accrington Stanley,Sheffield Wednesday,0,1,0,1,4.03,3.36,1.44,2/2,1.43,1.9,910039,3684473
+2022-11-12,18:00,İngiltere,1.Lig,Bristol Rovers,Fleetwood Town,0,1,2,2,1.71,2.95,3.18,2/X,1.65,1.61,910040,3684474
+2022-11-12,18:00,İngiltere,1.Lig,Burton Albion,Charlton Athletic,2,2,3,3,2.4,2.87,2.11,X/X,1.59,1.68,910041,3684475
+2022-11-12,18:00,İngiltere,1.Lig,Cambridge United,Bolton Wanderers,0,0,0,0,3.34,3.05,1.63,X/X,1.62,1.65,910042,3684476
+2022-11-12,18:00,İngiltere,1.Lig,Exeter City,Peterborough United,1,1,3,2,2.24,2.95,2.21,X/1,1.46,1.85,910043,3684477
+2022-11-12,18:00,İngiltere,1.Lig,Forest Green Rovers,Wycombe Wanderers,0,2,0,2,3.23,3.23,1.62,2/2,1.44,1.89,910044,3684478
+2022-11-12,18:00,İngiltere,1.Lig,Ipswich Town,Cheltenham Town,1,1,1,1,1.07,4.95,9.43,X/X,1.38,1.99,910045,3684479
+2022-11-12,18:00,İngiltere,1.Lig,Lincoln City,Plymouth Argyle,1,1,1,1,2.26,2.89,2.23,X/X,1.52,1.76,910046,3684480
+2022-11-12,18:00,İngiltere,1.Lig,Milton Keynes Dons,Derby County,1,1,1,3,2.79,2.73,1.95,X/2,1.8,1.5,910047,3684481
+2022-11-12,18:00,İngiltere,1.Lig,Morecambe,Portsmouth,1,0,1,1,4.39,3.3,1.42,1/X,1.52,1.76,910048,3684482
+2022-11-12,18:00,İngiltere,1.Lig,Oxford United,Port Vale,2,0,4,0,1.96,2.79,2.71,1/1,1.76,1.52,910049,3684483
+2022-11-12,18:00,İngiltere,1.Lig,Shrewsbury,Barnsley,0,1,0,1,2.52,2.67,2.15,2/2,1.95,1.41,910050,3684484
+2022-11-12,14:00,Portekiz,2.Lig,Estrela,UD Oliveirense,0,0,1,0,1.98,3.01,2.5,X/1,1.47,1.83,882659,3699771
+2022-11-12,17:00,Portekiz,2.Lig,Farense,CD Feirense,0,0,0,0,1.58,2.93,3.8,X/X,1.9,1.43,916979,3699770
+2022-11-12,21:00,Portekiz,2.Lig,Benfica II,Penafiel,0,0,1,2,2.18,2.79,2.38,X/2,1.67,1.59,916977,3699772
+2022-11-12,21:00,Portekiz,2.Lig,Nacional,Porto II,2,0,4,0,2.93,2.87,1.83,1/1,1.75,1.53,916978,3699778
+2022-11-12,16:00,Almanya,3. Lig,MSV Duisburg,Ingolstadt,0,0,0,1,2.63,2.88,2.11,X/2,1.67,1.68,910124,3687854
+2022-11-12,16:00,Almanya,3. Lig,Dynamo Dresden,FSV Zwickau,0,0,0,0,1.62,3.12,3.76,X/X,1.72,1.65,910125,3687861
+2022-11-12,16:00,Almanya,3. Lig,Elversberg,Freiburg II,2,0,3,0,1.5,3.52,3.92,1/1,1.47,1.96,910126,3687856
+2022-11-12,16:00,Almanya,3. Lig,Hallescher FC,Saarbrücken,0,0,1,2,2.74,2.89,2.03,X/2,1.66,1.7,910127,3687860
+2022-11-12,16:00,Almanya,3. Lig,Meppen,Osnabrück,0,1,0,3,2.66,3.07,1.99,2/2,1.47,1.96,910128,3687859
+2022-11-12,16:00,Almanya,3. Lig,Verl,Wehen Wiesbaden,0,1,1,1,2.78,3.07,1.94,2/X,1.5,1.91,910129,3687862
+2022-11-12,16:30,İtalya,Serie C Grup A,Triestina,Renate,1,0,1,1,2.02,2.66,2.73,1/X,1.85,1.46,882411,3766681
+2022-11-12,16:30,İtalya,Serie C Grup A,Juventus II,Pro Vercelli,1,0,1,0,2.22,2.54,2.54,1/1,1.97,1.39,882412,3766676
+2022-11-12,16:30,İtalya,Serie C Grup A,Pergolettese,Trento AC,1,1,2,1,2.04,2.6,2.75,X/1,1.97,1.39,882413,3766678
+2022-11-12,16:30,İtalya,Serie C Grup A,Arzignano Valchiampo,Mantova,0,1,0,1,1.82,2.72,3.14,2/2,1.86,1.45,882418,3766674
+2022-11-12,16:30,İtalya,Serie C Grup A,AlbinoLeffe,Sangiuliano City,1,0,1,1,2.18,2.7,2.45,1/X,1.87,1.45,882419,3766673
+2022-11-12,16:30,İtalya,Serie C Grup A,Pro Sesto,Padova Calcio,1,0,2,0,3.6,2.88,1.63,1/1,1.86,1.45,882420,3766680
+2022-11-12,19:30,İtalya,Serie C Grup A,FeralpiSalo,Lecco,0,0,0,0,1.86,2.85,2.89,X/X,1.83,1.48,882414,3766675
+2022-11-12,19:30,İtalya,Serie C Grup A,Piacenza,Pordenone Calcio,0,1,0,3,3.62,2.89,1.63,2/2,2.02,1.37,882415,3766679
+2022-11-12,19:30,İtalya,Serie C Grup A,Novara,Pro Patria,1,0,1,0,1.61,3.07,3.43,1/1,1.61,1.65,882416,3766677
+2022-11-12,19:30,İtalya,Serie C Grup A,Virtus Verona,Vicenza,1,1,1,2,3.44,2.86,1.67,X/2,1.88,1.44,882417,3766682
+2022-11-12,17:00,Danimarka,1.Lig,Nykobing,Naestved,0,0,1,1,3.35,3.34,1.57,X/X,1.45,1.86,881960,3674092
+2022-11-12,19:00,Danimarka,1.Lig,Fremad Amager,Vendsyssel FF,1,2,2,3,2.95,3.01,1.76,2/2,1.65,1.62,881958,3674088
+2022-11-12,17:00,Hırvatistan,1.HNL,Lokomotiva Zagreb,Istra 1961,1,0,2,0,1.89,2.76,2.91,1/1,1.79,1.51,916961,3673772
+2022-11-12,19:30,Hırvatistan,1.HNL,Slaven Belupo,Hajduk Split,0,2,2,2,3.93,3.12,1.51,2/X,1.67,1.59,916962,3673771
+2022-11-12,18:00,Kuzey İrlanda,Premiership,Dungannon Swifts,Cliftonville,0,1,0,2,5.05,3.82,1.29,2/2,1.39,1.97,882596,3681714
+2022-11-12,18:00,Kuzey İrlanda,Premiership,Linfield FC,Glenavon FC,0,0,2,1,1.39,3.77,3.97,X/1,1.27,2.27,882601,3681715
+2022-11-12,20:30,Kuzey İrlanda,Premiership,Newry City AFC,Carrick Rangers,1,1,4,1,2.35,3.14,2.02,X/1,1.38,2.0,882599,3681716
+2022-11-12,18:00,Belçika,Challenger Pro Lig,KRC Genk II,Deinze,0,0,0,0,2.28,2.93,2.18,X/X,1.36,2.05,881863,3682523
+2022-11-12,22:00,Belçika,Challenger Pro Lig,Beerschot VA,Excelsior Virton,0,0,3,0,1.18,4.27,6.57,X/1,1.39,1.96,881862,3682521
+2022-11-12,14:00,Rusya,FNL,Veles,Makhachkala,0,0,0,1,2.2,2.79,2.37,X/2,1.89,1.44,882710,3682976
+2022-11-12,16:15,Macaristan,NB I,Puskas FC,Debrecen,1,1,2,1,1.42,3.53,4.04,X/1,1.39,1.96,882353,3694716
+2022-11-12,18:00,Macaristan,NB I,Paksi SE,Ujpest,1,0,3,1,2.07,3.01,2.37,1/1,1.43,1.91,916968,3694719
+2022-11-12,20:15,Macaristan,NB I,Zalaegerszegi TE,Kecskemeti TE,0,0,0,0,1.67,3.11,3.16,X/X,1.48,1.83,916969,3694717
+2022-11-12,17:00,Slovakya,Süper Lig,Zlate Moravce,Dukla Banska Bystrica,0,1,4,4,1.83,2.99,2.8,2/X,1.52,1.76,916980,3676308
+2022-11-12,17:00,Slovakya,Süper Lig,Trencin,Dunajska Streda,0,0,0,4,2.46,2.95,2.04,X/2,1.52,1.76,916981,3676310
+2022-11-12,17:00,Slovakya,Süper Lig,Podbrezova,Liptovsky Mikulas,1,0,1,0,1.43,3.34,4.23,1/1,1.52,1.76,916982,3676311
+2022-11-12,17:00,Slovakya,Süper Lig,Zemplin Michalovce,Zilina,1,1,3,2,2.3,2.88,2.2,X/1,1.51,1.78,916983,3676312
+2022-11-12,17:00,Polonya,1.Lig,Odra Opole,Nieciecza,1,0,1,2,2.96,2.99,1.76,1/2,1.57,1.71,916974,3674281
+2022-11-12,19:30,Polonya,1.Lig,Arka Gdynia,Podbeskidzie Bielsko,2,0,2,2,1.89,2.93,2.72,1/X,1.54,1.74,916972,3674282
+2022-11-12,22:00,Polonya,1.Lig,SKRA Czestochowa,Ruch Chorzow,1,0,1,1,3.76,3.1,1.54,1/X,1.67,1.59,916973,3674278
+2022-11-12,14:00,Belarus,Premier Lig,Dinamo Brest,Slutsk,0,0,0,0,1.61,3.1,3.44,X/X,1.57,1.7,885844,3652258
+2022-11-12,14:00,Belarus,Premier Lig,Neman Grodno,Vitebsk,1,0,1,1,2.28,2.77,2.28,1/X,1.77,1.51,885846,3652256
+2022-11-12,14:00,Belarus,Premier Lig,Slavia Mozyr,Dnepr Mogilev,2,0,5,0,1.18,4.43,6.32,1/1,1.3,2.19,885847,3652252
+2022-11-12,14:00,Belarus,Premier Lig,Energetik-BGU Minsk,Dinamo Minsk,0,0,1,3,2.71,2.98,1.88,X/2,1.56,1.72,885848,3652255
+2022-11-12,14:00,Belarus,Premier Lig,Arsenal Dzyarzhynsk,BATE Borisov,0,1,0,2,6.73,4.09,1.19,2/2,1.5,1.79,885849,3652253
+2022-11-12,14:00,Belarus,Premier Lig,Isloch Minsk,Torpedo Zhodino,1,0,3,0,2.08,3.01,2.35,1/1,1.45,1.85,885850,3652257
+2022-11-12,14:00,Belarus,Premier Lig,FC Minsk,Gomel,0,1,1,1,1.95,3.04,2.52,2/X,1.42,1.92,885852,3652254
+2022-11-12,17:00,Cezayir,1.Lig,USM Khenchela,Biskra,0,0,1,0,1.48,2.79,4.93,X/1,2.42,1.23,908018,3783759
+2022-11-12,17:00,Cezayir,1.Lig,El Bayadh,MC Oran,1,0,1,1,1.55,2.6,4.8,1/X,2.71,1.17,908025,3783758
+2022-11-12,20:00,Cezayir,1.Lig,JS Kabylie,JS Saoura,1,1,1,2,1.69,2.63,3.78,X/2,2.41,1.24,908019,3783762
+2022-11-12,15:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Baniyas SC,Al Wasl Dubai,1,2,1,3,2.34,2.94,2.13,2/2,1.61,1.65,882914,3709765
+2022-11-12,15:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Ajman,Al Ittihad Kalba,0,0,1,0,1.93,3.04,2.58,X/1,1.56,1.72,882918,3709763
+2022-11-12,18:30,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Dibba Al Fujairah,Al Bataeh,0,0,0,1,2.03,2.96,2.46,X/2,1.49,1.82,882915,3709768
+2022-11-12,18:30,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Sharjah,Al Ain,1,0,2,2,2.15,2.84,2.39,1/X,1.57,1.7,882916,3709766
+2022-11-12,18:00,Gürcistan,Erovnuli Liga,Dinamo Batumi,Samgurali,0,1,1,2,1.19,4.07,6.69,2/2,1.5,1.79,882174,3638092
+2022-11-12,18:00,İngiltere,2.Lig,Carlisle United,Walsall,0,0,0,0,1.94,2.72,2.84,X/X,1.93,1.41,910076,3685025
+2022-11-12,18:00,İngiltere,2.Lig,Crawley Town,Barrow,1,0,1,0,2.7,2.83,1.95,1/1,1.7,1.57,910077,3685026
+2022-11-12,18:00,İngiltere,2.Lig,Crewe Alexandra,Colchester,0,0,1,0,1.86,2.83,2.88,X/1,1.77,1.51,910078,3685027
+2022-11-12,18:00,İngiltere,2.Lig,Gillingham,Northampton Town,0,1,0,2,2.73,2.49,2.13,2/2,2.34,1.25,910079,3685028
+2022-11-12,18:00,İngiltere,2.Lig,Grimsby Town,Doncaster Rovers,0,1,1,3,1.7,3.01,3.16,2/2,1.62,1.64,910080,3685029
+2022-11-12,18:00,İngiltere,2.Lig,Harrogate Town,Leyton Orient,0,2,0,2,3.31,2.9,1.7,2/2,1.81,1.49,910081,3685030
+2022-11-12,18:00,İngiltere,2.Lig,Newport County,Stockport County,1,0,1,2,2.79,2.73,1.95,1/2,1.91,1.43,910082,3685031
+2022-11-12,18:00,İngiltere,2.Lig,Rochdale,Mansfield Town,0,0,0,1,2.6,2.84,2.01,X/2,1.69,1.58,910083,3685032
+2022-11-12,18:00,İngiltere,2.Lig,Salford City,AFC Wimbledon,0,0,0,0,1.82,2.85,2.98,X/X,1.76,1.52,910084,3685033
+2022-11-12,18:00,İngiltere,2.Lig,Stevenage,Hartlepool United,0,0,1,0,1.19,4.09,6.86,X/1,1.51,1.77,910085,3685034
+2022-11-12,18:00,İngiltere,2.Lig,Sutton United,Bradford City,0,1,0,2,2.27,2.78,2.28,2/2,1.76,1.51,910086,3685035
+2022-11-12,18:00,İngiltere,2.Lig,Swindon Town,Tranmere Rovers,1,1,1,1,1.91,2.9,2.7,X/X,1.68,1.58,910087,3685036
+2022-11-12,15:40,Birleşik Arap Emirlikleri,1.Lig,Al Urooba,Masafi,0,0,2,2,1.63,3.04,3.4,X/X,1.57,1.7,882922,3769054
+2022-11-12,15:40,Birleşik Arap Emirlikleri,1.Lig,Al Ramms Mirbih,Al Arabi BAE,0,1,0,2,3.1,3.08,1.7,2/2,1.51,1.79,882923,3769055
+2022-11-12,15:45,Birleşik Arap Emirlikleri,1.Lig,Fursan Hispania,Al Thaid,0,1,0,1,3.94,3.42,1.44,2/2,1.38,2.01,882924,3769056
+2022-11-12,16:00,Çek Cumhuriyeti,FNL,Dukla Prag,Opava,0,0,1,1,1.72,3.11,2.98,X/X,1.56,1.72,881903,3683580
+2022-11-12,18:00,İskoçya,Championship,Arbroath,Cove Rangers,1,0,1,1,1.85,2.99,2.77,1/X,1.61,1.66,882745,3680686
+2022-11-12,18:00,İskoçya,Championship,Greenock Morton,Partick Thistle,1,0,2,1,2.0,2.86,2.58,1/1,1.81,1.49,882746,3680689
+2022-11-12,18:00,İskoçya,Championship,Dundee FC,Raith Rovers,0,0,2,0,1.75,2.92,3.11,X/1,1.76,1.51,882747,3680687
+2022-11-12,20:30,İskoçya,Championship,Queens Park,Inverness CT,0,1,2,1,1.83,3.17,2.68,2/1,1.48,1.82,882744,3680690
+2022-11-12,16:30,Avusturya,1.Lig,Blau-Weiss Linz,First Vienna,1,0,3,0,1.22,4.11,5.8,1/1,1.38,2.02,881807,3693628
+2022-11-12,16:30,Avusturya,1.Lig,Grazer AK,Kapfenberger SV,2,0,3,1,1.23,4.11,5.61,1/1,1.31,2.15,881809,3693629
+2022-11-12,15:00,Slovenya,1.SNL,NK Bravo,Radomlje,1,0,1,1,1.66,2.98,3.35,1/X,1.7,1.57,882788,3691258
+2022-11-12,19:30,Slovenya,1.SNL,Domzale,Olimpija Ljubljana,0,0,0,3,2.46,2.93,2.04,X/2,1.57,1.7,916984,3691262
+2022-11-12,15:30,Slovenya,2.SNL,Rogaska,Ilirija,1,0,1,0,1.76,2.89,3.08,1/1,1.61,1.65,882792,3697024
+2022-11-12,15:30,Slovenya,2.SNL,NK Brinje,Krka,0,1,1,3,2.94,2.85,1.83,2/2,1.78,1.51,882793,3697022
+2022-11-12,15:30,Slovenya,2.SNL,Fuzinar,Dob,1,1,2,2,1.98,3.01,2.5,X/X,1.39,1.98,882797,3697019
+2022-11-12,15:30,Slovenya,2.SNL,Bistrica,Jadran Dekani,0,1,1,1,1.87,2.75,2.97,2/X,1.83,1.47,882799,3697018
+2022-11-12,15:00,Slovakya,2.Lig,Povazska Bystrica,Humenne,1,0,2,0,2.16,2.86,2.35,1/1,1.53,1.75,882767,3692861
+2022-11-12,15:00,Slovakya,2.Lig,Puchov,Slavoj Trebisov,0,0,0,1,1.82,3.02,2.82,X/2,1.55,1.72,882770,3692862
+2022-11-12,15:00,Slovakya,2.Lig,Pohronie,KFC Komarno,1,0,2,1,2.31,2.97,2.15,1/1,1.48,1.82,882771,3692859
+2022-11-12,15:00,Slovakya,2.Lig,Tatran Presov,FK Kosice,1,1,2,1,2.32,2.94,2.15,X/1,1.55,1.73,882772,3692860
+2022-11-12,15:00,Polonya,2.Lig,Polkowice,Jastrzebie Zdroj,0,0,4,0,1.85,2.92,2.83,X/1,1.54,1.74,882623,3680334
+2022-11-12,15:00,Polonya,2.Lig,Siarka Tarnobrzeg,Lech Poznan II,0,0,0,1,1.82,3.21,2.66,X/2,1.51,1.78,882624,3680341
+2022-11-12,15:00,Polonya,2.Lig,Hutnik Krakow,Wisla Pulawy,0,1,2,2,2.86,3.23,1.73,2/X,1.38,1.98,882625,3680342
+2022-11-12,15:00,Polonya,2.Lig,Kotwica Kolobrzeg,Slask Wroclaw II,0,0,1,1,1.57,3.02,3.74,X/X,1.74,1.54,882628,3680339
+2022-11-12,16:45,Polonya,2.Lig,Olimpia Elblag,Motor Lublin,1,1,1,1,2.08,2.92,2.41,X/X,1.67,1.6,882627,3680335
+2022-11-12,16:40,Tunus,1.Lig Grup A,CS Sfaxien,Hammam-Sousse,0,0,0,0,1.5,2.8,4.7,X/X,2.45,1.23,906251,3782043
+2022-11-12,16:30,Tunus,1.Lig Grup B,Ben Guerdane,Monastir,1,0,1,0,2.4,2.27,2.62,1/1,2.84,1.14,906241,3782061
+2022-11-12,16:30,Tunus,1.Lig Grup B,Rejiche,Club Africain,0,0,1,1,3.17,2.27,2.08,X/X,2.97,1.12,906244,3782060
+2022-11-12,17:25,Kuveyt,Premier Lig,Al Sahel,Kazma,1,1,3,1,3.88,3.3,1.48,X/1,1.51,1.76,882556,3764712
+2022-11-12,19:45,Kuveyt,Premier Lig,Al Kuwait,Al Salmiyah,1,0,2,1,1.38,3.55,4.33,1/1,1.48,1.82,882557,3764713
+2022-11-12,17:00,Hindistan,Süper Lig,Chennaiyin FC,Mumbai City,2,2,2,6,3.06,3.33,1.63,X/2,1.36,2.04,882367,3776582
+2022-11-12,14:00,Hindistan,I-Lig,Gokulam,Mohammedan,0,0,1,0,2.26,2.81,2.28,X/1,1.6,1.66,912671,3784376
+2022-11-12,14:00,Tayland,1.Lig,Thai Port FC,Nakhon Ratchasima,1,0,2,0,1.24,3.95,5.69,1/1,1.43,1.9,882833,3757483
+2022-11-12,14:30,Tayland,1.Lig,Nong Bua Pitchaya,Muang Thong United,1,0,2,2,2.44,2.85,2.1,1/X,1.62,1.64,916353,3757484
+2022-11-12,15:00,Tayland,1.Lig,Lamphun Warrior,Khonkaen Utd,1,0,1,1,2.03,2.77,2.61,1/X,1.79,1.5,882830,3757480
+2022-11-12,17:00,Kuzey İrlanda,Championship,Ballinamallard United,Ballyclare Comrades,0,1,1,1,1.61,3.17,3.34,2/X,1.38,1.99,882605,3681911
+2022-11-12,17:00,Kuzey İrlanda,Championship,Newington Youth,Institute FC,0,3,1,4,1.96,3.23,2.4,2/2,1.35,2.07,882607,3681915
+2022-11-12,18:00,Kuzey İrlanda,Championship,Loughgall FC,Dundela,0,1,0,1,1.44,3.4,3.99,2/2,1.44,1.87,882602,3681914
+2022-11-12,18:00,Kuzey İrlanda,Championship,Harland & Wolff Welders,Ards FC,1,0,2,5,2.72,3.21,1.8,1/2,1.35,2.06,882603,3681913
+2022-11-12,18:00,Kuzey İrlanda,Championship,Annagh United,Warrenpoint Town,1,0,1,1,2.4,3.04,2.03,1/X,1.43,1.91,882604,3681910
+2022-11-12,18:00,Kuzey İrlanda,Championship,Dergview FC,Knockbreda,0,1,1,1,1.67,3.32,2.98,2/X,1.33,2.11,882606,3681912
+2022-11-12,18:00,İngiltere,Ulusal Lig,Scunthorpe United,Maidstone United,0,0,0,2,2.14,3.02,2.28,X/2,1.42,1.93,882024,3700460
+2022-11-12,18:00,İngiltere,Ulusal Lig,Southend United,Dorking Wanderers,2,0,2,0,1.27,4.03,4.9,1/1,1.26,2.29,882025,3700462
+2022-11-12,18:00,İngiltere,Ulusal Lig,Bromley,Halifax Town,0,0,1,1,1.8,2.85,3.02,X/X,1.65,1.61,882026,3700457
+2022-11-12,18:00,İngiltere,Ulusal Lig,Eastleigh,Notts County,0,0,0,2,4.37,3.5,1.38,X/2,1.42,1.92,882027,3700458
+2022-11-12,18:00,İngiltere,Ulusal Lig,Boreham Wood,Woking,0,1,0,1,3.01,2.87,1.8,2/2,1.81,1.49,882029,3700456
+2022-11-12,18:00,İngiltere,Ulusal Lig,Solihull Moors,Dagenham & Redbridge,0,1,0,3,1.57,3.37,3.3,2/2,1.32,2.12,882030,3700461
+2022-11-12,18:00,İngiltere,Ulusal Lig,Torquay United,Chesterfield,1,1,1,5,4.0,3.62,1.41,X/2,1.29,2.23,882031,3700463
+2022-11-12,18:00,İngiltere,Ulusal Lig,Aldershot Town,Maidenhead United,0,2,1,2,2.02,2.92,2.52,2/2,1.62,1.64,882032,3700454
+2022-11-12,18:00,İngiltere,Ulusal Lig,Wealdstone,Wrexham,0,0,0,0,5.66,4.2,1.22,X/X,1.29,2.21,882033,3700464
+2022-11-12,18:00,İngiltere,Ulusal Lig,Yeovil,Gateshead,1,1,3,1,2.08,2.85,2.47,X/1,1.73,1.55,882034,3700465
+2022-11-12,18:00,İngiltere,Ulusal Lig,Oldham Athletic,Barnet,0,0,0,2,1.99,2.99,2.49,X/2,1.44,1.88,882035,3700459
+2022-11-12,20:20,İngiltere,Ulusal Lig,Altrincham,York City,0,1,2,1,1.98,2.96,2.54,2/1,1.55,1.73,882028,3700455
+2022-11-12,09:30,Çin Halk Cumhuriyeti,1.Lig,Nanjing City,Hebei Kungfu,0,0,0,0,3.3,2.92,1.7,X/X,1.7,1.57,896237,3782617
+2022-11-12,09:30,Çin Halk Cumhuriyeti,1.Lig,Shaanxi Changan,Dingnan United,0,0,0,2,1.38,3.43,4.54,X/2,1.57,1.7,896240,3782618
+2022-11-12,10:00,Çin Halk Cumhuriyeti,1.Lig,Jiangxi Beidamen,Beijing Sport University,0,1,0,1,1.36,3.61,4.52,2/2,1.51,1.77,896239,3782619
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Oberhausen,Wiedenbrück,0,0,1,0,1.94,2.95,2.63,X/1,1.51,1.79,882250,3691898
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Rödinghausen,Mönchengladbach II,0,0,0,1,1.8,3.12,2.78,X/2,1.44,1.89,882251,3691901
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Lippstadt 08,SV 1919 Straelen,1,0,3,1,1.57,3.35,3.3,1/1,1.37,2.03,882253,3691902
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Kaan-Marienborn,FC Bocholt,2,0,3,0,1.87,3.05,2.66,1/1,1.46,1.85,882255,3691899
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Preussen Münster,Wuppertaler SV,0,0,0,1,1.34,3.68,4.51,X/2,1.37,2.02,882257,3691895
+2022-11-12,16:00,Almanya,Bölgesel Lig Batı,Düren Merzenich,Wattenscheid 09,1,0,1,2,1.41,3.61,4.02,1/2,1.38,2.02,882258,3691897
+2022-11-12,16:00,Almanya,Bölgesel Lig Bayern,Illertissen,Unterhaching,3,1,3,4,3.88,3.54,1.44,1/2,1.37,2.02,882216,3691580
+2022-11-12,16:00,Almanya,Bölgesel Lig Bayern,Buchbach,Schweinfurt,0,1,2,2,2.71,3.26,1.78,2/X,1.37,2.02,882219,3691588
+2022-11-12,16:00,Almanya,Bölgesel Lig Bayern,Rain / Lech,Hankofen-Hailing,3,1,5,1,1.76,2.79,3.23,1/1,1.93,1.42,882220,3691587
+2022-11-12,16:00,Almanya,Bölgesel Lig Bayern,Greuther Fürth II,Eichstatt,0,0,3,1,1.79,3.11,2.79,X/1,1.6,1.67,882222,3691584
+2022-11-12,16:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,Stuttgart II,2,0,2,2,1.45,3.63,3.67,1/X,1.38,2.02,882263,3692514
+2022-11-12,16:00,Almanya,Bölgesel Lig Güney Batı,FSV Frankfurt,SGV Freiberg,3,0,5,0,2.12,2.94,2.35,1/1,1.42,1.91,882264,3692507
+2022-11-12,16:00,Almanya,Bölgesel Lig Güney Batı,Lehnerz,Ulm 1846,0,0,0,2,3.53,3.02,1.61,X/2,1.83,1.48,882265,3692506
+2022-11-12,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Viktoria Berlin,Luckenwalde,0,0,0,0,2.46,2.98,2.02,X/X,1.46,1.84,882241,3692179
+2022-11-12,15:00,Almanya,Bölgesel Lig Kuzey Doğu,VfB Germania Halberstadt,Rot-Weiss Erfurt,1,0,1,1,4.84,3.95,1.29,1/X,1.35,2.07,882244,3692175
+2022-11-12,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Greifswalder SV,Chemie Leipzig,0,1,2,2,2.16,2.85,2.35,2/X,1.51,1.78,882245,3692177
+2022-11-12,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Lokomotive Leipzig,Meuselwitz,0,0,0,1,1.26,4.01,5.09,X/2,1.37,2.02,882249,3692181
+2022-11-12,22:00,Guatemala,Ulusal Lig Apertura,Santa Lucia,Xelaju MC,1,1,1,4,1.81,2.72,3.15,X/2,1.95,1.4,882315,3680588
+2022-11-12,19:00,İsviçre,1.Lig Promotion,Etoile Carouge,Chiasso,1,1,3,1,1.87,3.18,2.58,X/1,1.39,1.98,882806,3756260
+2022-11-12,18:00,İskoçya,1.Lig,Airdrieonians,Peterhead,0,1,1,1,1.17,4.35,6.54,2/X,1.37,2.02,882749,3680866
+2022-11-12,18:00,İskoçya,1.Lig,Alloa Athletic,Queen Of The South,1,1,5,1,2.21,2.94,2.26,X/1,1.61,1.65,882750,3680867
+2022-11-12,18:00,İskoçya,1.Lig,Dunfermline Athletic,Clyde,0,2,2,2,1.15,4.33,7.15,2/X,1.4,1.95,882751,3680868
+2022-11-12,18:00,İskoçya,1.Lig,Falkirk,Edinburgh City,0,0,2,0,1.61,3.27,3.24,X/1,1.44,1.89,882752,3680869
+2022-11-12,18:00,İskoçya,1.Lig,Kelty Hearts,Montrose,0,1,1,3,2.27,2.91,2.21,2/2,1.64,1.62,882753,3680870
+2022-11-12,18:00,İskoçya,2.Lig,East Fife,Albion Rovers,1,2,2,3,1.9,2.91,2.72,2/2,1.6,1.66,882754,3681041
+2022-11-12,18:00,İskoçya,2.Lig,Stirling Albion,Annan Athletic,0,0,0,2,1.34,3.68,4.6,X/2,1.39,1.97,882755,3681044
+2022-11-12,18:00,İskoçya,2.Lig,Elgin City,Dumbarton,0,1,0,4,2.17,2.94,2.28,2/2,1.49,1.8,882756,3681042
+2022-11-12,18:00,İskoçya,2.Lig,Stranraer,Stenhousemuir,2,1,3,2,2.3,3.21,2.04,1/1,1.31,2.18,882757,3681045
+2022-11-12,18:00,İskoçya,2.Lig,Forfar Athletic,Bonnyrigg Rose Athletic,0,0,1,1,1.83,3.01,2.78,X/X,1.57,1.7,882758,3681043
+2022-11-12,14:00,Letonya,Virsliga,FK Tukums 2000,Spartaks Jurmala,0,1,1,2,2.46,2.73,2.15,2/2,1.74,1.54,882566,3651197
+2022-11-12,14:00,Letonya,Virsliga,BFC Daugavpils,Auda,0,0,0,1,3.1,3.19,1.66,X/2,1.44,1.89,882568,3651198
+2022-11-12,14:00,Letonya,Virsliga,Riga FC,Rigas Skola,0,0,0,1,1.51,3.19,3.88,X/2,1.63,1.64,882569,3651199
+2022-11-12,19:30,Danimarka,2.Lig,B93 Kopenhag,Skive IK,1,0,3,1,1.5,3.39,3.63,1/1,1.38,2.02,881972,3752842
+2022-11-12,15:00,Estonya,Premium Lig,FC Flora Tallinn,FC Levadia,1,1,2,1,1.73,3.12,2.94,X/1,1.49,1.8,882110,3650403
+2022-11-12,15:00,Estonya,Premium Lig,JK Tammeka Tartu,Paide Linnameeskond,0,1,1,1,4.9,4.14,1.26,2/X,1.25,2.36,882111,3650404
+2022-11-12,15:00,Estonya,Premium Lig,Trans Narva,FC Kuressaare,1,0,2,2,1.81,3.11,2.76,1/X,1.42,1.93,882112,3650400
+2022-11-12,15:00,Estonya,Premium Lig,Tallinna Kalev,Nomme JK Kalju,0,2,0,3,5.03,4.24,1.25,2/2,1.21,2.49,882113,3650402
+2022-11-12,15:00,Bosna-Hersek,Premier Lig,Velez Mostar,Siroki Brijeg,3,0,4,4,1.77,2.71,3.29,1/X,2.12,1.32,881867,3681606
+2022-11-12,14:00,İran,Azadegan Ligi,Khalij Fars,Esteghlal Khuzestan,0,0,1,0,8.74,3.61,1.19,X/1,2.02,1.38,904155,3783106
+2022-11-12,14:00,İran,Azadegan Ligi,Chooka Talesh FC,Van Pars Isfahan,1,1,1,2,3.23,2.47,1.92,X/2,2.46,1.22,904156,3783104
+2022-11-12,14:00,İran,Azadegan Ligi,Shahrdari Hamedan,Shahrdari Astara,0,0,0,0,1.48,2.59,5.77,X/X,2.7,1.17,904158,3783105
+2022-11-12,14:00,İran,Azadegan Ligi,Khooshe Talaee Saveh,Mes Shahr-e Babak FC,0,0,0,0,2.19,2.25,2.97,X/X,2.78,1.16,904159,3783102
+2022-11-12,14:00,İran,Azadegan Ligi,Esteghlal Mollasani,Pars Jonoubi Jam,0,0,0,0,1.87,2.26,3.86,X/X,2.41,1.24,904160,3783107
+2022-11-12,14:00,İran,Azadegan Ligi,D. Babol,Fajr Sepasi,2,0,3,0,3.84,2.27,1.86,1/1,2.66,1.18,904161,3783103
+2022-11-12,14:03,İran,Azadegan Ligi,Arman Gohar,Kheybar Khorramabad,0,0,1,1,3.63,2.05,2.11,X/X,2.4,1.24,904157,3783100
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Telford United,Hereford FC,0,1,0,1,2.48,2.82,2.08,2/2,1.7,1.57,882036,3701013
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Kings Lynn Town,Kidderminster Harriers,1,0,3,0,1.58,3.19,3.43,1/1,1.6,1.67,882037,3701022
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Darlington 1883,AFC Fylde,1,1,1,2,2.33,2.93,2.15,X/2,1.57,1.69,882038,3701020
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Chester,Leamington,0,0,1,1,1.64,3.15,3.21,X/X,1.61,1.66,882039,3701018
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Scarborough Athletic,1,1,2,3,2.01,3.01,2.47,X/2,1.51,1.78,882040,3701021
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Farsley AFC,2,0,4,0,1.63,3.21,3.19,1/1,1.52,1.76,882041,3701024
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Peterborough Sports,Spennymoor Town,0,1,1,1,2.08,3.0,2.37,2/X,1.55,1.73,882042,3701023
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Chorley,Kettering Town,0,0,2,0,1.19,4.2,6.46,X/1,1.44,1.88,882043,3701019
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Boston United,Blyth Spartans,1,0,3,0,1.76,2.94,3.03,1/1,1.71,1.56,882044,3701015
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Buxton,Banbury United,0,2,0,4,2.45,2.91,2.07,2/2,1.64,1.62,882045,3701017
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Bradford Park Avenue,0,0,0,0,1.36,3.48,4.67,X/X,1.57,1.7,882046,3701014
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Curzon Ashton,0,0,1,0,1.41,3.26,4.49,X/1,1.77,1.51,882047,3701016
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Concord Rangers,Welling United,1,1,1,1,2.75,3.03,1.84,X/X,1.51,1.78,882048,3701567
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Farnborough,Dartford,2,0,3,1,2.33,2.72,2.27,1/1,1.82,1.48,882049,3701571
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Chelmsford City,Hampton & Richmond,0,1,0,2,1.72,3.04,3.04,2/2,1.62,1.64,882051,3701566
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Taunton Town,Cheshunt,1,0,1,0,1.48,3.17,4.06,1/1,1.57,1.7,882052,3701575
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Oxford City,Hemel Hempstead Town,1,1,2,2,1.76,3.26,2.77,X/X,1.38,2.0,882053,3701574
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Weymouth,Braintree Town,0,0,1,0,2.02,2.92,2.5,X/1,1.51,1.77,882054,3701576
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Havant & Waterlooville,Dulwich Hamlet,3,1,5,1,1.67,3.18,3.09,1/1,1.45,1.86,882055,3701572
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Dover Athletic,Chippenham Town,0,1,1,1,1.88,2.94,2.74,2/X,1.69,1.58,882056,3701568
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,St. Albans City,1,0,1,0,2.05,2.99,2.41,1/1,1.49,1.81,882057,3701569
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Ebbsfleet United,Tonbridge Angels,0,1,1,2,1.16,4.35,6.88,2/2,1.41,1.95,882058,3701570
+2022-11-12,18:00,İngiltere,Ulusal Lig N / S Güney,Hungerford Town,Slough Town,1,1,2,1,1.99,3.04,2.47,X/1,1.55,1.72,882059,3701573
+2022-11-12,16:00,Danimarka,3.Lig,SfB-Oure,Lyseng,1,0,1,0,2.3,3.24,2.02,1/1,1.37,2.02,881967,3756054
+2022-11-12,16:00,Malta,Premier Lig Açılış,Birkirkara,Gzira United,1,1,1,1,2.12,2.9,2.38,X/X,1.66,1.61,882588,3762725
+2022-11-12,18:30,Malta,Premier Lig Açılış,Santa Lucia,Valletta,0,1,0,2,3.9,3.1,1.52,2/2,1.58,1.68,882584,3762728
+2022-11-12,16:30,Güney Afrika,1.Lig,Black Leopards FC,Ajax Cape Town,0,0,0,1,2.04,2.59,2.78,X/2,2.1,1.33,919633,3766265
+2022-11-12,16:00,Litvanya,1.Lig,Be1 NFA,Marijampole City,1,0,1,1,1.18,4.39,6.36,1/X,1.28,2.25,882571,3676047
+2022-11-12,16:00,Litvanya,1.Lig,Garliava,Nevezis,1,0,1,1,4.28,3.47,1.4,1/X,1.49,1.81,882572,3676046
+2022-11-12,16:00,Litvanya,1.Lig,Minija,FK Banga II,0,0,1,0,1.38,3.75,4.11,X/1,1.36,2.04,882575,3676050
+2022-11-12,23:00,Kosta Rika,Liga De Ascenso Apertura Çeyrek Final,Aserri,ADR Jicaral,0,1,0,2,2.0,2.96,2.51,2/2,1.44,1.89,914891,3785353
+2022-11-12,16:30,Tunus,2.Lig Grup A,AS Mohammedia,Kairouan,1,2,1,3,2.49,2.46,2.34,2/2,2.08,1.35,919636,3786307
+2022-11-12,13:30,Tayland,2.Lig,Phrae United,Suphanburi,2,0,3,0,1.99,3.0,2.5,1/1,1.54,1.73,882823,3757689
+2022-11-12,14:00,Tayland,2.Lig,Rayong FC,Nakhon Si Thammarat,0,0,1,0,2.93,2.98,1.78,X/1,1.54,1.73,882819,3757690
+2022-11-12,14:30,Tayland,2.Lig,Uthai Thani,Chiangmai United,0,1,1,2,1.89,2.92,2.74,2/2,1.54,1.73,882821,3757691
+2022-11-12,15:00,Tayland,2.Lig,Krabi,Ayutthaya United,0,1,2,1,4.65,3.57,1.35,2/1,1.48,1.83,882820,3757692
+2022-11-12,07:00,Japonya,J3 Lig,Yokohama SCC,Gainare Tottori,0,1,0,4,2.41,3.05,2.02,2/2,1.46,1.84,882541,3642240
+2022-11-12,09:00,Japonya,J3 Lig,Ehime FC,Azul Claro Numazu,0,1,1,1,1.51,3.1,3.94,2/X,1.8,1.49,882536,3642241
+2022-11-12,17:00,İngiltere,Non League Premier Kuzey,Hyde United,Matlock Town,0,1,0,1,1.7,3.08,3.08,2/2,1.63,1.63,882094,3707842
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,South Shields,Belper Town,0,0,2,1,1.12,4.61,8.03,X/1,1.38,2.01,882093,3707846
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Atherton Collieries,Bamber Bridge,0,1,0,3,1.78,3.04,2.87,2/2,1.63,1.63,882095,3707839
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Nantwich Town,Morpeth Town,1,0,3,0,2.72,3.17,1.8,1/1,1.51,1.77,882096,3707844
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,United of Manchester,Rylands,0,0,2,2,1.7,3.07,3.11,X/X,1.44,1.89,882098,3707840
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Warrington Town,Marske United,0,1,0,1,1.4,3.67,3.97,2/2,1.37,2.03,882099,3707848
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Radcliffe Borough,Guiseley,2,1,4,2,2.02,2.86,2.54,1/1,1.58,1.68,882100,3707845
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Whitby Town,Lancaster City,1,1,1,2,2.02,2.81,2.58,X/2,1.86,1.45,882101,3707849
+2022-11-12,18:00,İngiltere,Non League Premier Kuzey,Marine,Liversedge,0,0,5,0,1.37,3.44,4.69,X/1,1.58,1.69,882103,3707843
+2022-11-12,18:01,İngiltere,Non League Premier Kuzey,Stafford Rangers,Stalybridge Celtic,0,2,0,3,1.48,3.27,3.94,2/2,1.63,1.63,882097,3707847
+2022-11-12,18:05,İngiltere,Non League Premier Kuzey,Gainsborough Trinity,Ashton United,2,0,2,0,1.64,3.04,3.34,1/1,1.63,1.63,882102,3707841
+2022-11-12,18:00,İngiltere,Non League Premier Güney,Swindon Supermarine,Yate Town,0,0,2,0,1.41,3.55,4.05,X/1,1.36,2.05,882071,3708772
+2022-11-12,18:00,İngiltere,Non League Premier Güney,Gosport Borough,Bracknell Town,0,1,0,4,2.52,3.37,1.83,2/2,1.35,2.06,882072,3708763
+2022-11-12,18:00,İngiltere,Non League Premier Güney,Salisbury,Chesham United,1,1,1,2,2.84,3.21,1.75,X/2,1.47,1.83,882074,3708771
+2022-11-12,18:00,İngiltere,Non League Premier Güney,Metropolitan Police,Truro City,0,2,1,2,3.75,3.59,1.44,2/2,1.37,2.02,882075,3708768
+2022-11-12,18:00,İngiltere,Non League Premier Güney,Hendon,Dorchester Town,0,0,0,0,1.93,3.44,2.34,X/X,1.36,2.05,882077,3708766
+2022-11-12,18:00,İngiltere,Non League Premier Güney,North Leigh,Beaconsfield SYCOB,0,0,0,2,3.11,3.11,1.68,X/2,1.42,1.93,882079,3708769
+2022-11-12,18:05,İngiltere,Non League Premier Güney,Tiverton Town,Hartley Wintney,0,0,1,0,1.81,3.39,2.58,X/1,1.36,2.04,882078,3708773
+2022-11-12,17:00,İngiltere,Non League Premier Güney Merkez,Hitchin Town,Alvechurch,2,1,2,1,2.79,3.11,1.8,1/1,1.63,1.63,882063,3708305
+2022-11-12,18:00,İngiltere,Non League Premier Güney Merkez,Kings Langley,Hednesford Town,1,0,2,1,2.42,3.14,1.98,1/1,1.41,1.93,882062,3708306
+2022-11-12,18:00,İngiltere,Non League Premier Güney Merkez,Nuneaton Town,Ilkeston Town,0,0,2,0,1.82,3.08,2.76,X/1,1.38,2.0,882067,3708308
+2022-11-12,18:00,İngiltere,Non League Premier Güney Merkez,Leiston,Tamworth,1,1,2,1,2.03,3.21,2.31,X/1,1.36,2.05,882068,3708307
+2022-11-12,18:00,İngiltere,Non League Premier Güney Merkez,Basford United,Needham Market,1,1,2,1,2.09,3.17,2.25,X/1,1.46,1.84,882069,3708302
+2022-11-12,18:00,İngiltere,Non League Premier Güney Merkez,Rushall Olympic,Stourbridge,0,0,2,0,1.7,3.22,2.95,X/1,1.36,2.05,882070,3708311
+2022-11-12,14:00,Portekiz,3.Lig Grup A,Varzim,Vilaverdense,0,1,2,2,2.15,2.74,2.46,2/X,1.89,1.44,882670,3777420
+2022-11-12,18:00,Portekiz,3.Lig Grup A,Sao Joao Ver,Canelas 2010,0,1,1,1,1.34,3.31,5.26,2/X,1.77,1.51,882667,3777421
+2022-11-12,18:00,Portekiz,3.Lig Grup A,Montalegre,Paredes,0,0,0,0,1.94,2.77,2.78,X/X,1.83,1.47,882671,3777422
+2022-11-12,18:00,Portekiz,3.Lig Grup A,Vitoria Guimaraes II,Anadia,0,1,0,2,1.79,2.84,3.07,2/2,1.76,1.51,882672,3777425
+2022-11-12,18:00,Portekiz,3.Lig Grup B,Fontinhas,Uniao De Leiria,0,0,1,1,2.41,2.85,2.12,X/X,1.77,1.51,882673,3777557
+2022-11-12,18:00,Portekiz,3.Lig Grup B,Oliveira Hospital,Sporting CP II,1,1,3,2,3.72,2.99,1.57,X/1,1.78,1.51,882674,3777556
+2022-11-12,15:45,Galler,Welsh Kupası 3.Tur,Connahs Quay,Colwyn Bay,2,0,4,0,1.35,3.63,4.49,1/1,1.41,1.95,889259,3784057
+2022-11-12,17:00,Galler,Welsh Kupası 3.Tur,Aberystwyth Town,Newtown,1,1,1,3,2.47,3.02,1.99,X/2,1.41,1.93,889267,3784065
+2022-11-12,17:00,Galler,Welsh Kupası 3.Tur,Bala Town,Flint Town United,1,0,2,0,1.29,3.8,5.06,1/1,1.39,1.96,889269,3784067
+2022-11-12,00:00,Şili,Primera B Yükselme Play Off 1.Tur,Union San Felipe,Puerto Montt,0,0,0,1,2.06,2.65,2.68,X/2,2.02,1.37,914889,3785376
+2022-11-12,02:30,Şili,Primera B Yükselme Play Off 1.Tur,Copiapo,Universidad Concepcion,2,0,5,1,1.78,2.79,3.17,1/1,1.8,1.49,914888,3785377
