@@ -1,0 +1,445 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2022-08-13,19:15,Türkiye,Süper Lig,Kayserispor,İstanbulspor,1,0,1,0,1.55,3.52,3.85,1/1,1.42,2.1,788755,3689377
+2022-08-13,21:45,Türkiye,Süper Lig,Galatasaray,Giresunspor,0,0,0,1,1.33,3.77,5.78,X/2,1.65,1.75,788793,3689371
+2022-08-13,21:45,Türkiye,Süper Lig,Adana Demirspor,Sivasspor,1,0,3,0,1.71,3.22,3.37,1/1,1.62,1.78,789093,3689374
+2022-08-13,17:00,Türkiye,TFF 1. Lig,Manisa FK,Boluspor,0,0,0,1,1.91,2.98,2.65,X/2,1.63,1.66,789631,3689787
+2022-08-13,21:45,Türkiye,TFF 1. Lig,Eyüpspor,Denizlispor,0,0,1,0,1.17,4.33,7.29,X/1,1.49,1.85,789619,3689785
+2022-08-13,21:45,Türkiye,TFF 1. Lig,Gençlerbirliği,Altınordu,3,3,3,3,1.89,3.03,2.74,X/X,1.57,1.72,789718,3689782
+2022-08-13,14:30,İngiltere,Premier Lig,Aston Villa,Everton,1,0,2,1,1.58,3.17,4.18,1/1,1.85,1.57,787851,3675596
+2022-08-13,17:00,İngiltere,Premier Lig,Southampton,Leeds United,0,0,2,2,2.15,3.12,2.47,X/X,1.43,2.08,787730,3675603
+2022-08-13,17:00,İngiltere,Premier Lig,Arsenal,Leicester City,2,0,4,2,1.37,3.9,4.94,1/1,1.46,2.02,787806,3675595
+2022-08-13,17:00,İngiltere,Premier Lig,Brighton & Hove Albion,Newcastle United,0,0,0,0,2.12,2.87,2.7,X/X,1.86,1.56,787823,3675598
+2022-08-13,17:00,İngiltere,Premier Lig,Wolverhampton,Fulham,0,0,0,0,1.94,2.99,2.92,X/X,1.69,1.7,787939,3675604
+2022-08-13,19:31,İngiltere,Premier Lig,Brentford,Manchester United,4,0,4,0,3.84,3.45,1.56,1/1,1.47,1.99,787829,3675597
+2022-08-13,18:00,İspanya,LaLiga,Celta Vigo,Espanyol,1,0,2,2,1.56,3.15,4.31,1/X,1.9,1.52,787602,3686366
+2022-08-13,20:00,İspanya,LaLiga,Valladolid,Villarreal,0,0,0,3,2.98,2.96,1.93,X/2,1.81,1.6,787986,3686371
+2022-08-13,22:00,İspanya,LaLiga,Barcelona,Rayo Vallecano,0,0,0,0,1.08,5.83,10.95,X/X,1.31,2.4,787691,3686364
+2022-08-13,19:30,İtalya,Serie A,Milan,Udinese,2,2,4,2,1.3,4.07,5.75,X/1,1.5,1.96,787846,3686768
+2022-08-13,19:30,İtalya,Serie A,Sampdoria,Atalanta,0,1,0,2,4.52,3.66,1.43,2/2,1.44,2.05,788092,3686771
+2022-08-13,21:45,İtalya,Serie A,Monza,Torino,0,1,1,2,2.23,2.84,2.55,2/2,1.84,1.57,787611,3686769
+2022-08-13,21:45,İtalya,Serie A,Lecce,Inter,0,1,1,2,6.85,4.73,1.2,2/2,1.34,2.33,787844,3686767
+2022-08-13,18:00,Fransa,Ligue 1,Monaco,Rennes,0,0,1,1,1.87,3.19,2.91,X/X,1.51,1.92,789051,3676353
+2022-08-13,16:30,Almanya,Bundesliga,Hertha Berlin,Eintracht Frankfurt,1,0,1,1,2.55,3.14,2.08,1/X,1.48,1.98,787607,3676745
+2022-08-13,16:30,Almanya,Bundesliga,Bayer Leverkusen,Augsburg,1,1,1,2,1.15,5.26,7.56,X/2,1.24,2.7,787824,3676740
+2022-08-13,16:30,Almanya,Bundesliga,Hoffenheim,Bochum,2,2,3,2,1.4,3.93,4.49,X/1,1.32,2.39,787839,3676744
+2022-08-13,16:30,Almanya,Bundesliga,RB Leipzig,Köln,1,1,2,2,1.28,4.36,5.51,X/X,1.32,2.39,787883,3676741
+2022-08-13,16:30,Almanya,Bundesliga,Werder Bremen,Stuttgart,1,1,2,2,2.02,3.16,2.63,X/X,1.44,2.05,787891,3676747
+2022-08-13,19:30,Almanya,Bundesliga,Schalke 04,Mönchengladbach,1,0,2,2,2.77,3.29,1.9,1/X,1.39,2.18,787762,3676746
+2022-08-13,19:45,Hollanda,Eredivisie,Go Ahead Eagles,PSV Eindhoven,1,3,2,5,5.25,4.11,1.32,2/2,1.36,2.23,787693,3675238
+2022-08-13,21:00,Hollanda,Eredivisie,Emmen,RKC Waalwijk,0,0,1,1,1.68,3.17,3.56,X/X,1.66,1.73,787563,3675239
+2022-08-13,21:00,Hollanda,Eredivisie,Utrecht,Cambuur,0,0,0,0,1.37,4.06,4.68,X/X,1.33,2.34,788110,3675240
+2022-08-13,22:00,Hollanda,Eredivisie,Feyenoord,Heerenveen,0,0,0,0,1.21,4.79,6.43,X/X,1.27,2.55,788033,3675241
+2022-08-13,20:00,Portekiz,Premier Lig,Casa Pia,Benfica,0,0,0,1,8.99,4.79,1.15,X/2,1.5,1.96,788820,3699357
+2022-08-13,22:30,Portekiz,Premier Lig,Sporting CP,Rio Ave,1,0,3,0,1.09,5.6,11.15,1/1,1.41,2.14,788898,3699359
+2022-08-13,17:00,Belçika,Pro Lig,Westerlo,Standard Liege,1,0,4,2,1.68,3.15,3.59,1/1,1.64,1.76,787805,3682169
+2022-08-13,19:15,Belçika,Pro Lig,Cercle Brugge,Mechelen,0,0,0,0,1.93,3.06,2.88,X/X,1.58,1.82,787677,3682170
+2022-08-13,19:15,Belçika,Pro Lig,RFC Seraing,Sporting Charleroi,0,0,0,1,3.75,3.3,1.61,X/2,1.58,1.82,788036,3682171
+2022-08-13,21:45,Belçika,Pro Lig,Union Saint-Gilloise,Kortrijk,1,0,2,1,1.18,4.63,7.81,1/1,1.48,1.98,788071,3682172
+2022-08-13,14:30,İngiltere,Championship,Cardiff City,Birmingham,1,0,1,0,1.96,2.87,3.03,1/1,2.0,1.47,787996,3683743
+2022-08-13,17:00,İngiltere,Championship,Rotherham United,Reading,4,0,4,0,1.82,3.02,3.21,1/1,1.83,1.58,787660,3683749
+2022-08-13,17:00,İngiltere,Championship,Sunderland,Queens Park Rangers,2,0,2,2,1.89,3.02,3.03,1/X,1.79,1.61,787752,3683750
+2022-08-13,17:00,İngiltere,Championship,Blackpool,Swansea City,0,0,0,1,2.19,2.94,2.55,X/2,1.8,1.6,787813,3683742
+2022-08-13,17:00,İngiltere,Championship,Wigan Athletic,Bristol City,0,1,1,1,1.95,2.97,2.92,2/X,1.74,1.66,787898,3683752
+2022-08-13,17:00,İngiltere,Championship,Hull City,Norwich City,1,0,2,1,3.08,3.03,1.87,1/1,1.82,1.58,787978,3683745
+2022-08-13,17:00,İngiltere,Championship,Huddersfield Town,Stoke City,1,0,3,1,2.65,2.77,2.22,1/1,1.99,1.47,787990,3683744
+2022-08-13,17:00,İngiltere,Championship,Luton Town,Preston North End,0,1,0,1,2.05,2.79,2.92,2/2,2.03,1.46,788003,3683746
+2022-08-13,17:00,İngiltere,Championship,Millwall,Coventry,1,2,3,2,2.15,2.81,2.69,2/1,2.1,1.42,788008,3683748
+2022-08-13,18:00,İspanya,2.Lig,Eibar,Tenerife,0,0,2,1,1.89,2.53,3.31,X/1,2.32,1.28,787724,3752914
+2022-08-13,20:00,İspanya,2.Lig,Mirandes,Sporting Gijon,1,1,1,1,2.54,2.79,2.11,X/X,1.83,1.51,787774,3752915
+2022-08-13,22:00,İspanya,2.Lig,Leganes,Deportivo Alaves,0,1,1,2,2.14,2.59,2.7,2/2,2.24,1.31,787757,3752916
+2022-08-13,21:45,İtalya,Serie B,Cittadella,Pisa,1,1,4,3,1.87,2.63,3.24,X/1,2.12,1.35,796475,3754169
+2022-08-13,21:45,İtalya,Serie B,Como,Cagliari,1,0,1,1,2.47,2.76,2.19,1/X,1.72,1.57,796491,3754170
+2022-08-13,21:45,İtalya,Serie B,Palermo,Perugia,1,0,2,0,2.08,2.71,2.66,1/1,1.89,1.46,796493,3754171
+2022-08-13,16:00,Fransa,Ligue 2,Guingamp,Paris FC,0,0,0,0,2.23,2.85,2.56,X/X,1.83,1.58,787783,3677739
+2022-08-13,20:00,Fransa,Ligue 2,Le Havre,Pau,1,0,1,1,1.79,2.95,3.42,1/X,1.98,1.49,787613,3677738
+2022-08-13,20:00,Fransa,Ligue 2,Sochaux,Amiens SC,0,0,0,1,1.68,2.97,3.85,X/2,1.96,1.5,787697,3677734
+2022-08-13,20:00,Fransa,Ligue 2,Nimes,Rodez,0,0,1,0,2.21,2.66,2.76,X/1,2.24,1.36,787767,3677737
+2022-08-13,20:00,Fransa,Ligue 2,Metz,Valenciennes,1,0,2,0,1.7,2.98,3.74,1/1,2.02,1.46,787809,3677732
+2022-08-13,20:00,Fransa,Ligue 2,Annecy,Stade Lavallois,0,1,0,1,2.45,2.67,2.46,2/2,2.23,1.37,787849,3677733
+2022-08-13,20:00,Fransa,Ligue 2,Dijon,Caen,0,0,2,2,2.23,2.76,2.64,X/X,2.0,1.47,787897,3677736
+2022-08-13,20:00,Fransa,Ligue 2,Bastia,Grenoble,2,0,3,0,1.97,2.66,3.27,1/1,2.43,1.3,788006,3677735
+2022-08-13,20:00,Fransa,Ligue 2,Bordeaux,Niort,0,0,1,0,1.9,2.95,3.09,X/1,1.87,1.55,807102,3698181
+2022-08-13,14:00,Almanya,2. Bundesliga,Holstein Kiel,Braunschweig,1,0,3,0,1.9,3.18,2.86,1/1,1.46,2.02,787736,3677067
+2022-08-13,14:00,Almanya,2. Bundesliga,Arminia Bielefeld,Hamburg,0,1,0,2,2.86,3.31,1.85,2/2,1.44,2.06,787825,3677063
+2022-08-13,14:00,Almanya,2. Bundesliga,Karlsruher SC,Sandhausen,1,1,3,2,2.18,3.01,2.49,X/1,1.61,1.79,788088,3677070
+2022-08-13,21:30,Almanya,2. Bundesliga,Darmstadt 98,Hansa Rostock,2,0,4,0,1.42,3.74,4.54,1/1,1.46,2.03,788048,3677064
+2022-08-13,17:00,İskoçya,Premiership,Livingston,Hibernian,1,0,2,1,2.86,2.75,2.09,1/1,2.08,1.43,787881,3678070
+2022-08-13,17:00,İskoçya,Premiership,Rangers,St. Johnstone,1,0,4,0,1.05,6.51,16.8,1/1,1.42,2.09,788013,3678071
+2022-08-13,17:00,İskoçya,Premiership,Aberdeen,Motherwell,1,1,2,3,1.52,3.2,4.52,X/2,1.9,1.53,788041,3678067
+2022-08-13,17:00,İskoçya,Premiership,St. Mirren,Ross County,0,0,1,0,2.13,2.79,2.76,X/1,1.92,1.52,788086,3678072
+2022-08-13,18:00,Avusturya,Bundesliga,Austria Wien,WSG Tirol,1,0,2,1,1.58,3.65,3.53,1/1,1.38,2.19,787705,3693760
+2022-08-13,18:00,Avusturya,Bundesliga,Austria Klagenfurt,Ried,0,0,1,0,1.84,3.12,3.06,X/1,1.61,1.79,787756,3693761
+2022-08-13,20:30,Avusturya,Bundesliga,Sturm Graz,Rheindorf Altach,1,0,4,0,1.34,3.98,5.26,1/1,1.44,2.05,787588,3693762
+2022-08-13,18:30,İsveç,Allsvenskan,Helsingborgs IF,IK Sirius,0,0,0,0,2.15,2.98,2.55,X/X,1.72,1.67,787621,3638842
+2022-08-13,16:00,Polonya,Ekstraklasa,Cracovia Krakow,Piast Gliwice,0,0,0,1,1.96,2.66,2.95,X/2,1.95,1.42,787676,3670590
+2022-08-13,18:30,Polonya,Ekstraklasa,Gornik Zabrze,Stal Mielec,1,2,1,3,1.47,3.43,3.93,2/2,1.45,1.9,787707,3670594
+2022-08-13,21:00,Polonya,Ekstraklasa,Pogon Szczecin,Wisla Plock,1,0,2,2,1.7,3.14,3.12,1/X,1.46,1.88,787599,3670595
+2022-08-13,17:00,Finlandiya,Veikkausliiga,Ilves Tampere,Honka,0,1,0,4,4.03,3.28,1.57,2/2,1.72,1.67,787856,3650052
+2022-08-13,17:00,Finlandiya,Veikkausliiga,Inter Turku,VPS,1,1,1,1,1.82,3.04,3.18,X/X,1.81,1.59,787935,3650051
+2022-08-13,19:00,İsviçre,Süper Lig,Sion,Grasshoppers,1,0,2,2,1.73,3.26,3.28,1/X,1.44,2.06,787954,3681176
+2022-08-13,21:30,İsviçre,Süper Lig,St. Gallen,Luzern,1,0,4,1,1.97,3.36,2.59,1/1,1.25,2.62,788871,3681178
+2022-08-13,15:00,Rusya,Premier Lig,Lokomotiv Moscow,Krylya Sovetov,0,0,1,1,2.45,3.06,2.2,X/X,1.55,1.88,788126,3682614
+2022-08-13,17:00,Rusya,Premier Lig,Zenit St. Petersburg,CSKA Moskova,1,0,2,1,1.33,3.98,5.37,1/1,1.46,2.03,788111,3682611
+2022-08-13,20:00,Rusya,Premier Lig,Dinamo Moscow,Krasnodar,0,0,0,0,1.49,3.57,4.2,X/X,1.48,1.99,788120,3682613
+2022-08-13,17:00,Çek Cumhuriyeti,Czech Liga,Banik Ostrava,FC Fastav Zlin,3,0,3,1,1.58,3.11,3.66,1/1,1.56,1.75,787547,3683229
+2022-08-13,17:00,Çek Cumhuriyeti,Czech Liga,Zbrojovka Brno,Mlada Boleslav,0,1,3,1,2.34,2.98,2.15,2/1,1.51,1.81,787717,3683234
+2022-08-13,17:00,Çek Cumhuriyeti,Czech Liga,Teplice,Bohemians 1905,0,0,0,1,2.55,2.87,2.06,X/2,1.68,1.62,788044,3683231
+2022-08-13,20:00,Çek Cumhuriyeti,Czech Liga,Hradec Kralove,Viktoria Plzen,1,1,1,2,3.15,2.78,1.83,X/2,1.92,1.44,788047,3683233
+2022-08-13,17:00,Norveç,Eliteserien,Aalesund,Haugesund,0,0,1,2,1.97,3.06,2.82,X/2,1.63,1.77,787871,3645415
+2022-08-13,19:00,Romanya,1.Lig,UTA Arad,Universitatea Cluj,1,1,2,1,2.02,2.65,2.85,X/1,2.22,1.31,787950,3690975
+2022-08-13,21:45,Romanya,1.Lig,Petrolul 52,Rapid Bucarest,1,0,1,0,2.53,2.63,2.22,1/1,2.17,1.32,787769,3690970
+2022-08-13,20:00,Sırbistan,Süper Lig,Kolubara,Vojvodina,1,0,2,2,9.08,4.49,1.12,1/X,1.45,1.9,787564,3679978
+2022-08-13,20:00,Sırbistan,Süper Lig,Napredak Krusevac,Backa Topola,0,0,0,0,3.19,2.88,1.77,X/X,1.97,1.42,787860,3679973
+2022-08-13,12:00,Güney Kore,K Lig 1,Ulsan Hyundai,Daegu,2,0,4,0,1.35,3.62,4.86,1/1,1.53,1.79,787970,3642728
+2022-08-13,13:30,Güney Kore,K Lig 1,Incheon United,Jeonbuk Motors,1,1,3,1,2.87,3.02,1.83,X/1,1.61,1.69,787536,3642729
+2022-08-13,14:00,Çin Halk Cumhuriyeti,Süper Lig,Henan Jianye,Meizhou Hakka,0,1,0,1,1.56,3.16,3.73,2/2,1.65,1.64,809538,3706325
+2022-08-13,14:30,Çin Halk Cumhuriyeti,Süper Lig,Guangzhou R&F,Wuhan Zall,0,4,0,5,3.11,2.8,1.83,2/2,2.1,1.35,809539,3706323
+2022-08-13,08:00,Japonya,J1 Lig,Consadole Sapporo,Vissel Kobe,0,2,0,2,2.09,2.9,2.48,2/2,1.63,1.66,787893,3641403
+2022-08-13,12:30,Japonya,J1 Lig,Jubilo Iwata,Urawa Red Diamonds,0,3,0,6,4.08,3.22,1.5,2/2,1.67,1.63,787812,3641404
+2022-08-13,22:30,Brezilya,Serie A,Goias,Avai,0,1,1,1,1.69,2.91,3.46,2/X,1.82,1.51,787542,3661391
+2022-08-13,01:00,Arjantin,Premier Lig 2. Aşama,Platense,Banfield,0,1,3,1,2.39,2.39,2.57,2/1,2.51,1.23,788941,3670165
+2022-08-13,01:00,Arjantin,Premier Lig 2. Aşama,Huracan,CA Sarmiento,2,1,4,1,1.49,2.92,4.77,1/1,2.16,1.33,788959,3670173
+2022-08-13,03:30,Arjantin,Premier Lig 2. Aşama,Patronato,San Lorenzo,1,1,3,2,2.35,2.69,2.33,X/1,1.98,1.41,788716,3670164
+2022-08-13,21:30,Arjantin,Premier Lig 2. Aşama,Defensa y Justicia,Atletico Tigre,0,0,0,0,2.66,2.72,2.08,X/X,1.95,1.43,788969,3670168
+2022-08-13,21:30,Arjantin,Premier Lig 2. Aşama,Rosario Central,Barracas Central,1,1,3,1,1.96,2.72,2.87,X/1,1.95,1.43,789053,3670167
+2022-08-13,05:00,Meksika,Liga MX Apertura,Necaxa,Monterrey,1,0,1,2,2.72,2.76,2.02,1/2,1.89,1.46,787984,3671395
+2022-08-13,05:05,Meksika,Liga MX Apertura,Tijuana,Puebla,1,1,3,3,1.92,2.9,2.78,X/X,1.72,1.58,788017,3671396
+2022-08-13,17:20,Azerbaycan,Premier Lig,Sumqayıt,Karabağ,0,0,0,2,7.55,4.56,1.14,X/2,1.44,1.92,799772,3709330
+2022-08-13,19:30,Azerbaycan,Premier Lig,Sabail,Turan Tovuz,0,0,0,1,1.88,3.04,2.75,X/2,1.44,1.94,799843,3709331
+2022-08-13,14:30,İngiltere,1.Lig,Bristol Rovers,Oxford United,1,0,1,0,2.63,3.09,1.92,1/1,1.47,1.87,787873,3684294
+2022-08-13,17:00,İngiltere,1.Lig,Port Vale,Bolton Wanderers,0,0,0,0,2.34,2.76,2.29,X/X,1.8,1.52,787557,3684302
+2022-08-13,17:00,İngiltere,1.Lig,Morecambe,Fleetwood Town,1,0,1,1,2.36,2.76,2.27,1/X,1.8,1.51,787582,3684300
+2022-08-13,17:00,İngiltere,1.Lig,Lincoln City,Forest Green Rovers,0,0,1,1,1.94,2.92,2.73,X/X,1.7,1.61,787627,3684299
+2022-08-13,17:00,İngiltere,1.Lig,Derby County,Barnsley,2,0,2,1,1.63,2.98,3.57,1/1,1.79,1.52,787662,3684297
+2022-08-13,17:00,İngiltere,1.Lig,Cambridge United,Exeter City,0,1,2,1,2.69,2.91,1.96,2/1,1.71,1.58,787700,3684295
+2022-08-13,17:00,İngiltere,1.Lig,Accrington Stanley,Burton Albion,0,2,4,4,1.62,3.16,3.46,2/X,1.56,1.75,787718,3684293
+2022-08-13,17:00,İngiltere,1.Lig,Ipswich Town,Milton Keynes Dons,2,0,3,0,1.39,3.31,4.82,1/1,1.8,1.52,787894,3684298
+2022-08-13,17:00,İngiltere,1.Lig,Cheltenham Town,Portsmouth,0,1,0,2,2.98,3.11,1.76,2/2,1.56,1.75,787936,3684296
+2022-08-13,17:00,İngiltere,1.Lig,Plymouth Argyle,Peterborough United,1,0,2,0,2.05,3.03,2.45,1/1,1.52,1.8,788007,3684301
+2022-08-13,17:00,İngiltere,1.Lig,Sheffield Wednesday,Charlton Athletic,0,0,1,0,1.53,3.13,3.96,X/1,1.71,1.58,788093,3684303
+2022-08-13,17:00,İngiltere,1.Lig,Wycombe Wanderers,Shrewsbury,0,0,1,2,2.09,2.72,2.63,X/2,1.88,1.46,788124,3684304
+2022-08-13,13:00,Portekiz,2.Lig,Sporting Covilha,CD Feirense,0,2,0,2,2.29,2.69,2.4,2/2,2.02,1.39,788923,3699672
+2022-08-13,17:30,Portekiz,2.Lig,Estrela,Farense,1,0,1,1,2.9,2.83,1.9,1/X,1.89,1.46,788832,3699674
+2022-08-13,17:30,Portekiz,2.Lig,Torreense,Nacional,0,1,0,2,2.03,2.8,2.66,2/2,1.78,1.53,789054,3699673
+2022-08-13,23:00,Kadınlar U20 Dünya Kupası,Grup A,Brezilya U20 (K),Avustralya U20 (K),0,0,2,0,1.23,4.0,6.11,X/1,1.48,1.85,800679,3668472
+2022-08-13,15:00,Almanya,3. Lig,Bayreuth,Osnabrück,0,0,1,0,3.52,3.41,1.63,X/1,1.47,2.01,787801,3687732
+2022-08-13,15:00,Almanya,3. Lig,Verl,1860 München,0,0,0,1,2.66,3.12,2.03,X/2,1.49,1.98,787834,3687731
+2022-08-13,15:00,Almanya,3. Lig,Elversberg,FSV Zwickau,2,0,5,0,1.56,3.49,3.8,1/1,1.48,1.98,787835,3687726
+2022-08-13,15:00,Almanya,3. Lig,Ingolstadt,Saarbrücken,0,0,0,0,1.73,3.07,3.49,X/X,1.65,1.74,788004,3687725
+2022-08-13,15:00,Almanya,3. Lig,Borussia Dortmund II,Rot-Weiss Essen,1,0,1,0,2.31,3.03,2.34,1/1,1.57,1.85,788040,3687727
+2022-08-13,15:10,Almanya,3. Lig,Viktoria Köln,Dynamo Dresden,2,1,2,1,2.71,2.99,2.05,1/1,1.6,1.8,787592,3687728
+2022-08-13,16:00,İsveç,Superettan,Jönköpings Södra,Halmstad,0,3,0,5,3.93,3.17,1.52,2/2,1.58,1.71,787639,3639270
+2022-08-13,14:00,Danimarka,1.Lig,FC Helsingor,Hvidovre,0,1,0,3,1.85,3.14,2.72,2/2,1.45,1.89,789072,3674010
+2022-08-13,16:00,Danimarka,1.Lig,Nykobing,Vendsyssel FF,1,2,1,3,3.02,3.2,1.72,2/2,1.44,1.93,788829,3674013
+2022-08-13,15:00,Finlandiya,Ykkösliiga,KPV Kokkola,PK-35 ry,1,1,1,1,2.2,2.84,2.39,X/X,1.76,1.55,787586,3650190
+2022-08-13,17:00,Finlandiya,Ykkösliiga,EIF,PIF,1,0,4,0,1.34,3.88,4.49,1/1,1.31,2.23,787712,3650191
+2022-08-13,19:30,Hırvatistan,1.HNL,HNK Gorica,Lokomotiva Zagreb,0,1,3,2,2.21,2.92,2.32,2/1,1.57,1.72,788064,3673715
+2022-08-13,22:05,Hırvatistan,1.HNL,Dinamo Zagreb,Hajduk Split,0,1,4,1,1.68,2.92,3.49,2/1,1.9,1.45,788128,3673711
+2022-08-13,16:30,Galler,Premier Lig 1.Aşama,Haverfordwest County,Caernarfon Town,0,0,1,0,1.97,3.08,2.53,X/1,1.49,1.84,787610,3711028
+2022-08-13,16:30,Galler,Premier Lig 1.Aşama,Newtown,The New Saints,0,0,0,0,3.95,3.56,1.44,X/X,1.36,2.09,787665,3711029
+2022-08-13,16:30,Galler,Premier Lig 1.Aşama,Cardiff MU,Connahs Quay,1,0,2,0,2.9,2.92,1.86,1/1,1.7,1.6,787840,3711027
+2022-08-13,19:45,Galler,Premier Lig 1.Aşama,Pontypridd Town AFC,Flint Town United,0,1,0,1,2.22,3.07,2.22,2/2,1.43,1.95,787687,3711030
+2022-08-13,17:30,İran,Persian Gulf Pro Lig,Zob Ahan,Persepolis,0,0,0,0,6.41,2.47,1.51,X/X,2.34,1.27,811964,3757527
+2022-08-13,19:00,İran,Persian Gulf Pro Lig,Foolad Khuzestan,Sanat Naft,0,0,0,0,1.38,2.98,6.02,X/X,2.4,1.25,811960,3757528
+2022-08-13,19:00,İran,Persian Gulf Pro Lig,Gol Gohar Sirjan,Tractor FC,1,0,2,1,2.15,2.13,3.43,1/1,2.62,1.2,811963,3757529
+2022-08-13,17:00,Kuzey İrlanda,Premiership,Crusaders FC,Dungannon Swifts,2,1,5,1,1.15,4.59,7.08,1/1,1.34,2.14,787550,3681631
+2022-08-13,17:00,Kuzey İrlanda,Premiership,Carrick Rangers,Newry City AFC,1,1,2,1,1.84,3.03,2.84,X/1,1.62,1.68,787912,3681629
+2022-08-13,17:00,Kuzey İrlanda,Premiership,Ballymena United,Glenavon FC,2,1,2,2,2.12,3.02,2.36,1/X,1.55,1.76,787960,3681628
+2022-08-13,17:00,Kuzey İrlanda,Premiership,Coleraine FC,Cliftonville,2,0,3,1,3.02,2.85,1.84,1/1,1.8,1.52,787985,3681630
+2022-08-13,02:15,Venezuela,Premier Lig,Metropolitanos,Estudiantes De Merida,1,0,2,0,1.46,3.26,4.28,1/1,1.73,1.57,783078,3650967
+2022-08-13,17:00,Belçika,Challenger Pro Lig,Beerschot VA,Waasland-Beveren,1,0,1,0,1.89,3.1,2.69,1/1,1.47,1.88,787820,3682449
+2022-08-13,19:00,Macaristan,NB I,Kecskemeti TE,Mezokövesd-Zsory,1,0,1,0,2.46,2.95,2.09,1/1,1.66,1.63,787896,3694638
+2022-08-13,21:15,Macaristan,NB I,Ujpest,Zalaegerszegi TE,0,1,1,1,1.76,3.18,2.92,2/X,1.45,1.91,787999,3694640
+2022-08-13,17:00,Slovakya,Süper Lig,Zilina,Zlate Moravce,0,0,1,0,1.45,3.54,3.95,X/1,1.39,2.02,787841,3676234
+2022-08-13,19:00,Slovakya,Süper Lig,Ruzomberok,Trencin,0,0,0,0,1.79,3.11,2.89,X/X,1.53,1.79,788074,3676232
+2022-08-13,16:00,Polonya,1.Lig,SKRA Czestochowa,Zaglebie Sosnowiec,0,0,1,0,2.79,2.82,1.95,X/1,1.83,1.5,787674,3674172
+2022-08-13,18:30,Polonya,1.Lig,Tychy 71,Wisla Krakow,1,1,3,1,2.74,2.89,1.95,X/1,1.74,1.57,787538,3674171
+2022-08-13,21:00,Polonya,1.Lig,Odra Opole,Resovia Rzeszow,1,1,1,1,2.15,2.84,2.47,X/X,1.73,1.57,788106,3674169
+2022-08-13,19:00,Litvanya,A Ligi,FK Panevezys,FA Siauliai,0,1,1,2,1.63,2.88,3.74,2/2,1.67,1.63,787968,3690193
+2022-08-13,15:00,Belarus,Premier Lig,Isloch Minsk,Dinamo Brest,0,0,1,2,1.36,3.54,4.88,X/2,1.6,1.7,787689,3652154
+2022-08-13,17:00,Belarus,Premier Lig,FC Minsk,Vitebsk,0,0,2,0,1.52,3.5,3.51,X/1,1.29,2.28,787799,3652151
+2022-08-13,19:00,Belarus,Premier Lig,Slavia Mozyr,Gomel,0,1,0,1,2.58,3.1,1.94,2/2,1.53,1.78,787614,3652149
+2022-08-13,19:00,Ürdün,Premier Lig,Shabab Al Ordon,Al Faisaly,0,2,0,2,5.43,3.51,1.32,2/2,1.75,1.56,788095,3674948
+2022-08-13,21:35,Ürdün,Premier Lig,Aqaba,Al Jazeera,0,0,2,0,2.44,2.78,2.2,X/1,1.8,1.51,788030,3674949
+2022-08-13,19:00,Gürcistan,Erovnuli Liga,Telavi,Samgurali,0,1,1,1,2.6,2.69,2.13,2/X,1.87,1.47,761476,3638027
+2022-08-13,20:00,Gürcistan,Erovnuli Liga,Dinamo Tbilisi,Sioni Bolnisi,0,0,3,1,1.07,5.28,9.86,X/1,1.36,2.08,759561,3638024
+2022-08-13,17:00,İngiltere,2.Lig,Harrogate Town,Crawley Town,0,0,0,0,1.9,2.99,2.73,X/X,1.56,1.75,787591,3684848
+2022-08-13,17:00,İngiltere,2.Lig,Sutton United,Barrow,0,0,1,0,2.02,2.8,2.68,X/1,1.83,1.51,787632,3684854
+2022-08-13,17:00,İngiltere,2.Lig,Tranmere Rovers,Gillingham,1,0,3,0,2.19,2.58,2.62,1/1,2.25,1.3,787646,3684855
+2022-08-13,17:00,İngiltere,2.Lig,Northampton Town,Hartlepool United,1,1,2,1,1.38,3.36,4.9,X/1,1.75,1.56,787681,3684850
+2022-08-13,17:00,İngiltere,2.Lig,Stockport County,Colchester,0,0,1,0,1.32,3.72,5.03,X/1,1.49,1.85,787744,3684853
+2022-08-13,17:00,İngiltere,2.Lig,AFC Wimbledon,Doncaster Rovers,0,0,2,2,1.7,3.01,3.29,X/X,1.74,1.57,787765,3684845
+2022-08-13,17:00,İngiltere,2.Lig,Walsall,Stevenage,1,0,1,1,2.34,2.6,2.42,1/X,2.15,1.33,787902,3684856
+2022-08-13,17:00,İngiltere,2.Lig,Salford City,Crewe Alexandra,1,0,3,0,1.77,2.95,3.11,1/1,1.77,1.54,787904,3684852
+2022-08-13,17:00,İngiltere,2.Lig,Leyton Orient,Mansfield Town,0,0,1,0,2.0,2.83,2.69,X/1,1.79,1.53,787927,3684849
+2022-08-13,17:00,İngiltere,2.Lig,Bradford City,Newport County,1,0,2,0,1.89,2.92,2.81,1/1,1.74,1.57,788025,3684846
+2022-08-13,17:00,İngiltere,2.Lig,Carlisle United,Swindon Town,1,1,1,1,2.19,2.92,2.34,X/X,1.65,1.64,788102,3684847
+2022-08-13,17:00,İngiltere,2.Lig,Rochdale,Grimsby Town,0,0,0,1,2.27,2.8,2.33,X/2,1.78,1.53,788108,3684851
+2022-08-13,19:00,İsviçre,Challenge Lig,Stade Ouchy,FC Schaffhausen,0,1,0,2,1.68,3.3,3.05,2/2,1.38,2.04,787683,3681359
+2022-08-13,16:00,Norveç,2.Lig Grup 1,Sotra SK,Vard Haugesund,3,1,5,2,2.1,3.43,2.18,1/1,1.24,2.47,787698,3633383
+2022-08-13,16:05,Norveç,2.Lig Grup 1,Ullern,Staal Jorpeland,4,0,8,0,1.35,4.1,4.16,1/1,1.17,2.8,788061,3633385
+2022-08-13,17:00,Norveç,2.Lig Grup 1,Arendal,Orn Horten,2,1,3,2,1.05,6.22,9.34,1/1,1.08,3.42,787711,3633380
+2022-08-13,17:00,Norveç,2.Lig Grup 1,Odds BK II,Kvik Halden,0,1,0,1,4.84,4.27,1.27,2/2,1.19,2.68,787808,3633382
+2022-08-13,17:00,Norveç,2.Lig Grup 1,Moss,Notodden,2,0,3,1,1.16,4.71,6.77,1/1,1.28,2.32,788123,3633381
+2022-08-13,14:00,Norveç,2.Lig Grup 2,Baerum,Ullensaker / Kisa,0,4,0,4,3.11,3.57,1.6,2/2,1.28,2.31,787690,3633563
+2022-08-13,14:00,Norveç,2.Lig Grup 2,Gjovik-Lyn,Brattvag IL,2,2,3,6,2.69,3.43,1.78,X/2,1.25,2.41,787946,3633565
+2022-08-13,18:00,Norveç,2.Lig Grup 2,Alta,Asker,1,1,2,1,1.73,3.3,2.91,X/1,1.37,2.08,787667,3633562
+2022-08-13,03:40,Kolombiya,Primera A Clausura,Atletico Bucaramanga,Union Magdalena,1,0,1,0,1.74,2.84,3.36,1/1,1.93,1.44,788848,3635975
+2022-08-13,23:15,Kolombiya,Primera A Clausura,Cortulua Tulua,Alianza Petrolera,0,2,0,2,1.83,2.79,3.11,2/2,1.92,1.44,789055,3635972
+2022-08-13,19:00,Peru,Premier Lig Clausura,Sporting Cristal,Carlos Stein,1,1,3,2,1.05,6.06,11.3,X/1,1.36,2.08,789667,3690550
+2022-08-13,21:15,Peru,Premier Lig Clausura,Carlos Manucci Trujillo,Universidad San Martin,1,2,3,2,1.33,3.64,5.01,2/1,1.56,1.75,789672,3690551
+2022-08-13,23:30,Peru,Premier Lig Clausura,Ayacucho FC,ADT,1,0,1,2,1.51,3.28,3.87,1/2,1.58,1.72,789690,3690547
+2022-08-13,03:30,Şili,Premier Lig,Coquimbo Unido,Cobresal,1,0,3,1,1.89,2.91,2.85,1/1,1.61,1.69,789021,3645209
+2022-08-13,20:15,Şili,Premier Lig,Audax Italiano,CD Everton,0,0,1,0,2.06,2.77,2.64,X/1,1.79,1.53,788914,3645210
+2022-08-13,22:45,Şili,Premier Lig,Curico Unido,Universidad Chile,1,0,3,1,1.7,3.07,3.24,1/1,1.55,1.76,789046,3645207
+2022-08-13,11:15,Çek Cumhuriyeti,FNL,Chrudim,Jihlava,0,2,1,2,2.03,2.87,2.6,2/2,1.74,1.57,787685,3683476
+2022-08-13,11:15,Çek Cumhuriyeti,FNL,Trinec,Dukla Prag,1,0,2,0,2.65,2.92,1.98,1/1,1.69,1.61,787760,3683469
+2022-08-13,11:15,Çek Cumhuriyeti,FNL,Vyskov,MAS Taborsko,0,1,3,1,1.81,2.98,2.98,2/1,1.68,1.62,788056,3683475
+2022-08-13,11:15,Çek Cumhuriyeti,FNL,Slavia Prag II,Sparta Prag II,3,1,4,2,2.32,3.08,2.13,1/1,1.51,1.83,788745,3683471
+2022-08-13,18:00,Çek Cumhuriyeti,FNL,Graffin Vlasim,SK Artis Brno,1,0,1,2,1.95,2.99,2.63,1/2,1.57,1.74,788908,3683474
+2022-08-13,21:00,Arjantin,Ulusal Primera Lig,Deportivo Maipu,Temperley,2,1,2,1,1.56,2.84,4.34,1/1,2.05,1.38,787715,3648511
+2022-08-13,21:00,Arjantin,Ulusal Primera Lig,Quilmes,Flandria,1,0,1,0,1.47,3.09,4.48,1/1,1.96,1.42,788069,3648510
+2022-08-13,18:00,Moldova,Ulusal Lig,Dacia-Buiucani,Sfintul Gheorghe,1,0,2,0,3.42,2.89,1.7,1/1,1.75,1.56,786979,3698891
+2022-08-13,20:00,Moldova,Ulusal Lig,Zimbru,CSF Balti,0,1,0,3,2.92,2.82,1.89,2/2,1.83,1.51,786913,3698892
+2022-08-13,17:00,İskoçya,Championship,Ayr United,Hamilton,1,1,2,2,1.63,3.13,3.41,X/X,1.7,1.61,787679,3680626
+2022-08-13,17:00,İskoçya,Championship,Queens Park,Partick Thistle,1,0,3,2,2.91,2.85,1.88,1/1,1.89,1.46,787753,3680629
+2022-08-13,17:00,İskoçya,Championship,Raith Rovers,Greenock Morton,0,0,2,1,1.9,2.79,2.92,X/1,1.89,1.46,787821,3680630
+2022-08-13,17:00,İskoçya,Championship,Inverness CT,Cove Rangers,2,0,4,1,2.03,2.83,2.64,1/1,1.83,1.5,787838,3680628
+2022-08-13,21:00,Avusturya,1.Lig,Rapid Wien II,Amstetten,1,0,2,2,2.29,3.09,2.15,1/X,1.32,2.19,787945,3693532
+2022-08-13,01:00,Brezilya,Serie B,Vila Nova,Londrina,0,0,0,0,2.05,2.47,3.01,X/X,2.62,1.2,786958,3661034
+2022-08-13,03:30,Brezilya,Serie B,Bahia,Ituano,0,0,2,0,1.44,3.11,4.81,X/1,1.96,1.42,787929,3661032
+2022-08-13,03:30,Brezilya,Serie B,Brusque,Ponte Preta,1,0,2,1,2.0,2.56,2.99,1/1,2.35,1.26,788019,3661028
+2022-08-13,17:00,Brezilya,Serie B,Vasco da Gama,Tombense,2,0,3,1,1.34,3.11,6.38,1/1,2.32,1.28,787545,3661031
+2022-08-13,17:00,Brezilya,Serie B,Operario PR,Sampaio Correa FC,0,0,1,1,2.08,2.61,2.78,X/X,2.24,1.31,787814,3661030
+2022-08-13,22:00,Brezilya,Serie B,Sport Recife,CSA Alagoano,3,0,4,0,1.83,2.6,3.37,1/1,2.47,1.24,788119,3661027
+2022-08-13,22:30,Brezilya,Serie B,Cruzeiro,Chapecoense,0,1,1,1,1.39,3.11,5.41,2/X,2.11,1.35,787998,3661033
+2022-08-13,18:30,Slovenya,1.SNL,Mura,Tabor Sezana,0,1,2,2,1.23,4.0,6.1,2/X,1.49,1.84,787666,3691202
+2022-08-13,21:15,Slovenya,1.SNL,Koper,Radomlje,2,0,5,0,1.97,2.85,2.71,1/1,1.66,1.63,788087,3691198
+2022-08-13,18:30,Slovenya,2.SNL,Bilje,Bistrica,2,0,2,1,1.57,3.45,3.34,1/1,1.4,2.0,788722,3696915
+2022-08-13,18:30,Slovenya,2.SNL,ND Primorje,Fuzinar,0,3,1,4,1.58,3.28,3.44,2/2,1.41,1.98,788851,3696916
+2022-08-13,18:30,Slovenya,2.SNL,Rogaska,Aluminij,0,0,0,1,2.23,2.98,2.27,X/2,1.41,1.98,788930,3696920
+2022-08-13,18:30,Slovenya,2.SNL,Dob,Beltinci,0,1,1,1,1.66,3.17,3.24,2/X,1.47,1.88,788995,3696914
+2022-08-13,18:00,Slovakya,2.Lig,KFC Komarno,Humenne,0,0,0,0,1.35,3.68,4.73,X/X,1.46,1.89,791786,3692765
+2022-08-13,18:00,Slovakya,2.Lig,Tatran Presov,Petrzalka,1,1,2,1,1.52,3.45,3.57,X/1,1.4,2.0,791807,3692767
+2022-08-13,14:00,Polonya,2.Lig,Slask Wroclaw II,Olimpia Elblag,1,1,1,1,2.14,2.98,2.38,X/X,1.53,1.78,787535,3680220
+2022-08-13,17:30,Polonya,2.Lig,Stomil Olsztyn,Polkowice,0,1,2,1,2.18,2.98,2.32,2/1,1.61,1.69,788032,3680219
+2022-08-13,18:00,Polonya,2.Lig,Siarka Tarnobrzeg,Radunia Stezyca,0,1,0,2,2.85,3.06,1.83,2/2,1.47,1.88,788034,3680225
+2022-08-13,01:00,Uruguay,Premier Lig Clausura,Plaza Colonia,Cerro Largo,1,0,2,0,2.55,2.54,2.27,1/1,2.19,1.32,813136,3756554
+2022-08-13,21:30,Uruguay,Premier Lig Clausura,Rentistas,Danubio,0,1,0,1,3.37,2.6,1.84,2/2,2.21,1.31,813140,3756549
+2022-08-13,23:30,Paraguay,Profesyonel Lig Clausura,Libertad,Sol De America,1,1,4,1,1.19,4.18,6.94,X/1,1.56,1.75,815200,3693308
+2022-08-13,12:00,Japonya,J2 Lig,Grulla Morioka,Blaublitz Akita,0,0,0,1,2.24,2.61,2.53,X/2,2.1,1.35,787910,3641823
+2022-08-13,12:00,Japonya,J2 Lig,Ventforet Kofu,Roasso Kumamoto,1,0,2,2,2.0,2.75,2.77,1/X,1.83,1.51,787975,3641826
+2022-08-13,13:00,Japonya,J2 Lig,Vegalta Sendai,Omiya Ardija,0,3,2,3,1.44,3.44,4.17,2/2,1.48,1.85,787590,3641827
+2022-08-13,13:00,Japonya,J2 Lig,Fagiano Okayama,Renofa Yamaguchi,2,2,3,2,1.48,3.25,4.1,X/1,1.63,1.66,787675,3641829
+2022-08-13,13:00,Japonya,J2 Lig,Montedio Yamagata,Zweigen Kanazawa,2,0,4,1,1.44,3.43,4.24,1/1,1.37,2.07,787889,3641828
+2022-08-13,13:00,Japonya,J2 Lig,V-Varen Nagasaki,Ryukyu,2,0,2,3,1.61,2.98,3.73,1/2,1.78,1.53,788116,3641830
+2022-08-13,16:00,Güney Afrika,PSL,Marumo Gallants,Golden Arrows,0,0,1,1,2.48,2.4,2.47,X/X,2.59,1.21,802629,3706566
+2022-08-13,16:00,Güney Afrika,PSL,Mamelodi Sundowns,Kaizer Chiefs,2,0,4,0,1.68,2.81,3.65,1/1,2.08,1.37,802637,3706568
+2022-08-13,16:00,Güney Afrika,PSL,Stellenbosch FC,Royal AM,1,0,3,1,2.3,2.43,2.64,1/1,2.53,1.22,802643,3706567
+2022-08-13,19:00,Güney Afrika,PSL,Richards Bay,Sekhukhune United,0,0,1,0,2.15,2.47,2.82,X/1,2.64,1.19,802660,3706569
+2022-08-13,21:00,Güney Afrika,PSL,AmaZulu,Cape Town City,1,1,2,1,2.25,2.45,2.68,X/1,2.49,1.23,802669,3706570
+2022-08-13,12:00,Endonezya,Süper Lig,Persib Bandung,PSIS Semarang,1,1,2,1,1.31,3.48,5.77,X/1,1.8,1.51,795855,3694047
+2022-08-13,14:15,Endonezya,Süper Lig,PSS Sleman,Barito Putera,1,0,1,0,1.85,2.88,2.95,1/1,1.85,1.49,795864,3694046
+2022-08-13,16:30,Endonezya,Süper Lig,Bali United,Arema Malang,1,1,1,2,1.56,3.2,3.71,X/2,1.69,1.62,795866,3694049
+2022-08-13,12:00,Güney Kore,K Lig 2,Jeonnam Dragons,Anyang,2,1,2,2,2.38,2.74,2.27,1/X,1.92,1.44,787845,3642919
+2022-08-13,14:00,Güney Kore,K Lig 2,Ansan Greeners,Gwangju,0,0,0,0,3.78,3.11,1.57,X/X,1.67,1.63,787574,3642920
+2022-08-13,14:00,Güney Kore,K Lig 2,Bucheon 1995,Seoul E-Land,0,0,0,0,2.1,2.72,2.62,X/X,2.04,1.38,787647,3642921
+2022-08-13,14:00,Tayland,1.Lig,Ratchaburi,Muang Thong United,0,0,1,0,2.67,3.13,1.88,X/1,1.53,1.78,789662,3757383
+2022-08-13,14:30,Tayland,1.Lig,Lampang,Nong Bua Pitchaya,0,0,1,0,2.55,2.82,2.09,X/1,1.82,1.51,789728,3757384
+2022-08-13,15:00,Tayland,1.Lig,Nakhon Ratchasima,Buriram United,1,1,1,2,8.95,4.64,1.12,X/2,1.53,1.78,789676,3757385
+2022-08-13,17:00,Kuzey İrlanda,Championship,Dundela,Institute FC,0,0,1,0,1.5,3.38,3.5,X/1,1.32,2.19,787544,3681828
+2022-08-13,17:00,Kuzey İrlanda,Championship,Annagh United,Knockbreda,0,0,2,0,1.45,3.81,3.41,X/1,1.19,2.65,787567,3681826
+2022-08-13,17:00,Kuzey İrlanda,Championship,Harland & Wolff Welders,Ards FC,0,1,0,2,2.47,3.23,1.88,2/2,1.29,2.27,787924,3681829
+2022-08-13,17:00,Kuzey İrlanda,Championship,Ballyclare Comrades,Ballinamallard United,0,0,0,0,3.21,3.35,1.57,X/X,1.3,2.25,787957,3681827
+2022-08-13,17:00,Kuzey İrlanda,Championship,Loughgall FC,Warrenpoint Town,0,0,2,0,1.82,3.2,2.6,X/1,1.44,1.93,788051,3681830
+2022-08-13,17:00,İngiltere,Ulusal Lig,Woking,Dagenham & Redbridge,2,0,2,0,2.84,3.09,1.83,1/1,1.51,1.82,789627,3700259
+2022-08-13,17:00,İngiltere,Ulusal Lig,Chesterfield,Aldershot Town,0,0,1,0,1.15,4.42,7.69,X/1,1.5,1.83,789660,3700252
+2022-08-13,17:00,İngiltere,Ulusal Lig,Maidstone United,York City,0,1,2,1,1.96,3.03,2.59,2/1,1.52,1.8,789666,3700257
+2022-08-13,17:00,İngiltere,Ulusal Lig,Boreham Wood,Notts County,1,1,2,2,2.65,2.89,2.0,X/X,1.67,1.63,789669,3700250
+2022-08-13,17:00,İngiltere,Ulusal Lig,Eastleigh,Wealdstone,0,0,1,0,1.99,2.96,2.6,X/1,1.54,1.77,789685,3700253
+2022-08-13,17:00,İngiltere,Ulusal Lig,Gateshead,Barnet,0,2,2,2,1.75,3.18,2.94,2/X,1.36,2.09,789697,3700255
+2022-08-13,17:00,İngiltere,Ulusal Lig,Maidenhead United,Scunthorpe United,3,0,3,2,2.24,2.9,2.31,1/1,1.54,1.77,789703,3700256
+2022-08-13,17:00,İngiltere,Ulusal Lig,Yeovil,Wrexham,0,1,1,1,6.11,4.13,1.22,2/X,1.42,1.96,789704,3700260
+2022-08-13,17:00,İngiltere,Ulusal Lig,Bromley,Altrincham,0,0,0,0,1.68,3.09,3.26,X/X,1.49,1.85,789713,3700251
+2022-08-13,17:00,İngiltere,Ulusal Lig,Solihull Moors,Southend United,1,0,1,1,1.48,3.3,4.05,1/X,1.57,1.73,789714,3700258
+2022-08-13,17:00,İngiltere,Ulusal Lig,Halifax Town,Torquay United,0,1,0,1,1.98,2.85,2.72,2/2,1.72,1.58,789740,3700254
+2022-08-13,19:20,İngiltere,Ulusal Lig,Oldham Athletic,Dorking Wanderers,1,0,3,2,1.7,3.22,3.05,1/1,1.41,1.98,789723,3700261
+2022-08-13,05:00,Kosta Rika,Premier Lig Apertura,CS Herediano,Sporting San Jose,1,2,4,2,1.51,3.24,3.97,2/1,1.56,1.75,793857,3693437
+2022-08-13,11:00,Çin Halk Cumhuriyeti,1.Lig,Guangxi Baoyun,Shaanxi Changan,0,0,0,1,2.72,2.48,2.21,X/2,2.44,1.25,793292,3693182
+2022-08-13,11:00,Çin Halk Cumhuriyeti,1.Lig,Nanjing City,Shenzhen Peng City,0,1,1,2,3.34,2.8,1.76,2/2,2.07,1.37,793293,3693181
+2022-08-13,11:00,Çin Halk Cumhuriyeti,1.Lig,Xinjiang Tianshan,Jiangxi Beidamen,1,1,1,3,3.89,3.24,1.51,X/2,1.58,1.72,793294,3693183
+2022-08-13,14:30,Çin Halk Cumhuriyeti,1.Lig,BIT Beijing,Suzhou Dongwu,0,1,0,2,5.86,3.71,1.27,2/2,1.71,1.58,793681,3693184
+2022-08-13,23:00,Kolombiya,Primera B Clausura,Bogota,Barranquilla,1,0,1,0,1.51,3.22,4.02,1/1,1.74,1.57,787553,3698097
+2022-08-13,23:00,Kolombiya,Primera B Clausura,Deportes Quindio,Fortaleza CEIF,0,0,1,0,1.96,2.69,2.9,X/1,2.15,1.34,787684,3698098
+2022-08-13,23:00,Kolombiya,Primera B Clausura,Llaneros,Boca Juniors de Cali,0,0,1,1,1.34,3.32,5.54,X/X,1.94,1.44,787686,3698100
+2022-08-13,14:00,Almanya,Bölgesel Lig Kuzey,Hamburg II,Jeddeloh,2,0,2,2,1.59,3.38,3.33,1/X,1.38,2.03,810346,3695668
+2022-08-13,15:00,Almanya,Bölgesel Lig Kuzey,Kickers Emden,Havelse,0,0,1,3,3.39,3.22,1.61,X/2,1.46,1.88,810347,3695669
+2022-08-13,15:00,Almanya,Bölgesel Lig Kuzey,Holstein Kiel II,Teutonia Hamburg,1,0,2,2,2.27,3.24,2.1,1/X,1.37,2.08,810349,3695670
+2022-08-13,18:00,Almanya,Bölgesel Lig Kuzey,Drochtersen / Assel,Eintracht Norderstedt,3,0,3,1,2.28,3.04,2.18,1/1,1.44,1.93,810375,3695672
+2022-08-13,15:00,Almanya,Bölgesel Lig Batı,Lippstadt 08,Kaan-Marienborn,1,1,1,4,2.0,2.98,2.57,X/2,1.55,1.76,787584,3691792
+2022-08-13,15:00,Almanya,Bölgesel Lig Batı,Rödinghausen,Schalke 04 II,2,0,2,0,2.05,3.02,2.47,1/1,1.52,1.8,787655,3691791
+2022-08-13,15:00,Almanya,Bölgesel Lig Batı,Wattenscheid 09,Fortuna Köln,2,0,3,0,6.31,4.04,1.22,1/1,1.53,1.78,787743,3691790
+2022-08-13,15:00,Almanya,Bölgesel Lig Batı,SV 1919 Straelen,Düren Merzenich,0,0,0,1,2.66,3.05,1.91,X/2,1.51,1.82,787890,3691787
+2022-08-13,15:00,Almanya,Bölgesel Lig Batı,FC Bocholt,Wuppertaler SV,0,2,2,2,5.16,4.12,1.26,2/X,1.37,2.08,788131,3691788
+2022-08-13,15:00,Almanya,Bölgesel Lig Bayern,Türkgücü München,Würzburger Kickers,0,0,0,0,3.1,3.19,1.7,X/X,1.41,1.99,787581,3691436
+2022-08-13,18:00,Almanya,Bölgesel Lig Bayern,Eichstatt,Nürnberg II,0,2,3,2,2.5,3.07,2.0,2/1,1.43,1.95,787819,3691438
+2022-08-13,15:00,Almanya,Bölgesel Lig Güney Batı,Ulm 1846,Bahlinger SC,0,0,1,0,1.16,4.52,7.25,X/1,1.42,1.96,787605,3692381
+2022-08-13,15:00,Almanya,Bölgesel Lig Güney Batı,Balingen,SGV Freiberg,0,1,3,2,2.51,3.06,2.0,2/1,1.44,1.93,787863,3692383
+2022-08-13,15:00,Almanya,Bölgesel Lig Güney Batı,Astoria Walldorf,Wormatia Worms,0,0,1,0,2.23,3.11,2.19,X/1,1.44,1.92,787961,3692382
+2022-08-13,15:00,Almanya,Bölgesel Lig Güney Batı,Aalen,Lehnerz,1,0,3,0,2.31,3.03,2.16,1/1,1.44,1.92,788001,3692384
+2022-08-13,15:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,Mainz 05 II,0,1,0,1,1.31,3.83,5.08,2/2,1.48,1.85,788016,3692385
+2022-08-13,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Chemie Leipzig,Altglienicke,1,0,1,2,3.43,3.24,1.6,1/2,1.46,1.89,788076,3692077
+2022-08-13,22:00,Guatemala,Ulusal Lig Apertura,Santa Lucia,CSD Comunicaciones,1,0,1,1,2.94,2.66,1.96,1/X,1.97,1.42,787728,3680507
+2022-08-13,12:00,Avustralya,NPL Victoria,Hume City,Dandenong Thunder,0,0,2,1,2.09,2.98,2.42,X/1,1.48,1.85,787722,3632340
+2022-08-13,10:00,Avustralya,NPL Batı Avustralya,Stirling Lions,Inglewood United,0,0,1,0,1.6,3.36,3.29,X/1,1.39,2.01,787622,3650523
+2022-08-13,10:00,Avustralya,NPL Batı Avustralya,Balcatta,Cockburn City,0,1,0,3,2.61,3.16,1.9,2/2,1.37,2.07,787983,3650522
+2022-08-13,17:00,İsviçre,1.Lig Promotion,Zürich II,Etoile Carouge,0,0,0,0,1.79,3.11,2.88,X/X,1.38,2.05,788768,3756134
+2022-08-13,17:00,İsviçre,1.Lig Promotion,Rapperswil-Jona,Breitenrain,0,0,0,1,2.59,3.11,1.94,X/2,1.4,2.01,788948,3756139
+2022-08-13,03:00,Ekvador,Pro Lig 2. Tur,Mushuc Runa,Orense,1,0,1,1,2.21,2.63,2.54,1/X,2.15,1.33,783723,3644722
+2022-08-13,23:00,Ekvador,Pro Lig 2. Tur,Independiente Del Valle,Gualaceo,1,0,2,0,1.16,4.23,7.75,1/1,1.6,1.7,783694,3644723
+2022-08-13,17:00,İskoçya,1.Lig,Falkirk,Peterhead,1,1,3,1,1.35,3.62,4.77,X/1,1.6,1.7,787636,3680809
+2022-08-13,17:00,İskoçya,1.Lig,Alloa Athletic,Edinburgh City,1,2,2,4,1.32,3.67,5.02,2/2,1.53,1.79,787776,3680806
+2022-08-13,17:00,İskoçya,1.Lig,Clyde,Kelty Hearts,0,0,3,0,2.17,2.92,2.37,X/1,1.57,1.74,787826,3680807
+2022-08-13,17:00,İskoçya,1.Lig,Dunfermline Athletic,Montrose,0,0,1,0,1.59,3.22,3.49,X/1,1.54,1.77,787866,3680808
+2022-08-13,17:00,İskoçya,1.Lig,Queen Of The South,Airdrieonians,0,1,1,1,2.43,3.02,2.07,2/X,1.6,1.7,788039,3680810
+2022-08-13,13:00,Vietnam,V-Lig 1,Binh Duong,Sai Gon,2,0,2,1,1.75,2.99,3.12,1/1,1.83,1.5,787688,3652730
+2022-08-13,14:00,Vietnam,V-Lig 1,Nam Dinh FC,Song Lam Nghe An,0,0,0,1,2.12,2.75,2.56,X/2,1.91,1.44,787608,3652731
+2022-08-13,12:00,Vietnam,V-Lig 2,Huda Hue,TTBD Phu Dong,0,0,0,0,2.11,2.58,2.75,X/X,2.18,1.32,790592,3674902
+2022-08-13,12:30,Vietnam,V-Lig 2,Cong An Nhan Dan,Sanna Khanh Hoa,0,0,0,0,1.97,2.59,3.01,X/X,2.2,1.32,790575,3674901
+2022-08-13,13:00,Vietnam,V-Lig 2,Binh Phuoc,Phu Tho,0,2,1,2,1.94,2.58,3.11,2/2,2.05,1.38,790590,3674903
+2022-08-13,17:00,İskoçya,2.Lig,Albion Rovers,East Fife,0,0,0,1,2.26,2.94,2.26,X/2,1.62,1.68,787565,3680986
+2022-08-13,17:00,İskoçya,2.Lig,Stranraer,Bonnyrigg Rose Athletic,1,1,2,2,2.55,3.01,1.99,X/X,1.57,1.73,787901,3680990
+2022-08-13,17:00,İskoçya,2.Lig,Stirling Albion,Stenhousemuir,1,0,3,0,2.12,2.99,2.38,1/1,1.59,1.71,787933,3680989
+2022-08-13,17:00,İskoçya,2.Lig,Forfar Athletic,Elgin City,1,1,2,2,1.68,3.16,3.19,X/X,1.59,1.71,787963,3680988
+2022-08-13,17:00,İskoçya,2.Lig,Dumbarton,Annan Athletic,2,0,4,0,1.99,2.96,2.6,1/1,1.62,1.68,788022,3680987
+2022-08-13,15:00,Danimarka,2.Lig,Kolding IF,Thisted,2,0,4,0,1.4,3.55,4.37,1/1,1.5,1.83,787594,3752763
+2022-08-13,15:00,Danimarka,2.Lig,Aarhus Fremad,Frem,1,0,2,1,1.35,3.9,4.38,1/1,1.28,2.31,787615,3752764
+2022-08-13,16:00,Danimarka,2.Lig,Jammerbugt,Hellerup IK,0,1,1,4,3.13,3.32,1.65,2/2,1.35,2.12,787959,3752765
+2022-08-13,17:00,İsveç,1.Lig Güney,Lindome GIF,Atvidaberg,1,0,4,0,2.15,3.03,2.32,1/1,1.38,2.05,787552,3643123
+2022-08-13,17:00,İsveç,1.Lig Güney,Vanersborgs IF,Angelholm,0,0,0,0,1.7,3.31,2.97,X/X,1.4,2.01,787796,3643127
+2022-08-13,14:30,Estonya,Premium Lig,TJK Legion,Nomme JK Kalju,0,2,1,2,10.05,5.72,1.06,2/2,1.25,2.43,786907,3650335
+2022-08-13,17:00,Estonya,Premium Lig,FC Flora Tallinn,Trans Narva,1,1,1,1,1.05,6.5,11.7,X/X,1.18,2.75,788990,3650338
+2022-08-13,19:15,Estonya,Premium Lig,Tallinna Kalev,JK Tammeka Tartu,0,1,2,5,2.79,3.11,1.83,2/2,1.38,2.05,787772,3650337
+2022-08-13,18:00,Bosna-Hersek,Premier Lig,Sloboda Tuzla,Borac Banja Luka,1,0,2,0,3.24,2.94,1.74,1/1,2.08,1.37,788117,3681541
+2022-08-13,18:30,Bosna-Hersek,Premier Lig,Posusje,Sloga Doboj,1,1,3,2,1.42,3.36,4.46,X/1,1.69,1.61,787949,3683129
+2022-08-13,22:00,Bosna-Hersek,Premier Lig,Zeljeznicar,Tuzla City,1,0,4,2,1.83,2.92,2.96,1/1,1.81,1.51,787922,3681538
+2022-08-13,18:00,Kazakistan,Kupa Grup A,FK Aksu,Ordabasy Shymkent,0,1,0,1,3.77,3.08,1.57,2/2,1.67,1.63,821261,3672089
+2022-08-13,16:05,Kazakistan,Kupa Grup B,Kaspyi,Akzhayik,1,0,2,1,1.75,3.07,3.05,1/1,1.55,1.76,821262,3672100
+2022-08-13,16:00,Kazakistan,Kupa Grup C,Maqtaaral,FK Taraz,0,0,1,1,2.62,2.92,2.0,X/X,1.75,1.57,820681,3672112
+2022-08-13,11:00,Güney Kore,K3 Ligi,Pocheon,Gyeongju HNP,0,1,0,1,2.78,2.79,1.97,2/2,1.83,1.51,787596,3652981
+2022-08-13,13:00,Güney Kore,K3 Ligi,Paju Citizen,Busan Transportation,1,0,1,1,1.92,2.64,3.07,1/X,2.15,1.33,787642,3652982
+2022-08-13,13:00,Güney Kore,K3 Ligi,Gimhae City,Daejeon Korail,1,0,1,0,1.63,2.94,3.72,1/1,1.82,1.51,788045,3652983
+2022-08-13,13:10,Güney Kore,K3 Ligi,Dangjin Citizen,Hwaseong,1,1,1,3,3.07,2.81,1.83,X/2,1.87,1.47,787619,3652984
+2022-08-13,16:00,Norveç,3.Lig Grup 4,Vindbjart,Fram Larvik,0,0,0,1,4.8,4.4,1.26,X/2,1.17,2.81,787907,3662517
+2022-08-13,04:00,Kanada,Premier Lig,Cavalry,Forge,1,0,2,1,2.93,3.06,1.79,1/1,1.51,1.83,788053,3660755
+2022-08-13,21:00,Kanada,Premier Lig,HFX Wanderers,Valour,1,0,1,0,2.38,2.95,2.15,1/1,1.57,1.72,787651,3660756
+2022-08-13,02:15,Paraguay,Intermedia Lig,Sportivo Trinidense,Independiente FBC,2,0,2,1,1.79,2.74,3.3,1/1,1.98,1.41,788101,3661775
+2022-08-13,17:00,Paraguay,Intermedia Lig,2 de Mayo,Fernando De La Mora,2,0,3,0,2.08,2.53,2.86,1/1,2.11,1.35,787976,3661776
+2022-08-13,23:00,Brezilya,Serie C,Manaus,Mirassol FC,0,0,2,1,4.69,3.18,1.44,X/1,1.83,1.5,788035,3654441
+2022-08-13,23:00,Brezilya,Serie C,Confiança,Atletico Cearense,0,0,1,0,1.51,3.07,4.25,X/1,1.89,1.45,788762,3654438
+2022-08-13,23:00,Brezilya,Serie C,Aparecidense,Botafogo PB,1,0,1,0,2.04,2.71,2.72,1/1,1.99,1.41,788814,3654443
+2022-08-13,23:00,Brezilya,Serie C,Vitoria,Gremio Esportivo Brasil,1,0,3,1,1.32,3.47,5.44,1/1,1.79,1.52,788834,3654439
+2022-08-13,23:00,Brezilya,Serie C,Campinense,Volta Redonda,0,0,0,1,2.63,2.79,2.06,X/2,1.78,1.53,788842,3654437
+2022-08-13,23:00,Brezilya,Serie C,Paysandu,Floresta,0,1,0,1,1.43,3.14,4.86,2/2,1.99,1.41,788910,3654445
+2022-08-13,23:00,Brezilya,Serie C,Botafogo SP,Remo,1,0,2,1,2.35,2.66,2.35,1/1,2.03,1.38,788915,3654440
+2022-08-13,23:00,Brezilya,Serie C,Ferroviario AC,Ypiranga Erechim,0,0,1,2,3.82,2.97,1.59,X/2,2.11,1.35,789005,3654444
+2022-08-13,02:00,ABD,USL,New York RB II,Charleston Battery,0,2,1,3,2.37,3.12,2.07,2/2,1.34,2.14,786993,3637780
+2022-08-13,04:00,ABD,USL,Colorado Springs,El Paso Locomotive,3,0,4,4,1.7,3.34,2.96,1/X,1.3,2.27,787617,3637781
+2022-08-13,05:00,ABD,USL,Orange County SC,Phoenix Rising,1,1,2,1,2.43,3.22,1.99,X/1,1.31,2.21,787720,3637782
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Peterborough Sports,0,2,0,3,1.74,3.11,3.05,2/2,1.55,1.76,789618,3700819
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kettering Town,Bradford Park Avenue,0,0,1,1,1.9,3.04,2.69,X/X,1.57,1.74,789625,3700815
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chester,Brackley Town,2,0,2,0,2.64,2.95,1.97,1/1,1.63,1.67,789630,3700811
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chorley,Darlington 1883,0,0,1,1,1.84,3.04,2.83,X/X,1.54,1.76,789642,3700812
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Spennymoor Town,AFC Telford United,0,0,1,1,1.93,2.97,2.7,X/X,1.68,1.62,789654,3700820
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kings Lynn Town,Blyth Spartans,1,0,2,0,1.38,3.65,4.47,1/1,1.44,1.93,789659,3700817
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Buxton,Curzon Ashton,0,0,1,0,1.61,3.25,3.38,X/1,1.55,1.76,789673,3700810
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Farsley AFC,Alfreton Town,0,0,0,0,3.16,3.13,1.7,X/X,1.51,1.81,789684,3700813
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Banbury United,AFC Fylde,2,1,3,1,2.94,3.12,1.77,1/1,1.54,1.76,789691,3700809
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Boston United,1,0,2,0,2.59,2.88,2.03,1/1,1.62,1.68,789692,3700814
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Scarborough Athletic,Hereford FC,0,0,1,0,3.08,3.1,1.73,X/1,1.54,1.76,789706,3700818
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Leamington,0,0,0,0,1.54,3.33,3.63,X/X,1.51,1.8,789727,3700816
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Farnborough,Dulwich Hamlet,1,0,1,1,3.11,3.17,1.7,1/X,1.48,1.86,789617,3701367
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Weymouth,Ebbsfleet United,0,0,2,3,4.1,3.72,1.4,X/2,1.31,2.21,789629,3701372
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Concord Rangers,Taunton Town,1,0,1,0,2.39,2.92,2.15,1/1,1.52,1.79,789633,3701363
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Dartford,Cheshunt,1,0,2,1,1.26,4.0,5.49,1/1,1.4,1.99,789661,3701364
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Oxford City,0,0,0,1,2.08,3.04,2.4,X/2,1.47,1.88,789663,3701370
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Dover Athletic,Hungerford Town,0,0,1,0,1.82,3.05,2.87,X/1,1.48,1.87,789674,3701365
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Havant & Waterlooville,0,1,1,1,2.96,3.16,1.76,2/X,1.51,1.81,789705,3701361
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,Tonbridge Angels,0,0,1,1,2.26,2.99,2.23,X/X,1.5,1.84,789708,3701369
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Hampton & Richmond,Hemel Hempstead Town,0,0,1,1,1.84,3.05,2.82,X/X,1.49,1.84,789710,3701368
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Bath City,0,0,3,4,1.82,3.17,2.79,X/2,1.51,1.81,789722,3701366
+2022-08-13,17:00,İngiltere,Ulusal Lig N / S Güney,Welling United,Worthing,2,3,2,4,2.28,2.99,2.21,2/2,1.48,1.86,789736,3701371
+2022-08-13,16:35,Galler,FAW Championship Kuzey,Conwy Borough,Llandudno FC,0,1,1,2,3.19,3.16,1.68,2/2,1.41,1.98,787014,3697276
+2022-08-13,16:40,Galler,FAW Championship Kuzey,Buckley Town,Ruthin Town,1,1,2,1,2.16,3.24,2.2,X/1,1.44,1.92,786935,3697278
+2022-08-13,16:35,Galler,FAW Championship Güney,Carmarthen Town,Swansea University,4,0,5,0,1.49,3.41,3.87,1/1,1.48,1.86,787882,3697517
+2022-08-13,16:00,Malezya,Süper Lig,Petaling Jaya,Negeri Sembilan,0,1,0,2,2.64,2.88,2.01,2/2,1.77,1.54,786886,3653325
+2022-08-13,16:00,Malezya,Süper Lig,Malacca United,Pahang,1,0,2,2,1.79,3.17,2.85,1/X,1.41,1.99,787580,3653328
+2022-08-13,16:00,Malezya,Süper Lig,Terengganu,Sarawak United,0,0,1,0,1.15,4.52,7.41,X/1,1.38,2.05,787875,3653327
+2022-08-13,12:00,Malezya,Premier Lig,Kelantan,PDRM,0,1,2,1,1.79,2.93,3.08,2/1,1.74,1.57,787726,3653216
+2022-08-13,15:15,Malezya,Premier Lig,Johor DT II,Perak,1,0,1,0,1.22,4.22,6.04,1/1,1.38,2.04,787747,3653215
+2022-08-13,22:00,Brezilya,Paulista Kupası 1. Tur Grup 1,Sertaozinho,Marilia,0,0,1,1,3.81,2.86,1.63,X/X,2.08,1.37,788105,3670496
+2022-08-13,02:00,Brezilya,Paulista Kupası 1. Tur Grup 2,XV De Piracicaba,Sao Bento,1,0,2,1,1.91,2.64,3.09,1/1,1.99,1.4,786937,3670516
+2022-08-13,21:00,Brezilya,Paulista Kupası 1. Tur Grup 2,Primavera SP,EC Lemense,1,1,1,1,1.88,2.65,3.17,X/X,2.24,1.31,787606,3688964
+2022-08-13,17:00,İsveç,2.Lig Norra Svealand,Kvarnsveden,Uppsala,1,0,1,0,2.78,3.34,1.77,1/1,1.43,1.95,787629,3644124
+2022-08-13,15:00,İsveç,2.Lig Södra Götaland,Ariana,Österlen,0,1,2,1,1.59,3.47,3.24,2/1,1.44,1.92,787788,3644306
+2022-08-13,15:00,İsveç,2.Lig Södra Götaland,Högsby,Rosengard,0,0,0,0,3.75,3.36,1.51,X/X,1.41,1.99,788046,3644304
+2022-08-13,15:00,İsveç,2.Lig Södra Götaland,FK Karlskrona,Kristianstads FF,2,1,2,1,2.02,3.32,2.33,1/1,1.44,1.91,788103,3644309
+2022-08-13,13:05,İsveç,2.Lig Norraland,Bergnasets AIK,Sund,0,1,1,3,1.53,3.65,3.34,2/2,1.38,2.04,787561,3643764
+2022-08-13,14:00,İsveç,2.Lig Norraland,IFK Östersund,Kiruna FF,0,0,1,0,1.36,3.86,4.39,X/1,1.38,2.06,788028,3643758
+2022-08-13,15:00,İsveç,2.Lig Norra Götaland,IFK Kumla,Mjölby,0,0,0,1,1.72,3.16,3.04,X/2,1.53,1.78,788077,3643577
+2022-08-13,18:00,Şili,Primera B,Santiago Morning,Deportes Temuco,1,1,1,2,2.11,2.8,2.53,X/2,1.88,1.47,789084,3646870
+2022-08-13,08:00,Avustralya,NPL Yeni Güney Galler Yarı Final,Sydney Olympic,Manly United,0,0,0,0,1.8,3.14,2.85,X/X,1.47,1.88,816564,3757575
+2022-08-13,00:00,Kosta Rika,Liga De Ascenso Apertura Grup A,Carmelita,AD Sarchí,0,0,0,0,1.94,3.11,2.59,X/X,1.52,1.8,821152,3754915
+2022-08-13,23:00,Kosta Rika,Liga De Ascenso Apertura Grup A,AD Cofutpa,Municipal Liberia,0,0,1,0,3.17,3.01,1.73,X/1,1.61,1.69,807130,3754916
+2022-08-13,17:00,Litvanya,1.Lig,Garliava,Be1 NFA,1,0,2,1,6.82,3.94,1.21,1/1,1.63,1.66,788023,3665737
+2022-08-13,23:00,Peru,2.Lig Clausura,Deportivo Coopsol,Comerciantes Unidos,0,0,0,0,2.49,2.99,2.04,X/X,1.58,1.72,813129,3689213
+2022-08-13,18:15,Uruguay,2.Lig 2.Aşama,Uruguay Montevideo,Rampla Juniors,0,3,0,4,1.93,2.84,2.83,2/2,1.85,1.49,817003,3694419
+2022-08-13,20:00,Uruguay,2.Lig 2.Aşama,Juventud,La Luz,0,0,0,1,2.64,2.51,2.23,X/2,2.16,1.33,817005,3694420
+2022-08-13,21:00,Uruguay,2.Lig 2.Aşama,Villa Espanola,Atenas,0,0,0,0,2.59,2.56,2.23,X/X,2.09,1.36,817008,3694421
+2022-08-13,21:30,Uruguay,2.Lig 2.Aşama,Central Espanol,Sud America,1,1,1,1,2.2,2.65,2.54,X/X,2.05,1.38,817006,3694422
+2022-08-13,13:30,Tayland,2.Lig,Ayutthaya United,Kasetsart,1,0,2,0,1.81,2.95,2.99,1/1,1.76,1.54,789664,3757581
+2022-08-13,14:00,Tayland,2.Lig,Chainat Hornbill,Krabi,0,0,1,0,1.56,3.21,3.69,X/1,1.57,1.72,789698,3757582
+2022-08-13,15:00,Tayland,2.Lig,Raj Pracha,Phrae United,2,1,2,2,2.69,2.85,1.99,1/X,1.83,1.51,789643,3757584
+2022-08-13,12:00,Japonya,J3 Lig,Kamatamare Sanuki,Tegevajaro Miyazaki,0,1,1,1,2.6,2.89,2.02,2/X,1.76,1.54,787848,3642127
+2022-08-13,13:00,Japonya,J3 Lig,Vanraure Hachinohe,Iwaki,0,1,0,5,5.86,3.79,1.26,2/2,1.65,1.64,787771,3642129
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Marske United,Belper Town,2,0,3,1,1.73,3.38,2.85,1/1,1.48,1.86,799774,3707657
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Liversedge,Ashton United,0,0,0,1,1.66,3.29,3.14,X/2,1.51,1.83,799782,3707656
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Lancaster City,Nantwich Town,0,0,1,1,1.9,3.13,2.62,X/X,1.76,1.56,799792,3707655
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Warrington Town,Morpeth Town,0,0,2,0,1.7,3.28,2.99,X/1,1.51,1.82,799797,3707662
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Hyde United,Radcliffe Borough,0,1,1,1,2.5,3.15,1.96,2/X,1.57,1.74,799802,3707654
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Stafford Rangers,Bamber Bridge,0,0,4,2,1.94,2.98,2.68,X/1,1.57,1.72,799819,3707660
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Matlock Town,Whitby Town,1,0,1,0,1.7,3.0,3.29,1/1,1.76,1.56,799826,3707658
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,United of Manchester,Atherton Collieries,1,1,1,2,1.51,3.32,3.78,X/2,1.6,1.7,799853,3707652
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,South Shields,Stalybridge Celtic,1,0,2,0,1.19,4.3,6.59,1/1,1.44,1.91,799867,3707659
+2022-08-13,17:00,İngiltere,Non League Premier Kuzey,Guiseley,Marine,0,1,0,3,1.5,3.37,3.82,2/2,1.61,1.69,799872,3707653
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Hayes & Yeading,Salisbury,1,0,1,0,1.53,3.57,3.43,1/1,1.44,1.94,799775,3708590
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Harrow Borough,Winchester City,1,1,1,1,1.86,3.25,2.64,X/X,1.45,1.91,799783,3708589
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Yate Town,Hanwell Town,2,3,2,3,1.6,3.46,3.21,2/2,1.48,1.87,799784,3708597
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Swindon Supermarine,Hendon,2,0,4,1,1.71,3.28,2.98,1/1,1.42,1.96,799788,3708594
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Beaconsfield SYCOB,Plymouth Parkway,0,1,3,1,2.1,3.67,2.09,2/1,1.36,2.09,799795,3708587
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Chesham United,Hartley Wintney,0,0,1,0,1.39,3.61,4.34,X/1,1.39,2.02,799847,3708588
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Weston-super-Mare,Gosport Borough,3,0,3,0,1.81,3.25,2.74,1/1,1.51,1.82,799854,3708596
+2022-08-13,17:00,İngiltere,Non League Premier Güney,North Leigh,Metropolitan Police,0,0,0,2,3.09,3.45,1.63,X/2,1.54,1.77,799858,3708592
+2022-08-13,17:00,İngiltere,Non League Premier Güney,Truro City,Dorchester Town,0,0,4,0,1.7,3.23,3.07,X/1,1.57,1.74,799869,3708595
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Stourbridge,Tamworth,0,0,1,1,2.0,3.44,2.3,X/X,1.47,1.88,799780,3708135
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,St Ives Town,Stratford Town,2,0,5,0,1.92,3.12,2.6,1/1,1.44,1.94,799805,3708134
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Redditch United,Kings Langley,2,2,2,3,1.63,3.2,3.33,X/2,1.54,1.76,799814,3708133
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Hitchin Town,Rushall Olympic,0,0,0,0,2.6,3.42,1.83,X/X,1.43,1.95,799821,3708128
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Needham Market,Bromsgrove Sporting,0,0,0,1,1.64,3.53,2.99,X/2,1.44,1.92,799824,3708131
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Coalville Town,Alvechurch,0,1,4,1,1.66,3.24,3.17,2/1,1.42,1.96,799825,3708127
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Basford United,AFC Rushden & Diamonds,0,0,2,1,2.11,3.17,2.29,X/1,1.52,1.79,799832,3708125
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Bedford Town,Barwell,0,0,3,2,1.87,3.13,2.7,X/1,1.44,1.91,799834,3708126
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Mickleover Sports,Hednesford Town,0,0,1,1,2.21,3.26,2.14,X/X,1.44,1.93,799856,3708130
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Nuneaton Town,Royston Town,1,1,3,1,2.46,3.23,1.97,X/1,1.53,1.78,799857,3708132
+2022-08-13,17:00,İngiltere,Non League Premier Güney Merkez,Ilkeston Town,Leiston,1,0,2,2,1.71,3.44,2.85,1/X,1.46,1.89,799864,3708129
+2022-08-13,15:00,Finlandiya,Kakkonen Grup A,PKKU,PPJ,1,0,3,2,2.48,3.7,1.81,1/1,1.12,3.11,787906,3664424
+2022-08-13,17:00,Finlandiya,Kakkonen Grup A,Reipas Lahti,KaPa,1,1,1,2,1.25,4.42,5.03,X/2,1.19,2.67,787695,3664425
+2022-08-13,15:00,Finlandiya,Kakkonen Grup B,EPS,FC Jazz,2,1,3,4,2.75,3.36,1.77,1/2,1.31,2.21,788009,3664574
+2022-08-13,17:00,Finlandiya,Kakkonen Grup B,HJS Akatemia,GrIFK,0,0,2,1,1.62,3.59,3.04,X/1,1.17,2.78,787792,3664577
+2022-08-13,17:00,Finlandiya,Kakkonen Grup B,SalPa Salo,Honka Akatemia,1,0,4,0,1.76,3.49,2.69,1/1,1.24,2.47,787859,3664576
+2022-08-13,17:00,Finlandiya,Kakkonen Grup B,Musan Salama,I-Kissat,0,0,2,3,1.77,3.54,2.65,X/2,1.15,2.9,787958,3664575
+2022-08-13,18:00,Finlandiya,Kakkonen Grup C,OTP,Kraft,0,0,0,1,1.77,3.42,2.71,X/2,1.28,2.32,788084,3664713
+2022-08-13,20:30,Arjantin,Torneo Federal A Kuzey,Juventud Unida Gualeguaychu,Sportivo Belgrano,1,1,1,1,2.56,2.64,2.2,X/X,2.03,1.38,788719,3658108
+2022-08-13,21:00,Arjantin,Torneo Federal A Kuzey,Crucero Del Norte,Defensores Belgrano VR,0,0,1,1,1.7,3.01,3.27,X/X,1.54,1.77,788765,3658105
+2022-08-13,22:00,Arjantin,Torneo Federal A Kuzey,Boca Unidos,Sarmiento Resistencia,1,1,1,3,2.69,2.53,2.18,X/2,2.2,1.31,789078,3658107
+2022-08-13,21:00,Brezilya,Serie D Son 16 Turu,Caxias,Real Noroeste,0,0,0,0,1.45,3.01,4.84,X/X,2.12,1.35,811943,3756111

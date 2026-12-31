@@ -1,0 +1,462 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2022-04-30,16:00,Türkiye,Süper Lig,Kasımpaşa,Başakşehir FK,1,2,2,3,2.56,3.05,2.23,2/2,1.65,1.78,717260,3562846
+2022-04-30,16:00,Türkiye,Süper Lig,Konyaspor,Fatih Karagümrük,1,0,1,2,1.45,3.85,4.55,1/2,1.45,2.07,718136,3562840
+2022-04-30,20:30,Türkiye,Süper Lig,Trabzonspor,Antalyaspor,1,0,2,2,1.53,3.45,4.4,1/X,1.66,1.78,717609,3562843
+2022-04-30,20:30,Türkiye,Süper Lig,Hatayspor,Altay,0,1,0,1,1.51,3.5,4.45,2/2,1.54,1.92,717917,3562847
+2022-04-30,14:30,İngiltere,Premier Lig,Newcastle United,Liverpool,0,1,0,1,5.5,3.9,1.38,2/2,1.62,1.82,717681,3546684
+2022-04-30,17:00,İngiltere,Premier Lig,Watford,Burnley,1,0,1,2,2.36,2.8,2.58,1/2,1.96,1.52,717548,3546687
+2022-04-30,17:00,İngiltere,Premier Lig,Wolverhampton,Brighton & Hove Albion,0,1,0,3,2.47,2.61,2.63,2/2,2.47,1.31,717909,3546689
+2022-04-30,17:00,İngiltere,Premier Lig,Southampton,Crystal Palace,1,0,1,2,2.23,2.8,2.75,1/2,1.99,1.5,717942,3546685
+2022-04-30,17:00,İngiltere,Premier Lig,Aston Villa,Norwich City,1,0,2,0,1.25,4.5,6.75,1/1,1.47,2.06,717943,3546680
+2022-04-30,19:30,İngiltere,Premier Lig,Leeds United,Manchester City,0,1,0,4,7.75,5.0,1.18,2/2,1.36,2.3,717639,3546682
+2022-04-30,15:00,İspanya,LaLiga,Deportivo Alaves,Villarreal,2,0,2,1,3.0,2.95,2.02,1/1,1.85,1.58,719229,3555575
+2022-04-30,17:15,İspanya,LaLiga,Real Madrid,Espanyol,2,0,4,0,1.31,4.35,5.75,1/1,1.41,2.19,719230,3555580
+2022-04-30,19:30,İspanya,LaLiga,Valencia,Levante,1,0,1,1,1.88,3.05,3.3,1/X,1.82,1.62,719227,3555582
+2022-04-30,22:00,İspanya,LaLiga,Athletic Bilbao,Atletico Madrid,1,0,2,0,2.55,2.62,2.54,1/1,2.32,1.35,719223,3555576
+2022-04-30,16:00,İtalya,Serie A,Napoli,Sassuolo,4,0,6,1,1.23,5.25,6.25,1/1,1.2,3.0,719175,3564672
+2022-04-30,16:00,İtalya,Serie A,Cagliari,Hellas Verona,0,2,1,2,2.25,2.9,2.63,2/2,1.86,1.58,719179,3564668
+2022-04-30,19:00,İtalya,Serie A,Sampdoria,Genoa,1,0,1,0,2.62,2.65,2.45,1/1,2.26,1.38,719171,3564674
+2022-04-30,21:45,İtalya,Serie A,Spezia,Lazio,2,1,3,4,5.5,4.25,1.33,1/2,1.44,2.11,719180,3564675
+2022-04-30,18:00,Fransa,Ligue 1,Lens,Nantes,0,2,2,2,1.49,3.65,4.55,2/X,1.54,1.92,719148,3553929
+2022-04-30,22:00,Fransa,Ligue 1,Rennes,Saint-Etienne,1,0,2,0,1.18,5.25,7.75,1/1,1.32,2.43,719140,3553934
+2022-04-30,16:30,Almanya,Bundesliga,Arminia Bielefeld,Hertha Berlin,0,0,1,1,2.47,2.85,2.41,X/X,1.87,1.58,716872,3553568
+2022-04-30,16:30,Almanya,Bundesliga,Stuttgart,Wolfsburg,0,1,1,1,1.7,3.3,3.6,2/X,1.64,1.79,716937,3553564
+2022-04-30,16:30,Almanya,Bundesliga,Mainz 05,Bayern Münih,2,1,3,1,4.05,4.05,1.48,1/1,1.27,2.61,716996,3553566
+2022-04-30,16:30,Almanya,Bundesliga,Augsburg,Köln,0,2,1,4,2.75,3.15,2.04,2/2,1.52,1.95,717061,3553567
+2022-04-30,16:30,Almanya,Bundesliga,Borussia Dortmund,Bochum,2,2,3,4,1.25,4.9,6.0,X/2,1.23,2.85,717198,3553560
+2022-04-30,19:30,Almanya,Bundesliga,Hoffenheim,Freiburg,1,1,3,4,2.06,3.3,2.62,X/2,1.38,2.24,717204,3553565
+2022-04-30,19:45,Hollanda,Eredivisie,Ajax,PEC Zwolle,1,0,3,0,1.05,6.5,10.5,1/1,1.14,3.05,717458,3544084
+2022-04-30,21:00,Hollanda,Eredivisie,Heracles,Twente,1,1,1,1,3.15,2.95,1.83,X/X,1.81,1.54,718115,3544088
+2022-04-30,22:00,Hollanda,Eredivisie,Sparta Rotterdam,AZ Alkmaar,0,0,1,1,4.2,3.05,1.57,X/X,1.89,1.49,719157,3544092
+2022-04-30,17:00,Portekiz,Premier Lig,Arouca,Portimonense,0,0,1,0,1.63,3.1,3.75,X/1,1.76,1.57,717790,3567530
+2022-04-30,19:00,Portekiz,Premier Lig,Maritimo,Benfica,0,1,0,1,5.0,3.9,1.33,2/2,1.45,1.95,717322,3567524
+2022-04-30,23:00,Portekiz,Premier Lig,Belenenses,Sporting Braga,0,0,0,1,3.75,3.0,1.65,X/2,1.84,1.51,717263,3567525
+2022-04-30,19:30,Belçika,1.Lig A Konferans Ligi Play Off Grubu,Sporting Charleroi,Gent,1,0,1,3,2.8,3.0,1.95,1/2,1.71,1.62,733167,3663357
+2022-04-30,17:30,Yunanistan,Süper Lig Küme Düşme Turu,OFI,Panaitolikos,0,0,0,1,1.76,3.1,3.2,X/2,1.53,1.83,717500,3666310
+2022-04-30,20:30,Yunanistan,Süper Lig Küme Düşme Turu,Volos NFC,Atromitos,0,1,1,1,1.57,3.15,3.95,2/X,1.72,1.61,717426,3666311
+2022-04-30,21:45,Belçika,Pro Lig Yükselme/Düşme Play-off,RFC Seraing,RWDM 47,0,0,0,0,2.39,2.95,2.26,X/X,1.67,1.66,732202,3664953
+2022-04-30,19:00,UEFA Kadınlar Şampiyonlar Ligi,Yarı Final,Wolfsburg (K),Barcelona (K),0,0,2,0,7.5,5.5,1.12,X/1,1.15,3.05,724879,3664338
+2022-04-30,22:00,UEFA Kadınlar Şampiyonlar Ligi,Yarı Final,PSG (K),Lyon (K),0,1,1,2,2.7,3.15,1.95,2/2,1.54,1.82,724881,3664339
+2022-04-30,14:30,İngiltere,Championship,Barnsley,Preston North End,1,1,1,3,4.65,3.55,1.42,X/2,1.6,1.73,718118,3551514
+2022-04-30,17:00,İngiltere,Championship,Coventry,Huddersfield Town,0,1,1,2,1.89,2.95,3.0,2/2,1.71,1.62,717313,3551519
+2022-04-30,17:00,İngiltere,Championship,Bristol City,Hull City,3,0,5,0,1.88,3.05,2.9,1/1,1.59,1.74,717365,3551517
+2022-04-30,17:00,İngiltere,Championship,Millwall,Peterborough United,0,0,3,0,1.28,4.05,5.75,X/1,1.5,1.87,717373,3551522
+2022-04-30,17:00,İngiltere,Championship,Middlesbrough,Stoke City,2,0,3,1,1.5,3.3,4.35,1/1,1.68,1.65,717620,3551521
+2022-04-30,17:00,İngiltere,Championship,Cardiff City,Birmingham,0,1,1,1,2.02,2.9,2.8,2/X,1.75,1.59,717678,3551518
+2022-04-30,17:00,İngiltere,Championship,Nottingham Forest,Swansea City,1,1,5,1,1.24,4.3,6.25,X/1,1.42,2.01,717690,3551523
+2022-04-30,17:00,İngiltere,Championship,Reading,West Bromwich,0,0,0,1,2.75,2.85,2.03,X/2,1.78,1.56,717748,3551525
+2022-04-30,17:00,İngiltere,Championship,Blackpool,Derby County,0,0,0,2,1.58,3.15,3.9,X/2,1.7,1.63,718035,3551516
+2022-04-30,17:00,İngiltere,Championship,Blackburn Rovers,Bournemouth,0,1,0,3,2.85,3.0,1.95,2/2,1.7,1.63,718061,3551515
+2022-04-30,17:00,İspanya,2.Lig,Real Oviedo,Mirandes,1,0,3,0,1.85,2.85,3.25,1/1,1.86,1.51,719240,3556035
+2022-04-30,19:15,İspanya,2.Lig,Eibar,Real Zaragoza,0,0,2,0,1.63,2.95,4.05,X/1,1.93,1.46,719234,3556031
+2022-04-30,21:30,İspanya,2.Lig,Burgos,Almeria,0,2,0,2,3.6,3.0,1.7,2/2,1.82,1.53,719235,3556030
+2022-04-30,15:00,İtalya,Serie B,Cremonese,Ascoli,0,0,0,1,1.6,3.1,3.9,X/2,1.72,1.61,717563,3575527
+2022-04-30,15:00,İtalya,Serie B,Parma,Alessandria,1,1,2,2,2.01,2.9,2.8,X/X,1.72,1.61,717576,3575526
+2022-04-30,15:00,İtalya,Serie B,SPAL,Frosinone,2,0,3,0,2.62,2.8,2.15,1/1,1.71,1.62,717672,3575532
+2022-04-30,15:00,İtalya,Serie B,Monza,Benevento,0,0,3,0,1.73,3.1,3.3,X/1,1.55,1.79,717771,3575528
+2022-04-30,15:00,İtalya,Serie B,Ternana,Perugia,1,0,1,0,2.14,2.9,2.55,1/1,1.54,1.81,717853,3575534
+2022-04-30,15:00,İtalya,Serie B,Pisa,Cosenza Calcio,1,0,1,1,1.39,3.55,4.95,1/X,1.65,1.68,717854,3575525
+2022-04-30,15:00,İtalya,Serie B,Vicenza,Lecce,0,0,2,1,3.25,2.9,1.82,X/1,1.76,1.58,717907,3575533
+2022-04-30,15:00,İtalya,Serie B,Cittadella,Brescia,0,0,1,0,5.0,3.25,1.44,X/1,1.83,1.52,717947,3575529
+2022-04-30,15:00,İtalya,Serie B,Pordenone Calcio,Crotone,0,1,3,3,2.7,3.0,1.99,2/X,1.53,1.82,718078,3575531
+2022-04-30,17:15,İtalya,Serie B,Reggina,Como,0,2,1,4,2.22,2.8,2.52,2/2,1.7,1.63,717739,3575530
+2022-04-30,16:00,Fransa,Ligue 2,Auxerre,Dunkerque,0,0,1,0,1.26,3.9,6.5,X/1,1.66,1.66,717728,3555148
+2022-04-30,20:00,Fransa,Ligue 2,Grenoble,Amiens SC,1,0,1,1,2.38,2.64,2.48,1/X,2.08,1.38,717369,3555149
+2022-04-30,20:00,Fransa,Ligue 2,Nancy,Nimes,0,1,1,3,1.7,3.1,3.45,2/2,1.63,1.7,717371,3555151
+2022-04-30,20:00,Fransa,Ligue 2,Guingamp,Caen,0,1,2,1,1.98,2.9,2.8,2/1,1.72,1.61,717423,3555150
+2022-04-30,20:00,Fransa,Ligue 2,Ajaccio,Le Havre,2,1,2,1,1.17,4.35,8.5,1/1,1.69,1.64,717516,3555147
+2022-04-30,20:00,Fransa,Ligue 2,Sochaux,Bastia,0,0,2,1,1.44,3.15,5.25,X/1,2.02,1.42,717665,3555156
+2022-04-30,20:00,Fransa,Ligue 2,Niort,Dijon,1,1,1,3,2.24,2.7,2.59,X/2,1.98,1.44,717773,3555152
+2022-04-30,20:00,Fransa,Ligue 2,Quevilly,Pau,1,0,1,2,1.89,2.75,3.2,1/2,2.0,1.43,717811,3555154
+2022-04-30,20:00,Fransa,Ligue 2,Paris FC,Valenciennes,1,1,1,1,1.7,2.9,3.7,X/X,1.9,1.48,718002,3555153
+2022-04-30,14:30,Almanya,2. Bundesliga,Hansa Rostock,Paderborn,0,0,0,0,1.95,3.1,2.75,X/X,1.44,1.97,716892,3554372
+2022-04-30,14:30,Almanya,2. Bundesliga,Dynamo Dresden,Jahn Regensburg,0,0,1,1,2.07,2.95,2.64,X/X,1.61,1.72,716922,3554371
+2022-04-30,14:30,Almanya,2. Bundesliga,Ingolstadt,Hamburg,0,2,0,4,7.75,4.85,1.16,2/2,1.36,2.15,717103,3554373
+2022-04-30,21:30,Almanya,2. Bundesliga,Darmstadt 98,Erzgebirge Aue,4,0,6,0,1.15,5.25,7.0,1/1,1.17,2.9,716804,3554366
+2022-04-30,17:00,İskoçya,Premiership Şampiyonluk Grubu,Dundee United,Motherwell,1,0,1,0,2.33,2.7,2.49,1/1,2.02,1.41,733380,3664803
+2022-04-30,17:00,İskoçya,Premiership Şampiyonluk Grubu,Hearts,Ross County,0,0,0,0,1.45,3.45,4.45,X/X,1.54,1.81,733384,3664804
+2022-04-30,17:00,İskoçya,Premiership Küme Düşme Grubu,Aberdeen,Dundee FC,0,0,1,0,1.31,3.65,6.0,X/1,1.78,1.59,733398,3664818
+2022-04-30,17:00,İskoçya,Premiership Küme Düşme Grubu,St. Johnstone,St. Mirren,0,0,0,1,2.15,2.6,2.85,X/2,2.39,1.28,733402,3664820
+2022-04-30,17:00,İskoçya,Premiership Küme Düşme Grubu,Livingston,Hibernian,0,0,1,0,2.49,2.57,2.43,X/1,2.38,1.28,733403,3664819
+2022-04-30,16:00,İsveç,Allsvenskan,Djurgarden,IK Sirius,2,0,4,0,1.29,3.95,5.75,1/1,1.5,1.88,717886,3638744
+2022-04-30,17:00,Çek Cumhuriyeti,Czech Liga Şampiyonluk Turu,Slovacko,Banik Ostrava,0,1,3,1,1.51,3.25,4.35,2/1,1.8,1.55,739784,3665058
+2022-04-30,20:00,Çek Cumhuriyeti,Czech Liga Şampiyonluk Turu,Sparta Prag,Hradec Kralove,0,0,1,1,1.17,4.9,7.25,X/X,1.3,2.31,739785,3665059
+2022-04-30,17:00,Çek Cumhuriyeti,Czech Liga Orta Sıralar Play Off Yarı Final,Mlada Boleslav,Ceske Budejovice,0,0,1,0,1.45,3.7,4.1,X/1,1.31,2.29,743552,3665556
+2022-04-30,17:00,Çek Cumhuriyeti,Czech Liga Orta Sıralar Play Off Yarı Final,Slovan Liberec,Sigma Olomouc,0,1,0,2,1.78,2.9,3.35,2/2,1.96,1.44,743553,3665557
+2022-04-30,16:00,Polonya,Ekstraklasa,Jagiellonia Bialystok,Slask Wroclaw,0,0,1,1,2.23,2.85,2.47,X/X,1.7,1.63,717542,3549682
+2022-04-30,18:30,Polonya,Ekstraklasa,Zaglebie Lubin,Lechia Gdansk,0,2,2,2,2.41,3.0,2.21,2/X,1.55,1.8,717400,3549683
+2022-04-30,21:00,Polonya,Ekstraklasa,Stal Mielec,Legia Varşova,2,1,2,1,3.55,3.0,1.71,1/1,1.83,1.52,717285,3549685
+2022-04-30,19:00,İsviçre,Süper Lig,Lugano,Grasshoppers,0,0,1,1,1.77,3.05,3.2,X/X,1.62,1.71,717297,3552833
+2022-04-30,21:30,İsviçre,Süper Lig,Servette,St. Gallen,0,0,0,2,2.15,3.2,2.36,X/2,1.34,2.18,717921,3552835
+2022-04-30,14:00,Rusya,Premier Lig,Rubin Kazan,FC Sochi,0,2,0,6,3.75,3.15,1.62,2/2,1.74,1.6,717654,3547609
+2022-04-30,14:00,Rusya,Premier Lig,Dinamo Moscow,Ural,1,2,2,3,1.24,3.9,7.25,2/2,1.75,1.59,717671,3547607
+2022-04-30,16:30,Rusya,Premier Lig,Krasnodar,Rostov,2,1,2,1,2.22,2.9,2.44,1/1,1.68,1.64,717299,3547606
+2022-04-30,19:30,Rusya,Premier Lig,Zenit St. Petersburg,Lokomotiv Moscow,2,1,3,1,1.05,6.25,11.0,1/1,1.21,2.64,718041,3547604
+2022-04-30,19:00,Norveç,Eliteserien,Viking,Haugesund,2,1,5,1,1.29,4.1,5.5,1/1,1.41,2.03,742725,3645406
+2022-04-30,09:05,Avustralya,A-Lig,Central Coast Mariners,Western United,0,0,1,0,1.77,3.35,2.95,X/1,1.4,2.06,717623,3626304
+2022-04-30,12:45,Avustralya,A-Lig,Adelaide United,Brisbane Roar,2,0,2,0,2.04,3.0,2.65,1/1,1.57,1.77,717874,3626305
+2022-04-30,12:45,Avustralya,A-Lig,Perth Glory,Western Sydney Wanderers,1,0,1,1,3.15,3.2,1.75,1/X,1.51,1.87,740316,3626279
+2022-04-30,14:00,AFC Şampiyonlar Ligi Elite,Grup F,Lion City Sailors FC,Daegu,1,0,1,2,19.0,7.5,1.05,1/2,1.3,2.33,717990,3660113
+2022-04-30,14:00,AFC Şampiyonlar Ligi Elite,Grup G,BG Pathum United,Jeonnam Dragons,0,0,0,0,1.5,3.15,4.65,X/X,1.84,1.51,717960,3660125
+2022-04-30,12:00,AFC Şampiyonlar Ligi Elite,Grup I,Johor DT,Ulsan Hyundai,1,1,2,1,4.7,3.8,1.38,X/1,1.51,1.84,717341,3660150
+2022-04-30,20:30,ABD,MLS,Houston Dynamo,Austin,1,1,1,2,2.04,3.1,2.58,X/2,1.5,1.88,718000,3634663
+2022-04-30,22:00,ABD,MLS,Toronto FC,FC Cincinnati,0,1,1,2,1.59,3.5,3.5,2/2,1.31,2.27,717517,3634664
+2022-04-30,22:30,ABD,MLS,Real Salt Lake,Los Angeles Galaxy,0,0,1,0,2.15,2.9,2.53,X/1,1.6,1.73,717849,3634665
+2022-04-30,23:00,ABD,MLS,CF Montreal,Atlanta United,1,0,2,1,1.94,2.9,2.95,1/1,1.76,1.57,718072,3634666
+2022-04-30,22:30,Brezilya,Serie A,America Mineiro,Atletico Paranaense,0,0,1,0,1.73,2.8,3.7,X/1,2.02,1.41,717559,3661205
+2022-04-30,22:30,Brezilya,Serie A,Ceara,RB Bragantino,0,1,0,1,1.76,2.85,3.55,2/2,2.02,1.42,717881,3661206
+2022-04-30,01:00,Arjantin,Premier Lig 1. Aşama,Estudiantes,Atletico Aldosivi,1,0,2,1,1.39,3.6,4.85,1/1,1.63,1.7,717259,3647974
+2022-04-30,03:30,Arjantin,Premier Lig 1. Aşama,Patronato,Gimnasia La Plata,0,3,0,6,2.08,2.7,2.8,2/2,1.95,1.44,717348,3647967
+2022-04-30,18:00,Arjantin,Premier Lig 1. Aşama,Atletico Tucuman,Talleres Cordoba,2,0,3,0,1.92,2.75,3.1,1/1,2.02,1.42,717310,3647971
+2022-04-30,22:00,Arjantin,Premier Lig 1. Aşama,Velez Sarsfield,Atletico Tigre,3,1,3,2,2.18,2.6,2.8,1/1,2.34,1.29,717741,3647976
+2022-04-30,22:00,Arjantin,Premier Lig 1. Aşama,Racing Club,Banfield,0,0,1,1,1.81,2.8,3.45,X/X,2.02,1.42,718142,3647965
+2022-04-30,03:00,Meksika,Liga MX Clausura,Necaxa,Guadalajara,0,0,0,1,2.13,2.57,2.9,X/2,2.4,1.27,717669,3629026
+2022-04-30,05:05,Meksika,Liga MX Clausura,Mazatlan,Puebla,0,0,2,1,1.92,2.85,3.05,X/1,2.02,1.42,717342,3629027
+2022-04-30,19:30,Kuzey İrlanda,Premiership Küme Düşme Turu,Portadown FC,Carrick Rangers,0,3,0,5,5.75,3.9,1.29,2/2,1.59,1.75,722040,3659492
+2022-04-30,19:30,Kuzey İrlanda,Premiership Küme Düşme Turu,Glenavon FC,Warrenpoint Town,0,1,1,2,1.48,3.7,3.9,2/2,1.41,2.03,722041,3659491
+2022-04-30,19:30,Kuzey İrlanda,Premiership Küme Düşme Turu,Dungannon Swifts,Ballymena United,0,0,1,2,2.63,3.15,1.97,X/2,1.57,1.77,722042,3659490
+2022-04-30,19:30,Kuzey İrlanda,Premiership Şampiyonluk Turu,Glentoran FC,Cliftonville,0,1,1,2,5.75,3.8,1.31,2/2,1.63,1.69,722043,3659476
+2022-04-30,19:30,Kuzey İrlanda,Premiership Şampiyonluk Turu,Linfield FC,Coleraine FC,2,0,2,0,1.31,3.9,5.5,1/1,1.55,1.79,722044,3659477
+2022-04-30,19:30,Kuzey İrlanda,Premiership Şampiyonluk Turu,Crusaders FC,Larne FC,0,0,1,2,3.25,3.25,1.71,X/2,1.56,1.78,722045,3659475
+2022-04-30,17:30,İtalya,Serie C Süper Kupa Ligi Finaller,FC Bari 1908,Südtirol,1,0,1,2,2.59,3.2,2.92,1/2,2.29,1.66,743604,3666880
+2022-04-30,19:00,Slovakya,Süper Lig Şampiyonluk Grubu,Sered,Dunajska Streda,0,0,0,0,2.9,3.05,1.88,X/X,1.8,1.55,744051,3654635
+2022-04-30,19:00,Slovakya,Süper Lig Küme Düşme Grubu,Pohronie,Zemplin Michalovce,0,1,1,2,3.0,3.0,1.87,2/2,1.83,1.52,717283,3654727
+2022-04-30,19:00,Slovakya,Süper Lig Küme Düşme Grubu,Senica,Zlate Moravce,0,0,0,0,7.25,4.35,1.2,X/X,1.52,1.83,718087,3654729
+2022-04-30,19:00,Slovakya,Süper Lig Küme Düşme Grubu,Trencin,Liptovsky Mikulas,2,1,5,2,1.58,3.4,3.75,1/1,1.55,1.8,718121,3654728
+2022-04-30,04:00,Kolombiya,Primera A Apertura,Deportivo Pereira,Union Magdalena,2,0,2,0,1.7,2.75,3.95,1/1,2.3,1.31,719101,3635880
+2022-04-30,22:00,Kolombiya,Primera A Apertura,Inter Bogota,Atletico Bucaramanga,1,1,1,1,1.64,2.8,4.2,X/X,2.23,1.32,719103,3635882
+2022-04-30,14:30,İngiltere,1.Lig,Sheffield Wednesday,Portsmouth,3,1,4,1,1.26,4.0,6.25,1/1,1.55,1.8,717419,3552123
+2022-04-30,14:30,İngiltere,1.Lig,Morecambe,Sunderland,0,1,0,1,4.3,3.55,1.46,2/2,1.51,1.85,717456,3552120
+2022-04-30,14:30,İngiltere,1.Lig,Ipswich Town,Charlton Athletic,2,0,4,0,1.59,3.25,3.75,1/1,1.6,1.73,717496,3552118
+2022-04-30,14:30,İngiltere,1.Lig,Lincoln City,Crewe Alexandra,0,1,2,1,1.45,3.65,4.2,2/1,1.39,2.07,717604,3552119
+2022-04-30,14:30,İngiltere,1.Lig,Shrewsbury,Wigan Athletic,0,1,0,3,3.65,3.0,1.68,2/2,1.8,1.55,717630,3552124
+2022-04-30,14:30,İngiltere,1.Lig,Bolton Wanderers,Fleetwood Town,1,1,4,2,1.83,3.1,3.0,X/1,1.56,1.78,717660,3552114
+2022-04-30,14:30,İngiltere,1.Lig,Gillingham,Rotherham United,0,1,0,2,4.6,3.35,1.45,2/2,1.75,1.59,717834,3552117
+2022-04-30,14:30,İngiltere,1.Lig,Oxford United,Doncaster Rovers,1,0,1,1,1.19,4.95,6.5,1/X,1.2,2.7,718004,3552121
+2022-04-30,14:30,İngiltere,1.Lig,Burton Albion,Wycombe Wanderers,0,1,1,2,4.35,3.75,1.43,2/2,1.39,2.06,718058,3552115
+2022-04-30,14:30,İngiltere,1.Lig,Cambridge United,Cheltenham Town,1,1,2,2,3.05,3.3,1.75,X/X,1.44,1.98,718063,3552116
+2022-04-30,14:30,İngiltere,1.Lig,Plymouth Argyle,Milton Keynes Dons,0,3,0,5,2.6,2.95,2.08,2/2,1.63,1.69,718075,3552122
+2022-04-30,14:30,İngiltere,1.Lig,AFC Wimbledon,Accrington Stanley,0,3,3,4,3.2,3.4,1.68,2/2,1.39,2.07,718082,3552113
+2022-04-30,13:00,Portekiz,2.Lig,Academica,Mafra,0,0,0,2,2.48,2.8,2.27,X/2,1.75,1.58,717652,3567223
+2022-04-30,13:00,Portekiz,2.Lig,Farense,Chaves,0,1,1,2,2.85,2.8,2.03,2/2,1.89,1.49,717914,3567219
+2022-04-30,16:00,Portekiz,2.Lig,Estrela,Penafiel,0,0,0,2,2.07,2.9,2.69,X/2,1.68,1.65,717924,3567220
+2022-04-30,17:30,Portekiz,2.Lig,Leixoes,Nacional,0,1,0,1,2.07,2.85,2.75,2/2,1.7,1.63,717588,3567218
+2022-04-30,21:15,Portekiz,2.Lig,Varzim,Sporting Covilha,0,0,0,2,1.63,2.85,4.2,X/2,2.18,1.35,717510,3567224
+2022-04-30,17:00,Sırbistan,Süper Lig Küme Düşme Grubu,Novi Pazar,Radnicki 1923 Kragujevac,0,1,2,1,1.82,2.8,3.45,2/1,2.08,1.39,742674,3663516
+2022-04-30,19:30,Sırbistan,Süper Lig Küme Düşme Grubu,Kolubara,Mladost Lucani,2,0,3,0,2.49,2.38,2.63,1/1,2.0,1.43,742688,3663513
+2022-04-30,15:00,Almanya,3. Lig,Freiburg II,Osnabrück,1,1,4,1,3.25,3.05,1.76,X/1,1.64,1.69,717287,3557215
+2022-04-30,15:00,Almanya,3. Lig,1860 München,Havelse,0,0,3,0,1.12,5.25,8.75,X/1,1.37,2.13,717340,3557209
+2022-04-30,15:00,Almanya,3. Lig,Meppen,Würzburger Kickers,2,1,2,4,2.66,2.9,2.07,1/2,1.67,1.66,717827,3557212
+2022-04-30,15:00,Almanya,3. Lig,Kaiserslautern,Borussia Dortmund II,0,1,1,3,1.22,4.2,6.75,2/2,1.55,1.8,717991,3557217
+2022-04-30,15:00,Almanya,3. Lig,Verl,Wehen Wiesbaden,2,0,3,0,1.77,3.15,3.1,1/1,1.5,1.87,718089,3557218
+2022-04-30,15:00,Almanya,3. Lig,Hallescher FC,Viktoria Köln,1,1,1,1,2.66,2.85,2.11,X/X,1.71,1.62,718119,3557213
+2022-04-30,14:00,İsveç,Superettan,Brommapojkarna,Jönköpings Södra,0,1,2,1,1.47,3.5,4.2,2/1,1.44,1.96,717647,3639161
+2022-04-30,16:00,İsveç,Superettan,Trelleborgs FF,IK Brage,0,0,2,2,1.74,3.05,3.3,X/X,1.65,1.67,717309,3639163
+2022-04-30,16:00,İsveç,Superettan,AFC Eskilstuna,Skövde AIK,1,2,1,2,1.88,3.2,2.8,2/2,1.43,2.0,717686,3639159
+2022-04-30,15:00,Finlandiya,Ykkösliiga,Gnistan,EIF,0,0,1,1,2.03,3.05,2.6,X/X,1.49,1.89,717925,3650093
+2022-04-30,15:00,Finlandiya,Ykkösliiga,PIF,Mikkeli,1,1,2,3,2.8,3.0,1.97,X/2,1.63,1.7,717959,3650092
+2022-04-30,18:00,Hırvatistan,1.HNL,Slaven Belupo,HNK Gorica,0,1,2,1,2.13,2.8,2.68,2/1,1.9,1.48,718066,3546032
+2022-04-30,20:05,Hırvatistan,1.HNL,Sibenik,Rijeka,2,2,3,5,6.25,4.5,1.22,X/2,1.33,2.21,717505,3546034
+2022-04-30,12:30,Romanya,1.Lig Küme Düşme Grubu,Dinamo Bucarest,Academica Clinceni,0,0,5,1,1.06,6.0,12.0,X/1,1.32,2.25,717557,3655900
+2022-04-30,20:00,Romanya,1.Lig Şampiyonluk Grubu,Universitatea Craiova,Voluntari,1,0,1,0,1.19,4.2,8.0,1/1,1.69,1.64,717622,3655856
+2022-04-30,00:15,Venezuela,Premier Lig,Deportivo Tachira,Deportivo La Guaira,2,2,3,3,1.54,3.1,4.35,X/X,1.85,1.51,717507,3650856
+2022-04-30,02:30,Venezuela,Premier Lig,Academia Puerto Cabello,Estudiantes De Merida,1,0,1,0,1.89,2.9,3.05,1/1,1.82,1.53,717927,3650859
+2022-04-30,22:30,Mısır,Premier Lig,Al Ittihad Sakandary,Ghazl El Mehalla,1,0,3,0,2.13,2.43,3.1,1/1,2.57,1.23,717343,3649409
+2022-04-30,22:30,Mısır,Premier Lig,El Geish,Ismaily,0,0,1,0,2.4,2.4,2.69,X/1,2.68,1.2,717409,3649411
+2022-04-30,22:30,Mısır,Premier Lig,Ceramica Cleopatra,Al Ahly,0,0,1,1,5.25,3.55,1.37,X/X,1.82,1.53,717865,3649410
+2022-04-30,01:00,Fas,Botola Pro,Wydad Casablanca,FAR Rabat,1,0,3,0,1.46,3.3,4.65,1/1,1.94,1.45,730707,3663466
+2022-04-30,10:00,Rusya,FNL,Yenisey Krasnoyarsk,KAMAZ,0,0,0,0,1.38,3.6,5.0,X/X,1.67,1.66,717922,3547976
+2022-04-30,10:00,Rusya,FNL,SKA Khabarovsk,Fakel,0,1,2,1,2.47,2.58,2.45,2/1,2.31,1.3,717961,3547982
+2022-04-30,14:00,Rusya,FNL,Veles,Metallurg Lipetsk,1,1,1,2,1.57,3.2,3.95,X/2,1.75,1.59,717231,3547985
+2022-04-30,14:00,Rusya,FNL,Tekstilshchik,FK Orenburg,2,1,2,5,27.0,9.25,1.08,1/2,1.25,2.46,717499,3547980
+2022-04-30,14:00,Rusya,FNL,Torpedo Moscow,Krasnodar II,1,0,2,0,1.13,4.5,10.0,1/1,1.75,1.59,718018,3547984
+2022-04-30,16:00,Rusya,FNL,Volgar Astrakhan,Baltika FK Kaliningrad,2,1,2,2,3.8,3.1,1.62,1/X,2.1,1.38,717615,3547983
+2022-04-30,16:00,Rusya,FNL,Alaniya Vladikavkaz,Akron,1,0,2,2,1.25,4.0,6.75,1/X,1.64,1.68,717655,3547979
+2022-04-30,16:00,Rusya,FNL,Spartak Moscow II,Neftekhimik,0,3,0,4,2.54,2.85,2.19,2/2,1.75,1.58,717664,3547978
+2022-04-30,17:00,Rusya,FNL,Olimp Dolgoprudny,Tom Tomsk,0,0,1,0,1.98,2.75,3.0,X/1,2.06,1.39,717252,3547981
+2022-04-30,19:00,Rusya,FNL,Kuban Krasnodar,Rotor Volgograd,2,0,2,1,1.85,2.95,3.1,1/1,1.95,1.44,717594,3547977
+2022-04-30,13:45,Danimarka,1.Lig Yükselme Grubu,Lyngby,FC Helsingor,1,0,2,1,2.27,2.95,2.35,1/1,1.53,1.83,719822,3659356
+2022-04-30,16:00,Danimarka,1.Lig Yükselme Grubu,Nykobing,FC Fredericia,1,1,2,3,3.7,3.65,1.51,X/2,1.27,2.41,719826,3659357
+2022-04-30,15:00,Danimarka,1.Lig Küme Düşme Grubu,Vendsyssel FF,Hobro IK,0,1,0,1,2.11,2.64,2.85,2/2,2.0,1.43,719821,3659250
+2022-04-30,15:45,Macaristan,NB I,Puskas FC,Mezokövesd-Zsory,2,1,3,1,1.43,3.35,4.9,1/1,1.72,1.61,718022,3549420
+2022-04-30,18:00,Macaristan,NB I,Budapest Honved,Kisvarda,1,0,1,1,2.03,2.8,2.8,1/X,1.77,1.57,718133,3549418
+2022-04-30,20:30,Macaristan,NB I,Debrecen,MOL Fehervar,0,2,0,3,3.45,3.2,1.67,2/2,1.52,1.83,717568,3549419
+2022-04-30,13:40,Polonya,1.Lig,Miedz Legnica,Chrobry Glogow,0,0,1,0,1.42,3.45,4.85,X/1,1.76,1.57,718141,3558828
+2022-04-30,19:00,Polonya,1.Lig,Korona Kielce,Polkowice,0,1,2,1,1.66,3.0,3.7,2/1,1.8,1.55,717715,3558831
+2022-04-30,17:00,Litvanya,A Ligi,Kauno Zalgiris,FK Panevezys,0,1,2,1,3.2,2.75,1.82,2/1,2.0,1.39,717643,3653419
+2022-04-30,19:00,Litvanya,A Ligi,FA Siauliai,Zalgiris Vilnius,0,1,0,1,9.25,4.45,1.12,2/2,1.66,1.62,717858,3653418
+2022-04-30,16:00,Belarus,Premier Lig,Slutsk,Slavia Mozyr,0,0,1,0,2.47,2.9,2.2,X/1,1.81,1.54,717521,3652063
+2022-04-30,00:30,Cezayir,1.Lig,MC Oran,JS Kabylie,0,0,0,0,2.47,2.57,2.45,X/X,2.53,1.24,734009,3663312
+2022-04-30,00:30,Cezayir,1.Lig,MC Alger,JS Saoura,1,0,2,0,2.02,2.55,3.15,1/1,2.64,1.21,734020,3663313
+2022-04-30,00:30,Cezayir,1.Lig,Paradou,NA Hussein Dey,0,0,1,1,1.38,3.7,4.85,X/X,1.64,1.69,734030,3663311
+2022-04-30,21:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Ain,Shabab Al Ahli,1,0,1,0,1.29,4.0,5.75,1/1,1.5,1.87,719014,3659507
+2022-04-30,21:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Baniyas SC,Al Jazira Abu Dhabi,1,0,1,1,2.3,2.9,2.34,1/X,1.66,1.66,719015,3659508
+2022-04-30,21:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Sharjah,Al Urooba,4,0,5,0,1.1,5.25,9.25,1/1,1.35,2.16,719016,3659506
+2022-04-30,22:30,Ürdün,Premier Lig,Al Faisaly,Al Sareeh,0,1,2,1,1.47,3.3,4.55,2/1,1.89,1.49,729796,3662974
+2022-04-30,17:00,İngiltere,2.Lig,Carlisle United,Stevenage,0,0,2,1,2.56,2.75,2.22,X/1,1.92,1.47,717251,3552653
+2022-04-30,17:00,İngiltere,2.Lig,Rochdale,Bristol Rovers,2,0,3,4,3.75,3.2,1.6,1/2,1.7,1.63,717277,3552659
+2022-04-30,17:00,İngiltere,2.Lig,Swindon Town,Barrow,1,0,2,1,1.31,3.8,5.5,1/1,1.58,1.76,717415,3552663
+2022-04-30,17:00,İngiltere,2.Lig,Colchester,Walsall,1,1,2,2,2.1,2.75,2.75,X/X,2.01,1.42,717470,3552654
+2022-04-30,17:00,İngiltere,2.Lig,Tranmere Rovers,Oldham Athletic,1,0,2,0,1.31,3.75,5.75,1/1,1.68,1.65,717832,3552664
+2022-04-30,17:00,İngiltere,2.Lig,Northampton Town,Exeter City,1,0,1,1,1.83,2.75,3.45,1/X,2.22,1.33,717848,3552657
+2022-04-30,17:00,İngiltere,2.Lig,Scunthorpe United,Hartlepool United,0,0,1,1,6.5,4.15,1.24,X/X,1.56,1.78,717982,3552661
+2022-04-30,17:00,İngiltere,2.Lig,Sutton United,Bradford City,0,1,1,4,1.81,2.9,3.3,2/2,1.83,1.53,718020,3552662
+2022-04-30,17:00,İngiltere,2.Lig,Crawley Town,Leyton Orient,0,1,0,2,2.4,2.85,2.31,2/2,1.74,1.6,718029,3552655
+2022-04-30,17:00,İngiltere,2.Lig,Forest Green Rovers,Harrogate Town,1,1,1,3,1.25,4.2,6.0,X/2,1.44,1.98,718137,3552656
+2022-04-30,19:00,İsviçre,Challenge Lig,Kriens,Stade Ouchy,2,1,2,1,3.8,3.6,1.51,1/1,1.34,2.2,717724,3553012
+2022-04-30,19:00,İsviçre,Challenge Lig,Wil 1900,Yverdon,1,2,2,2,1.44,3.7,4.15,2/X,1.25,2.46,717988,3553015
+2022-04-30,19:00,İsviçre,Challenge Lig,Thun,Vaduz,2,0,3,0,1.76,3.45,2.9,1/1,1.24,2.53,718043,3553014
+2022-04-30,14:00,Norveç,2.Lig Grup 1,Vard Haugesund,Orn Horten,1,0,2,0,1.41,3.8,4.4,1/1,1.4,2.04,717286,3633301
+2022-04-30,15:00,Norveç,2.Lig Grup 1,Oygarden,Strommen,0,2,1,2,1.6,3.3,3.6,2/2,1.48,1.89,717777,3633302
+2022-04-30,16:00,Norveç,2.Lig Grup 1,Staal Jorpeland,Egersunds,0,3,1,4,3.25,3.45,1.65,2/2,1.31,2.27,717553,3633299
+2022-04-30,17:00,Norveç,2.Lig Grup 1,Ullern,Odds BK II,1,0,2,0,1.78,3.25,3.0,1/1,1.38,2.08,717742,3633300
+2022-04-30,17:00,Norveç,2.Lig Grup 2,Frigg,Baerum,2,0,4,1,2.56,3.05,2.06,1/1,1.44,1.97,717775,3633481
+2022-04-30,17:00,Norveç,2.Lig Grup 2,Ullensaker / Kisa,Kjelsas,0,0,1,1,1.68,3.35,3.25,X/X,1.37,2.12,717997,3633484
+2022-04-30,20:00,Norveç,2.Lig Grup 2,Hodd,Valerenga II,1,0,3,0,1.05,8.25,17.0,1/1,1.16,2.95,718037,3633482
+2022-04-30,21:15,Peru,Premier Lig Apertura,Sporting Cristal,Binacional,0,0,1,0,1.34,3.95,4.9,X/1,1.38,2.09,714033,3647058
+2022-04-30,23:30,Peru,Premier Lig Apertura,Melgar,Cienciano,0,0,1,0,1.72,3.0,3.45,X/1,1.78,1.56,714026,3647057
+2022-04-30,20:00,Güney Afrika,Kupa Yarı Final,Royal AM,Mamelodi Sundowns,0,0,1,2,3.9,3.05,1.62,X/2,1.98,1.44,732524,3664156
+2022-04-30,19:00,Şili,Premier Lig,Antofagasta,O Higgins,0,0,1,0,2.15,2.8,2.64,X/1,1.9,1.48,704560,3645107
+2022-04-30,11:15,Çek Cumhuriyeti,FNL,Chrudim,Vyskov,0,0,0,0,1.54,3.25,4.05,X/X,1.64,1.69,717691,3547314
+2022-04-30,11:15,Çek Cumhuriyeti,FNL,Dukla Prag,Sparta Prag II,0,1,2,2,2.25,3.2,2.24,2/X,1.38,2.1,718074,3547311
+2022-04-30,11:15,Çek Cumhuriyeti,FNL,Trinec,Pribram,1,0,4,1,1.9,3.05,2.9,1/1,1.66,1.66,718139,3547310
+2022-04-30,18:00,Çek Cumhuriyeti,FNL,SK Artis Brno,Prostejov,1,0,2,0,1.37,3.7,4.95,1/1,1.58,1.75,718015,3547315
+2022-04-30,18:00,Çek Cumhuriyeti,FNL,Opava,Varnsdorf,0,0,3,1,1.59,3.35,3.65,X/1,1.51,1.84,718085,3547309
+2022-04-30,20:10,Arjantin,Ulusal Primera Lig,Villa Dalmine,Belgrano Cordoba,0,0,0,1,2.95,2.53,2.14,X/2,2.54,1.24,717316,3648226
+2022-04-30,21:30,Arjantin,Ulusal Primera Lig,Deportivo Madryn,Chaco For Ever,0,1,3,2,2.6,2.42,2.47,2/1,2.64,1.21,717554,3648220
+2022-04-30,21:30,Arjantin,Ulusal Primera Lig,Deportivo Moron,San Telmo,2,0,3,1,1.88,2.7,3.4,1/1,2.19,1.34,717574,3648221
+2022-04-30,21:30,Arjantin,Ulusal Primera Lig,Flandria,All Boys,0,1,0,1,2.02,2.75,2.9,2/2,2.02,1.42,717624,3648223
+2022-04-30,21:30,Arjantin,Ulusal Primera Lig,Almagro,Estudiantes Caseros,0,0,1,1,2.42,2.54,2.53,X/X,2.36,1.28,717640,3648217
+2022-04-30,16:00,Moldova,Ulusal Lig,Sfintul Gheorghe,Zimbru,0,0,0,1,1.65,3.3,3.2,X/2,1.72,1.56,717939,3631180
+2022-04-30,18:00,Moldova,Ulusal Lig,Petrocub,CSF Balti,2,1,3,2,1.49,2.9,4.85,1/1,1.68,1.59,717977,3631181
+2022-04-30,15:30,Avusturya,1.Lig,Blau-Weiss Linz,Austria Lustenau,1,0,1,1,1.79,3.15,3.05,1/X,1.48,1.9,716805,3554604
+2022-04-30,15:30,Avusturya,1.Lig,FC Dornbirn 1913,Rapid Wien II,1,1,2,1,2.69,3.2,1.93,X/1,1.38,2.08,717331,3554605
+2022-04-30,01:00,Brezilya,Serie B,Londrina,Vila Nova,1,0,2,2,2.01,2.49,3.3,1/X,2.8,1.19,717785,3660833
+2022-04-30,03:30,Brezilya,Serie B,Ituano,Bahia,1,0,1,0,2.35,2.55,2.6,1/1,2.36,1.28,717731,3660834
+2022-04-30,22:00,Brezilya,Serie B,CSA Alagoano,Sport Recife,0,0,1,0,1.88,2.61,3.5,X/1,2.52,1.25,717264,3660835
+2022-04-30,22:30,Brezilya,Serie B,Sampaio Correa FC,Operario PR,0,1,1,1,1.98,2.64,3.15,2/X,2.32,1.3,717459,3660837
+2022-04-30,22:30,Brezilya,Serie B,Gremio,CRB,2,0,2,0,1.16,4.35,9.0,1/1,1.76,1.58,718054,3660836
+2022-04-30,18:30,Slovenya,1.SNL,Tabor Sezana,Radomlje,0,1,1,2,2.4,2.8,2.33,2/2,1.83,1.52,717967,3557989
+2022-04-30,21:15,Slovenya,1.SNL,Maribor,Koper,1,1,1,1,1.77,2.85,3.4,X/X,1.86,1.51,717768,3557990
+2022-04-30,17:00,Slovakya,2.Lig,Dukla Banska Bystrica,Partizan Bardejov,1,1,3,1,1.05,6.25,12.5,X/1,1.33,2.21,717981,3569526
+2022-04-30,17:00,Slovakya,2.Lig,Rohoznik,Slovan Bratislava II,0,2,0,6,1.86,3.4,2.7,2/2,1.39,2.06,718930,3569530
+2022-04-30,17:30,Slovakya,2.Lig,Namestovo,Humenne,0,0,0,2,8.0,4.75,1.15,X/2,1.45,1.95,717381,3569525
+2022-04-30,19:00,Slovakya,2.Lig,Skalica,Zilina II,0,0,4,0,1.25,4.2,6.0,X/1,1.47,1.92,717592,3569527
+2022-04-30,18:05,Polonya,2.Lig,Garbarnia Krakow,Chojniczanka Chojnice,2,0,3,1,2.85,3.0,1.87,1/1,1.62,1.65,717253,3558521
+2022-04-30,01:00,Paraguay,Profesyonel Lig Apertura,Resistencia,Sportivo Ameliano,0,0,3,0,2.35,2.85,2.36,X/1,1.7,1.63,718111,3648906
+2022-04-30,08:00,Japonya,J2 Lig,JEF United,Oita Trinita,0,1,0,3,1.61,2.75,4.6,2/2,2.47,1.25,717527,3641625
+2022-04-30,10:00,Japonya,J2 Lig,Mito HollyHock,Ventforet Kofu,2,0,2,1,3.6,2.95,1.7,1/1,1.89,1.49,718096,3641627
+2022-04-30,12:00,Japonya,J2 Lig,Ryukyu,Albirex Niigata,1,1,1,1,4.2,3.15,1.55,X/X,1.85,1.51,717578,3641628
+2022-04-30,16:00,Güney Afrika,PSL,Kaizer Chiefs,Cape Town City,0,1,1,2,1.84,2.75,3.35,2/2,2.23,1.32,738886,3582911
+2022-04-30,22:00,Kuveyt,Emir Kupası Çeyrek Final,Al Kuwait,Kazma,0,0,0,1,1.32,3.75,5.5,X/2,1.7,1.63,738838,3665772
+2022-04-30,22:30,Kuveyt,Emir Kupası Çeyrek Final,Al Arabi,Al Salmiyah,0,1,1,2,2.03,3.1,2.58,2/2,1.6,1.73,738839,3665771
+2022-04-30,14:00,Tayland,1.Lig,Samut Prakan City,Khonkaen Utd,1,0,2,1,1.29,3.9,5.25,1/1,1.44,1.9,702703,3584471
+2022-04-30,14:00,Tayland,1.Lig,Chiangmai United,Police Tero,1,0,1,0,2.58,2.9,2.03,1/1,1.56,1.72,702709,3584472
+2022-04-30,14:15,Tayland,1.Lig,Ratchaburi,Chonburi,1,1,2,2,1.74,3.05,3.1,X/X,1.56,1.71,702707,3584474
+2022-04-30,17:00,İngiltere,Ulusal Lig,Halifax Town,Yeovil,0,0,1,0,1.71,3.05,3.45,X/1,1.85,1.51,717248,3583824
+2022-04-30,17:00,İngiltere,Ulusal Lig,Torquay United,Maidenhead United,0,0,1,1,1.27,4.25,5.5,X/X,1.4,2.04,717598,3583827
+2022-04-30,17:00,İngiltere,Ulusal Lig,Dover Athletic,Altrincham,0,1,0,1,4.75,4.0,1.36,2/2,1.35,2.17,717729,3583823
+2022-04-30,17:00,İngiltere,Ulusal Lig,Wealdstone,Dagenham & Redbridge,0,1,1,2,4.8,3.9,1.36,2/2,1.43,2.0,717873,3583817
+2022-04-30,17:00,İngiltere,Ulusal Lig,Wrexham,Southend United,0,0,1,0,1.16,4.7,8.0,X/1,1.45,1.94,718062,3583819
+2022-04-30,17:00,İngiltere,Ulusal Lig,Bromley,Chesterfield,3,2,4,2,2.85,2.9,1.97,1/1,1.82,1.54,718064,3583822
+2022-04-30,17:00,İngiltere,Ulusal Lig,Kings Lynn Town,Eastleigh,1,0,3,3,1.84,3.15,2.9,1/X,1.6,1.73,718084,3583825
+2022-04-30,17:00,İngiltere,Ulusal Lig,Aldershot Town,Notts County,2,1,3,1,4.85,3.75,1.38,1/1,1.51,1.85,718106,3583820
+2022-04-30,17:00,İngiltere,Ulusal Lig,Weymouth,Solihull Moors,0,2,2,4,6.75,4.9,1.18,2/2,1.26,2.44,718134,3583818
+2022-04-30,17:00,İngiltere,Ulusal Lig,Barnet,Grimsby Town,1,0,2,2,4.6,3.85,1.38,1/X,1.38,2.1,718145,3583821
+2022-04-30,19:20,İngiltere,Ulusal Lig,Stockport County,Boreham Wood,0,1,1,2,1.25,3.9,6.75,2/2,1.78,1.56,717677,3583826
+2022-04-30,22:15,İzlanda,Urvalsdeild,Valur,KR Reykjavik,1,1,2,1,1.85,3.15,2.9,X/1,1.49,1.89,717498,3663716
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,Mönchengladbach II,0,0,1,0,1.41,3.6,4.6,X/1,1.61,1.73,717485,3561165
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,Rot Weiss Ahlen,Rödinghausen,1,1,2,1,3.25,3.05,1.77,X/1,1.81,1.54,717526,3561162
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,Lippstadt 08,Bonner SC,0,1,1,1,2.6,3.05,2.03,2/X,1.62,1.71,717840,3561161
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,Fortuna Köln,Alemannia Aachen,0,0,0,0,1.82,3.0,3.1,X/X,1.77,1.57,717872,3561166
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,Homberg,Wiedenbrück,2,0,2,1,3.6,3.2,1.63,1/1,1.81,1.54,717890,3561168
+2022-04-30,15:00,Almanya,Bölgesel Lig Batı,SV 1919 Straelen,Sportfreunde Lotte,1,0,2,1,1.37,3.7,5.0,1/1,1.63,1.7,718010,3561164
+2022-04-30,15:00,Almanya,Bölgesel Lig Bayern,Schalding-Heining,Buchbach,1,0,1,3,2.15,3.0,2.5,1/2,1.75,1.59,717267,3565205
+2022-04-30,15:00,Almanya,Bölgesel Lig Bayern,Heimstetten,Augsburg II,2,0,4,3,2.28,3.15,2.22,1/1,1.38,2.09,717323,3560450
+2022-04-30,15:00,Almanya,Bölgesel Lig Bayern,Eichstatt,Wacker Burghausen,0,1,2,2,3.25,3.15,1.74,2/X,1.55,1.8,717628,3565033
+2022-04-30,15:00,Almanya,Bölgesel Lig Bayern,1860 Rosenheim,Schweinfurt,0,1,2,2,5.75,4.65,1.24,2/X,1.2,2.69,717650,3565034
+2022-04-30,17:00,Almanya,Bölgesel Lig Bayern,Pipinsried,Rain / Lech,0,0,1,0,1.93,3.05,2.8,X/1,1.54,1.81,717723,3560451
+2022-04-30,15:00,Almanya,Bölgesel Lig Güney Batı,Ulm 1846,Steinbach,0,0,0,0,1.93,2.8,3.05,X/X,1.91,1.47,717366,3560787
+2022-04-30,15:00,Almanya,Bölgesel Lig Güney Batı,Homburg,FSV Frankfurt,1,0,1,2,2.11,2.9,2.61,1/2,1.73,1.61,717572,3560784
+2022-04-30,15:00,Almanya,Bölgesel Lig Güney Batı,TuS RW Koblenz,FC Giessen,0,0,2,0,1.95,3.05,2.8,X/1,1.75,1.59,717601,3560788
+2022-04-30,15:00,Almanya,Bölgesel Lig Güney Batı,Elversberg,Stuttgart II,0,1,2,1,1.2,4.45,6.75,2/1,1.45,1.95,717649,3560785
+2022-04-30,15:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,Balingen,0,0,4,0,1.82,3.1,3.05,X/1,1.61,1.72,717805,3560790
+2022-04-30,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Berliner AK 07,Luckenwalde,0,1,0,2,1.43,3.75,4.25,2/2,1.41,2.02,718785,3557593
+2022-04-30,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Lokomotive Leipzig,Hertha Berlin II,0,0,0,2,2.02,3.1,2.58,X/2,1.44,1.96,718780,3557595
+2022-04-30,14:30,Almanya,Bölgesel Lig Kuzey Yükselme Turu,Weiche Flensburg,Hannover 96 II,0,0,2,1,1.31,4.1,5.0,X/1,1.35,2.17,717817,3656076
+2022-04-30,07:15,Avustralya,NPL Başkent Bölgesi,West Canberra Wanderers ,Cooma Tigers,0,1,1,1,5.5,4.8,1.24,2/X,1.16,2.95,717717,3659556
+2022-04-30,08:00,Avustralya,NPL Başkent Bölgesi,O Connor Knights,Monaro Panthers,0,1,1,1,2.9,3.55,1.74,2/X,1.19,2.75,718148,3659558
+2022-04-30,12:00,Avustralya,NPL Yeni Güney Galler,Marconi Stallions,Wollongong Wolves,1,0,2,0,1.55,3.55,3.65,1/1,1.36,2.14,703172,3632564
+2022-04-30,12:00,Avustralya,NPL Yeni Güney Galler,Mt Druitt Town,Manly United,1,2,2,4,3.3,3.45,1.64,2/2,1.31,2.28,716958,3632563
+2022-04-30,08:00,Avustralya,NPL Güney Avustralya,West Torrens Birkalla,NE MetroStars,0,1,0,1,3.75,3.6,1.52,2/2,1.33,2.21,718150,3649864
+2022-04-30,08:30,Avustralya,NPL Güney Avustralya,South Adelaide Panthers,Cumberland United,0,1,2,4,1.53,3.65,3.65,2/2,1.31,2.28,717537,3649866
+2022-04-30,08:30,Avustralya,NPL Güney Avustralya,Adelaide Comets,Campbelltown City,0,2,1,2,2.12,3.2,2.4,2/2,1.41,2.02,717753,3649867
+2022-04-30,08:30,Avustralya,NPL Güney Avustralya,Adelaide City,Sturt Lions,1,0,3,0,1.28,4.3,5.25,1/1,1.28,2.38,743467,3649934
+2022-04-30,08:15,Avustralya,NPL Victoria,Avondale Heights,Dandenong City,0,0,0,0,1.05,7.0,13.0,X/X,1.19,2.75,717418,3632241
+2022-04-30,11:45,Avustralya,NPL Victoria,South Melbourne,Port Melbourne,3,0,3,0,1.98,2.85,2.9,1/1,1.86,1.51,717275,3632242
+2022-04-30,12:00,Avustralya,NPL Victoria,Hume City,Eastern Lions,0,0,1,0,1.27,4.2,5.5,X/1,1.34,2.2,718092,3632243
+2022-04-30,12:45,Avustralya,NPL Victoria,Bentleigh Greens,Altona Magic,0,0,0,0,1.44,3.5,4.45,X/X,1.51,1.85,716951,3632240
+2022-04-30,10:00,Avustralya,NPL Batı Avustralya,Inglewood United,Bayswater City,0,2,1,2,2.2,3.2,2.3,2/2,1.3,2.31,717402,3650439
+2022-04-30,10:00,Avustralya,NPL Batı Avustralya,Armadale,Perth RedStar FC,1,2,1,4,3.0,3.6,1.7,2/2,1.22,2.6,717465,3650436
+2022-04-30,10:00,Avustralya,NPL Batı Avustralya,Balcatta,Sorrento,0,2,2,5,4.25,3.95,1.4,2/2,1.22,2.61,717956,3650438
+2022-04-30,10:00,Avustralya,NPL Batı Avustralya,Floreat Athena,Gwelup Croatia,2,0,4,2,1.16,5.25,6.75,1/1,1.19,2.8,717962,3650437
+2022-04-30,07:00,Avustralya,NPL Tazmanya,South Hobart,Clarence Zebras,2,0,4,0,1.05,7.5,10.5,1/1,1.08,3.65,704529,3657273
+2022-04-30,11:45,Avustralya,NPL Tazmanya,Olympia Warriors,Glenorchy Knights,0,3,0,5,8.75,5.75,1.09,2/2,1.17,2.85,718093,3657276
+2022-04-30,18:00,İspanya,Primera Lig RFEF Grup 1,Tudelano,Unionistas,0,0,1,1,3.6,2.9,1.73,X/X,1.97,1.44,719252,3587744
+2022-04-30,18:00,İspanya,Primera Lig RFEF Grup 1,CD Badajoz,Athletic Bilbao II,0,0,1,0,1.78,2.7,3.65,X/1,2.28,1.31,719253,3587748
+2022-04-30,18:00,İspanya,Primera Lig RFEF Grup 1,Racing Ferrol,Talavera CF,0,0,1,0,1.44,3.2,5.25,X/1,2.02,1.41,719256,3587739
+2022-04-30,20:00,İspanya,Primera Lig RFEF Grup 1,Deportivo La Coruna,UD Logrones,2,0,3,0,1.59,2.85,4.5,1/1,2.18,1.34,719255,3587740
+2022-04-30,13:00,İspanya,Primera Lig RFEF Grup 2,Real Madrid II,Cornella,3,0,5,0,1.39,3.55,4.95,1/1,1.67,1.66,719269,3588125
+2022-04-30,18:00,İspanya,Primera Lig RFEF Grup 2,San Fernando,Barcelona II,0,0,0,2,2.3,3.25,2.17,X/2,1.44,1.96,719260,3588127
+2022-04-30,20:00,İspanya,Primera Lig RFEF Grup 2,Linense,Sevilla II,0,1,1,1,2.0,2.43,3.45,2/X,2.95,1.16,719261,3588129
+2022-04-30,20:00,İspanya,Primera Lig RFEF Grup 2,Real Betis II,FC Andorra,3,0,3,2,6.0,3.45,1.34,1/1,1.98,1.44,719268,3588126
+2022-04-30,23:00,Ekvador,Pro Lig,Mushuc Runa,Guayaquil City,0,0,2,0,1.57,3.15,3.95,X/1,1.72,1.61,719131,3644637
+2022-04-30,17:00,İsviçre,1.Lig Promotion,Cham,Basel II,1,1,2,3,1.57,3.8,3.35,X/2,1.23,2.57,717255,3574105
+2022-04-30,17:00,İsviçre,1.Lig Promotion,Stade Nyonnais,Young Boys II,1,0,3,1,1.65,3.7,3.05,1/1,1.36,2.15,717293,3574103
+2022-04-30,17:00,İsviçre,1.Lig Promotion,Bavois,Chiasso,0,0,0,1,2.25,3.0,2.34,X/2,1.53,1.82,717550,3574104
+2022-04-30,17:00,İsviçre,1.Lig Promotion,Rapperswil-Jona,Bellinzona,1,0,2,2,3.1,3.15,1.77,1/X,1.67,1.65,717603,3574102
+2022-04-30,17:00,İsviçre,1.Lig Promotion,Breitenrain,Zürich II,2,0,3,1,1.54,3.65,3.6,1/1,1.45,1.95,718099,3574108
+2022-04-30,17:00,İsviçre,1.Lig Promotion,YF Juventus,Sion II,1,1,3,4,1.63,3.55,3.25,X/2,1.32,2.24,718123,3574106
+2022-04-30,07:00,Avustralya,NPL Kuzey YGG,Charlestown City Blues,Maitland,1,2,3,3,2.41,3.35,2.04,2/X,1.26,2.44,717497,3656374
+2022-04-30,09:30,Avustralya,NPL Kuzey YGG,Newcastle Olympic,Cooks Hill United,1,0,3,0,1.64,3.55,3.2,1/1,1.24,2.54,717608,3656375
+2022-04-30,17:00,İskoçya,1.Lig,Queens Park,Falkirk,1,0,1,1,1.67,3.35,3.3,1/X,1.48,1.9,717244,3548617
+2022-04-30,17:00,İskoçya,1.Lig,East Fife,Cove Rangers,2,1,2,3,6.0,4.4,1.23,1/2,1.35,2.16,717302,3548616
+2022-04-30,17:00,İskoçya,1.Lig,Alloa Athletic,Montrose,1,1,4,1,1.98,3.05,2.69,X/1,1.53,1.83,717641,3548614
+2022-04-30,17:00,İskoçya,1.Lig,Airdrieonians,Peterhead,0,1,1,1,1.95,3.15,2.67,2/X,1.4,2.04,717784,3548613
+2022-04-30,17:00,İskoçya,1.Lig,Dumbarton,Clyde,1,1,2,1,2.43,3.3,2.05,X/1,1.38,2.09,718065,3548615
+2022-04-30,17:00,İskoçya,2.Lig,Cowdenbeath,Albion Rovers,0,0,0,1,2.27,2.95,2.37,X/2,1.76,1.58,717452,3548794
+2022-04-30,17:00,İskoçya,2.Lig,Stirling Albion,Edinburgh City,4,0,5,0,1.75,3.2,3.15,1/1,1.63,1.7,717635,3548796
+2022-04-30,17:00,İskoçya,2.Lig,Stranraer,Elgin City,0,0,2,0,1.86,3.1,2.9,X/1,1.58,1.75,717803,3548797
+2022-04-30,17:00,İskoçya,2.Lig,Annan Athletic,Kelty Hearts,1,2,1,2,3.25,3.4,1.67,2/2,1.43,1.99,718100,3548793
+2022-04-30,17:00,İskoçya,2.Lig,Forfar Athletic,Stenhousemuir,0,0,0,0,1.91,3.1,2.8,X/X,1.57,1.76,718147,3548795
+2022-04-30,16:00,Letonya,Virsliga,FK Tukums 2000,BFC Daugavpils,0,0,0,1,3.3,3.0,1.71,X/2,1.61,1.67,717946,3651064
+2022-04-30,14:00,İsveç,1.Lig Güney,Torns,Lindome GIF,2,2,5,2,2.14,3.1,2.43,X/1,1.45,1.95,717577,3643021
+2022-04-30,15:00,İsveç,1.Lig Güney,Angelholm,GAIS,0,1,3,1,4.55,3.45,1.44,2/1,1.7,1.63,717636,3643022
+2022-04-30,15:00,İsveç,1.Lig Güney,BK Olympic,Vanersborgs IF,1,0,1,1,1.72,3.2,3.25,1/X,1.49,1.89,717974,3643016
+2022-04-30,17:00,İsveç,1.Lig Güney,Atvidaberg,Tvaaker,0,0,1,2,3.2,3.1,1.76,X/2,1.52,1.83,717254,3643023
+2022-04-30,17:00,İsveç,1.Lig Güney,Oskarshamns AIK,Lunds BK,1,0,2,2,1.46,3.7,4.0,1/X,1.36,2.15,717354,3643020
+2022-04-30,17:00,İsveç,1.Lig Güney,Ljungskile,IFK Malmö FK,1,0,3,0,1.4,3.9,4.3,1/1,1.36,2.14,717565,3643019
+2022-04-30,14:00,İsveç,1.Lig Kuzey,Umea FF,IF Karlstad,0,3,0,5,9.25,6.0,1.08,2/2,1.21,2.67,717406,3643261
+2022-04-30,14:00,İsveç,1.Lig Kuzey,Hammarby Talang,BK Forward,1,0,1,2,1.28,4.35,5.25,1/2,1.28,2.37,717695,3643257
+2022-04-30,14:00,İsveç,1.Lig Kuzey,Vasalund IF,Örebro Syrianska,2,1,2,1,1.73,3.4,3.05,1/1,1.39,2.08,717878,3643263
+2022-04-30,15:00,İsveç,1.Lig Kuzey,Sollen Utd,IF Sylvia,1,1,2,2,1.89,3.2,2.8,X/X,1.39,2.06,717837,3643260
+2022-04-30,17:00,İsveç,1.Lig Kuzey,Haninge,Sandvikens IF,0,1,0,3,2.61,3.1,2.01,2/2,1.46,1.93,717455,3643258
+2022-04-30,17:00,İsveç,1.Lig Kuzey,Gefle,Motala AIF FK,1,0,1,0,1.55,3.6,3.6,1/1,1.35,2.16,717862,3643256
+2022-04-30,17:00,Estonya,Premium Lig,Parnu JK Vaprus,Nomme JK Kalju,0,0,0,1,14.5,7.75,1.06,X/2,1.15,3.05,718745,3650278
+2022-04-30,16:00,Bosna-Hersek,Premier Lig,Radnik Bijeljina,Posusje,0,0,0,0,1.72,3.1,3.1,X/X,1.6,1.67,743237,3657529
+2022-04-30,17:30,Bosna-Hersek,Premier Lig,Rudar Prijedor,Sloboda Tuzla,0,0,1,0,1.4,3.4,4.6,X/1,1.79,1.51,743233,3657526
+2022-04-30,18:00,Bosna-Hersek,Premier Lig,Borac Banja Luka,FK Sarajevo,1,0,1,0,1.63,3.15,3.4,1/1,1.7,1.58,743236,3657527
+2022-04-30,20:00,Bosna-Hersek,Premier Lig,Tuzla City,Zeljeznicar,0,0,0,0,1.71,2.95,3.35,X/X,1.9,1.44,743234,3657524
+2022-04-30,18:00,İspanya,2. Lig RFEF Grup 1,Union Adarve,Arenteiro,2,1,2,1,1.89,2.9,3.05,1/1,2.09,1.38,718939,3588452
+2022-04-30,19:30,İspanya,2. Lig RFEF Grup 1,Langreo,Compostela,1,0,2,1,2.08,2.85,2.63,1/1,2.02,1.42,719271,3588456
+2022-04-30,19:30,İspanya,2. Lig RFEF Grup 1,Ceares,Pontevedra,0,1,1,3,21.0,7.0,1.05,2/2,1.46,1.93,719277,3588457
+2022-04-30,17:30,İspanya,2. Lig RFEF Grup 2,Osasuna II,UD Logrones II,0,0,2,0,1.16,4.6,8.25,X/1,1.55,1.8,719286,3588763
+2022-04-30,18:00,İspanya,2. Lig RFEF Grup 2,Pena Sport,CD Laredo,0,3,1,6,5.0,3.4,1.41,2/2,1.83,1.53,719285,3588759
+2022-04-30,18:30,İspanya,2. Lig RFEF Grup 2,Ardoi,Real Sociedad III,0,0,1,1,4.75,3.35,1.44,X/X,1.74,1.59,719281,3588758
+2022-04-30,19:30,İspanya,2. Lig RFEF Grup 2,Sestao River,Mutilvera,1,0,3,0,1.31,3.6,6.25,1/1,1.91,1.47,719279,3588762
+2022-04-30,19:30,İspanya,2. Lig RFEF Grup 3,Espanyol II,Ejea,2,1,2,2,1.05,6.0,16.5,1/X,1.57,1.77,719289,3589068
+2022-04-30,20:00,İspanya,2. Lig RFEF Grup 4,Don Benito,Montijo,0,0,1,0,1.83,2.85,3.25,X/1,2.07,1.39,719303,3589376
+2022-04-30,17:00,İspanya,2. Lig RFEF Grup 5,Levante II,Intercity Alicante,0,2,0,5,3.2,2.75,1.89,2/2,2.56,1.23,719309,3589676
+2022-04-30,18:30,İspanya,2. Lig RFEF Grup 5,Atletico Pulpileno,Mar Menor CF,0,1,0,2,2.53,2.62,2.35,2/2,2.4,1.27,719306,3589675
+2022-04-30,09:00,Güney Kore,K3 Ligi,Gimhae City,Pocheon,0,0,2,1,1.45,3.1,4.75,X/1,1.79,1.5,717246,3652885
+2022-04-30,09:00,Güney Kore,K3 Ligi,Cheongju FC,Yangju Citizen,0,0,1,0,1.74,2.75,3.55,X/1,2.18,1.31,717798,3652884
+2022-04-30,02:30,Kanada,Premier Lig,Inter Toronto,Atletico Ottawa,0,0,2,2,1.75,3.0,3.15,X/X,1.74,1.54,717692,3660694
+2022-04-30,21:00,Kanada,Premier Lig,HFX Wanderers,FC Edmonton,1,1,3,1,1.68,2.95,3.4,X/1,1.84,1.47,717278,3660695
+2022-04-30,21:00,Brezilya,Serie C,Volta Redonda,Atletico Cearense,2,0,4,0,1.18,4.1,7.25,1/1,1.63,1.63,717424,3654293
+2022-04-30,23:00,Brezilya,Serie C,Paysandu,Ypiranga Erechim,1,1,1,1,1.84,2.8,3.1,X/X,2.01,1.38,717813,3654295
+2022-04-30,22:00,Bolivya,Premier Lig Apertura,The Strongest,Santa Cruz,0,0,1,1,1.11,5.5,8.75,X/X,1.33,2.21,724435,3649075
+2022-04-30,23:00,ABD,USL,Detroit City,New York RB II,0,0,2,0,1.38,3.75,4.7,X/1,1.57,1.76,717702,3637567
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Blyth Spartans,0,0,0,1,1.15,4.6,8.75,X/2,1.58,1.75,717395,3577795
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Curzon Ashton,Leamington,0,1,1,2,2.15,2.85,2.58,2/2,1.93,1.46,717476,3577797
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Chester,0,0,0,0,2.02,3.2,2.55,X/X,1.48,1.89,717552,3577794
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Farsley AFC,York City,0,0,0,2,3.05,3.0,1.87,X/2,1.89,1.49,717575,3577798
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Spennymoor Town,Hereford FC,0,0,1,0,1.89,3.0,2.95,X/1,1.77,1.57,717593,3577802
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Fylde,Kettering Town,0,0,0,0,1.87,2.95,3.05,X/X,1.88,1.5,717745,3577792
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Telford United,Boston United,1,1,1,1,2.85,2.95,1.95,X/X,1.93,1.46,717877,3577793
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gateshead,Southport,2,1,3,1,1.1,5.25,9.5,1/1,1.38,2.08,717882,3577799
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Bradford Park Avenue,Darlington 1883,0,0,0,0,2.65,2.85,2.11,X/X,1.93,1.46,717910,3577796
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Guiseley,2,0,3,0,1.31,3.7,6.0,1/1,1.75,1.59,718005,3577801
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Chorley,0,0,1,1,2.63,2.9,2.09,X/X,1.76,1.57,718108,3577800
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Chelmsford City,1,0,3,1,1.24,4.05,6.75,1/1,1.7,1.63,717546,3577341
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Concord Rangers,Oxford City,0,2,1,2,3.6,3.35,1.59,2/2,1.55,1.79,717587,3577336
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Bath City,Tonbridge Angels,1,0,1,0,2.08,2.75,2.8,1/1,2.29,1.31,717662,3577334
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,Dartford,0,2,0,6,3.1,3.05,1.81,2/2,1.7,1.63,717716,3577342
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Hungerford Town,Welling United,0,0,1,2,1.81,3.2,2.95,X/2,1.51,1.85,717718,3577340
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Hemel Hempstead Town,2,0,3,1,2.15,2.9,2.6,1/1,1.83,1.52,717767,3577335
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Dorking Wanderers,0,0,1,0,4.0,3.5,1.5,X/1,1.44,1.97,717897,3577343
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Billericay Town,1,2,1,2,1.84,3.1,3.0,2/2,1.63,1.7,717906,3577337
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Ebbsfleet United,Chippenham Town,0,1,2,2,1.4,3.6,4.7,2/X,1.59,1.75,717915,3577338
+2022-04-30,17:00,İngiltere,Ulusal Lig N / S Güney,Havant & Waterlooville,Hampton & Richmond,1,0,3,0,1.7,3.15,3.35,1/1,1.65,1.67,718009,3577339
+2022-04-30,16:30,Galler,FAW Championship Güney,Swansea University,Briton Ferry,1,1,1,3,2.95,3.6,1.66,X/2,1.36,2.05,714504,3601026
+2022-04-30,16:30,Galler,FAW Championship Güney,Carmarthen Town,Pontypridd Town AFC,0,2,0,2,2.37,3.7,1.88,2/2,1.5,1.79,714507,3601020
+2022-04-30,13:30,İsveç,2.Lig Norra Svealand,Sandvikens AIK,Hudiksvalls FF,0,2,1,3,4.15,3.8,1.43,2/2,1.23,2.56,717800,3644043
+2022-04-30,15:00,İsveç,2.Lig Norra Svealand,Korsnas IF FK,Uppsala,0,2,3,4,2.75,3.55,1.8,2/2,1.25,2.5,717900,3644042
+2022-04-30,16:00,İsveç,2.Lig Norra Svealand,Kungsangen,FC Gute,0,0,0,2,1.66,3.3,3.35,X/2,1.23,2.58,717404,3644039
+2022-04-30,17:00,İsveç,2.Lig Norra Svealand,Kvarnsveden,Stocksund,0,2,0,7,5.5,4.65,1.24,2/2,1.21,2.67,718110,3644044
+2022-04-30,14:00,İsveç,2.Lig Vastra Götaland,Onsala,Landvetter IS,0,0,3,0,1.33,4.2,4.7,X/1,1.22,2.61,717570,3644405
+2022-04-30,14:30,İsveç,2.Lig Vastra Götaland,Ullared,Vastra Frolunda IF,1,0,1,2,2.8,3.8,1.72,1/2,1.26,2.45,717969,3644408
+2022-04-30,15:00,İsveç,2.Lig Vastra Götaland,Varbergs GIF,Savedalen,0,2,0,4,1.62,3.85,3.1,2/2,1.24,2.53,717876,3644403
+2022-04-30,16:00,İsveç,2.Lig Vastra Götaland,Hittarps IK,Astrio,2,1,2,4,1.89,3.5,2.56,1/2,1.22,2.62,717787,3644406
+2022-04-30,14:00,İsveç,2.Lig Södra Götaland,Balkan,FK Karlskrona,1,0,2,2,2.8,3.4,1.81,1/X,1.33,2.22,717326,3644222
+2022-04-30,15:00,İsveç,2.Lig Södra Götaland,Ariana,Hassleholms IF,1,0,2,0,2.01,3.3,2.5,1/1,1.41,2.03,717314,3644225
+2022-04-30,15:00,İsveç,2.Lig Södra Götaland,Högsby,Asarums IF FK,1,2,1,3,2.34,3.05,2.23,2/2,1.46,1.93,717573,3644224
+2022-04-30,16:00,İsveç,2.Lig Södra Götaland,Rappe,Nosaby IF,0,1,1,1,1.29,4.2,5.25,2/X,1.39,2.08,717896,3644223
+2022-04-30,14:00,İsveç,2.Lig Norraland,Friska Viljor FC,Skelleftea,1,0,2,2,2.21,3.15,2.31,1/X,1.46,1.93,717414,3643677
+2022-04-30,14:00,İsveç,2.Lig Norraland,Bergnasets AIK,Kiruna FF,1,1,2,3,2.9,3.85,1.68,X/2,1.34,2.2,717714,3643674
+2022-04-30,15:00,İsveç,2.Lig Södra Svealand,Huddinge,Nyköpings BIS,0,2,0,2,8.0,5.25,1.12,2/2,1.28,2.38,717384,3643858
+2022-04-30,15:00,İsveç,2.Lig Södra Svealand,IK Sleipner,Lidingö,0,0,0,0,1.58,3.6,3.4,X/X,1.38,2.1,717464,3643856
+2022-04-30,15:00,İsveç,2.Lig Södra Svealand,Enskede IK,Smedby AIS,1,2,2,5,1.71,3.5,3.05,2/2,1.31,2.26,717582,3643859
+2022-04-30,15:00,İsveç,2.Lig Södra Svealand,Karlbergs BK,IFK Eskilstuna,0,0,1,0,1.07,5.75,10.0,X/1,1.22,2.62,717824,3643860
+2022-04-30,14:00,İsveç,2.Lig Norra Götaland,Ahlafors IF,Yxhult,2,0,4,0,1.64,3.6,3.15,1/1,1.25,2.52,717751,3643497
+2022-04-30,15:00,İsveç,2.Lig Norra Götaland,Angered BK,Herrestads,3,3,3,5,1.57,3.95,3.2,X/2,1.39,2.06,717290,3643495
+2022-04-30,16:00,İsveç,2.Lig Norra Götaland,Lidköpings FK,Mjölby,1,0,2,0,1.98,3.5,2.43,1/1,1.38,2.08,717412,3643496
+2022-04-30,17:00,İsveç,2.Lig Norra Götaland,Vanersborgs FK,Sifhalla,1,1,1,2,2.21,3.9,2.03,X/2,1.27,2.4,717644,3643493
+2022-04-30,01:00,Şili,Primera B,Melipilla,Barnechea,1,1,2,1,1.84,2.75,3.2,X/1,1.99,1.39,719093,3646771
+2022-04-30,01:00,Şili,Primera B,Union San Felipe,Cobreloa,0,1,1,1,1.97,2.75,2.85,2/X,1.89,1.45,719099,3646768
+2022-04-30,21:30,Şili,Primera B,Copiapo,Fernandez Vial,2,0,4,0,1.9,2.75,3.0,1/1,2.07,1.35,719096,3646773
+2022-04-30,21:30,Şili,Primera B,Puerto Montt,Deportes Santa Cruz,1,0,3,0,1.56,3.0,4.1,1/1,1.86,1.45,719097,3646772
+2022-04-30,14:00,Litvanya,1.Lig,Garliava,Minija,0,0,2,0,1.92,3.0,2.69,X/1,1.44,1.9,719887,3657391
+2022-04-30,16:00,Faroe Adaları,Master Lig,EB Streymur,B68 Toftir,1,1,2,1,1.68,3.25,3.1,X/1,1.36,2.05,717450,3655304
+2022-04-30,20:30,Faroe Adaları,Master Lig,KI Klaksvik,Vikingur Gota,0,0,1,0,1.22,4.35,6.0,X/1,1.37,2.03,717120,3655303
+2022-04-30,08:00,Japonya,J3 Lig,Kamatamare Sanuki,FC Gifu,1,1,2,1,3.6,2.85,1.68,X/1,2.06,1.35,717274,3642016
+2022-04-30,13:00,Japonya,J3 Lig,Matsumoto Yamaga,Azul Claro Numazu,1,0,1,0,1.54,3.1,4.0,1/1,1.78,1.51,717704,3642017
+2022-04-30,14:30,Hindistan,I-Lig Şampiyonluk Turu,Churchill Brothers,Gokulam,1,1,1,1,2.41,3.0,2.12,X/X,1.49,1.82,740374,3664983
+2022-04-30,17:30,Hindistan,I-Lig Şampiyonluk Turu,Mohammedan,NEROCA,1,0,2,0,1.35,3.85,4.55,1/1,1.42,1.93,740381,3664984
+2022-04-30,11:15,Çek Cumhuriyeti,3.Lig CFL A,Motorlet Praha,Pisek,1,1,3,1,2.16,3.05,2.32,X/1,1.56,1.71,718011,3654794
+2022-04-30,11:15,Çek Cumhuriyeti,3.Lig CFL A,Benesov,Loko Vltavin,0,0,1,0,2.95,3.2,1.74,X/1,1.43,1.9,718021,3654799
+2022-04-30,11:15,Çek Cumhuriyeti,3.Lig CFL A,Banik Sokolov,Admira Praha,0,1,0,2,2.61,3.05,1.96,2/2,1.56,1.73,718091,3654796
+2022-04-30,18:00,Çek Cumhuriyeti,3.Lig CFL B,Usti Nad Orlici,Sokol Zapy,0,1,1,2,5.0,3.75,1.32,2/2,1.52,1.76,717261,3654912
+2022-04-30,18:00,Çek Cumhuriyeti,3.Lig CFL B,Slovan Velvary,Sokol Zivanice,2,0,2,0,1.64,3.4,3.1,1/1,1.39,1.98,717602,3654917
+2022-04-30,16:00,Almanya,Bölgesel Lig Kuzey Küme Düşme Turu,SW Rehden,Heider SV,2,0,4,0,1.2,4.55,6.75,1/1,1.41,2.02,717621,3656019
+2022-04-30,16:00,Almanya,Bölgesel Lig Kuzey Küme Düşme Turu,Jeddeloh,Phönix Lübeck,0,1,1,1,2.54,3.1,2.07,2/X,1.51,1.86,717936,3656020
+2022-04-30,11:00,Avustralya,NPL Queensland,Gold Coast United,Queensland Lions,0,1,3,3,4.1,4.25,1.38,2/X,1.13,3.15,744046,3638147
+2022-04-30,12:00,Avustralya,NPL Queensland,Eastern Suburbs Brisbane,Sunshine Coast Wanderers,0,1,2,2,2.41,3.55,1.97,2/X,1.16,2.95,744045,3638149
+2022-04-30,15:30,Avusturya,Regionalliga Orta,Wolfsberger AC II,Treibach,1,0,2,0,1.21,5.0,5.5,1/1,1.08,3.6,717295,3568333
+2022-04-30,17:30,Avusturya,Regionalliga Doğu,Stripfing,Wiener Viktoria,2,0,4,0,1.16,4.9,7.25,1/1,1.31,2.28,717793,3568543
+2022-04-30,19:00,Avusturya,Regionalliga Doğu,Mauerwerk,Team Wiener Linien,0,2,1,2,3.05,3.7,1.66,2/2,1.3,2.32,719086,3568544
+2022-04-30,14:30,Finlandiya,Kakkonen Grup A,PKKU,Futura,1,0,2,2,1.86,3.2,2.68,1/X,1.38,2.01,718045,3664343
+2022-04-30,15:00,Finlandiya,Kakkonen Grup A,PPJ,JIPPO,0,1,0,2,3.15,3.05,1.73,2/2,1.53,1.75,717713,3664344
+2022-04-30,14:00,Finlandiya,Kakkonen Grup B,Tampere United,SalPa Salo,3,1,4,1,3.45,3.5,1.55,1/1,1.35,2.07,717265,3664483
+2022-04-30,16:00,Finlandiya,Kakkonen Grup B,HJS Akatemia,Musan Salama,0,1,0,4,1.8,3.25,2.75,2/2,1.38,2.01,717545,3664484
+2022-04-30,22:00,Brezilya,Serie D Grup 2,4 De Julho,Tuna Luso,0,0,3,0,1.73,2.9,3.35,X/1,1.72,1.56,745175,3666496
+2022-04-30,22:00,Brezilya,Serie D Grup 2,Tocantinopolis,Pacajus,1,0,1,1,2.17,2.8,2.47,1/X,1.82,1.48,745176,3666497
+2022-04-30,21:00,Brezilya,Serie D Grup 3,Sao Paulo Crystal,Sousa,1,1,2,3,2.75,2.52,2.16,X/2,2.13,1.33,745221,3666552
+2022-04-30,23:00,Brezilya,Serie D Grup 3,America RN,Afogadense,0,0,0,1,1.22,4.05,6.5,X/2,1.6,1.67,745226,3666554
+2022-04-30,21:30,Brezilya,Serie D Grup 5,Ceilandia,CEOV Operario,1,0,3,0,1.74,2.75,3.55,1/1,2.21,1.3,744752,3666664
+2022-04-30,22:00,Brezilya,Serie D Grup 6,URT,Pouso Alegre,0,1,0,1,6.25,4.2,1.22,2/2,1.46,1.85,745216,3666832
+2022-04-30,23:00,Brezilya,Serie D Grup 6,Ferroviaria,Real Noroeste,1,1,1,2,1.12,4.5,9.25,X/2,1.64,1.63,745215,3666833
+2022-04-30,20:30,Arjantin,Torneo Federal A Kuzey,Juventud Unida Gualeguaychu,Racing Cordoba,0,0,0,3,4.9,3.1,1.44,X/2,1.98,1.39,717538,3657958
+2022-04-30,21:00,Arjantin,Torneo Federal A Kuzey,Crucero Del Norte,Douglas Haig,0,1,2,1,2.56,2.56,2.26,2/1,2.18,1.31,717696,3657961
+2022-04-30,21:15,Arjantin,Torneo Federal A Kuzey,Sportivo Las Parejas,Defensores Belgrano VR,1,0,1,0,1.74,2.8,3.45,1/1,2.13,1.33,717386,3657962
+2022-04-30,23:00,Arjantin,Torneo Federal A Kuzey,Union Sunchales,DD Pronunciamiento,0,0,2,0,2.09,2.6,2.75,X/1,2.13,1.33,717352,3657965
+2022-04-30,21:30,Arjantin,Torneo Federal A Güney,Sansinena,Estudiantes De San Luis,0,0,0,0,1.58,2.43,5.5,X/X,2.25,1.28,718032,3658232
+2022-04-30,22:00,Arjantin,Torneo Federal A Güney,Liniers Bahia Blanca,Circulo Deportivo,0,0,0,0,1.77,2.69,3.5,X/X,2.08,1.34,717855,3658237
+2022-04-30,22:40,Brezilya,Pernambucano 1 Final,Retro,Nautico,0,1,0,1,3.35,3.05,1.67,2/2,1.82,1.49,734569,3664975
+2022-04-30,23:00,Brezilya,Amapaense,Sao Paulo AP,Santos AP,0,1,0,3,6.25,5.5,1.13,2/2,1.37,4.55,719815,3666338
+2022-04-30,11:15,Çek Cumhuriyeti,3.Lig MSFL,Viktoria Otrokovice,FASTAV Zlin II,1,0,2,0,1.65,3.65,2.9,1/1,1.35,2.07,717808,3655053
+2022-04-30,17:30,Çek Cumhuriyeti,3.Lig MSFL,Uhersky Brod,Blansko,2,0,3,0,2.03,3.2,2.4,1/1,1.45,1.89,717646,3655050
+2022-04-30,17:00,Malta,Premier Lig Şampiyonluk Turu,Floriana,Hamrun Spartans,0,0,0,0,3.35,2.9,1.72,X/X,1.78,1.51,742273,3665082
+2022-04-30,16:00,Malta,Premier Lig Küme Düşme Turu,Valletta,Mosta,0,3,2,3,4.4,3.45,1.42,2/2,1.51,1.78,742270,3665079
+2022-04-30,19:15,Malta,Premier Lig Küme Düşme Turu,Sirens,Balzan FC,2,1,2,3,2.41,3.15,2.03,1/2,1.46,1.85,742271,3665080
+2022-04-30,16:30,Özbekistan,Super League,Bunyodkor,Olympic,1,3,1,5,1.28,3.75,5.75,2/2,1.66,1.61,718102,3651244
+2022-04-30,16:40,Özbekistan,Super League,Dinamo Samarqand,Neftchi Fargona,1,1,1,1,2.53,2.56,2.29,X/X,2.16,1.32,717740,3651245

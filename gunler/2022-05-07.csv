@@ -1,0 +1,415 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2022-05-07,16:00,Türkiye,Süper Lig,Fatih Karagümrük,Göztepe,1,0,3,1,1.38,4.05,5.0,1/1,1.43,2.13,723899,3562867
+2022-05-07,16:00,Türkiye,Süper Lig,Sivasspor,Kasımpaşa,0,0,1,3,2.58,3.2,2.14,X/2,1.5,1.99,723901,3562860
+2022-05-07,19:00,Türkiye,Süper Lig,Adana Demirspor,Alanyaspor,1,1,1,2,1.86,3.4,2.95,X/2,1.38,2.24,723902,3562863
+2022-05-07,19:00,Türkiye,Süper Lig,Başakşehir FK,Galatasaray,0,0,0,0,1.68,3.25,3.75,X/X,1.71,1.72,723908,3562861
+2022-05-07,17:00,İngiltere,Premier Lig,Brentford,Southampton,2,0,3,0,1.88,3.15,3.15,1/1,1.66,1.77,722298,3546691
+2022-05-07,17:00,İngiltere,Premier Lig,Crystal Palace,Watford,1,0,1,0,1.51,3.4,4.75,1/1,1.83,1.6,722300,3546695
+2022-05-07,17:00,İngiltere,Premier Lig,Burnley,Aston Villa,0,2,1,3,2.75,2.8,2.23,2/2,2.02,1.49,722302,3546693
+2022-05-07,17:00,İngiltere,Premier Lig,Chelsea,Wolverhampton,0,0,2,2,1.24,4.35,7.5,X/X,1.64,1.79,722303,3546694
+2022-05-07,19:30,İngiltere,Premier Lig,Brighton & Hove Albion,Manchester United,1,0,4,0,2.67,3.0,2.18,1/1,1.82,1.61,722299,3546692
+2022-05-07,21:45,İngiltere,Premier Lig,Liverpool,Tottenham,0,0,1,1,1.28,4.55,6.0,X/X,1.35,2.34,722304,3546697
+2022-05-07,15:00,İspanya,LaLiga,Mallorca,Granada,1,1,2,6,1.74,3.1,3.7,X/2,1.9,1.56,723773,3555589
+2022-05-07,17:15,İspanya,LaLiga,Athletic Bilbao,Valencia,0,0,0,0,1.27,4.15,7.0,X/X,1.74,1.69,723774,3555585
+2022-05-07,19:30,İspanya,LaLiga,Celta Vigo,Deportivo Alaves,2,0,4,0,1.61,3.2,4.3,1/1,1.94,1.53,723776,3555588
+2022-05-07,19:30,İspanya,LaLiga,Cadiz,Elche,0,0,3,0,1.45,3.5,5.25,X/1,1.82,1.62,723781,3555591
+2022-05-07,22:00,İspanya,LaLiga,Real Betis,Barcelona,0,0,1,2,2.65,3.3,2.06,X/2,1.43,2.13,723782,3555587
+2022-05-07,16:00,İtalya,Serie A,Torino,Napoli,0,0,0,1,3.1,3.15,1.89,X/2,1.66,1.77,723556,3564685
+2022-05-07,19:00,İtalya,Serie A,Sassuolo,Udinese,1,0,1,1,2.17,3.35,2.44,1/X,1.29,2.53,723552,3564683
+2022-05-07,21:45,İtalya,Serie A,Lazio,Sampdoria,1,0,2,0,1.31,4.25,6.0,1/1,1.5,1.99,723553,3564681
+2022-05-07,18:00,Fransa,Ligue 1,Brest,RC Strasbourg,0,0,0,1,3.45,3.3,1.74,X/2,1.63,1.81,723483,3553938
+2022-05-07,22:00,Fransa,Kupa Final,Nice,Nantes,0,0,0,1,1.86,2.8,3.25,X/2,1.89,1.48,722378,3654591
+2022-05-07,16:30,Almanya,Bundesliga,Köln,Wolfsburg,0,1,0,1,1.33,4.45,5.25,2/2,1.31,2.48,722380,3553575
+2022-05-07,16:30,Almanya,Bundesliga,Freiburg,Union Berlin,0,3,1,4,1.58,3.35,4.2,2/2,1.75,1.67,722381,3553572
+2022-05-07,16:30,Almanya,Bundesliga,Hoffenheim,Bayer Leverkusen,2,1,2,4,2.6,3.45,2.03,1/2,1.33,2.42,722383,3553573
+2022-05-07,16:30,Almanya,Bundesliga,Greuther Fürth,Borussia Dortmund,0,1,1,3,6.25,5.25,1.23,2/2,1.18,3.1,722384,3553577
+2022-05-07,19:30,Almanya,Bundesliga,Hertha Berlin,Mainz 05,1,1,1,2,2.53,3.0,2.28,X/2,1.66,1.77,722382,3553574
+2022-05-07,19:45,Hollanda,Eredivisie,Twente,Fortuna Sittard,1,2,1,2,1.21,4.5,6.5,2/2,1.39,2.06,722445,3544095
+2022-05-07,21:00,Hollanda,Eredivisie,PEC Zwolle,Utrecht,0,1,1,1,2.18,2.95,2.46,2/X,1.6,1.74,722443,3544098
+2022-05-07,21:00,Hollanda,Eredivisie,Willem II,Heracles,2,0,2,0,2.08,2.8,2.75,1/1,1.89,1.49,722444,3544101
+2022-05-07,22:00,Hollanda,Eredivisie,Groningen,Sparta Rotterdam,0,1,1,2,1.76,2.9,3.5,2/2,1.99,1.43,722446,3544094
+2022-05-07,17:30,Portekiz,Premier Lig,Estoril,Moreirense,0,0,1,0,2.06,2.85,2.75,X/1,1.82,1.53,723722,3567537
+2022-05-07,20:00,Portekiz,Premier Lig,Benfica,Porto,0,0,0,1,2.58,3.05,2.06,X/2,1.52,1.83,723723,3567534
+2022-05-07,22:30,Portekiz,Premier Lig,Portimonense,Sporting CP,2,1,2,3,6.75,4.7,1.19,1/2,1.32,2.22,723721,3567533
+2022-05-07,19:10,Suudi Arabistan,Pro Lig,Damac FC,Al Hilal Riyadh,2,1,2,4,5.0,4.25,1.31,1/2,1.31,2.26,722580,3667279
+2022-05-07,19:20,Suudi Arabistan,Pro Lig,Al Hazm,Al Fayha,1,1,3,1,2.85,2.8,2.02,X/1,1.98,1.44,722578,3667280
+2022-05-07,20:50,Suudi Arabistan,Pro Lig,Al Tai,Al Raed,2,1,2,2,1.87,3.0,3.0,1/X,1.66,1.66,722579,3667281
+2022-05-07,21:45,Belçika,1.Lig A Konferans Ligi Play Off Grubu,Gent,Mechelen,0,0,1,0,1.48,3.7,3.95,X/1,1.36,2.15,733171,3663359
+2022-05-07,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Apollon Smirnis,Lamia,0,0,0,0,1.87,2.6,3.5,X/X,2.3,1.31,723526,3666314
+2022-05-07,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Atromitos,Ionikos,0,0,0,1,1.95,2.8,3.05,X/2,1.69,1.64,723527,3666315
+2022-05-07,19:30,Yunanistan,Süper Lig Küme Düşme Turu,Panaitolikos,Volos NFC,0,0,0,0,1.77,3.05,3.25,X/X,1.6,1.73,723528,3666316
+2022-05-07,14:30,İngiltere,Championship,Peterborough United,Blackpool,1,0,5,0,2.27,3.2,2.21,1/1,1.3,2.31,722284,3551532
+2022-05-07,14:30,İngiltere,Championship,Hull City,Nottingham Forest,0,0,1,1,2.75,2.95,2.0,X/X,1.53,1.83,722285,3551530
+2022-05-07,14:30,İngiltere,Championship,Stoke City,Coventry,1,1,1,1,1.89,3.15,2.8,X/X,1.53,1.82,722286,3551535
+2022-05-07,14:30,İngiltere,Championship,Bournemouth,Millwall,0,0,1,0,1.63,3.2,3.6,X/1,1.59,1.75,722287,3551526
+2022-05-07,14:30,İngiltere,Championship,Swansea City,Queens Park Rangers,0,0,0,1,1.69,3.45,3.1,X/2,1.26,2.45,722288,3551536
+2022-05-07,14:30,İngiltere,Championship,West Bromwich,Barnsley,2,0,4,0,1.07,5.75,10.0,1/1,1.28,2.36,722289,3551537
+2022-05-07,14:30,İngiltere,Championship,Birmingham,Blackburn Rovers,0,2,1,2,2.21,3.1,2.36,2/2,1.47,1.91,722290,3551527
+2022-05-07,14:30,İngiltere,Championship,Derby County,Cardiff City,0,0,0,1,1.98,2.95,2.8,X/2,1.68,1.64,722291,3551528
+2022-05-07,14:30,İngiltere,Championship,Sheffield United,Fulham,3,0,4,0,1.82,3.1,3.0,1/1,1.53,1.82,722292,3551534
+2022-05-07,14:30,İngiltere,Championship,Huddersfield Town,Bristol City,2,0,2,0,1.95,3.2,2.65,1/1,1.35,2.15,722293,3551529
+2022-05-07,14:30,İngiltere,Championship,Preston North End,Middlesbrough,2,0,4,1,3.7,3.4,1.57,1/1,1.46,1.93,722294,3551533
+2022-05-07,14:30,İngiltere,Championship,Luton Town,Reading,1,0,1,0,1.38,3.55,5.0,1/1,1.66,1.67,722295,3551531
+2022-05-07,17:00,İspanya,2.Lig,Huesca,Sporting Gijon,0,0,1,1,2.02,2.7,2.95,X/X,1.99,1.43,723785,3556044
+2022-05-07,17:00,İspanya,2.Lig,Fuenlabrada,Real Sociedad II,1,0,1,2,2.3,2.9,2.34,1/2,1.6,1.73,723789,3556042
+2022-05-07,19:15,İspanya,2.Lig,Almeria,Amorebieta,0,0,3,0,1.31,3.8,5.75,X/1,1.6,1.74,723784,3556050
+2022-05-07,19:15,İspanya,2.Lig,Malaga,Real Oviedo,0,0,0,0,2.52,2.54,2.43,X/X,2.3,1.31,723787,3556047
+2022-05-07,22:00,İspanya,2.Lig,Ponferradina,Burgos,2,0,3,1,1.6,3.0,4.15,1/1,1.98,1.44,723786,3556048
+2022-05-07,20:00,Fransa,Ligue 2,Bastia,Rodez,0,0,0,1,2.05,2.66,2.95,X/2,2.15,1.36,722368,3555158
+2022-05-07,20:00,Fransa,Ligue 2,Dijon,Nancy,1,0,2,3,1.58,3.35,3.7,1/2,1.47,1.91,722369,3555160
+2022-05-07,20:00,Fransa,Ligue 2,Valenciennes,Sochaux,0,0,1,0,2.7,2.69,2.17,X/1,2.18,1.35,722370,3555166
+2022-05-07,20:00,Fransa,Ligue 2,Toulouse,Nimes,0,1,2,1,1.07,6.0,9.75,2/1,1.19,2.8,722371,3555165
+2022-05-07,20:00,Fransa,Ligue 2,Le Havre,Auxerre,1,0,1,2,4.0,3.3,1.52,1/2,1.51,1.86,722372,3555163
+2022-05-07,20:00,Fransa,Ligue 2,Pau,Niort,1,2,2,2,2.01,2.9,2.8,2/X,1.7,1.63,722373,3555164
+2022-05-07,20:00,Fransa,Ligue 2,Amiens SC,Paris FC,0,0,1,2,2.38,2.85,2.33,X/2,1.71,1.62,722374,3555157
+2022-05-07,20:00,Fransa,Ligue 2,Dunkerque,Guingamp,0,3,1,3,2.85,3.0,1.93,2/2,1.63,1.7,722375,3555161
+2022-05-07,20:00,Fransa,Ligue 2,Caen,Quevilly,0,0,2,0,1.72,3.05,3.45,X/1,1.71,1.62,722376,3555159
+2022-05-07,20:00,Fransa,Ligue 2,Grenoble,Ajaccio,1,0,1,1,5.25,3.25,1.42,1/X,2.02,1.42,722377,3555162
+2022-05-07,14:30,Almanya,2. Bundesliga,Jahn Regensburg,Heidenheim,0,0,0,2,2.05,3.15,2.52,X/2,1.39,2.07,722385,3554381
+2022-05-07,14:30,Almanya,2. Bundesliga,Ingolstadt,Hansa Rostock,0,0,0,0,2.7,3.05,1.98,X/X,1.53,1.82,722386,3554382
+2022-05-07,14:30,Almanya,2. Bundesliga,Hamburg,Hannover 96,2,1,2,1,1.08,6.0,9.0,1/1,1.14,3.05,722387,3554376
+2022-05-07,21:30,Almanya,2. Bundesliga,Schalke 04,St. Pauli,0,2,3,2,1.36,4.1,4.55,2/1,1.27,2.4,722388,3554374
+2022-05-07,14:00,İskoçya,Premiership Şampiyonluk Grubu,Celtic,Hearts,2,1,4,1,1.09,5.75,9.25,1/1,1.22,2.6,733379,3664806
+2022-05-07,17:00,İskoçya,Premiership Şampiyonluk Grubu,Ross County,Motherwell,0,0,0,1,1.97,2.8,2.95,X/2,1.89,1.48,733388,3664807
+2022-05-07,17:00,İskoçya,Premiership Küme Düşme Grubu,Hibernian,Aberdeen,0,0,1,1,2.4,2.49,2.6,X/X,2.54,1.24,748049,3664821
+2022-05-07,17:00,İskoçya,Premiership Küme Düşme Grubu,St. Mirren,Dundee FC,1,0,2,0,1.89,2.8,3.15,1/1,2.0,1.43,748050,3664823
+2022-05-07,17:00,İskoçya,Premiership Küme Düşme Grubu,Livingston,St. Johnstone,0,0,1,1,2.1,2.63,2.9,X/X,2.31,1.3,748051,3664822
+2022-05-07,16:00,İsveç,Allsvenskan,AIK,Göteborg,0,0,1,0,1.47,3.2,4.8,X/1,1.93,1.46,722599,3638750
+2022-05-07,18:30,İsveç,Allsvenskan,Malmö FF,Mjallby,2,0,2,0,1.35,3.45,6.0,1/1,1.97,1.44,722600,3638755
+2022-05-07,18:00,Avusturya,Bundesliga Küme Düşme Grubu,LASK Linz,Hartberg,2,2,3,3,1.28,4.05,5.75,X/X,1.44,1.96,722191,3655825
+2022-05-07,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Rheindorf Altach,Ried,0,1,1,1,2.68,3.0,2.02,2/X,1.63,1.7,722192,3655826
+2022-05-07,18:00,Avusturya,Bundesliga Küme Düşme Grubu,Admira Wacker,WSG Tirol,0,0,1,1,2.09,2.95,2.58,X/X,1.62,1.71,722193,3655827
+2022-05-07,20:00,Çek Cumhuriyeti,Czech Liga Şampiyonluk Turu,Banik Ostrava,Hradec Kralove,1,1,3,1,1.78,3.0,3.25,X/1,1.76,1.57,739809,3665061
+2022-05-07,17:00,Çek Cumhuriyeti,Czech Liga Küme Düşme Turu,Teplice,Jablonec,0,1,0,1,3.15,2.85,1.88,2/2,1.92,1.46,739810,3665046
+2022-05-07,17:00,Çek Cumhuriyeti,Czech Liga Küme Düşme Turu,FK Pardubice,Karvina,2,0,2,0,1.22,4.45,6.5,1/1,1.38,2.09,739811,3665048
+2022-05-07,17:00,Çek Cumhuriyeti,Czech Liga Küme Düşme Turu,FC Fastav Zlin,Bohemians 1905,1,4,1,4,1.8,3.1,3.1,2/2,1.61,1.72,739812,3665047
+2022-05-07,16:01,Polonya,Ekstraklasa,Wisla Plock,Warta Poznan,0,1,0,3,2.61,2.7,2.21,2/2,1.96,1.44,722546,3549693
+2022-05-07,18:30,Polonya,Ekstraklasa,Slask Wroclaw,Pogon Szczecin,1,0,1,1,3.35,3.1,1.73,1/X,1.63,1.7,722541,3549694
+2022-05-07,21:00,Polonya,Ekstraklasa,Wisla Krakow,Jagiellonia Bialystok,0,0,0,0,1.88,3.05,2.95,X/X,1.62,1.71,722547,3549692
+2022-05-07,15:00,Finlandiya,Veikkausliiga,SJK Seinajoki,FC Lahti,0,1,1,2,1.59,3.25,3.75,2/2,1.58,1.76,722359,3649978
+2022-05-07,17:00,Finlandiya,Veikkausliiga,Haka,VPS,0,0,0,2,1.63,3.1,3.8,X/2,1.76,1.57,722358,3649980
+2022-05-07,17:00,Finlandiya,Veikkausliiga,Oulu,HIFK Helsinki,1,0,1,1,2.01,2.7,3.0,1/X,2.08,1.39,722360,3649979
+2022-05-07,17:00,Finlandiya,Veikkausliiga,Honka,Inter Turku,0,0,2,1,1.95,2.85,3.0,X/1,1.89,1.49,722361,3649981
+2022-05-07,19:00,İsviçre,Süper Lig,Lugano,Young Boys,0,0,3,1,3.5,3.25,1.64,X/1,1.52,1.83,722636,3552839
+2022-05-07,21:30,İsviçre,Süper Lig,St. Gallen,Zürich,1,2,1,2,1.67,3.45,3.2,2/2,1.27,2.41,722635,3552841
+2022-05-07,14:00,Rusya,Premier Lig,Ural,Spartak Moskova,0,3,1,3,2.57,3.0,2.09,2/2,1.69,1.64,722577,3547619
+2022-05-07,16:30,Rusya,Premier Lig,Pari Nizhny Novgorod,FC Akhmat Grozny,0,0,0,1,2.7,2.8,2.11,X/2,1.97,1.44,722574,3547617
+2022-05-07,16:30,Rusya,Premier Lig,Zenit St. Petersburg,Khimki,1,0,1,0,1.05,6.5,11.5,1/1,1.24,2.55,722575,3547612
+2022-05-07,19:00,Rusya,Premier Lig,CSKA Moskova,FC Sochi,0,1,0,1,1.99,2.95,2.75,2/2,1.68,1.65,722576,3547614
+2022-05-07,17:00,Norveç,Eliteserien,Sarpsborg 08,Odds BK,0,0,1,0,1.56,3.35,3.8,X/1,1.47,1.92,722489,3645311
+2022-05-07,19:00,Norveç,Eliteserien,Molde,Viking,3,1,3,4,1.89,3.3,2.7,1/2,1.32,2.24,722488,3645312
+2022-05-07,12:45,Avustralya,A-Lig,Sydney,Melbourne Victory,1,3,1,4,2.6,3.05,2.03,2/2,1.52,1.83,739804,3626265
+2022-05-07,12:45,Avustralya,A-Lig,Central Coast Mariners,Newcastle Jets,1,0,2,0,1.72,3.4,3.05,1/1,1.36,2.15,739805,3626205
+2022-05-07,16:30,Kuzey İrlanda,Kupa Final,Ballymena United,Crusaders FC,1,0,1,1,4.6,3.25,1.48,1/X,1.64,1.69,746495,3668228
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Erbaaspor,Kütahyaspor,0,2,1,4,2.85,2.9,1.9,2/2,1.77,1.52,722663,3571296
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Nevşehir Belediyespor,İzmir Çoruhlu FK,0,2,3,3,2.06,3.0,2.47,2/X,1.69,1.58,722664,3571298
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Hendek Spor,Bursa Yıldırımspor,0,0,0,1,3.85,3.05,1.58,X/2,1.73,1.55,722665,3571299
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Çatalcaspor,Osmaniyespor FK,0,0,1,0,2.26,2.75,2.4,X/1,1.79,1.5,722666,3571297
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Batman Petrolspor,Arnavutköy Belediye,0,1,2,1,1.99,2.85,2.7,2/1,1.76,1.52,722668,3571292
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Elazığspor,Fatsa Belediyespor,1,0,1,0,1.14,4.55,8.0,1/1,1.55,1.73,722669,3571293
+2022-05-07,15:00,Türkiye,3.Lig 1.Grup,Kelkit Hürriyet SK,Karaman Futbol Kulübü,0,1,0,2,8.0,4.3,1.16,2/2,1.47,1.84,722670,3571294
+2022-05-07,08:00,Japonya,J1 Lig,Sanfrecce Hiroshima,Kashima Antlers,1,0,3,0,1.98,2.95,2.8,1/1,1.76,1.58,722468,3641286
+2022-05-07,08:00,Japonya,J1 Lig,Shimizu S-Pulse,Kawasaki Frontale,0,2,0,2,4.05,3.4,1.51,2/2,1.62,1.71,722469,3641285
+2022-05-07,09:00,Japonya,J1 Lig,Yokohama F. Marinos,Nagoya Grampus,1,1,2,1,1.73,3.0,3.5,X/1,1.86,1.51,722470,3641287
+2022-05-07,10:00,Japonya,J1 Lig,Consadole Sapporo,Kyoto Sanga,0,0,1,0,1.55,3.3,3.95,X/1,1.63,1.7,722467,3641288
+2022-05-07,11:00,Japonya,J1 Lig,Avispa Fukuoka,Shonan Bellmare,0,0,0,0,1.99,2.55,3.25,X/X,2.53,1.24,722466,3641289
+2022-05-07,16:00,CAF Şampiyonlar Ligi,Yarı Final,Petro De Luanda,Wydad Casablanca,0,2,1,3,2.08,2.66,2.9,2/2,2.21,1.33,743271,3667112
+2022-05-07,22:00,CAF Şampiyonlar Ligi,Yarı Final,Al Ahly,ES Setif,1,0,4,0,1.13,4.3,11.5,1/1,1.97,1.44,743272,3667113
+2022-05-07,22:30,ABD,MLS,Charlotte,Inter Miami,0,0,1,0,1.46,3.35,4.6,X/1,1.69,1.64,722724,3634677
+2022-05-07,23:00,ABD,MLS,CF Montreal,Orlando City,1,0,4,1,1.83,2.9,3.2,1/1,1.76,1.57,722719,3634678
+2022-05-07,22:30,Brezilya,Serie A,Atletico Mineiro,America Mineiro,0,1,1,2,1.25,3.95,6.5,2/2,1.66,1.67,722215,3661214
+2022-05-07,00:30,Arjantin,Premier Lig 1. Aşama,San Lorenzo,Racing Club,0,1,1,1,2.95,2.95,1.93,2/X,1.83,1.53,723360,3647985
+2022-05-07,03:30,Arjantin,Premier Lig 1. Aşama,Barracas Central,Godoy Cruz,2,1,3,1,4.25,3.3,1.51,1/1,1.7,1.63,723366,3647987
+2022-05-07,22:30,Arjantin,Premier Lig 1. Aşama,Atletico Aldosivi,Arsenal Sarandi,1,0,1,2,2.13,2.8,2.66,1/2,1.81,1.54,723358,3647990
+2022-05-07,22:30,Arjantin,Premier Lig 1. Aşama,Atletico Tigre,Boca Juniors,0,1,0,2,2.21,2.52,2.85,2/2,2.2,1.34,723361,3647988
+2022-05-07,22:30,Arjantin,Premier Lig 1. Aşama,Independiente,Huracan,1,0,3,0,2.17,2.61,2.8,1/1,2.28,1.31,723369,3647992
+2022-05-07,17:30,İtalya,Serie C Küme Düşme Play Off Final,GIANA Erminio,Trento AC,1,0,2,3,2.54,2.62,2.34,1/2,2.29,1.31,742330,3668179
+2022-05-07,18:30,İtalya,Serie C Küme Düşme Play Off Final,Seregno,Pro Sesto,0,0,1,1,1.77,2.95,3.35,X/X,2.01,1.42,742326,3668180
+2022-05-07,18:30,İtalya,Serie C Küme Düşme Play Off Final,Paganese,Fidelis Andria,1,0,1,0,2.2,2.9,2.48,1/1,1.81,1.54,742329,3668182
+2022-05-07,18:30,İtalya,Serie C Küme Düşme Play Off Final,Fermana,Viterbese Castrense,0,0,1,0,2.47,2.55,2.47,X/1,2.37,1.28,745707,3668181
+2022-05-07,19:00,İtalya,Serie C Küme Düşme Play Off Final,Pistoiese,Imolese,0,1,2,1,1.92,2.9,2.95,2/1,1.99,1.43,745706,3668183
+2022-05-07,17:00,İtalya,Serie C Süper Kupa Ligi Finaller,Modena,FC Bari 1908,1,3,3,3,3.02,3.13,2.57,2/X,2.17,1.73,748543,3668177
+2022-05-07,04:00,Kolombiya,Primera A Apertura,Atletico Nacional,Deportivo Pereira,0,1,1,1,1.44,3.2,5.0,2/X,1.85,1.51,723416,3635897
+2022-05-07,22:00,Kolombiya,Primera A Apertura,Atletico Bucaramanga,Patriotas Boyaca,1,0,1,1,1.45,3.15,5.0,1/X,1.99,1.43,723419,3635894
+2022-05-07,13:00,Portekiz,2.Lig,Penafiel,Porto II,0,0,1,2,2.09,2.95,2.61,X/2,1.6,1.73,723727,3567233
+2022-05-07,13:00,Portekiz,2.Lig,Mafra,Leixoes,0,0,0,2,1.91,3.0,2.85,X/2,1.65,1.67,723730,3567230
+2022-05-07,16:00,Portekiz,2.Lig,Sporting Covilha,Rio Ave,0,0,0,1,4.15,3.05,1.57,X/2,1.89,1.49,723726,3567227
+2022-05-07,16:00,Portekiz,2.Lig,Benfica II,CD Feirense,1,0,1,2,1.42,3.5,4.65,1/2,1.53,1.83,723731,3567229
+2022-05-07,17:30,Portekiz,2.Lig,Nacional,Academico Viseu,0,2,1,2,1.8,3.05,3.1,2/2,1.6,1.73,723724,3567231
+2022-05-07,17:30,Portekiz,2.Lig,Casa Pia,Vilafranquense,1,0,2,1,1.16,4.4,9.25,1/1,1.7,1.63,723728,3567234
+2022-05-07,20:00,Sırbistan,Süper Lig Küme Düşme Grubu,Metalac GM,Novi Pazar,0,1,0,3,2.03,2.85,2.75,2/2,1.81,1.54,742672,3663520
+2022-05-07,15:00,Almanya,3. Lig,MSV Duisburg,Freiburg II,1,0,1,0,1.76,3.1,3.15,1/1,1.53,1.82,720960,3557226
+2022-05-07,15:00,Almanya,3. Lig,Meppen,Braunschweig,2,1,3,2,8.75,5.0,1.12,1/1,1.4,2.06,720961,3557220
+2022-05-07,15:00,Almanya,3. Lig,Havelse,Osnabrück,0,0,0,1,6.0,4.45,1.24,X/2,1.31,2.29,720962,3557221
+2022-05-07,15:00,Almanya,3. Lig,Wehen Wiesbaden,Waldhof Mannheim,1,1,1,1,3.1,3.1,1.8,X/X,1.57,1.77,720967,3557219
+2022-05-07,15:00,Almanya,3. Lig,Saarbrücken,FSV Zwickau,1,0,1,1,1.76,3.1,3.25,1/X,1.54,1.81,720968,3557228
+2022-05-07,15:00,Almanya,3. Lig,Magdeburg,1860 München,0,0,4,0,1.76,3.35,3.0,X/1,1.31,2.29,720969,3557223
+2022-05-07,14:00,İsveç,Superettan,Brommapojkarna,Trelleborgs FF,2,0,4,2,1.81,3.1,3.05,1/1,1.57,1.77,722601,3639167
+2022-05-07,16:00,İsveç,Superettan,Östers,Norrby IF,0,0,2,0,1.71,2.9,3.65,X/1,2.0,1.43,722602,3639171
+2022-05-07,16:00,İsveç,Superettan,AFC Eskilstuna,Vasteras SK FK,0,2,5,2,2.07,3.05,2.56,2/1,1.53,1.82,722603,3639166
+2022-05-07,15:00,Finlandiya,Ykkösliiga,PK-35 ry,PEPO,1,1,1,2,1.53,3.4,3.95,X/2,1.6,1.73,722364,3650094
+2022-05-07,18:00,Hırvatistan,1.HNL,HNK Gorica,Lokomotiva Zagreb,2,1,3,3,2.34,3.0,2.27,1/X,1.61,1.72,722241,3546037
+2022-05-07,20:05,Hırvatistan,1.HNL,Istra 1961,Sibenik,0,2,1,2,1.65,3.35,3.35,2/2,1.46,1.94,722239,3546039
+2022-05-07,15:00,Romanya,1.Lig Küme Düşme Grubu,UTA Arad,Dacia Mioveni,1,0,1,0,1.87,2.5,3.75,1/1,2.4,1.27,722561,3655903
+2022-05-07,17:30,Romanya,1.Lig Şampiyonluk Grubu,SSC Farul,Voluntari,1,0,1,1,1.56,3.0,4.45,1/X,2.14,1.36,722559,3655859
+2022-05-07,20:30,Romanya,1.Lig Şampiyonluk Grubu,FC Arges,CFR Cluj,0,4,0,6,11.5,4.45,1.12,2/2,1.93,1.46,722557,3655857
+2022-05-07,00:15,Venezuela,Premier Lig,Monagas,Aragua,2,1,3,1,1.66,2.95,3.8,1/1,1.94,1.46,722742,3650863
+2022-05-07,02:30,Venezuela,Premier Lig,Carabobo,Zulia,0,0,1,0,1.64,2.75,4.3,X/1,2.04,1.4,722735,3650867
+2022-05-07,22:00,Venezuela,Premier Lig,Metropolitanos,Deportivo Tachira,1,0,1,1,2.23,2.85,2.47,1/X,1.77,1.57,722738,3650865
+2022-05-07,19:00,Fas,Botola Pro,FAR Rabat,Rapide Oued Zem,0,1,3,1,1.38,3.35,5.5,2/1,1.95,1.44,746492,3667379
+2022-05-07,21:15,Fas,Botola Pro,Olympic Safi,Youssoufia Berrechid,1,1,3,2,1.68,2.7,4.2,X/1,2.34,1.29,746493,3667380
+2022-05-07,08:00,Rusya,FNL,SKA Khabarovsk,Tom Tomsk,0,0,2,0,1.4,3.4,5.25,X/1,1.83,1.53,540326,3547812
+2022-05-07,16:00,Danimarka,1.Lig Yükselme Grubu,Nykobing,Hvidovre,0,1,2,1,3.65,3.4,1.58,2/1,1.44,1.95,722265,3659360
+2022-05-07,13:45,Danimarka,1.Lig Küme Düşme Grubu,HB Koge,Esbjerg,2,1,2,1,2.06,2.85,2.7,1/1,1.75,1.59,722264,3659251
+2022-05-07,15:00,Danimarka,1.Lig Küme Düşme Grubu,Hobro IK,Fremad Amager,0,1,1,1,1.84,2.9,3.15,2/X,1.82,1.53,722263,3659253
+2022-05-07,15:45,Macaristan,NB I,Debrecen,Puskas FC,1,0,1,1,3.9,3.5,1.51,1/X,1.49,1.89,722448,3549432
+2022-05-07,18:00,Macaristan,NB I,Budapest Honved,Mezokövesd-Zsory,0,0,0,0,1.44,3.55,4.4,X/X,1.46,1.94,722447,3549431
+2022-05-07,20:15,Macaristan,NB I,Ferencvaros,MTK Budapest,0,0,0,3,1.11,5.25,9.0,X/2,1.33,2.21,722450,3549427
+2022-05-07,21:30,İrlanda,1.Lig,Longford Town,Wexford Youths,1,1,2,1,1.63,3.4,3.35,X/1,1.55,1.8,722463,3631661
+2022-05-07,13:40,Polonya,1.Lig,Tychy 71,Puszcza Niepolomice,2,1,3,1,2.01,2.9,2.75,1/1,1.69,1.64,722551,3558836
+2022-05-07,19:00,Polonya,1.Lig,Widzew Lodz,Resovia Rzeszow,0,2,1,4,1.37,3.6,5.25,2/2,1.7,1.63,722554,3558840
+2022-05-07,21:30,Polonya,1.Lig,Katowice,Jastrzebie Zdroj,2,0,3,1,1.43,3.45,4.7,1/1,1.57,1.77,722548,3558837
+2022-05-07,15:00,Belarus,Premier Lig,Dnepr Mogilev,Torpedo Zhodino,0,1,0,1,5.75,3.75,1.31,2/2,1.65,1.68,722203,3652072
+2022-05-07,19:00,Belarus,Premier Lig,Slavia Mozyr,Dinamo Brest,2,0,3,1,1.8,3.0,3.2,1/1,1.71,1.62,722205,3652070
+2022-05-07,17:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Dhafra,Al Ain,0,1,0,1,5.75,4.4,1.25,2/2,1.36,2.15,723914,3659513
+2022-05-07,19:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Shabab Al Ahli,Al Ittihad Kalba,2,0,2,1,1.91,3.1,2.8,1/1,1.55,1.8,723915,3659515
+2022-05-07,17:30,Ürdün,Premier Lig,Al Jazeera,Sahab,0,0,0,0,2.21,2.75,2.58,X/X,1.91,1.47,729804,3662978
+2022-05-07,20:00,Ürdün,Premier Lig,Al Hussein,Al Faisaly,1,0,1,1,3.0,2.68,2.03,1/X,2.13,1.37,729802,3662979
+2022-05-07,17:00,Tunus,1.Lig Şampiyonluk Turu,CS Sfaxien,Ben Guerdane,0,0,0,0,1.36,3.05,7.25,X/X,2.95,1.16,744643,3665530
+2022-05-07,18:00,Tunus,1.Lig Şampiyonluk Turu,Etoile Du Sahel,Monastir,0,2,2,4,1.49,2.9,5.5,2/2,2.85,1.18,744667,3665528
+2022-05-07,17:00,Tunus,1.Lig Küme Düşme Turu,ES Metlaoui,Hammam-Sousse,2,0,2,1,1.75,2.58,4.15,1/1,3.1,1.13,748642,3665553
+2022-05-07,17:00,Tunus,1.Lig Küme Düşme Turu,Olympique Beja,Zarzis,1,0,3,0,1.42,3.05,6.0,1/1,3.1,1.14,748643,3665552
+2022-05-07,17:00,İngiltere,2.Lig,Oldham Athletic,Crawley Town,2,2,3,3,2.29,3.1,2.25,X/X,1.43,1.99,722306,3552674
+2022-05-07,17:00,İngiltere,2.Lig,Barrow,Northampton Town,1,3,1,3,4.5,3.5,1.44,2/2,1.63,1.7,722308,3552665
+2022-05-07,17:00,İngiltere,2.Lig,Walsall,Swindon Town,0,3,0,3,4.0,3.5,1.51,2/2,1.51,1.86,722309,3552676
+2022-05-07,17:00,İngiltere,2.Lig,Mansfield Town,Forest Green Rovers,1,0,2,2,1.83,3.1,3.0,1/X,1.53,1.83,722310,3552672
+2022-05-07,17:00,İngiltere,2.Lig,Harrogate Town,Sutton United,0,1,0,2,3.15,3.35,1.7,2/2,1.4,2.04,722311,3552669
+2022-05-07,17:00,İngiltere,2.Lig,Bradford City,Carlisle United,1,0,2,0,1.47,3.6,4.15,1/1,1.44,1.97,722312,3552666
+2022-05-07,17:00,İngiltere,2.Lig,Hartlepool United,Colchester,0,1,0,2,2.02,2.95,2.7,2/2,1.62,1.7,722313,3552670
+2022-05-07,17:00,İngiltere,2.Lig,Newport County,Rochdale,0,1,0,2,1.66,3.3,3.35,2/2,1.42,2.01,722314,3552673
+2022-05-07,17:00,İngiltere,2.Lig,Leyton Orient,Tranmere Rovers,0,1,0,1,2.29,2.85,2.42,2/2,1.75,1.59,722315,3552671
+2022-05-07,17:00,İngiltere,2.Lig,Stevenage,Salford City,2,1,4,2,2.26,2.95,2.4,1/1,1.55,1.79,722316,3552675
+2022-05-07,17:00,İngiltere,2.Lig,Exeter City,Port Vale,0,1,0,1,1.94,2.85,3.0,2/2,1.84,1.51,722317,3552668
+2022-05-07,16:00,Norveç,2.Lig Grup 1,Flekkeroy,Vard Haugesund,0,0,3,2,1.96,3.0,2.75,X/1,1.57,1.77,722491,3633305
+2022-05-07,16:00,Norveç,2.Lig Grup 1,Strommen,Ullern,1,0,2,0,1.47,3.65,4.05,1/1,1.36,2.15,722492,3633308
+2022-05-07,17:00,Norveç,2.Lig Grup 1,Orn Horten,Notodden,0,0,1,0,1.99,3.15,2.61,X/1,1.36,2.15,722490,3633309
+2022-05-07,17:00,Norveç,2.Lig Grup 1,Moss,Oygarden,1,0,3,1,1.82,3.25,2.9,1/1,1.44,1.97,722493,3633306
+2022-05-07,15:00,Norveç,2.Lig Grup 2,SK Traeff,Levanger,0,0,1,3,2.85,3.4,1.78,X/2,1.31,2.28,722513,3633489
+2022-05-07,16:30,Norveç,2.Lig Grup 2,Brattvag IL,Eidsvold Turn,0,1,0,2,1.46,3.9,3.8,2/2,1.23,2.57,722515,3633485
+2022-05-07,17:00,Norveç,2.Lig Grup 2,Gjovik-Lyn,Ullensaker / Kisa,2,0,4,0,6.0,4.7,1.21,1/1,1.25,2.52,722514,3633487
+2022-05-07,18:00,Norveç,2.Lig Grup 2,Baerum,Alta,0,0,2,1,2.08,3.25,2.42,X/1,1.31,2.3,722516,3633486
+2022-05-07,01:15,Uruguay,Premier Lig Apertura,Cerrito,Torque,1,0,2,2,4.0,3.2,1.57,1/X,1.8,1.55,744489,3664912
+2022-05-07,19:00,Uruguay,Premier Lig Apertura,Albion,Defensor Sporting,0,1,0,3,3.25,3.0,1.77,2/2,1.83,1.52,744512,3664919
+2022-05-07,21:30,Uruguay,Premier Lig Apertura,Liverpool FC (Montevideo),Plaza Colonia,1,0,1,0,1.63,3.1,3.75,1/1,1.76,1.57,744517,3664914
+2022-05-07,21:15,Peru,Premier Lig Apertura,Sport Boys,Atletico Grau,2,1,2,1,1.78,2.95,3.3,1/1,1.81,1.54,714028,3647062
+2022-05-07,23:30,Peru,Premier Lig Apertura,Universitario,Alianza Atletico,2,1,3,1,1.49,3.45,4.2,1/1,1.54,1.81,714019,3647061
+2022-05-07,22:00,Şili,Premier Lig,O Higgins,Union Espanola,2,1,2,2,2.52,2.75,2.27,1/X,1.89,1.49,723402,3645133
+2022-05-07,11:15,Çek Cumhuriyeti,FNL,Vyskov,Jihlava,1,1,2,1,1.94,2.95,2.85,X/1,1.63,1.7,722244,3547320
+2022-05-07,18:00,Çek Cumhuriyeti,FNL,Pribram,SK Artis Brno,1,1,2,1,2.75,3.0,1.99,X/1,1.75,1.59,722242,3547321
+2022-05-07,18:00,Çek Cumhuriyeti,FNL,Usti Nad Labem,Chrudim,0,0,0,3,2.85,2.75,2.07,X/2,2.16,1.35,722243,3547318
+2022-05-07,03:10,Arjantin,Ulusal Primera Lig,Atletico Atlanta,Almagro,1,1,1,1,1.86,2.7,3.4,X/X,2.23,1.32,722159,3648235
+2022-05-07,21:30,Arjantin,Ulusal Primera Lig,Defensores De Belgrano,Sacachispas,1,0,1,1,1.67,2.75,4.2,1/X,2.37,1.28,722163,3648242
+2022-05-07,21:30,Arjantin,Ulusal Primera Lig,Deportivo Riestra,Gimnasia Jujuy,0,2,0,4,1.69,2.66,4.3,2/2,2.61,1.22,722167,3648228
+2022-05-07,22:00,Arjantin,Ulusal Primera Lig,San Martin San Juan,Alvarado,0,0,0,0,1.61,3.05,4.0,X/X,1.91,1.47,722157,3648234
+2022-05-07,17:00,Moldova,Ulusal Lig,Milsami,FC Sheriff,1,1,1,1,10.0,4.25,1.13,X/X,1.76,1.52,722487,3631182
+2022-05-07,15:00,Avusturya,1.Lig,Grazer AK,FC Dornbirn 1913,1,0,2,0,1.21,4.7,6.0,1/1,1.25,2.48,722190,3554613
+2022-05-07,01:00,Brezilya,Serie B,Vila Nova,Nautico,2,0,2,0,1.83,2.8,3.35,1/1,2.03,1.41,748044,3660846
+2022-05-07,03:30,Brezilya,Serie B,Sport Recife,Tombense,0,0,2,0,1.77,2.63,3.9,X/1,2.63,1.22,748048,3660849
+2022-05-07,22:30,Brezilya,Serie B,Operario PR,Criciuma,2,0,2,0,1.91,2.58,3.45,1/1,2.62,1.22,748046,3660850
+2022-05-07,16:00,Slovenya,1.SNL,Radomlje,Celje,0,0,2,1,2.43,2.9,2.24,X/1,1.56,1.78,722588,3557994
+2022-05-07,18:30,Slovenya,1.SNL,NK Bravo,Maribor,2,1,3,1,5.0,3.5,1.39,1/1,1.7,1.63,722590,3557997
+2022-05-07,17:00,Slovenya,2.SNL,Rudar Velenje,Fuzinar,2,1,3,1,2.03,3.05,2.6,1/1,1.45,1.95,723756,3595484
+2022-05-07,18:00,Slovenya,2.SNL,Jadran Dekani,Beltinci,1,1,4,1,1.91,3.0,2.9,X/1,1.73,1.6,723752,3595489
+2022-05-07,18:00,Slovenya,2.SNL,ND Primorje,Ilirija,1,0,3,0,2.13,3.0,2.51,1/1,1.63,1.69,723753,3595485
+2022-05-07,13:15,Polonya,2.Lig,Stal Rzeszow,Motor Lublin,1,1,1,1,1.89,3.05,2.75,X/X,1.76,1.53,722534,3558533
+2022-05-07,18:00,Polonya,2.Lig,Wisla Pulawy,Hutnik Krakow,2,1,4,1,1.68,3.2,3.2,1/1,1.6,1.67,722531,3558531
+2022-05-07,18:00,Polonya,2.Lig,Kalisz,Garbarnia Krakow,0,1,2,1,2.23,3.1,2.22,2/1,1.64,1.63,722532,3558536
+2022-05-07,18:00,Polonya,2.Lig,Wigry Suwalki,Lech Poznan II,0,0,2,0,1.57,2.95,4.0,X/1,1.67,1.61,722537,3558535
+2022-05-07,19:00,Polonya,2.Lig,Znicz Pruszkow,Slask Wroclaw II,0,0,0,1,2.27,2.75,2.38,X/2,1.73,1.55,722535,3558530
+2022-05-07,20:30,Polonya,2.Lig,Chojniczanka Chojnice,Pogon Grodzisk Mazowiecki,0,0,1,0,1.24,4.05,5.75,X/1,1.43,1.9,722538,3558537
+2022-05-07,20:45,Polonya,2.Lig,Olimpia Elblag,Ruch Chorzow,0,0,0,0,3.15,2.9,1.79,X/X,1.9,1.43,722536,3558529
+2022-05-07,01:00,Paraguay,Profesyonel Lig Apertura,Nacional Asuncion,Resistencia,1,0,1,2,1.71,3.05,3.45,1/2,1.67,1.65,722530,3648912
+2022-05-07,03:15,Paraguay,Profesyonel Lig Apertura,Sportivo Ameliano,12 de Octubre,2,2,2,2,1.82,2.85,3.3,X/X,1.88,1.49,722529,3648911
+2022-05-07,17:00,İskoçya,1.Lig Play Off 2/3 Yarı Final,Airdrieonians,Montrose,0,2,6,4,1.93,3.05,2.8,2/1,1.57,1.76,745709,3667092
+2022-05-07,17:00,İskoçya,1.Lig Play Off 2/3 Yarı Final,Dunfermline Athletic,Queens Park,0,0,0,1,1.73,3.05,3.4,X/2,1.83,1.52,745710,3667091
+2022-05-07,12:30,Singapur,Premier Lig,Tanjong Pagar,Albirex Niigata S,1,2,1,2,4.5,4.4,1.33,2/2,1.16,2.9,722581,3644875
+2022-05-07,16:00,Güney Afrika,PSL,Chippa United,Baroka,0,0,2,2,1.73,2.8,3.75,X/X,2.26,1.31,722592,3583027
+2022-05-07,16:00,Güney Afrika,PSL,Marumo Gallants,Golden Arrows,0,0,0,0,2.6,2.6,2.32,X/X,2.34,1.29,722593,3583028
+2022-05-07,18:00,Güney Afrika,PSL,Stellenbosch FC,Maritzburg United,0,0,1,1,1.94,2.5,3.5,X/X,2.8,1.19,722591,3583030
+2022-05-07,18:00,Güney Afrika,PSL,AmaZulu,Sekhukhune United,0,0,0,0,1.93,2.6,3.35,X/X,2.5,1.25,722594,3583026
+2022-05-07,20:30,Güney Afrika,PSL,Cape Town City,TS Galaxy,1,0,2,0,1.7,2.85,3.8,1/1,2.29,1.31,722595,3583029
+2022-05-07,07:30,Güney Kore,K Lig 2,Anyang,Ansan Greeners,1,1,1,1,1.38,3.5,5.0,X/X,1.8,1.55,722596,3642828
+2022-05-07,10:00,Güney Kore,K Lig 2,Gwangju,Seoul E-Land,0,0,1,0,2.02,2.75,2.9,X/1,2.04,1.4,722598,3642829
+2022-05-07,12:30,Güney Kore,K Lig 2,Bucheon 1995,Jeonnam Dragons,0,0,2,1,2.04,2.7,2.95,X/1,2.24,1.32,722597,3642830
+2022-05-07,14:30,İngiltere,Ulusal Lig,Torquay United,Chesterfield,0,0,2,0,3.0,3.15,1.81,X/1,1.63,1.69,722324,3583844
+2022-05-07,17:00,İngiltere,Ulusal Lig,Notts County,Altrincham,0,0,3,0,1.24,4.25,6.25,X/1,1.48,1.9,722318,3583842
+2022-05-07,17:00,İngiltere,Ulusal Lig,Grimsby Town,Maidenhead United,0,2,1,3,1.25,4.15,6.25,2/2,1.54,1.81,722320,3583841
+2022-05-07,17:00,İngiltere,Ulusal Lig,Wealdstone,Kings Lynn Town,0,1,2,1,1.76,3.35,3.0,2/1,1.42,2.02,722321,3583845
+2022-05-07,17:00,İngiltere,Ulusal Lig,Woking,Eastleigh,0,0,1,2,1.53,3.6,3.7,X/2,1.53,1.83,722322,3583847
+2022-05-07,17:00,İngiltere,Ulusal Lig,Bromley,Dover Athletic,1,0,2,2,1.09,5.75,9.25,1/X,1.25,2.5,722323,3583839
+2022-05-07,17:00,İngiltere,Ulusal Lig,Halifax Town,Aldershot Town,0,0,1,1,1.25,4.0,6.5,X/X,1.66,1.66,722325,3583840
+2022-05-07,17:00,İngiltere,Ulusal Lig,Yeovil,Boreham Wood,0,2,2,2,3.2,3.0,1.8,2/X,2.01,1.42,722326,3583849
+2022-05-07,17:00,İngiltere,Ulusal Lig,Solihull Moors,Dagenham & Redbridge,3,0,3,1,2.22,3.15,2.31,1/1,1.5,1.87,722327,3583843
+2022-05-07,17:00,İngiltere,Ulusal Lig,Weymouth,Barnet,0,1,1,2,3.0,3.35,1.76,2/2,1.4,2.06,722328,3583846
+2022-05-07,17:00,İzlanda,Urvalsdeild,İA Akranes,Breidablik,0,3,1,5,4.05,3.7,1.46,2/2,1.31,2.26,722459,3663723
+2022-05-07,19:00,İzlanda,Urvalsdeild,Keflavik,İB Vestmannaeyjar,2,0,3,3,2.15,3.05,2.44,1/X,1.44,1.96,722461,3663724
+2022-05-07,19:15,İzlanda,Urvalsdeild,Stjarnan,Fram Reykjavik,0,1,1,1,1.27,4.7,4.95,2/X,1.1,3.4,722458,3663726
+2022-05-07,19:15,İzlanda,Urvalsdeild,KR Reykjavik,KA Akureyri,0,0,0,0,1.58,3.25,3.8,X/X,1.61,1.72,722460,3663725
+2022-05-07,13:00,Almanya,Bölgesel Lig Batı,Köln II,Homberg,1,1,2,1,1.29,4.1,5.5,X/1,1.42,2.01,722415,3561175
+2022-05-07,15:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Fortuna Köln,0,0,0,0,3.3,3.05,1.75,X/X,1.84,1.51,722413,3561177
+2022-05-07,15:00,Almanya,Bölgesel Lig Batı,Rot-Weiss Oberhausen,Lippstadt 08,0,0,0,1,1.37,3.75,4.9,X/2,1.5,1.87,722414,3561172
+2022-05-07,15:00,Almanya,Bölgesel Lig Batı,Rot Weiss Ahlen,Bonner SC,0,1,1,1,2.7,3.1,1.97,2/X,1.61,1.72,722416,3561171
+2022-05-07,15:00,Almanya,Bölgesel Lig Batı,Rödinghausen,Rot-Weiss Essen,0,2,0,3,4.85,3.4,1.42,2/2,1.76,1.58,722417,3561180
+2022-05-07,15:00,Almanya,Bölgesel Lig Batı,Wegberg-Beeck,SV 1919 Straelen,2,1,2,3,3.4,3.15,1.7,1/2,1.72,1.61,722418,3561179
+2022-05-07,19:00,Almanya,Bölgesel Lig Batı,Uerdingen,Schalke 04 II,1,2,3,4,5.75,4.1,1.28,2/2,1.45,1.94,722412,3561173
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Greuther Fürth II,Pipinsried,3,0,3,0,1.87,3.15,2.85,1/1,1.57,1.76,722389,3560454
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Schweinfurt,Bayreuth,1,1,1,5,2.4,3.45,2.02,X/2,1.27,2.4,722390,3565036
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Nürnberg II,Eichstatt,0,0,1,1,1.4,3.75,4.5,X/X,1.48,1.89,722392,3576896
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Augsburg II,Eltersdorf,3,1,5,1,1.8,3.35,2.85,1/1,1.29,2.34,722393,3565037
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Rain / Lech,Schalding-Heining,1,0,3,0,1.57,3.5,3.6,1/1,1.51,1.85,722395,3560457
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Aubstadt,Bayern München II,0,1,0,1,3.55,3.7,1.55,2/2,1.33,2.21,722396,3560456
+2022-05-07,15:00,Almanya,Bölgesel Lig Bayern,Heimstetten,Illertissen,0,0,1,0,2.08,3.25,2.4,X/1,1.38,2.09,722397,3560453
+2022-05-07,18:00,Almanya,Bölgesel Lig Bayern,Buchbach,Unterhaching,0,0,1,1,3.5,3.75,1.54,X/X,1.36,2.15,722391,3560455
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Pirmasens,Schott Mainz,2,1,2,1,2.02,3.1,2.63,1/1,1.59,1.74,722420,3560793
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Balingen,Astoria Walldorf,2,0,3,2,2.4,3.05,2.2,1/1,1.59,1.75,722421,3560795
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,FC Giessen,Hoffenheim II,1,0,1,2,3.0,3.25,1.79,1/2,1.53,1.82,722422,3560797
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Aalen,Hessen Kassel,0,0,0,0,2.06,3.0,2.62,X/X,1.77,1.57,722423,3560796
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Bahlinger SC,Mainz 05 II,0,0,0,2,2.75,3.1,1.94,X/2,1.59,1.74,722424,3560794
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Steinbach,TuS RW Koblenz,1,1,2,1,1.32,3.9,5.25,X/1,1.5,1.87,722425,3560798
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Sonnenhof Grossaspach,Ulm 1846,0,0,3,1,4.25,3.5,1.47,X/1,1.59,1.75,722426,3560799
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,FSV Frankfurt,Elversberg,1,1,1,1,5.0,4.05,1.32,X/X,1.4,2.05,722427,3560801
+2022-05-07,15:00,Almanya,Bölgesel Lig Güney Batı,Stuttgart II,Kickers Offenbach,0,0,2,4,4.05,3.35,1.52,X/2,1.58,1.76,722428,3560800
+2022-05-07,14:00,Almanya,Bölgesel Lig Kuzey Doğu,Carl Zeiss Jena,Tennis Borussia Berlin,2,1,2,1,1.24,4.5,5.75,1/1,1.31,2.27,723501,3557608
+2022-05-07,16:30,Almanya,Bölgesel Lig Kuzey Doğu,BFC Dynamo,Berliner AK 07,1,2,1,2,1.81,3.3,2.85,2/2,1.39,2.06,723499,3557606
+2022-05-07,16:30,Almanya,Bölgesel Lig Kuzey Doğu,Chemie Leipzig,Lokomotive Leipzig,1,0,2,1,2.8,3.0,1.95,1/1,1.7,1.62,723503,3557604
+2022-05-07,14:00,Almanya,Bölgesel Lig Kuzey Yükselme Turu,Hannover 96 II,Teutonia Hamburg,1,1,4,2,2.49,3.15,2.07,X/1,1.39,2.06,722441,3656079
+2022-05-07,15:00,Almanya,Bölgesel Lig Kuzey Yükselme Turu,Werder Bremen II,Lübeck,0,0,0,1,2.25,2.9,2.43,X/2,1.81,1.54,722439,3656080
+2022-05-07,17:00,Almanya,Bölgesel Lig Kuzey Yükselme Turu,Atlas Delmenhorst,Weiche Flensburg,1,0,1,2,3.65,3.3,1.59,1/2,1.57,1.76,722440,3656081
+2022-05-07,08:00,Avustralya,NPL Başkent Bölgesi,Canberra Olympic,Cooma Tigers,3,2,4,2,3.25,3.75,1.59,1/1,1.13,3.15,722187,3659560
+2022-05-07,10:45,Avustralya,NPL Başkent Bölgesi,Monaro Panthers,West Canberra Wanderers ,0,0,1,0,1.19,4.8,6.25,X/1,1.21,2.66,722186,3659561
+2022-05-07,08:00,Avustralya,NPL Yeni Güney Galler,North Shore Mariners,Sutherland Sharks,0,1,1,2,2.44,3.5,1.97,2/2,1.12,3.3,722188,3632572
+2022-05-07,10:00,Avustralya,NPL Yeni Güney Galler,Sydney Olympic,Mt Druitt Town,3,0,4,0,1.2,4.85,6.25,1/1,1.21,2.66,722189,3632571
+2022-05-07,11:00,Avustralya,NPL Yeni Güney Galler,Marconi Stallions,APIA Leichhardt Tigers,1,0,4,1,1.7,3.4,3.15,1/1,1.33,2.22,748062,3632637
+2022-05-07,08:00,Avustralya,NPL Victoria,Eastern Lions,Green Gully,0,1,0,4,5.5,4.4,1.26,2/2,1.27,2.39,722184,3632246
+2022-05-07,08:15,Avustralya,NPL Victoria,Avondale Heights,Heidelberg United,0,2,1,3,1.42,3.65,4.5,2/2,1.4,2.04,722183,3632247
+2022-05-07,09:45,Avustralya,NPL Victoria,Dandenong City,South Melbourne,0,0,0,1,7.25,4.7,1.17,X/2,1.38,2.08,722181,3632248
+2022-05-07,10:30,Avustralya,NPL Victoria,Port Melbourne,Bentleigh Greens,2,0,3,1,2.04,2.95,2.66,1/1,1.6,1.73,722185,3632249
+2022-05-07,11:00,Avustralya,NPL Victoria,Altona Magic,Melbourne Knights,1,0,1,0,1.76,3.15,3.1,1/1,1.51,1.84,722180,3632250
+2022-05-07,12:00,Avustralya,NPL Victoria,Dandenong Thunder,Hume City,3,1,3,3,1.83,3.25,2.9,1/X,1.42,2.02,722182,3632251
+2022-05-07,10:00,Avustralya,NPL Batı Avustralya,Cockburn City,Armadale,1,2,2,2,2.21,3.55,2.14,2/X,1.31,2.3,722176,3650442
+2022-05-07,10:00,Avustralya,NPL Batı Avustralya,Bayswater City,Floreat Athena,3,1,6,1,2.38,3.3,2.1,1/1,1.26,2.44,722177,3650444
+2022-05-07,18:00,İspanya,Primera Lig RFEF Grup 1,Tudelano,Racing Santander,3,0,3,0,4.6,3.5,1.43,1/1,1.63,1.7,723807,3587753
+2022-05-07,18:00,İspanya,Primera Lig RFEF Grup 1,Real Valladolid II,CD Badajoz,0,0,1,0,3.1,2.8,1.92,X/1,1.92,1.47,723808,3587752
+2022-05-07,20:00,İspanya,Primera Lig RFEF Grup 1,Unionistas,Racing Ferrol,0,0,0,1,2.36,2.68,2.47,X/2,2.09,1.38,723802,3587751
+2022-05-07,18:00,İspanya,Primera Lig RFEF Grup 2,Barcelona II,Sabadell,0,0,0,2,2.12,2.8,2.69,X/2,1.83,1.52,723817,3588131
+2022-05-07,18:00,İspanya,Primera Lig RFEF Grup 2,UE Llagostera,UCAM Murcia,1,0,3,0,3.4,2.95,1.76,1/1,1.92,1.47,723820,3588135
+2022-05-07,20:00,İspanya,Primera Lig RFEF Grup 2,Cornella,Atletico Sanluqueno,1,0,1,0,1.79,3.05,3.15,1/1,1.63,1.69,723812,3588134
+2022-05-07,20:00,İspanya,Primera Lig RFEF Grup 2,Algeciras,Sevilla II,2,0,3,0,2.18,2.67,2.7,1/1,2.26,1.31,723821,3588138
+2022-05-07,03:00,Ekvador,Pro Lig,Deportivo Cuenca,Tecnico Universitario,0,0,1,0,1.86,2.8,3.25,X/1,2.11,1.38,723453,3644648
+2022-05-07,23:00,Ekvador,Pro Lig,Delfin,Orense,2,0,2,1,2.15,2.67,2.75,1/1,2.19,1.34,723456,3644650
+2022-05-07,07:00,Avustralya,NPL Kuzey YGG,Adamstown Rosebuds,Lake Macquarie,1,1,1,2,3.15,3.65,1.63,X/2,1.24,2.53,722170,3656378
+2022-05-07,07:30,Avustralya,NPL Kuzey YGG,Cooks Hill United,Lambton Jaffas,0,1,0,1,9.75,6.25,1.06,2/2,1.17,2.9,722171,3656379
+2022-05-07,17:00,İskoçya,2.Lig Play Off 3/4 Yarı Final,Forfar Athletic,Annan Athletic,1,0,1,1,1.75,3.15,3.2,1/X,1.8,1.55,745711,3667096
+2022-05-07,17:00,İskoçya,2.Lig Play Off 3/4 Yarı Final,Dumbarton,Edinburgh City,0,0,1,1,1.62,3.3,3.55,X/X,1.61,1.72,745712,3667095
+2022-05-07,14:00,İsveç,1.Lig Güney,Lindome GIF,Falkenbergs FF,1,0,1,0,3.15,3.5,1.66,1/1,1.3,2.32,722628,3643027
+2022-05-07,17:00,İsveç,1.Lig Güney,Atvidaberg,Ljungskile,0,1,0,1,3.05,3.25,1.77,2/2,1.47,1.91,722625,3643031
+2022-05-07,17:00,İsveç,1.Lig Güney,GAIS,Torns,4,1,5,1,1.16,4.7,8.0,1/1,1.45,1.94,722626,3643025
+2022-05-07,17:00,İsveç,1.Lig Güney,Tvaaker,Oskarshamns AIK,2,0,3,0,1.67,3.25,3.4,1/1,1.53,1.83,722627,3643029
+2022-05-07,14:00,İsveç,1.Lig Kuzey,Motala AIF FK,Umea FF,1,0,2,1,1.12,5.5,8.25,1/1,1.25,2.49,722630,3643267
+2022-05-07,19:30,Estonya,Premium Lig,TJK Legion,Trans Narva,0,0,1,0,3.65,3.4,1.58,X/1,1.52,1.83,722353,3650282
+2022-05-07,18:00,Bosna-Hersek,Premier Lig,Posusje,Leotar Trebinje,2,0,2,0,1.3,3.5,6.0,1/1,1.9,1.43,747798,3657530
+2022-05-07,13:00,Kazakistan,Premier Lig,Kyzyl-Zhar,FK Taraz,0,0,1,1,1.82,2.65,3.35,X/X,2.13,1.33,722471,3651363
+2022-05-07,15:00,Kazakistan,Premier Lig,Ordabasy Shymkent,FC Astana,1,1,1,2,3.35,3.0,1.7,X/2,1.68,1.59,722473,3651366
+2022-05-07,17:00,Kazakistan,Premier Lig,Tobol,FK Aksu,1,0,2,0,1.54,2.9,4.45,1/1,2.1,1.33,722472,3651365
+2022-05-07,17:00,Kazakistan,Premier Lig,Kairat,Atyrau,0,3,0,3,1.58,3.05,3.8,2/2,1.88,1.45,722474,3651364
+2022-05-07,08:00,Güney Kore,K3 Ligi,Busan Transportation,Daejeon Korail,1,2,4,3,2.49,2.6,2.28,2/1,2.04,1.37,738543,3652892
+2022-05-07,09:00,Güney Kore,K3 Ligi,Mokpo City,Dangjin Citizen,0,0,1,0,1.73,2.8,3.55,X/1,1.94,1.41,738517,3652893
+2022-05-07,09:00,Güney Kore,K3 Ligi,Changwon City,Pocheon,0,1,2,1,1.5,3.0,4.4,2/1,1.96,1.4,738527,3652894
+2022-05-07,11:00,Güney Kore,K3 Ligi,Yangju Citizen,Gyeongju HNP,0,0,1,0,5.25,3.55,1.33,X/1,1.68,1.59,738533,3652895
+2022-05-07,02:00,Kanada,Premier Lig,Inter Toronto,Forge,0,0,1,0,4.1,3.2,1.5,X/1,1.73,1.55,720915,3660698
+2022-05-07,05:00,Kanada,Premier Lig,FC Edmonton,Cavalry,0,2,0,3,2.85,2.95,1.88,2/2,1.84,1.47,722234,3660699
+2022-05-07,22:00,Kanada,Premier Lig,Valour,HFX Wanderers,0,0,0,0,1.37,3.5,4.85,X/X,1.69,1.58,722236,3660700
+2022-05-07,17:00,Paraguay,Intermedia Lig,Fernando De La Mora,2 de Mayo,0,1,2,1,1.61,3.1,3.9,2/1,2.09,1.38,722518,3661656
+2022-05-07,17:00,Brezilya,Serie C,Mirassol FC,Campinense,0,0,1,0,1.64,2.8,3.9,X/1,2.09,1.34,722224,3654302
+2022-05-07,02:30,Bolivya,Premier Lig Apertura,Royal Pari,Guabira,1,0,1,3,1.32,4.1,4.9,1/2,1.27,2.4,747052,3649089
+2022-05-07,22:00,Bolivya,Premier Lig Apertura,Real Tomayapo,Nacional Potosi,0,0,1,0,1.84,3.1,2.95,X/1,1.57,1.76,747050,3649083
+2022-05-07,02:00,ABD,USL,Charleston Battery,Memphis 901,0,2,0,2,2.34,2.8,2.38,2/2,1.71,1.62,721371,3637578
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Bradford Park Avenue,Southport,0,3,0,5,2.34,3.1,2.21,2/2,1.55,1.8,722329,3577818
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gloucester City,Blyth Spartans,0,1,2,2,1.59,3.55,3.4,2/X,1.46,1.94,722330,3577822
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Spennymoor Town,Chorley,1,0,2,0,2.08,3.15,2.48,1/1,1.59,1.75,722331,3577824
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Guiseley,0,0,2,1,1.84,3.25,2.85,X/1,1.49,1.89,722332,3577816
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Gateshead,Hereford FC,1,0,2,1,1.22,4.6,6.0,1/1,1.3,2.33,722333,3577821
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Telford United,York City,1,0,1,1,2.11,3.05,2.49,1/X,1.65,1.67,722334,3577815
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,AFC Fylde,Leamington,1,0,1,0,1.32,3.9,5.25,1/1,1.54,1.82,722335,3577814
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Darlington 1883,0,0,1,0,1.6,3.4,3.5,X/1,1.51,1.84,722336,3577823
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Farsley AFC,Boston United,0,1,0,2,3.1,3.3,1.73,2/2,1.51,1.86,722337,3577820
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Curzon Ashton,Kettering Town,0,0,1,1,2.9,3.15,1.85,X/X,1.6,1.73,722338,3577819
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Kuzey,Brackley Town,Chester,0,0,0,0,1.56,3.4,3.8,X/X,1.58,1.75,722339,3577817
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Concord Rangers,Welling United,0,1,2,1,1.85,3.4,2.75,2/1,1.38,2.08,722340,3577356
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Ebbsfleet United,Chelmsford City,0,0,2,1,1.37,3.95,4.65,X/1,1.38,2.08,722341,3577359
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Dulwich Hamlet,Hemel Hempstead Town,1,0,2,1,1.89,3.4,2.62,1/1,1.33,2.21,722342,3577357
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Bath City,Oxford City,1,2,3,3,2.6,3.2,1.98,2/X,1.45,1.94,722343,3577354
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Hampton & Richmond,1,1,2,1,1.32,4.0,5.0,X/1,1.41,2.03,722344,3577362
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Hungerford Town,Dorking Wanderers,0,0,1,1,3.0,3.6,1.69,X/X,1.24,2.53,722345,3577361
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Dartford,1,3,2,7,2.7,3.25,1.89,2/2,1.44,1.96,722346,3577358
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Braintree Town,Billericay Town,0,0,0,1,1.68,3.45,3.15,X/2,1.38,2.09,722347,3577355
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,Havant & Waterlooville,Chippenham Town,0,0,0,2,1.8,3.3,2.95,X/2,1.45,1.95,722348,3577360
+2022-05-07,17:00,İngiltere,Ulusal Lig N / S Güney,St. Albans City,Tonbridge Angels,2,2,2,3,1.81,3.2,2.95,X/2,1.58,1.76,722349,3577363
+2022-05-07,15:00,İsveç,2.Lig Norra Svealand,Hudiksvalls FF,Kvarnsveden,2,0,5,0,1.07,6.0,10.0,1/1,1.24,2.54,722623,3644049
+2022-05-07,16:30,İsveç,2.Lig Norra Svealand,IFK Österaker,Kungsangen,3,0,6,1,1.47,4.0,3.7,1/1,1.32,2.23,722622,3644046
+2022-05-07,18:09,İsveç,2.Lig Norra Svealand,FC Gute,Jarfalla,0,0,3,0,2.23,4.1,1.95,X/1,1.28,2.39,722624,3644045
+2022-05-07,15:00,İsveç,2.Lig Vastra Götaland,Vastra Frolunda IF,Hittarps IK,0,1,2,1,1.95,3.15,2.7,2/1,1.31,2.28,722604,3644412
+2022-05-07,15:00,İsveç,2.Lig Vastra Götaland,Astrio,Höganas BK,0,0,5,0,1.12,5.75,7.5,X/1,1.13,3.15,722605,3644411
+2022-05-07,15:00,İsveç,2.Lig Vastra Götaland,Tölö,Ullared,1,1,2,1,1.66,3.4,3.25,X/1,1.25,2.46,722606,3644413
+2022-05-07,15:00,İsveç,2.Lig Vastra Götaland,Husqvarna FF,Onsala,0,1,0,1,1.29,4.25,5.25,2/2,1.26,2.45,722607,3644415
+2022-05-07,15:00,İsveç,2.Lig Södra Götaland,Nosaby IF,Ariana,0,1,0,2,3.7,3.3,1.58,2/2,1.64,1.69,722633,3644232
+2022-05-07,15:00,İsveç,2.Lig Södra Götaland,Rosengard,Eslovs,1,0,1,0,1.15,4.95,7.5,1/1,1.31,2.26,722634,3644228
+2022-05-07,16:00,İsveç,2.Lig Södra Götaland,Kristianstads FF,Balkan,0,0,2,0,1.6,4.05,3.0,X/1,1.26,2.45,722631,3644227
+2022-05-07,17:00,İsveç,2.Lig Södra Götaland,Österlen,Högsby,0,0,4,0,1.05,6.25,11.5,X/1,1.24,2.54,722632,3644230
+2022-05-07,14:00,İsveç,2.Lig Norraland,Storfors,Sandviks IK,1,0,2,1,1.83,3.35,2.8,1/1,1.43,1.99,722608,3643685
+2022-05-07,14:00,İsveç,2.Lig Norraland,Kiruna FF,Sund,0,0,0,1,1.21,4.65,6.25,X/2,1.25,2.47,722613,3643682
+2022-05-07,15:00,İsveç,2.Lig Norraland,Skelleftea,Bodens BK,0,1,2,3,2.38,3.15,2.16,2/2,1.58,1.76,722610,3643686
+2022-05-07,15:00,İsveç,2.Lig Norraland,Ytterhogdal,Algarna,2,1,5,2,1.51,3.6,3.8,1/1,1.47,1.92,722612,3643681
+2022-05-07,16:00,İsveç,2.Lig Norraland,Umea FC Akademi,IFK Östersund,2,2,2,4,5.75,4.5,1.24,X/2,1.25,2.49,722611,3643684
+2022-05-07,17:00,İsveç,2.Lig Norraland,Gottne,Bergnasets AIK,5,0,8,0,1.26,4.55,5.25,1/1,1.28,2.37,722609,3643683
+2022-05-07,15:00,İsveç,2.Lig Södra Svealand,Trosa-Vagnharad SK,Arameiska / Syrianska,0,2,2,2,2.17,3.3,2.28,2/X,1.34,2.2,722620,3643867
+2022-05-07,15:00,İsveç,2.Lig Norra Götaland,Sifhalla,Karlslunds IF HFK,0,0,0,0,3.25,3.5,1.63,X/X,1.36,2.15,722615,3643499
+2022-05-07,16:00,İsveç,2.Lig Norra Götaland,Mjölby,Stenungsund,0,0,0,2,1.81,3.65,2.66,X/2,1.38,2.08,722614,3643501
+2022-05-07,17:00,İsveç,2.Lig Norra Götaland,Nordvarmland FF,Vanersborgs FK,0,0,1,0,1.37,4.25,4.25,X/1,1.21,2.66,722616,3643500
+2022-05-07,01:00,Şili,Primera B,Deportes Temuco,Universidad Concepcion,0,0,1,0,1.88,2.85,2.9,X/1,1.76,1.52,723407,3646781
+2022-05-07,01:00,Şili,Primera B,Santiago Wanderers,Barnechea,1,0,1,3,1.74,2.8,3.35,1/2,1.91,1.43,723410,3646779
+2022-05-07,03:30,Şili,Primera B,Deportes Iquique,San Luis De Quillota,0,0,1,1,1.78,2.75,3.35,X/X,1.85,1.46,723406,3646777
+2022-05-07,19:30,Şili,Primera B,CSD Rangers,Copiapo,0,0,0,1,1.87,3.0,2.85,X/2,1.67,1.61,723405,3646775
+2022-05-07,19:30,Şili,Primera B,Santiago Morning,Puerto Montt,0,0,0,0,1.99,2.85,2.69,X/X,1.78,1.51,723408,3646782
+2022-05-07,17:00,İskoçya,2.Lig Play Out 4/5 Final,Bonnyrigg Rose Athletic,Cowdenbeath,2,0,3,0,1.54,3.25,4.1,1/1,1.53,1.82,745713,3668065
+2022-05-07,14:30,Hindistan,I-Lig Şampiyonluk Turu,Punjab FC,Sreenidi Deccan,0,1,0,2,1.62,3.25,3.3,2/2,1.46,1.85,740375,3664990
+2022-05-07,17:30,Hindistan,I-Lig Şampiyonluk Turu,Rajasthan United,Gokulam,0,1,0,1,2.9,2.9,1.89,2/2,1.87,1.45,740371,3664989
+2022-05-07,15:00,Almanya,Bölgesel Lig Kuzey Küme Düşme Turu,Drochtersen / Assel,LSK Hansa,0,0,0,1,1.44,3.6,4.35,X/2,1.63,1.7,722437,3656024
+2022-05-07,15:00,Almanya,Bölgesel Lig Kuzey Küme Düşme Turu,Heider SV,Jeddeloh,1,2,1,5,4.25,3.7,1.44,2/2,1.41,2.02,722438,3656023
+2022-05-07,09:30,Avustralya,NPL Queensland,Gold Coast Knights,Gold Coast United,1,0,1,0,1.62,3.55,3.35,1/1,1.25,2.48,722175,3638153
+2022-05-07,11:00,Avustralya,NPL Queensland,Peninsula Power,Moreton Bay United Jets,0,1,0,2,1.35,4.5,4.2,2/2,1.1,3.45,722173,3638154
+2022-05-07,11:15,Avustralya,NPL Queensland,Capalaba,Logan Lightning,0,1,2,2,3.35,3.8,1.56,2/X,1.09,3.5,722172,3638155
+2022-05-07,12:00,Avustralya,NPL Queensland,Queensland Lions,Brisbane Olympic FC,2,1,3,1,2.21,3.4,2.2,1/1,1.18,2.85,722174,3638156
+2022-05-07,17:00,Avusturya,Regionalliga Orta,Gurten,Gleisdorf,1,0,6,0,1.73,3.55,2.9,1/1,1.45,1.95,722196,3568339
+2022-05-07,17:00,Avusturya,Regionalliga Doğu,Wiener Viktoria,Drassburg,1,0,2,0,1.52,4.05,3.35,1/1,1.37,2.12,722194,3568548
+2022-05-07,17:30,Avusturya,Regionalliga Doğu,Leobendorf,First Vienna,0,0,1,3,3.55,3.2,1.64,X/2,1.51,1.85,722195,3568549
+2022-05-07,02:00,Brezilya,Serie D Grup 2,Pacajus,Moto Club MA,0,1,0,2,1.82,2.85,3.1,2/2,1.96,1.4,745172,3666500
+2022-05-07,21:00,Brezilya,Serie D Grup 2,Tuna Luso,Fluminense PI,1,1,1,1,3.15,2.85,1.79,X/X,1.61,1.67,745185,3666501
+2022-05-07,21:30,Brezilya,Serie D Grup 2,Juventude MA,Tocantinopolis,0,0,0,0,6.0,5.25,1.16,X/X,1.16,2.8,745173,3666502
+2022-05-07,23:01,Brezilya,Serie D Grup 3,America RN,Retro,0,0,0,0,1.83,2.75,3.2,X/X,1.83,1.48,745229,3666556
+2022-05-07,21:30,Brezilya,Serie D Grup 5,Ceilandia,Acao Cuiaba,0,0,1,0,1.11,4.65,8.75,X/1,1.49,1.81,743513,3666668
+2022-05-07,22:00,Brezilya,Serie D Grup 5,CEOV Operario,Brasiliense,0,0,0,2,3.65,2.95,1.63,X/2,1.82,1.49,743496,3666669
+2022-05-07,22:00,Brezilya,Serie D Grup 6,Inter de Limeira,Real Noroeste,0,3,1,3,1.68,2.8,3.7,2/2,1.82,1.48,745203,3666836
+2022-05-07,23:30,Brezilya,Serie D Grup 6,Pouso Alegre,Caldense,1,0,1,0,1.52,3.05,4.25,1/1,2.01,1.38,745206,3666837
+2022-05-07,21:00,Brezilya,Serie D Grup 7,Nova Iguaçu,Pérolas Negras,0,0,1,1,1.56,3.15,3.85,X/X,1.77,1.52,745248,3666780
+2022-05-07,22:00,Brezilya,Serie D Grup 7,Sao Bernardo FC,Oeste,1,0,3,0,1.68,2.68,3.9,1/1,2.2,1.3,745255,3666781
+2022-05-07,21:00,Brezilya,Serie D Grup 8,Aimore,FC Cascavel,0,0,0,1,2.38,2.6,2.38,X/2,2.08,1.34,743484,3666725
+2022-05-07,02:00,Arjantin,Torneo Federal A Kuzey,Defensores Belgrano VR,Crucero Del Norte,0,1,1,2,2.6,2.7,2.13,2/2,2.01,1.38,723344,3657969
+2022-05-07,02:30,Arjantin,Torneo Federal A Kuzey,Racing Cordoba,Gimnasia Concepcion Uruguay,1,0,1,0,1.19,3.95,7.75,1/1,1.79,1.5,723341,3657973
+2022-05-07,02:30,Arjantin,Torneo Federal A Kuzey,Sarmiento Resistencia,Boca Unidos,0,0,0,0,1.67,2.85,3.65,X/X,2.04,1.36,723345,3657971
+2022-05-07,03:30,Arjantin,Torneo Federal A Kuzey,Central Norte,Sportivo Las Parejas,2,1,3,1,1.55,3.0,4.05,1/1,1.96,1.4,723342,3657968
+2022-05-07,21:30,Arjantin,Torneo Federal A Güney,Olimpo,Sansinena,2,0,3,0,1.55,2.95,4.15,1/1,2.16,1.32,723356,3658242
+2022-05-07,15:00,Estonya,Esiliiga A,Viljandi JK Tulevik,Parnu JK,1,1,2,1,2.51,3.0,2.02,X/1,1.53,1.75,722350,3654129
+2022-05-07,17:00,Malta,Premier Lig Şampiyonluk Turu,Gzira United,Hibernians FC,1,1,2,1,1.57,3.1,3.75,X/1,1.75,1.54,748638,3668432
+2022-05-07,17:00,Malta,Premier Lig Şampiyonluk Turu,Birkirkara,Hamrun Spartans,0,1,0,1,2.75,2.75,1.99,2/2,1.8,1.5,748639,3668431
+2022-05-07,23:30,Kolombiya,Primera B Cuadrangulares Yarı Final Grup B,Bogota,Tigres FC,0,0,2,1,2.07,2.65,2.75,X/1,2.1,1.33,748629,3668386

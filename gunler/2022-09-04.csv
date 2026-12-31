@@ -1,0 +1,393 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2022-09-04,19:15,Türkiye,Süper Lig,Hatayspor,Adana Demirspor,1,0,1,1,2.75,3.08,1.99,1/X,1.5,1.97,806381,3689404
+2022-09-04,21:45,Türkiye,Süper Lig,MKE Ankaragücü,Beşiktaş,1,2,2,3,4.23,3.49,1.5,2/2,1.43,2.07,806395,3689400
+2022-09-04,21:45,Türkiye,Süper Lig,Antalyaspor,Kasımpaşa,0,1,0,2,1.56,3.41,3.92,2/2,1.42,2.11,806448,3689396
+2022-09-04,16:30,Türkiye,TFF 1. Lig,Pendikspor,Boluspor,0,1,0,1,1.83,3.12,3.07,2/2,1.72,1.67,806204,3689812
+2022-09-04,16:30,Türkiye,TFF 1. Lig,Keçiörengücü,Sakaryaspor,0,0,2,1,2.09,2.85,2.76,X/1,1.85,1.57,806550,3689816
+2022-09-04,20:00,Türkiye,TFF 1. Lig,Adanaspor,Altay,1,1,1,1,1.74,3.08,3.44,X/X,1.82,1.58,806259,3689810
+2022-09-04,20:00,Türkiye,TFF 1. Lig,Denizlispor,Bandırmaspor,0,0,0,1,3.66,3.19,1.66,X/2,1.75,1.65,806337,3689815
+2022-09-04,16:00,İngiltere,Premier Lig,Brighton & Hove Albion,Leicester City,2,2,5,2,1.69,3.13,3.55,X/1,1.7,1.69,806097,3675637
+2022-09-04,18:30,İngiltere,Premier Lig,Manchester United,Arsenal,1,0,3,1,2.32,3.07,2.31,1/1,1.5,1.96,806434,3675640
+2022-09-04,15:00,İspanya,LaLiga,Osasuna,Rayo Vallecano,0,0,2,1,1.86,2.76,3.44,X/1,2.13,1.41,806129,3686393
+2022-09-04,17:15,İspanya,LaLiga,Athletic Bilbao,Espanyol,0,0,0,1,1.34,3.84,5.46,X/2,1.59,1.82,806524,3686401
+2022-09-04,19:30,İspanya,LaLiga,Villarreal,Elche,2,0,4,0,1.23,4.38,6.7,1/1,1.46,2.02,806103,3686402
+2022-09-04,22:00,İspanya,LaLiga,Valencia,Getafe,3,0,5,1,1.7,2.82,4.03,1/1,2.29,1.34,806374,3686397
+2022-09-04,13:30,İtalya,Serie A,Cremonese,Sassuolo,0,0,0,0,2.36,3.07,2.26,X/X,1.47,2.0,806316,3686803
+2022-09-04,16:00,İtalya,Serie A,Spezia,Bologna,1,1,2,2,2.69,2.85,2.14,X/X,1.7,1.69,806342,3686810
+2022-09-04,19:00,İtalya,Serie A,Hellas Verona,Sampdoria,2,1,2,1,1.99,2.93,2.87,1/1,1.7,1.69,806183,3686805
+2022-09-04,21:45,İtalya,Serie A,Udinese,Roma,1,0,4,0,3.29,3.0,1.81,1/1,1.76,1.63,806499,3686812
+2022-09-04,14:00,Fransa,Ligue 1,Montpellier,Lille,1,1,1,3,3.12,3.28,1.77,X/2,1.5,1.96,806122,3676395
+2022-09-04,16:00,Fransa,Ligue 1,Clermont,Toulouse,0,0,2,0,2.82,2.99,1.98,X/1,1.64,1.75,806279,3676393
+2022-09-04,16:00,Fransa,Ligue 1,Ajaccio,Lorient,0,0,0,1,2.14,2.74,2.79,X/2,2.11,1.42,806314,3676391
+2022-09-04,16:00,Fransa,Ligue 1,Brest,RC Strasbourg,1,1,1,1,2.22,2.91,2.53,X/X,1.76,1.63,806437,3676398
+2022-09-04,16:00,Fransa,Ligue 1,Reims,Lens,0,0,1,1,2.77,3.03,2.0,X/X,1.67,1.72,806569,3676399
+2022-09-04,18:05,Fransa,Ligue 1,Troyes,Rennes,1,0,1,1,3.41,3.41,1.66,1/X,1.48,1.99,806298,3676400
+2022-09-04,21:45,Fransa,Ligue 1,Nice,Monaco,0,0,0,1,2.55,3.02,2.14,X/2,1.64,1.76,806111,3676396
+2022-09-04,16:30,Almanya,Bundesliga,Augsburg,Hertha Berlin,0,0,0,2,2.28,3.03,2.38,X/2,1.53,1.9,806586,3676773
+2022-09-04,18:30,Almanya,Bundesliga,Mönchengladbach,Mainz 05,0,0,0,1,2.08,3.19,2.51,X/2,1.5,1.96,806461,3676769
+2022-09-04,13:15,Hollanda,Eredivisie,RKC Waalwijk,Excelsior,1,2,5,2,1.57,3.58,3.68,2/1,1.36,2.24,806252,3675269
+2022-09-04,15:30,Hollanda,Eredivisie,Heerenveen,NEC Nijmegen,0,0,0,0,1.52,3.36,4.23,X/X,1.62,1.78,806526,3675271
+2022-09-04,15:30,Hollanda,Eredivisie,Emmen,AZ Alkmaar,0,3,0,3,3.38,3.13,1.74,2/2,1.67,1.72,806605,3675270
+2022-09-04,17:45,Hollanda,Eredivisie,Groningen,Vitesse,0,0,0,1,2.18,2.95,2.54,X/2,1.66,1.73,806210,3675272
+2022-09-04,17:30,Portekiz,Premier Lig,Casa Pia,Arouca,0,0,0,0,1.76,2.89,3.61,X/X,1.96,1.5,806101,3699385
+2022-09-04,20:00,Portekiz,Premier Lig,Santa Clara,Maritimo,0,1,2,1,1.89,2.82,3.28,2/1,1.98,1.49,806415,3699391
+2022-09-04,22:30,Portekiz,Premier Lig,Portimonense,Famalicao,0,0,1,0,2.19,2.84,2.61,X/1,1.82,1.58,806175,3699386
+2022-09-04,18:35,Suudi Arabistan,Pro Lig,Al Fateh,Al Hilal Riyadh,0,1,0,1,3.25,3.22,1.64,2/2,1.41,1.99,818694,3763806
+2022-09-04,14:30,Belçika,Pro Lig,Anderlecht,OH Leuven,0,1,2,2,1.19,4.8,6.98,2/X,1.31,2.39,804228,3682195
+2022-09-04,17:00,Belçika,Pro Lig,Royal Antwerp,Westerlo,1,0,3,0,1.64,3.32,3.57,1/1,1.6,1.8,804283,3682198
+2022-09-04,19:30,Belçika,Pro Lig,Sporting Charleroi,Gent,1,1,2,1,3.0,3.09,1.88,X/1,1.61,1.78,804296,3682201
+2022-09-04,22:00,Belçika,Pro Lig,SV Zulte Waregem,Union Saint-Gilloise,0,1,1,3,4.57,3.71,1.42,2/2,1.48,1.98,804234,3682199
+2022-09-04,14:00,İngiltere,Championship,Reading,Stoke City,1,1,2,1,2.61,2.83,2.2,X/1,1.92,1.51,805186,3683809
+2022-09-04,17:00,İngiltere,Championship,Huddersfield Town,Blackpool,0,1,0,1,2.17,2.86,2.63,2/2,1.83,1.58,805392,3683802
+2022-09-04,17:00,İngiltere,Championship,Hull City,Sheffield United,0,1,0,2,3.45,3.12,1.72,2/2,1.66,1.74,806099,3683803
+2022-09-04,15:00,İspanya,2.Lig,FC Andorra,Granada,1,0,1,0,3.1,2.85,1.93,1/1,1.85,1.57,806123,3752951
+2022-09-04,17:15,İspanya,2.Lig,Malaga,Albacete,1,2,1,2,2.02,2.77,2.98,2/2,2.13,1.41,806496,3752952
+2022-09-04,19:30,İspanya,2.Lig,Huesca,UD Ibiza,1,0,3,0,1.91,2.81,3.2,1/1,1.93,1.51,806163,3752954
+2022-09-04,19:30,İspanya,2.Lig,Burgos,Cartagena,1,0,1,0,2.27,2.62,2.72,1/1,2.16,1.4,806465,3752953
+2022-09-04,22:00,İspanya,2.Lig,Real Zaragoza,Lugo,1,0,1,2,1.37,3.42,5.87,1/2,1.99,1.48,806537,3752955
+2022-09-04,17:15,İtalya,Serie B,Südtirol,Pisa,1,1,2,1,2.72,2.75,2.18,X/1,1.96,1.5,805361,3754207
+2022-09-04,14:30,Almanya,2. Bundesliga,Hansa Rostock,Hannover 96,0,1,0,1,2.26,2.96,2.43,2/2,1.62,1.77,806130,3677095
+2022-09-04,14:30,Almanya,2. Bundesliga,Darmstadt 98,Arminia Bielefeld,1,0,1,1,1.37,3.95,4.75,1/X,1.33,2.34,806428,3677092
+2022-09-04,14:30,Almanya,2. Bundesliga,Sandhausen,Kaiserslautern,0,0,0,0,2.72,2.88,2.1,X/X,1.81,1.59,806596,3677096
+2022-09-04,13:15,Hollanda,Eerste Divisie,MVV Maastricht,Roda,1,0,1,1,3.84,3.59,1.45,1/X,1.26,2.36,806136,3677388
+2022-09-04,15:30,Avusturya,Bundesliga,Wolfsberger AC,Austria Klagenfurt,2,2,3,4,2.14,3.06,2.51,X/2,1.48,1.98,806390,3693782
+2022-09-04,15:30,Avusturya,Bundesliga,Rheindorf Altach,Rapid Wien,0,1,0,1,3.41,3.2,1.71,2/2,1.52,1.92,806504,3693781
+2022-09-04,18:00,Avusturya,Bundesliga,LASK Linz,Ried,1,0,1,1,1.21,4.58,6.84,1/X,1.39,2.17,806543,3693783
+2022-09-04,15:00,Danimarka,Süperlig,Odense,Viborg,1,0,1,2,2.66,3.08,2.04,1/2,1.59,1.82,806254,3673903
+2022-09-04,15:00,Danimarka,Süperlig,Lyngby,Randers FC,0,0,0,2,2.31,3.05,2.33,X/2,1.51,1.92,806447,3673904
+2022-09-04,17:00,Danimarka,Süperlig,AC Horsens,Brondby,0,0,0,2,2.5,3.07,2.14,X/2,1.65,1.75,806291,3673905
+2022-09-04,19:00,Danimarka,Süperlig,Midtjylland,Aalborg,0,1,0,2,1.34,3.99,5.22,2/2,1.39,2.16,806109,3673906
+2022-09-04,18:30,Yunanistan,Süper Lig,Atromitos,Panaitolikos,0,1,1,1,1.77,2.68,3.46,2/X,1.94,1.44,806281,3756668
+2022-09-04,19:00,Yunanistan,Süper Lig,Volos NFC,OFI,0,1,0,1,1.63,2.94,3.66,2/2,1.66,1.63,806515,3756669
+2022-09-04,21:30,Yunanistan,Süper Lig,Aris Saloniki,PAOK,0,0,0,0,2.08,2.73,2.63,X/X,2.06,1.38,806458,3756667
+2022-09-04,21:30,Yunanistan,Süper Lig,AEK Atina,PAS Giannina,1,0,2,0,1.08,4.91,10.45,1/1,1.44,1.92,806497,3756666
+2022-09-04,16:00,İsveç,Allsvenskan,Hacken,Degerfors,1,0,2,2,1.12,5.96,7.6,1/X,1.08,3.95,806378,3638863
+2022-09-04,16:00,İsveç,Allsvenskan,IK Sirius,Djurgarden,0,1,0,1,4.9,3.54,1.42,2/2,1.66,1.74,806379,3638867
+2022-09-04,18:30,İsveç,Allsvenskan,Elfsborg,Malmö FF,1,1,3,2,2.42,3.24,2.13,X/1,1.41,2.14,806112,3638864
+2022-09-04,18:30,İsveç,Allsvenskan,AIK,GIF Sundsvall,1,0,4,0,1.11,5.43,9.39,1/1,1.33,2.33,806162,3638862
+2022-09-04,13:30,Polonya,Ekstraklasa,Zaglebie Lubin,Jagiellonia Bialystok,0,0,1,1,1.93,2.94,2.72,X/X,1.57,1.73,804897,3670619
+2022-09-04,16:00,Polonya,Ekstraklasa,Korona Kielce,Pogon Szczecin,0,2,1,2,3.37,2.93,1.7,2/2,1.68,1.62,804917,3670620
+2022-09-04,18:30,Polonya,Ekstraklasa,Lech Poznan,Widzew Lodz,0,0,2,0,1.42,3.36,4.47,X/1,1.49,1.84,805113,3670621
+2022-09-04,16:00,Finlandiya,Veikkausliiga,Oulu,FC Lahti,0,0,0,0,1.9,3.34,2.75,X/X,1.4,2.14,806574,3650070
+2022-09-04,18:30,Finlandiya,Veikkausliiga,IFK Mariehamn,Inter Turku,0,1,2,3,2.58,3.09,2.08,2/2,1.63,1.76,806119,3650071
+2022-09-04,15:15,İsviçre,Süper Lig,Luzern,Servette,0,1,0,2,2.31,3.06,2.32,2/2,1.44,2.06,806570,3681188
+2022-09-04,17:30,İsviçre,Süper Lig,Grasshoppers,Winterthur,1,0,3,0,2.04,3.09,2.65,1/1,1.5,1.96,806406,3681189
+2022-09-04,17:30,İsviçre,Süper Lig,St. Gallen,Young Boys,0,0,2,1,3.06,3.23,1.81,X/1,1.33,2.34,806520,3681190
+2022-09-04,15:00,Rusya,Premier Lig,Krylya Sovetov,CSKA Moskova,0,0,0,1,2.81,3.05,1.97,X/2,1.62,1.77,806203,3682637
+2022-09-04,17:30,Rusya,Premier Lig,Lokomotiv Moscow,FC Akhmat Grozny,1,1,1,2,1.92,3.13,2.84,X/2,1.58,1.83,806420,3682639
+2022-09-04,20:00,Rusya,Premier Lig,Spartak Moskova,Zenit St. Petersburg,1,0,1,2,3.04,3.31,1.78,1/2,1.45,2.04,806471,3682635
+2022-09-04,17:00,Çek Cumhuriyeti,Czech Liga,Hradec Kralove,Banik Ostrava,0,0,0,0,1.78,2.9,3.12,X/X,1.76,1.55,804961,3683262
+2022-09-04,17:00,Çek Cumhuriyeti,Czech Liga,FK Pardubice,Sigma Olomouc,0,1,0,2,2.87,2.95,1.86,2/2,1.77,1.54,805082,3683265
+2022-09-04,17:00,Çek Cumhuriyeti,Czech Liga,Zbrojovka Brno,Bohemians 1905,0,2,1,2,1.77,3.15,2.9,2/2,1.56,1.75,805194,3683268
+2022-09-04,20:00,Çek Cumhuriyeti,Czech Liga,Slovacko,Slavia Prag,1,0,1,1,3.53,3.19,1.59,1/X,1.59,1.7,804849,3683267
+2022-09-04,19:00,Norveç,Eliteserien,Odds BK,Jerv,2,1,2,1,1.21,4.75,6.49,1/1,1.28,2.5,806228,3645445
+2022-09-04,19:00,Norveç,Eliteserien,Kristiansund BK,Sandefjord,2,0,3,1,1.53,3.68,3.76,1/1,1.34,2.29,806233,3645441
+2022-09-04,19:00,Norveç,Eliteserien,Haugesund,Tromsö,1,1,2,1,2.32,2.84,2.46,X/1,1.81,1.59,806235,3645440
+2022-09-04,19:00,Norveç,Eliteserien,Stromsgodset,Aalesund,0,2,1,2,1.59,3.44,3.66,2/2,1.42,2.1,806286,3645442
+2022-09-04,19:00,Norveç,Eliteserien,Rosenborg,Viking,2,0,4,1,1.63,3.44,3.51,1/1,1.34,2.3,806430,3645443
+2022-09-04,19:00,Norveç,Eliteserien,Sarpsborg 08,HamKam,0,1,2,1,1.49,3.55,4.25,2/1,1.42,2.11,806516,3645444
+2022-09-04,21:00,Norveç,Eliteserien,Valerenga,Lilleström,2,0,3,1,2.03,3.05,2.71,1/1,1.53,1.9,806170,3645446
+2022-09-04,15:00,Ukrayna,Premier Lig,Chornomorets Odessa,Inhulets,0,1,1,1,1.95,2.8,2.81,2/X,1.87,1.47,824131,3764231
+2022-09-04,21:30,Romanya,1.Lig,Petrolul 52,Botosani,1,0,2,1,2.02,2.64,2.85,1/1,2.13,1.34,805126,3691002
+2022-09-04,19:00,Sırbistan,Süper Lig,Kolubara,FK Partizan,1,4,1,5,7.07,4.39,1.17,2/2,1.43,1.95,806132,3680008
+2022-09-04,19:00,Sırbistan,Süper Lig,Vojvodina,Vozdovac,0,0,2,1,1.29,3.64,5.67,X/1,1.66,1.63,806213,3680011
+2022-09-04,16:30,Türkiye,2.Lig Kırmızı Grup,Serik Spor,Ankara Demirspor,0,0,1,1,2.4,2.83,2.19,X/X,1.8,1.52,806104,3761136
+2022-09-04,17:00,Türkiye,2.Lig Kırmızı Grup,Kırklarelispor,Adıyaman FK,0,0,0,0,1.69,3.06,3.27,X/X,1.7,1.6,806492,3761138
+2022-09-04,17:00,Türkiye,2.Lig Kırmızı Grup,Uşak Spor A.Ş.,Karacabey Belediye Spor,0,1,0,3,3.3,3.02,1.69,2/2,1.76,1.55,806510,3761137
+2022-09-04,20:00,Türkiye,2.Lig Kırmızı Grup,Fethiyespor,Van Spor FK,0,0,1,0,2.23,2.85,2.34,X/1,1.71,1.58,806362,3761141
+2022-09-04,20:00,Türkiye,2.Lig Kırmızı Grup,Bucaspor 1928 ,Etimesgut Spor,0,1,2,1,1.36,3.41,5.1,2/1,1.77,1.54,806371,3761139
+2022-09-04,20:00,Türkiye,2.Lig Kırmızı Grup,Balıkesirspor,Diyarbekir Spor,1,1,4,2,3.28,3.07,1.68,X/1,1.79,1.52,806491,3761140
+2022-09-04,16:00,Türkiye,2.Lig Beyaz Grup,Bayburt Özel İdare Spor,Erzincanspor,0,1,0,1,7.83,4.26,1.16,2/2,1.57,1.74,806137,3760792
+2022-09-04,16:00,Türkiye,2.Lig Beyaz Grup,Sivas 4 Eylül FAŞ,Şanlıurfaspor,1,1,1,3,2.14,2.76,2.53,X/2,1.73,1.57,806435,3760791
+2022-09-04,20:00,Türkiye,2.Lig Beyaz Grup,Çorum FK,Somaspor,1,0,2,0,1.25,3.88,5.86,1/1,1.51,1.83,806353,3760794
+2022-09-04,20:00,Türkiye,2.Lig Beyaz Grup,Tarsus İdman Yurdu,Düzcespor,1,0,1,1,1.36,3.4,5.09,1/X,1.73,1.57,806562,3760795
+2022-09-04,20:00,Türkiye,3.Lig 1.Grup,52 Orduspor FK,Ağrı 1970 Spor,0,0,1,0,1.31,3.4,6.08,X/1,1.95,1.43,806208,3761510
+2022-09-04,16:00,Türkiye,3.Lig 2.Grup,Ofspor,Orduspor 1967 SK,0,0,0,2,1.86,2.74,2.9,X/2,1.91,1.4,806360,3761810
+2022-09-04,10:30,Güney Kore,K Lig 1,FC Seoul,Suwon Bluewings,0,2,1,3,1.95,2.95,2.67,2/2,1.52,1.8,806455,3642738
+2022-09-04,13:00,Güney Kore,K Lig 1,Seongnam,Ulsan Hyundai,1,0,2,0,6.01,4.03,1.24,1/1,1.44,1.91,806382,3642739
+2022-09-04,00:30,ABD,MLS,Columbus Crew,Chicago Fire,0,0,0,0,1.57,3.33,3.5,X/X,1.45,1.89,805220,3634946
+2022-09-04,02:00,ABD,MLS,New York Red Bulls,Philadelphia Union,0,0,0,2,1.94,3.04,2.62,X/2,1.54,1.77,805456,3634944
+2022-09-04,02:30,ABD,MLS,FC Cincinnati,Charlotte,1,0,2,0,1.31,3.97,4.84,1/1,1.32,2.18,805380,3634945
+2022-09-04,04:29,ABD,MLS,Nashville SC,Austin,0,0,3,0,1.51,3.57,3.56,X/1,1.34,2.15,806389,3634948
+2022-09-04,01:00,Brezilya,Serie A,RB Bragantino,Palmeiras,2,1,2,2,2.25,2.63,2.5,1/X,2.03,1.38,805197,3661416
+2022-09-04,01:00,Brezilya,Serie A,Atletico Paranaense,Fluminense,1,0,1,0,2.66,2.8,2.03,1/1,1.82,1.51,806549,3661423
+2022-09-04,02:30,Brezilya,Serie A,America Mineiro,Coritiba,1,0,2,0,1.42,3.14,4.91,1/1,1.84,1.49,805318,3661414
+2022-09-04,17:00,Brezilya,Serie A,Flamengo,Ceara,0,1,1,1,1.18,4.13,7.37,2/X,1.58,1.72,806287,3661415
+2022-09-04,22:00,Brezilya,Serie A,Corinthians,Internacional,2,1,2,2,2.1,2.53,2.81,1/X,2.26,1.3,806198,3661417
+2022-09-04,22:00,Brezilya,Serie A,Fortaleza,Botafogo,0,2,1,3,1.47,3.0,4.69,2/2,1.98,1.41,806234,3661420
+2022-09-04,00:00,Arjantin,Premier Lig 2. Aşama,Racing Club,Argentinos Juniors,0,0,1,0,1.8,2.86,3.12,X/1,1.86,1.48,806182,3670220
+2022-09-04,02:30,Arjantin,Premier Lig 2. Aşama,Gimnasia La Plata,Independiente,1,1,3,1,2.35,2.52,2.48,X/1,2.45,1.24,806589,3670230
+2022-09-04,21:30,Arjantin,Premier Lig 2. Aşama,Platense,Estudiantes,0,0,0,0,2.19,2.61,2.6,X/X,2.16,1.33,806373,3670219
+2022-09-04,21:30,Arjantin,Premier Lig 2. Aşama,Patronato,Union Santa Fe,0,0,0,0,2.0,2.78,2.73,X/X,1.83,1.5,806474,3670218
+2022-09-04,01:05,Meksika,Liga MX Apertura,Pachuca,Santos Laguna,0,0,2,0,1.48,3.39,3.94,X/1,1.52,1.8,805229,3671439
+2022-09-04,03:05,Meksika,Liga MX Apertura,Atlas,Pumas UNAM,0,0,0,0,1.72,3.05,3.16,X/X,1.63,1.66,806142,3671441
+2022-09-04,03:05,Meksika,Liga MX Apertura,Monterrey,Mazatlan,0,0,0,0,1.24,3.94,6.16,X/X,1.54,1.76,806169,3671440
+2022-09-04,05:05,Meksika,Liga MX Apertura,Club America,Tigres UANL,2,1,2,1,1.82,2.96,2.96,1/1,1.7,1.6,806200,3671442
+2022-09-04,17:00,Azerbaycan,Premier Lig,Sabah,Sabail,0,0,0,0,1.13,4.71,7.75,X/X,1.38,2.03,818665,3709347
+2022-09-04,19:30,Azerbaycan,Premier Lig,Zira,Qabala,1,1,2,1,2.0,2.85,2.67,X/1,1.9,1.45,818664,3709346
+2022-09-04,13:00,Portekiz,2.Lig,Penafiel,Trofense,1,0,3,0,1.51,3.17,4.05,1/1,1.76,1.55,806289,3699705
+2022-09-04,16:00,Portekiz,2.Lig,CD Feirense,Mafra,0,0,0,0,2.09,2.84,2.53,X/X,1.86,1.48,806179,3699703
+2022-09-04,17:30,Portekiz,2.Lig,Nacional,Belenenses,1,1,1,3,1.76,2.92,3.18,X/2,1.83,1.5,806272,3699701
+2022-09-04,17:30,Portekiz,2.Lig,Farense,Sporting Covilha,1,1,2,2,1.17,4.15,7.99,X/X,1.68,1.62,806305,3699699
+2022-09-04,14:00,Almanya,3. Lig,Meppen,Elversberg,0,0,0,0,3.19,3.39,1.72,X/X,1.44,2.06,806187,3687757
+2022-09-04,15:00,Almanya,3. Lig,FSV Zwickau,Viktoria Köln,0,0,0,0,2.13,2.99,2.59,X/X,1.64,1.76,806494,3687760
+2022-09-04,15:30,İtalya,Serie C Grup B,Recanatese,Vis Pesaro,0,0,0,0,2.08,2.76,2.62,X/X,1.76,1.55,838098,3766936
+2022-09-04,15:30,İtalya,Serie C Grup B,Gubbio,Aquila Montevarchi,0,0,2,0,1.26,3.62,6.43,X/1,1.79,1.52,838099,3766935
+2022-09-04,15:30,İtalya,Serie C Grup B,San Donato Tavarnelle,Rimini,0,1,1,1,2.36,2.74,2.29,2/X,1.89,1.45,838100,3766938
+2022-09-04,15:30,İtalya,Serie C Grup B,Reggiana,Lucchese,2,1,2,1,1.26,3.65,6.19,1/1,1.75,1.56,838101,3766937
+2022-09-04,15:30,İtalya,Serie C Grup B,Cesena,Carrarese,1,0,1,2,1.44,3.24,4.41,1/2,1.77,1.54,838102,3766933
+2022-09-04,15:30,İtalya,Serie C Grup B,Fiorenzuola,Fermana,1,0,1,0,1.91,2.65,3.09,1/1,2.12,1.35,838103,3766934
+2022-09-04,15:30,İtalya,Serie C Grup B,Virtus Entella,Sassari Torres,1,0,1,0,1.44,3.34,4.26,1/1,1.62,1.68,838106,3766939
+2022-09-04,18:30,İtalya,Serie C Grup B,Imolese,Alessandria,0,0,1,0,1.71,3.09,3.15,X/1,1.67,1.63,838097,3766940
+2022-09-04,18:30,İtalya,Serie C Grup B,Olbia 1905,Pontedera,0,0,1,0,1.66,2.92,3.58,X/1,1.9,1.45,838104,3766941
+2022-09-04,18:30,İtalya,Serie C Grup C,Nuova Monterosi,Audace Cerignola,3,0,3,0,1.76,2.79,3.36,1/1,2.09,1.36,838107,3767314
+2022-09-04,18:30,İtalya,Serie C Grup C,SSC Giugliano,Viterbese Castrense,1,0,2,0,2.3,2.77,2.33,1/1,1.76,1.56,838114,3767313
+2022-09-04,21:30,İtalya,Serie C Grup C,Fidelis Andria,Rossoblu Potenza,0,0,0,0,2.22,2.61,2.55,X/X,1.97,1.41,838108,3767317
+2022-09-04,21:30,İtalya,Serie C Grup C,Torre Neapolis,Virtus Francavilla,0,0,2,2,1.92,2.74,2.95,X/X,1.81,1.51,838109,3767322
+2022-09-04,21:30,İtalya,Serie C Grup C,Gelbison,Juve Stabia,0,2,1,3,2.97,2.7,1.93,2/2,2.04,1.38,838110,3767319
+2022-09-04,21:30,İtalya,Serie C Grup C,Pescara,Avellino,0,0,1,0,1.78,2.75,3.33,X/1,1.99,1.4,838111,3767321
+2022-09-04,21:30,İtalya,Serie C Grup C,Foggia Calcio,US Latina,0,1,1,3,1.61,2.99,3.71,2/2,1.71,1.59,838112,3767318
+2022-09-04,21:30,İtalya,Serie C Grup C,ACR Messina,Crotone,1,2,2,4,3.43,3.11,1.63,2/2,1.65,1.64,838113,3767315
+2022-09-04,21:30,İtalya,Serie C Grup C,SS Monopoli,Taranto,1,1,4,1,1.5,3.01,4.44,X/1,2.08,1.37,838115,3767320
+2022-09-04,21:30,İtalya,Serie C Grup C,Catanzaro,Picerno,2,0,4,0,1.28,3.61,6.03,1/1,1.76,1.55,838116,3767316
+2022-09-04,14:00,İsveç,Superettan,Halmstad,Skövde AIK,1,1,3,2,1.32,3.69,5.07,X/1,1.51,1.82,806599,3639296
+2022-09-04,16:00,İsveç,Superettan,Örebro,Norrby IF,0,0,0,0,2.0,2.83,2.7,X/X,1.76,1.55,806160,3639295
+2022-09-04,14:00,Danimarka,1.Lig,Naestved,Vendsyssel FF,1,0,3,0,2.03,2.94,2.54,1/1,1.57,1.74,806264,3674036
+2022-09-04,15:00,Danimarka,1.Lig,FC Fredericia,SonderjyskE,1,1,1,3,2.61,3.11,1.92,X/2,1.41,1.99,806220,3674033
+2022-09-04,19:55,Hırvatistan,1.HNL,Istra 1961,Lokomotiva Zagreb,0,1,1,2,3.01,2.98,1.79,2/2,1.71,1.59,804861,3673730
+2022-09-04,22:05,Hırvatistan,1.HNL,Hajduk Split,Slaven Belupo,0,1,5,1,1.12,4.63,8.78,2/1,1.5,1.83,805244,3673729
+2022-09-04,00:00,Venezuela,Premier Lig,Monagas,Deportivo Lara,0,0,0,1,1.59,2.95,3.89,X/2,1.81,1.51,798830,3650990
+2022-09-04,02:15,Venezuela,Premier Lig,Caracas FC,Metropolitanos,0,0,1,1,2.32,2.67,2.38,X/X,1.98,1.41,799143,3650994
+2022-09-04,17:00,Belçika,Challenger Pro Lig,Excelsior Virton,Dender EH,1,0,1,1,1.99,3.0,2.56,1/X,1.6,1.7,804188,3682466
+2022-09-04,21:00,Belçika,Challenger Pro Lig,Lommel United,Waasland-Beveren,0,1,0,2,2.34,3.09,2.12,2/2,1.43,1.95,804333,3682467
+2022-09-04,20:00,Fas,Botola Pro,Olympique Khouribga,Chabab Mohammedia,0,1,0,1,2.15,2.49,2.78,2/2,2.56,1.21,838123,3766128
+2022-09-04,22:30,Fas,Botola Pro,Raja Casablanca,Olympic Safi,1,2,2,2,1.18,4.0,7.87,2/X,1.72,1.58,838121,3766129
+2022-09-04,11:00,Rusya,FNL,Yenisey Krasnoyarsk,SKA Khabarovsk,0,0,1,1,1.78,3.03,3.0,X/X,1.62,1.68,806227,3682888
+2022-09-04,16:00,Rusya,FNL,FK Rodina Moskva,Krasnodar II,0,1,1,2,2.03,3.05,2.46,2/2,1.57,1.73,806577,3682887
+2022-09-04,17:00,Rusya,FNL,KAMAZ,Baltika FK Kaliningrad,0,0,0,0,2.84,2.56,2.08,X/X,2.2,1.31,806330,3682890
+2022-09-04,17:00,Rusya,FNL,Volga Ulyanovsk,Veles,0,1,0,2,2.18,2.54,2.68,2/2,2.21,1.31,806602,3682884
+2022-09-04,18:00,Rusya,FNL,Neftekhimik,Shinnik,0,0,1,0,1.9,2.98,2.74,X/1,1.76,1.55,806100,3682882
+2022-09-04,18:00,Rusya,FNL,Rubin Kazan,Alaniya Vladikavkaz,0,0,2,2,1.76,3.13,2.96,X/X,1.63,1.68,806247,3682885
+2022-09-04,18:00,Rusya,FNL,Makhachkala,Akron,1,1,1,1,1.84,2.83,3.04,X/X,2.0,1.4,806331,3682886
+2022-09-04,19:00,Rusya,FNL,Kuban Krasnodar,Volgar Astrakhan,0,0,0,0,2.21,2.82,2.4,X/X,1.9,1.45,806257,3682883
+2022-09-04,16:00,Norveç,1.Lig,Sandnes Ulf,Start,1,2,3,5,2.36,3.11,2.08,2/2,1.3,2.25,806121,3645698
+2022-09-04,16:00,Norveç,1.Lig,KFUM Oslo,Mjondalen,2,0,3,0,1.58,3.36,3.37,1/1,1.35,2.13,806277,3645696
+2022-09-04,15:45,Macaristan,NB I,Kisvarda,Budapest Honved,0,1,0,1,1.51,3.21,4.02,2/2,1.6,1.7,805133,3694664
+2022-09-04,18:30,Macaristan,NB I,Ujpest,Ferencvaros,0,4,0,6,4.94,3.7,1.33,2/2,1.51,1.83,805125,3694665
+2022-09-04,18:30,Slovakya,Süper Lig,Ruzomberok,Spartak Trnava,3,1,3,2,2.57,2.69,2.15,1/1,2.07,1.37,806444,3676257
+2022-09-04,13:40,Polonya,1.Lig,Podbeskidzie Bielsko,Ruch Chorzow,0,0,0,1,2.2,2.77,2.45,X/2,1.88,1.47,804972,3674197
+2022-09-04,19:00,Polonya,1.Lig,Arka Gdynia,Tychy 71,3,0,5,0,1.57,3.22,3.59,1/1,1.59,1.7,805050,3674202
+2022-09-04,17:55,Litvanya,A Ligi,Banga Gargzdai,Kauno Zalgiris,0,0,0,1,5.57,3.78,1.28,X/2,1.56,1.76,806195,3690209
+2022-09-04,17:00,Belarus,Premier Lig,Shakhtyor Soligorsk,Neman Grodno,1,1,2,2,1.51,3.19,4.02,X/X,1.78,1.53,805373,3652171
+2022-09-04,19:00,Belarus,Premier Lig,Gomel,BATE Borisov,0,1,0,1,3.11,3.0,1.76,2/2,1.64,1.65,805426,3652178
+2022-09-04,15:15,İsviçre,Challenge Lig,Vaduz,FC Schaffhausen,1,0,1,1,1.74,3.33,2.85,1/X,1.38,2.04,806436,3681370
+2022-09-04,17:00,Norveç,2.Lig Grup 1,Flekkeroy,Sotra SK,3,0,3,2,1.33,4.07,4.38,1/1,1.22,2.56,806167,3633403
+2022-09-04,14:00,Norveç,2.Lig Grup 2,Brattvag IL,Tromsdalen,0,0,1,1,1.57,3.55,3.26,X/X,1.26,2.38,806423,3633584
+2022-09-04,00:05,Kolombiya,Primera A Clausura,Atletico Bucaramanga,Alianza Petrolera,0,0,3,1,2.01,2.81,2.68,X/1,1.82,1.51,806333,3636002
+2022-09-04,02:10,Kolombiya,Primera A Clausura,Deportes Tolima,Cortulua Tulua,0,0,0,0,1.32,3.37,5.73,X/X,1.91,1.44,806232,3635999
+2022-09-04,04:15,Kolombiya,Primera A Clausura,Millonarios,Santa Fe,1,0,2,0,1.54,2.9,4.33,1/1,2.04,1.38,806255,3636004
+2022-09-04,22:00,Kolombiya,Primera A Clausura,Deportivo Pereira,Once Caldas,1,1,1,1,1.92,2.7,2.99,X/X,2.09,1.36,806409,3636000
+2022-09-04,19:00,Peru,Premier Lig Clausura,Academia Cantolao,UTC Cajamarca,0,0,0,0,1.95,2.92,2.7,X/X,1.63,1.66,804282,3690577
+2022-09-04,21:00,Peru,Premier Lig Clausura,Carlos Stein,Sport Huancayo,0,0,0,1,2.66,2.89,1.98,X/2,1.64,1.65,804280,3690578
+2022-09-04,23:00,Peru,Premier Lig Clausura,ADT,Atletico Grau,1,0,1,1,1.47,3.12,4.42,1/X,1.84,1.49,804364,3690574
+2022-09-04,23:30,Peru,Premier Lig Clausura,Alianza Lima,Universitario,0,0,0,2,1.67,2.93,3.51,X/2,1.92,1.44,804172,3690576
+2022-09-04,11:15,Çek Cumhuriyeti,FNL,Sigma Olomouc II,Trinec,0,0,0,0,1.55,3.3,3.64,X/X,1.56,1.75,806188,3683502
+2022-09-04,11:15,Çek Cumhuriyeti,FNL,Slavia Prag II,Varnsdorf,2,1,3,2,2.53,3.13,1.95,1/1,1.42,1.95,806231,3683503
+2022-09-04,18:00,Çek Cumhuriyeti,FNL,Jihlava,Opava,0,0,0,1,2.07,2.89,2.53,X/2,1.66,1.63,806369,3683507
+2022-09-04,18:00,Çek Cumhuriyeti,FNL,MAS Taborsko,Sparta Prag II,1,0,1,0,2.78,3.17,1.82,1/1,1.53,1.78,806386,3683504
+2022-09-04,18:00,Çek Cumhuriyeti,FNL,Graffin Vlasim,Prostejov,3,0,6,1,1.72,3.2,3.02,1/1,1.51,1.82,806472,3683508
+2022-09-04,21:00,Arjantin,Ulusal Primera Lig,Gimnasia Jujuy,Sacachispas,0,0,1,1,1.4,3.17,5.06,X/X,1.99,1.41,805409,3648557
+2022-09-04,21:00,Arjantin,Ulusal Primera Lig,San Telmo,Guillermo Brown,1,1,4,1,2.34,2.62,2.4,X/1,2.21,1.31,805497,3648565
+2022-09-04,21:30,Arjantin,Ulusal Primera Lig,Villa Dalmine,Agropecuario Argentino,1,0,1,0,2.15,2.4,2.93,1/1,2.23,1.31,805188,3648559
+2022-09-04,21:30,Arjantin,Ulusal Primera Lig,Flandria,Club Atletico Mitre,0,0,0,0,2.13,2.59,2.72,X/X,2.1,1.36,805294,3648556
+2022-09-04,21:35,Arjantin,Ulusal Primera Lig,Almirante Brown,Instituto Cordoba,0,0,0,1,2.89,2.46,2.11,X/2,2.23,1.31,804976,3648558
+2022-09-04,22:30,Arjantin,Ulusal Primera Lig,Chaco For Ever,Atletico Rafaela,0,0,1,0,2.05,2.58,2.85,X/1,2.19,1.32,805027,3648566
+2022-09-04,22:30,Arjantin,Ulusal Primera Lig,Estudiantes Rio Cuarto,Deportivo Maipu,0,0,0,1,2.15,2.54,2.72,X/2,2.21,1.31,805224,3648552
+2022-09-04,22:30,Arjantin,Ulusal Primera Lig,Alvarado,Nueva Chicago,0,0,0,0,2.13,2.53,2.79,X/X,2.19,1.32,805303,3648551
+2022-09-04,17:00,Moldova,Ulusal Lig,Sfintul Gheorghe,CSF Balti,0,0,1,2,2.42,3.09,2.05,X/2,1.68,1.62,806483,3698905
+2022-09-04,19:00,Moldova,Ulusal Lig,Milsami,Zimbru,1,0,1,0,1.66,2.92,3.56,1/1,1.67,1.63,806290,3698906
+2022-09-04,11:30,Avusturya,1.Lig,St. Polten,Floridsdorfer AC,1,0,1,2,2.22,3.0,2.27,1/2,1.53,1.78,804302,3693554
+2022-09-04,13:30,Avusturya,1.Lig,Kapfenberger SV,Grazer AK,1,2,1,5,4.9,4.06,1.29,2/2,1.31,2.2,806419,3693557
+2022-09-04,01:00,Brezilya,Serie B,Chapecoense,Ponte Preta,1,0,3,0,1.99,2.5,3.1,1/1,2.48,1.23,804840,3661074
+2022-09-04,01:00,Brezilya,Serie B,Bahia,Tombense,0,1,3,1,1.23,3.65,7.27,2/1,1.93,1.44,805234,3661072
+2022-09-04,02:30,Brezilya,Serie B,Operario PR,Londrina,0,0,1,0,2.46,2.42,2.47,X/1,2.62,1.2,804974,3661070
+2022-09-04,22:00,Brezilya,Serie B,Cruzeiro,Criciuma,0,1,1,1,1.32,3.36,5.79,2/X,1.99,1.41,804230,3661073
+2022-09-04,21:15,Slovenya,1.SNL,Olimpija Ljubljana,Domzale,0,2,3,2,1.4,3.42,4.59,2/1,1.69,1.61,805046,3691217
+2022-09-04,17:00,Slovenya,2.SNL,Nafta,Aluminij,0,0,1,3,1.89,3.09,2.68,X/2,1.54,1.77,806528,3696938
+2022-09-04,17:30,Slovenya,2.SNL,Bistrica,Krsko,1,0,2,1,1.89,2.96,2.77,1/1,1.64,1.65,806282,3696941
+2022-09-04,17:30,Slovenya,2.SNL,Triglav,Rogaska,0,0,0,1,2.27,3.12,2.15,X/2,1.52,1.8,806335,3696939
+2022-09-04,11:30,Slovakya,2.Lig,Petrzalka,FK Kosice,0,1,2,2,3.61,3.42,1.52,2/X,1.39,2.02,806114,3692791
+2022-09-04,14:00,Polonya,2.Lig,Motor Lublin,Znicz Pruszkow,0,0,0,0,1.86,3.02,2.81,X/X,1.52,1.79,806131,3680250
+2022-09-04,14:30,Polonya,2.Lig,Kalisz,Slask Wroclaw II,2,0,3,0,1.63,3.3,3.22,1/1,1.42,1.97,805253,3680251
+2022-09-04,00:00,Uruguay,Premier Lig Clausura,Defensor Sporting,Montevideo Wanderers,1,0,1,0,1.69,2.98,3.35,1/1,1.8,1.52,833925,3756559
+2022-09-04,21:30,Uruguay,Premier Lig Clausura,Nacional de Football,CA Penarol,1,0,3,1,1.57,2.92,4.09,1/1,2.02,1.39,833947,3756561
+2022-09-04,20:00,Tunus,Kupa Yarı Final,Club Africain,CS Sfaxien,0,0,1,2,1.44,3.05,5.02,X/2,2.12,1.35,803370,3767768
+2022-09-04,01:30,Paraguay,Profesyonel Lig Clausura,Nacional Asuncion,Tacuary Asuncion,0,0,1,0,1.79,2.91,3.11,X/1,1.9,1.45,815229,3693324
+2022-09-04,22:30,Paraguay,Profesyonel Lig Clausura,12 de Octubre,Club Olimpia,1,1,1,3,6.54,4.07,1.21,X/2,1.52,1.79,815230,3693326
+2022-09-04,12:00,Japonya,J2 Lig,Tochigi SC,ThespaKusatsu Gunma,1,0,1,1,2.16,2.26,3.11,1/X,3.29,1.1,806144,3641864
+2022-09-04,13:00,Japonya,J2 Lig,Fagiano Okayama,Machida Zelvia,1,0,2,0,2.67,2.59,2.15,1/1,2.28,1.29,806505,3641865
+2022-09-04,13:00,Japonya,J2 Lig,Roasso Kumamoto,Omiya Ardija,0,0,1,0,1.38,3.39,4.81,X/1,1.63,1.67,806538,3641866
+2022-09-04,16:00,Güney Afrika,PSL,Marumo Gallants,Moroka Swallows,1,0,1,1,2.18,2.39,2.88,1/X,2.58,1.21,806484,3706599
+2022-09-04,18:30,Güney Afrika,PSL,Maritzburg United,Orlando Pirates,0,0,1,0,3.16,2.33,2.09,X/1,2.83,1.16,806147,3706600
+2022-09-04,11:30,Endonezya,Süper Lig,Persib Bandung,Cilegon United,2,0,2,1,1.25,4.07,5.73,1/1,1.44,1.94,806244,3694088
+2022-09-04,14:15,Endonezya,Süper Lig,Dewa United,PSS Sleman,0,0,0,0,2.4,2.79,2.21,X/X,1.73,1.57,806120,3694089
+2022-09-04,16:00,Endonezya,Süper Lig,Barito Putera,Arema Malang,1,0,1,1,3.17,2.99,1.74,1/X,1.75,1.56,806462,3694090
+2022-09-04,10:00,Güney Kore,K Lig 2,Ansan Greeners,Busan I Park,1,1,3,1,2.21,2.9,2.34,X/1,1.7,1.61,806446,3642946
+2022-09-04,14:00,Tayland,1.Lig,Lamphun Warrior,Chonburi,0,2,0,2,2.79,3.0,1.87,2/2,1.56,1.75,806459,3757409
+2022-09-04,14:30,Tayland,1.Lig,Buriram United,BG Pathum United,0,2,2,2,1.46,3.34,4.13,2/X,1.62,1.68,806400,3757410
+2022-09-04,14:00,İngiltere,Ulusal Lig,Wealdstone,Woking,1,1,1,1,2.74,3.04,1.88,X/X,1.57,1.72,805207,3700320
+2022-09-04,02:00,Kosta Rika,Premier Lig Apertura,Guadalupe,CS Herediano,0,4,0,5,2.48,3.03,2.03,2/2,1.57,1.74,806588,3693462
+2022-09-04,03:00,Kosta Rika,Premier Lig Apertura,Alajuelense,Sporting San Jose,1,1,2,1,1.42,3.62,4.11,X/1,1.38,2.03,806519,3693463
+2022-09-04,05:30,Kosta Rika,Premier Lig Apertura,Guanacasteca,Santos de Guapiles,0,0,1,0,1.84,3.04,2.83,X/1,1.57,1.74,806193,3693460
+2022-09-04,20:00,Kosta Rika,Premier Lig Apertura,CS Cartagines,San Carlos,2,2,3,2,1.56,3.31,3.55,X/1,1.49,1.84,806177,3693461
+2022-09-04,10:00,Çin Halk Cumhuriyeti,1.Lig,Jiangxi Beidamen,Ningbo,0,1,1,1,2.34,2.81,2.27,2/X,1.86,1.48,833912,3765231
+2022-09-04,10:30,Çin Halk Cumhuriyeti,1.Lig,Beijing Sport University,Hebei Kungfu,0,1,0,2,7.12,4.15,1.19,2/2,1.55,1.76,833899,3765232
+2022-09-04,10:30,Çin Halk Cumhuriyeti,1.Lig,Qingdao Jonoon,Shenzhen Peng City,0,0,1,2,1.51,3.04,4.33,X/2,1.8,1.51,833914,3765233
+2022-09-04,01:00,Kolombiya,Primera B Clausura,Barranquilla,Atletico Huila,0,0,2,1,2.09,2.79,2.58,X/1,1.83,1.51,805043,3698119
+2022-09-04,15:00,Almanya,Bölgesel Lig Kuzey,Havelse,Phönix Lübeck,0,2,2,2,2.15,3.04,2.31,2/X,1.46,1.89,810434,3695718
+2022-09-04,17:00,Almanya,Bölgesel Lig Kuzey,Atlas Delmenhorst,Drochtersen / Assel,0,2,0,3,2.23,2.79,2.39,2/2,1.89,1.46,810426,3695720
+2022-09-04,15:00,Almanya,Bölgesel Lig Batı,Wattenscheid 09,Alemannia Aachen,0,1,1,2,4.91,3.66,1.33,2/2,1.52,1.79,806416,3691820
+2022-09-04,15:00,Almanya,Bölgesel Lig Güney Batı,Eintracht Trier,Mainz 05 II,0,0,0,2,2.27,3.01,2.21,X/2,1.52,1.8,806591,3692412
+2022-09-04,00:00,Guatemala,Ulusal Lig Apertura,Municipal,Xelaju MC,0,0,1,1,1.35,3.38,5.27,X/X,1.8,1.51,805311,3680528
+2022-09-04,00:30,Guatemala,Ulusal Lig Apertura,Coban Imperial,Mixco,0,0,0,0,1.2,4.13,6.62,X/X,1.47,1.88,804831,3680530
+2022-09-04,20:00,Guatemala,Ulusal Lig Apertura,Achuapa,Guastatoya,2,0,2,0,2.08,2.66,2.72,1/1,2.05,1.38,804987,3680526
+2022-09-04,21:00,Guatemala,Ulusal Lig Apertura,Iztapa,CSD Comunicaciones,0,1,0,2,2.68,2.68,2.08,2/2,1.91,1.44,805093,3680529
+2022-09-04,22:15,Guatemala,Ulusal Lig Apertura,Santa Lucia,Xinabajul,0,1,0,2,1.45,3.23,4.41,2/2,1.7,1.59,804860,3680527
+2022-09-04,13:00,İspanya,Primera Lig RFEF Grup 1,Unionistas,Linares Deportivo,0,0,1,1,1.95,2.82,2.79,X/X,1.71,1.58,806384,3753393
+2022-09-04,13:00,İspanya,Primera Lig RFEF Grup 1,Alcorcon,Celta Vigo II,1,1,1,1,1.66,3.04,3.4,X/X,1.76,1.55,806580,3753387
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 1,Cordoba,Fuenlabrada,1,0,3,0,1.83,2.91,2.98,1/1,1.85,1.48,806098,3753390
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 1,Cultural Leonesa,Ceuta,1,0,2,0,1.6,3.09,3.62,1/1,1.85,1.48,806191,3753394
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 1,Racing Ferrol,Real Madrid II,1,0,2,1,1.62,3.07,3.54,1/1,1.85,1.48,806347,3753386
+2022-09-04,13:00,İspanya,Primera Lig RFEF Grup 2,Amorebieta,SD Logrones,3,1,4,2,1.78,2.98,3.04,1/1,1.86,1.48,806554,3753772
+2022-09-04,19:30,İspanya,Primera Lig RFEF Grup 2,Intercity Alicante,Real Murcia,0,0,1,3,2.12,2.62,2.68,X/2,2.29,1.29,806507,3753768
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 2,Cornella,Osasuna II,1,0,1,3,2.72,2.81,1.99,1/2,1.9,1.45,806297,3753765
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 2,CD Castellon,Sabadell,2,0,3,1,1.87,2.89,2.9,1/1,1.91,1.44,806343,3753766
+2022-09-04,20:30,İspanya,Primera Lig RFEF Grup 2,CD Calahorra,Real Sociedad II,1,0,1,1,2.02,2.83,2.66,1/X,1.83,1.5,806482,3753771
+2022-09-04,21:00,İspanya,Primera Lig RFEF Grup 2,Atletico Baleares,Real Union,1,0,1,1,1.51,3.05,4.2,1/X,1.9,1.45,806178,3753770
+2022-09-04,21:00,İspanya,Primera Lig RFEF Grup 2,Alcoyano,Barcelona II,0,0,0,0,1.82,2.92,3.02,X/X,1.76,1.55,806256,3753767
+2022-09-04,00:30,Ekvador,Pro Lig 2. Tur,Guayaquil City,9 de Octubre,1,0,1,1,2.99,2.97,1.81,1/X,1.67,1.63,800321,3644741
+2022-09-04,03:00,Ekvador,Pro Lig 2. Tur,Gualaceo,Barcelona SC,1,0,2,1,3.2,2.9,1.76,1/1,1.84,1.49,800067,3644740
+2022-09-04,22:00,Ekvador,Pro Lig 2. Tur,Macara,Mushuc Runa,0,0,3,0,1.62,3.02,3.63,X/1,1.76,1.56,800168,3644746
+2022-09-04,13:00,Vietnam,V-Lig 1,Da Nang,Xi Mang Hai Phong,0,0,0,2,2.38,2.88,2.18,X/2,1.75,1.56,809638,3756910
+2022-09-04,15:15,Vietnam,V-Lig 1,Ho Chi Minh,Nam Dinh FC,0,1,0,1,1.36,3.62,4.76,2/2,1.52,1.79,809807,3756911
+2022-09-04,12:00,Vietnam,V-Lig 2,Huda Hue,Can Tho,0,1,1,1,1.31,3.51,5.49,2/X,1.72,1.57,809773,3756850
+2022-09-04,13:00,Vietnam,V-Lig 2,Dongtam Long An,TTBD Phu Dong,4,1,6,2,2.19,2.53,2.67,1/1,2.2,1.31,809720,3756851
+2022-09-04,14:00,Letonya,Virsliga,Valmiera / BSS,Liepaja,0,0,0,1,1.18,4.46,6.58,X/2,1.37,2.07,806449,3651153
+2022-09-04,17:00,Letonya,Virsliga,Rigas Skola,Riga FC,0,1,1,1,2.4,2.83,2.21,2/X,1.65,1.63,806299,3651155
+2022-09-04,14:00,İsveç,1.Lig Güney,Tvaaker,Falkenbergs FF,0,2,1,2,4.28,3.62,1.39,2/2,1.37,2.08,806427,3643148
+2022-09-04,16:00,İsveç,1.Lig Güney,FC Trollhattan,Torns,1,0,2,0,1.38,3.55,4.58,1/1,1.54,1.77,806565,3643144
+2022-09-04,14:00,İsveç,1.Lig Kuzey,Örebro Syrianska,Vasalund IF,1,0,1,2,3.36,3.44,1.57,1/2,1.37,2.08,806126,3643391
+2022-09-04,17:00,İsveç,1.Lig Kuzey,Taby,Sandvikens IF,2,3,2,5,4.95,4.03,1.29,2/2,1.38,2.02,806547,3643389
+2022-09-04,17:00,Macaristan,NB II,Soroksar,Siofok,1,0,2,1,1.79,3.03,2.97,1/1,1.63,1.67,806285,3698413
+2022-09-04,17:00,Macaristan,NB II,Szentlorinc SE,Mosonmagyarovari TE,0,1,1,1,1.89,2.99,2.78,2/X,1.67,1.63,806539,3698415
+2022-09-04,18:00,Macaristan,NB II,Ajka,Györi ETO,0,0,0,1,2.16,2.87,2.4,X/2,1.71,1.58,806113,3698411
+2022-09-04,18:00,Macaristan,NB II,Pecsi MFC,Nyiregyhaza Spartacus,0,0,0,0,1.91,2.91,2.79,X/X,1.86,1.48,806161,3698410
+2022-09-04,18:00,Macaristan,NB II,Szeged 2011,Bekescsaba,2,1,3,3,1.57,3.3,3.55,1/X,1.57,1.74,806396,3698416
+2022-09-04,18:00,Macaristan,NB II,Dorogi FC,Budafoki MTE,0,0,0,0,2.27,2.89,2.29,X/X,1.67,1.63,806478,3698414
+2022-09-04,18:00,Macaristan,NB II,Tiszakecske,Szombathelyi Haladas,2,0,2,0,2.85,2.79,1.94,1/1,1.95,1.43,806495,3698412
+2022-09-04,18:00,Macaristan,NB II,Kazincbarcika,Csakvari TK,2,0,2,0,2.09,2.9,2.48,1/1,1.64,1.65,806514,3698409
+2022-09-04,14:30,Estonya,Premium Lig,Tallinna Kalev,FC Kuressaare,1,1,1,2,3.51,3.41,1.55,X/2,1.31,2.21,806404,3650358
+2022-09-04,17:15,Estonya,Premium Lig,FC Levadia,FC Flora Tallinn,0,1,1,2,3.55,3.22,1.58,2/2,1.65,1.64,806502,3650359
+2022-09-04,19:30,Estonya,Premium Lig,Parnu JK Vaprus,TJK Legion,0,0,0,1,2.19,3.19,2.2,X/2,1.36,2.09,804358,3650355
+2022-09-04,18:00,Bosna-Hersek,Premier Lig,Leotar Trebinje,Posusje,0,1,0,1,1.84,2.87,2.98,2/2,2.07,1.37,805106,3681561
+2022-09-04,20:00,Bosna-Hersek,Premier Lig,Zrinjski Mostar,FK Sarajevo,3,1,4,1,1.49,3.26,4.04,1/1,1.7,1.59,804949,3681559
+2022-09-04,20:00,Bosna-Hersek,Premier Lig,Siroki Brijeg,Borac Banja Luka,2,0,2,0,2.43,2.59,2.34,1/1,2.18,1.32,805289,3681562
+2022-09-04,18:00,İspanya,2. Lig RFEF Grup 1,Ourense CF,Rayo Cantabria,0,1,1,2,2.21,2.66,2.52,2/2,2.06,1.38,821655,3758895
+2022-09-04,18:30,İspanya,2. Lig RFEF Grup 1,Langreo,CD Laredo,0,1,1,2,2.08,2.71,2.67,2/2,2.09,1.36,821649,3758894
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 1,Guijuelo,Cristo Atletico,0,0,1,0,2.08,2.67,2.69,X/1,2.1,1.36,821653,3758892
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 1,Bergantinos,Gimnastica Torrelavega,0,2,1,2,1.74,2.88,3.3,2/2,1.98,1.41,821654,3758889
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 2,Real Sociedad III,Utebo,1,0,1,1,1.53,3.2,3.82,1/X,1.65,1.64,820181,3759197
+2022-09-04,18:00,İspanya,2. Lig RFEF Grup 2,Beasain,San Juan,0,0,0,0,2.11,2.63,2.69,X/X,2.21,1.31,820176,3759203
+2022-09-04,18:30,İspanya,2. Lig RFEF Grup 2,Cirbonero,Gernika,1,0,1,1,2.49,2.6,2.27,1/X,2.05,1.38,820178,3759201
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 2,Arnedo,UD Logrones II,2,0,3,1,2.02,2.88,2.6,1/1,1.7,1.6,820182,3759199
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 2,Sestao River,Tarazona,1,0,1,0,1.53,3.08,4.05,1/1,2.06,1.38,820180,3759196
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 3,Ebro,Terrassa,1,0,1,1,2.08,2.66,2.72,1/X,2.21,1.31,820184,3759503
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 3,Mallorca II,Hercules,0,0,0,0,2.8,2.61,2.06,X/X,2.21,1.31,820185,3759507
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 3,Saguntino,Ibiza Islas Pitiusas,0,0,1,1,2.47,2.55,2.34,X/X,2.26,1.3,820190,3759508
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 3,Pena Deportiva,Formentera,0,0,0,0,1.73,2.85,3.38,X/X,1.98,1.41,820192,3759501
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 3,Teruel,Lleida Esportiu,0,0,1,0,2.08,2.59,2.79,X/1,2.21,1.31,820186,3759504
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 3,Badalona,UD Alzira,0,0,1,0,1.58,2.81,4.21,X/1,2.19,1.32,820188,3759509
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 3,AE Prat,Zaragoza II,0,1,0,1,2.14,2.61,2.66,2/2,2.19,1.32,820191,3759506
+2022-09-04,12:00,İspanya,2. Lig RFEF Grup 4,Sevilla II,UCAM Murcia,1,0,2,0,2.47,2.68,2.23,1/1,2.07,1.37,820992,3759809
+2022-09-04,19:45,İspanya,2. Lig RFEF Grup 4,Velez,Juventud Torremolinos,0,1,2,2,1.89,2.81,2.96,2/X,1.96,1.42,820996,3759807
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 4,El Ejido,Cadiz II,0,1,0,2,1.97,2.65,2.93,2/2,2.22,1.31,820988,3759814
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 4,Xerez Deportivo,Atletico Mancha Real,0,0,0,1,1.83,2.76,3.13,X/2,2.21,1.31,820990,3759808
+2022-09-04,20:30,İspanya,2. Lig RFEF Grup 4,Utrera,Antequera,1,2,2,3,1.66,2.85,3.65,2/2,2.21,1.31,820991,3759815
+2022-09-04,12:30,İspanya,2. Lig RFEF Grup 5,Melilla,Atletico Paso,0,0,2,0,1.4,3.19,5.05,X/1,1.95,1.43,821658,3760113
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 5,Montijo,Socuellamos,0,1,1,1,2.12,2.66,2.65,2/X,2.15,1.34,821661,3760117
+2022-09-04,13:00,İspanya,2. Lig RFEF Grup 5,CD Leganes II,Estepona,1,0,2,2,1.38,3.56,4.57,1/X,1.7,1.6,839730,3767693
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 5,Gimnastica Segoviana,Atletico Madrid II,0,0,1,0,2.15,2.78,2.49,X/1,1.89,1.46,821657,3760120
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 5,Alcorcon II,Cacereno,0,1,0,3,2.47,2.72,2.21,2/2,1.97,1.42,821662,3760115
+2022-09-04,19:00,İspanya,2. Lig RFEF Grup 5,Navalcarnero,Villanovense,0,0,1,0,2.08,2.67,2.7,X/1,2.17,1.32,821663,3760114
+2022-09-04,20:00,İspanya,2. Lig RFEF Grup 5,Don Benito,Union Adarve,0,2,0,2,2.32,2.65,2.4,2/2,2.12,1.35,821660,3760119
+2022-09-04,20:30,İspanya,2. Lig RFEF Grup 5,CD Coria,CD Guadalajara,2,0,2,0,2.21,2.66,2.51,1/1,2.15,1.33,821664,3760118
+2022-09-04,13:00,Kazakistan,Premier Lig,Shakhter Karagandy,FK Taraz,1,0,1,0,1.76,2.96,3.11,1/1,1.83,1.51,806557,3651420
+2022-09-04,15:00,Kazakistan,Premier Lig,Atyrau,Kaspyi,0,1,3,2,2.23,2.94,2.29,2/1,1.69,1.61,806511,3651421
+2022-09-04,17:00,Kazakistan,Premier Lig,FK Aksu,Maqtaaral,2,2,4,2,1.78,2.94,3.08,X/1,1.85,1.49,806263,3651419
+2022-09-04,17:00,Kazakistan,Premier Lig,Ordabasy Shymkent,FK Turan,0,2,1,2,1.55,3.18,3.8,2/2,1.68,1.62,806464,3651422
+2022-09-04,11:00,Güney Kore,K3 Ligi,Hwaseong,Gangneung City,0,0,1,0,1.74,2.87,3.3,X/1,1.99,1.41,825578,3653007
+2022-09-04,13:00,Güney Kore,K3 Ligi,Dangjin Citizen,Mokpo City,1,0,3,1,2.66,2.7,2.09,1/1,1.9,1.45,825572,3653010
+2022-09-04,13:00,Güney Kore,K3 Ligi,Cheongju FC,Paju Citizen,1,1,2,2,2.98,2.69,1.93,X/X,2.02,1.38,825574,3653008
+2022-09-04,13:00,Güney Kore,K3 Ligi,Gimhae City,Ulsan Citizen,1,1,2,1,1.54,3.02,4.08,X/1,2.03,1.38,825577,3653009
+2022-09-04,00:00,Kanada,Premier Lig,Pacific FC,Inter Toronto,1,0,1,3,1.51,3.12,4.18,1/2,1.78,1.53,805503,3660770
+2022-09-04,21:00,Kanada,Premier Lig,Valour,Forge,0,0,1,0,3.1,2.99,1.76,X/1,1.72,1.58,806451,3660771
+2022-09-04,02:00,ABD,USL,Miami FC,Birmingham Legion,1,0,1,1,2.41,2.99,2.09,1/X,1.61,1.69,805278,3637826
+2022-09-04,02:00,ABD,USL,Charleston Battery,New York RB II,2,0,3,0,1.34,3.88,4.48,1/1,1.33,2.15,805359,3637835
+2022-09-04,02:30,ABD,USL,Detroit City,Indy Eleven,0,0,0,0,1.42,3.36,4.51,X/X,1.67,1.63,804815,3637830
+2022-09-04,02:30,ABD,USL,Atlanta United II,FC Tulsa,0,0,2,1,3.25,3.45,1.59,X/1,1.31,2.21,804964,3637827
+2022-09-04,02:30,ABD,USL,Louisville City,Sacramento Republic,2,1,3,1,1.07,5.09,10.15,1/1,1.47,1.88,805009,3637828
+2022-09-04,02:30,ABD,USL,Tampa Bay Rowdies,Las Vegas Lights,2,0,6,1,1.06,5.46,10.05,1/1,1.31,2.2,805332,3637829
+2022-09-04,04:00,ABD,USL,Colorado Springs,Phoenix Rising,0,0,1,0,1.93,3.13,2.58,X/1,1.31,2.21,806414,3637831
+2022-09-04,05:00,ABD,USL,Monterey Bay,San Diego Loyal,1,1,3,1,3.31,3.44,1.57,X/1,1.37,2.07,806222,3637832
+2022-09-04,05:00,ABD,USL,Orange County SC,Memphis 901,1,0,1,1,2.42,3.1,2.04,1/X,1.5,1.83,806292,3637833
+2022-09-04,05:00,ABD,USL,Oakland Roots,San Antonio,0,1,0,2,2.38,2.96,2.14,2/2,1.57,1.74,806489,3637834
+2022-09-04,03:00,Nikaragua,Premier Lig Apertura,Deportivo Ocotal,Managua,2,0,2,1,2.48,2.86,2.11,1/1,1.76,1.56,843554,3767766
+2022-09-04,19:30,Malta,Premier Lig Açılış,Gzira United,Marsaxlokk FC,0,0,0,0,1.31,3.8,4.91,X/X,1.44,1.94,828690,3762672
+2022-09-04,20:30,Malta,Premier Lig Açılış,Mosta,Hibernians FC,0,2,0,5,3.7,3.5,1.49,2/2,1.38,2.04,828686,3762673
+2022-09-04,12:00,Malezya,Premier Lig,Kelantan,Selangor II,0,2,1,2,1.64,2.94,3.61,2/2,1.8,1.52,806431,3653229
+2022-09-04,14:30,Malezya,Premier Lig,Kuching FA,Kelantan United,0,0,2,1,1.7,3.06,3.24,X/1,1.63,1.67,806466,3653225
+2022-09-04,15:15,Malezya,Premier Lig,Johor DT II,Terengganu II,1,0,3,0,1.87,3.04,2.78,1/1,1.55,1.76,806261,3653226
+2022-09-04,15:00,İsveç,2.Lig Södra Götaland,Asarums IF FK,Eslovs,0,2,1,4,1.78,3.37,2.72,2/2,1.38,2.06,806127,3644330
+2022-09-04,16:00,İsveç,2.Lig Södra Götaland,Kristianstads FF,Rosengard,0,0,0,2,2.74,3.09,1.86,X/2,1.41,1.99,806108,3644331
+2022-09-04,16:00,İsveç,2.Lig Norra Götaland,Herrestads,IFK Kumla,1,1,1,1,1.71,3.41,2.87,X/X,1.38,2.03,806202,3643599
+2022-09-04,04:30,Honduras,Ulusal Lig Apertura,CD Victoria,Vida,0,0,1,2,2.25,2.85,2.34,X/2,1.65,1.64,841435,3698763
+2022-09-04,23:00,Honduras,Ulusal Lig Apertura,CD Real Sociedad,Motagua,1,0,1,2,6.72,4.32,1.19,1/2,1.41,1.97,841690,3698765
+2022-09-04,21:00,Kosta Rika,Liga De Ascenso Apertura Grup A,AD Sarchí,Puerto Golfito,1,0,2,2,1.51,3.24,3.88,1/X,1.68,1.62,808424,3754928
+2022-09-04,00:00,Kosta Rika,Liga De Ascenso Apertura Grup B,San Jose FC,Consultants Desamparados,2,1,2,1,1.95,2.89,2.73,1/1,1.48,1.86,807326,3754985
+2022-09-04,20:00,Kosta Rika,Liga De Ascenso Apertura Grup B,Turrialba,Uruguay De Coronado,0,0,1,1,3.29,3.4,1.59,X/X,1.37,2.08,807368,3754988
+2022-09-04,16:00,Güney Afrika,1.Lig,Real Native,Tshakhuma,1,0,2,0,2.1,2.44,2.94,1/1,2.12,1.31,832240,3766200
+2022-09-04,16:00,Güney Afrika,1.Lig,University Of Pretoria,Polokwane City,0,0,0,0,1.76,2.6,3.68,X/X,2.03,1.38,832241,3766198
+2022-09-04,16:00,Güney Afrika,1.Lig,Baroka,Uthongathi,1,2,1,2,1.78,2.69,3.4,2/2,2.17,1.29,832242,3766199
+2022-09-04,23:00,Peru,2.Lig Clausura,Molinos El Pirata,Los Chankas CYC,1,1,1,1,2.27,2.85,2.29,X/X,1.56,1.75,833939,3689230
+2022-09-04,23:00,Peru,2.Lig Clausura,Alfonso Ugarte Puno,Deportivo Coopsol,1,0,1,0,1.3,3.75,5.25,1/1,1.5,1.83,833941,3689227
+2022-09-04,23:00,Peru,2.Lig Clausura,Cusco FC,Union Huaral,1,0,2,0,1.05,6.18,10.7,1/1,1.37,2.07,833944,3689228
+2022-09-04,23:30,Peru,2.Lig Clausura,Sport Chavelines Juniors,Santos,1,1,1,2,4.67,4.07,1.31,X/2,1.4,2.0,833940,3689226
+2022-09-04,23:30,Peru,2.Lig Clausura,Comerciantes Unidos,Alianza Universidad,2,0,3,1,1.28,3.82,5.39,1/1,1.45,1.9,833942,3689229
+2022-09-04,02:30,Uruguay,2.Lig 2.Aşama,Uruguay Montevideo,La Luz,0,1,1,2,2.54,2.59,2.24,2/2,2.09,1.36,833920,3694441
+2022-09-04,13:30,Tayland,2.Lig,Kasetsart,Chainat Hornbill,1,1,4,2,2.09,2.95,2.45,X/1,1.73,1.57,806125,3757613
+2022-09-04,14:00,Tayland,2.Lig,Uthai Thani,Nakhon Pathom,0,0,0,0,2.43,2.87,2.15,X/X,1.72,1.58,806566,3757612
+2022-09-04,14:30,Tayland,2.Lig,Nakhon Si Thammarat,Chiangmai,0,0,1,0,1.95,3.03,2.6,X/1,1.75,1.56,806172,3757614
+2022-09-04,15:00,Tayland,2.Lig,Suphanburi,Chiangmai United,0,1,0,2,1.76,3.18,2.91,2/2,1.66,1.63,806306,3757615
+2022-09-04,02:00,ABD,USL Lig 1,Greenville Triumph,Forward Madison,1,1,2,2,1.74,2.93,3.24,X/X,1.89,1.46,805346,3632477
+2022-09-04,03:00,ABD,USL Lig 1,Union Omaha,Chattanooga Red Wolves,0,1,2,1,1.85,2.85,2.99,2/1,1.81,1.51,804884,3632476
+2022-09-04,04:00,ABD,USL Lig 1,Northern Colorado,North Carolina,3,0,4,1,1.38,3.56,4.46,1/1,1.41,1.99,805254,3632478
+2022-09-04,05:00,ABD,USL Lig 1,Tucson,Charlotte Independence,1,0,1,0,2.72,3.11,1.87,1/1,1.49,1.84,805226,3632479
+2022-09-04,10:00,Japonya,J3 Lig,Imabari,Giravanz Kitakyushu,1,1,2,3,1.55,3.18,3.77,X/2,1.69,1.61,806302,3642160
+2022-09-04,12:00,Japonya,J3 Lig,Kamatamare Sanuki,Fujieda MYFC,1,0,1,1,3.05,3.05,1.76,1/X,1.67,1.63,806545,3642159
+2022-09-04,18:30,Finlandiya,Kakkonen Grup A,LaPa,KuPS Ak.,1,1,3,3,9.17,6.31,1.05,X/X,1.08,3.43,806207,3664443
+2022-09-04,18:30,Finlandiya,Kakkonen Grup A,Futura,Kiffen,0,0,0,3,4.11,3.78,1.39,X/2,1.25,2.4,806243,3664444
+2022-09-04,18:30,Finlandiya,Kakkonen Grup A,KaPa,NJS,2,1,5,1,1.24,4.45,5.26,1/1,1.21,2.6,806318,3664445
+2022-09-04,18:30,Finlandiya,Kakkonen Grup B,Klubi-04,FC Jazz,1,3,4,4,1.39,4.26,3.67,2/X,1.07,3.59,806590,3664603
+2022-09-04,17:00,Finlandiya,Kakkonen Grup C,KajHa Kajaani,JS Hercules,0,1,0,3,2.58,3.38,1.84,2/2,1.25,2.42,806280,3664734
+2022-09-04,18:30,Finlandiya,Kakkonen Grup C,FC Komeetat,GBK,0,1,1,1,3.55,3.68,1.49,2/X,1.22,2.53,806352,3664733
+2022-09-04,18:30,Finlandiya,Kakkonen Grup C,JBK,VIFK Vaasa,0,0,1,2,2.37,3.24,2.02,X/2,1.32,2.18,806598,3664735
+2022-09-04,21:30,Arjantin,Torneo Federal A Kuzey,Juventud Unida Gualeguaychu,Central Norte,1,0,1,2,3.36,2.73,1.78,1/2,2.0,1.4,806525,3658138
+2022-09-04,22:00,Arjantin,Torneo Federal A Kuzey,Boca Unidos,San Martin Formosa,1,1,1,1,3.75,2.92,1.63,X/X,1.96,1.42,806102,3658137
+2022-09-04,22:00,Arjantin,Torneo Federal A Kuzey,Gimnasia Concepcion Uruguay,Defensores Belgrano VR,0,0,1,0,1.56,2.88,4.23,X/1,2.12,1.35,806329,3658139
+2022-09-04,22:00,Arjantin,Torneo Federal A Güney,Sansinena,Circulo Deportivo,0,1,1,1,1.6,3.01,3.73,2/X,1.82,1.51,806248,3658408
+2022-09-04,22:00,Arjantin,Torneo Federal A Güney,Villa Mitre,Sol De Mayo,2,0,2,1,1.53,3.06,4.07,1/1,2.05,1.38,806509,3658410
+2022-09-04,22:30,Arjantin,Torneo Federal A Güney,Sportivo Desamparados,Olimpo,0,1,0,1,3.66,2.74,1.7,2/2,2.22,1.31,806568,3658412
+2022-09-04,21:00,Brezilya,Serie C Yükselme Turu Grup 1,Aparecidense,Botafogo SP,1,2,1,3,1.96,2.64,2.97,2/2,2.12,1.35,826697,3762739
+2022-09-04,23:00,Brezilya,Serie C Yükselme Turu Grup 2,Vitoria,ABC FC,0,0,0,0,1.89,2.73,3.04,X/X,2.07,1.37,826700,3762751
+2022-09-04,17:00,Ukrayna,Persha Lig Grup A,Nyva Ternopil,Karpaty Lviv,0,0,0,1,1.67,3.01,3.39,X/2,1.62,1.68,824132,3764462
+2022-09-04,09:00,Avustralya,NPL Victoria Yarı Final,South Melbourne,Green Gully,0,0,1,0,2.2,2.9,2.34,X/1,1.6,1.7,837424,3766192
