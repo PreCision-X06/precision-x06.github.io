@@ -39,6 +39,8 @@ jobs:
         run: |
           DK_SIMDI=$((10#$(TZ=Europe/Istanbul date +%H) * 60 + 10#$(TZ=Europe/Istanbul date +%M)))
           KALAN=$((6 * 60 + 45 - DK_SIMDI)); IST=${{ github.event.inputs.dk || '48' }}
+          # GEÇİCİ İSTİSNA (Eray, 31.12.2026): 2 Ocak 2027 Cumartesi 07:00'ye kadar gündüz de çekilir; sonra kendiliğinden eski düzene döner
+          IST_KALAN=$(( ($(date -d '2027-01-02T06:45:00+03:00' +%s) - $(date +%s)) / 60 )); if [ "$IST_KALAN" -gt 0 ]; then KALAN=$IST_KALAN; fi
           if [ "$KALAN" -ge 10 ]; then echo "IZIN=1" >> $GITHUB_ENV; echo "DK=$(( IST < KALAN ? IST : KALAN ))" >> $GITHUB_ENV; else echo "IZIN=0" >> $GITHUB_ENV; echo "DK=0" >> $GITHUB_ENV; echo "07:00–24:00 arası: arşiv işleri durduruldu"; fi
       - name: Hafta başı zincir başlatma
         if: env.IZIN == '1' && env.IS == 'baslat'

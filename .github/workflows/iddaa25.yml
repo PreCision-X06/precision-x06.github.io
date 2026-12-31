@@ -13,7 +13,7 @@ on:
     - cron: '7 21 * * *' # her gece 00:07 (Istanbul)
   push:
     branches: [main]
-    paths: ['arsiv/iddaa25_gecmis.py', '.github/workflows/iddaa25.yml']
+    paths: ['arsiv/iddaa25_gecmis.py']
 
 permissions:
   contents: write
@@ -55,6 +55,8 @@ jobs:
           while :; do
             SIMDI=$((10#$(TZ=Europe/Istanbul date +%H) * 60 + 10#$(TZ=Europe/Istanbul date +%M)))
             KALAN=$((6 * 60 + 45 - SIMDI))
+            # GECICI ISTISNA: 2 Ocak 2027 Cumartesi 07:00'ye kadar gunduz de ceker
+            IST_KALAN=$(( ($(date -d '2027-01-02T06:45:00+03:00' +%s) - $(date +%s)) / 60 )); if [ $IST_KALAN -gt 0 ]; then KALAN=$IST_KALAN; fi
             [ $KALAN -lt 5 ] && { echo "Gece penceresi bitti, yarin surer"; break; }
             [ $((SECONDS - BAS)) -gt 18000 ] && { echo "Sure doldu, yarin surer"; break; }
             T=$SECONDS; KOD=0; PX_DK=$(( KALAN < 20 ? KALAN : 20 )) python arsiv/iddaa25_gecmis.py h || KOD=$?
