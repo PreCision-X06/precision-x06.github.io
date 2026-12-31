@@ -1,0 +1,467 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2025-11-01,17:00,Türkiye,Süper Lig,Göztepe,Gençlerbirliği,1,0,1,0,1.34,3.67,5.66,1/1,1.73,1.63,2407644,4308415
+2025-11-01,20:00,Türkiye,Süper Lig,Galatasaray,Trabzonspor,0,0,0,0,1.28,4.43,5.32,X/X,1.27,2.46,2407339,4308416
+2025-11-01,13:30,Türkiye,TFF 1. Lig,Keçiörengücü,Sarıyer,2,0,3,0,1.87,3.1,3.01,1/1,1.66,1.69,2409781,4308922
+2025-11-01,16:00,Türkiye,TFF 1. Lig,Ümraniyespor,Sivasspor,1,0,1,0,6.03,4.13,1.27,1/1,1.52,1.88,2408913,4308917
+2025-11-01,18:00,İngiltere,Premier Lig,Brighton & Hove Albion,Leeds United,1,0,3,0,1.72,3.19,3.37,1/1,1.63,1.73,2406961,4295487
+2025-11-01,18:00,İngiltere,Premier Lig,Crystal Palace,Brentford,1,0,2,0,1.83,3.05,3.16,1/1,1.63,1.73,2407301,4295489
+2025-11-01,18:00,İngiltere,Premier Lig,Fulham,Wolverhampton,1,0,3,0,1.6,3.25,3.88,1/1,1.68,1.68,2407745,4295490
+2025-11-01,18:00,İngiltere,Premier Lig,Nottingham Forest,Manchester United,0,1,2,2,2.83,3.2,1.9,2/X,1.51,1.89,2407825,4295493
+2025-11-01,18:00,İngiltere,Premier Lig,Burnley,Arsenal,0,2,0,2,10.85,5.04,1.11,2/2,1.63,1.73,2407902,4295488
+2025-11-01,20:30,İngiltere,Premier Lig,Tottenham,Chelsea,0,1,0,1,2.69,3.05,2.03,2/2,1.55,1.82,2407554,4295495
+2025-11-01,23:00,İngiltere,Premier Lig,Liverpool,Aston Villa,1,0,2,0,1.46,3.8,4.11,1/1,1.36,2.18,2410374,4295491
+2025-11-01,16:00,İspanya,LaLiga,Villarreal,Rayo Vallecano,1,0,4,0,1.5,3.5,4.19,1/1,1.45,2.0,2409869,4305282
+2025-11-01,18:15,İspanya,LaLiga,Atletico Madrid,Sevilla,0,0,3,0,1.25,4.24,6.51,X/1,1.5,1.89,2409252,4305274
+2025-11-01,20:30,İspanya,LaLiga,Real Sociedad,Athletic Bilbao,1,1,3,2,2.42,2.57,2.57,X/1,2.31,1.32,2409656,4305279
+2025-11-01,23:00,İspanya,LaLiga,Real Madrid,Valencia,3,0,4,0,1.0,7.77,15.3,1/1,1.16,3.02,2408931,4305278
+2025-11-01,17:00,İtalya,Serie A,Udinese,Atalanta,1,0,1,0,4.28,3.37,1.51,1/1,1.6,1.77,2407273,4291524
+2025-11-01,20:00,İtalya,Serie A,Napoli,Como,0,0,0,0,1.7,2.95,3.79,X/X,1.88,1.52,2407366,4291520
+2025-11-01,22:45,İtalya,Serie A,Cremonese,Juventus,0,1,1,2,5.54,3.87,1.33,2/2,1.61,1.76,2409288,4291516
+2025-11-01,19:00,Fransa,Ligue 1,PSG,Nice,0,0,1,0,1.0,6.87,12.5,X/1,1.2,2.81,2407130,4303125
+2025-11-01,21:00,Fransa,Ligue 1,Monaco,Paris FC,0,0,0,1,1.46,3.8,4.11,X/2,1.34,2.23,2407029,4303132
+2025-11-01,23:05,Fransa,Ligue 1,Auxerre,Marsilya,0,1,0,1,4.46,3.44,1.47,2/2,1.68,1.68,2410299,4303133
+2025-11-01,17:30,Almanya,Bundesliga,St. Pauli,Mönchengladbach,0,2,0,4,2.06,3.0,2.68,2/2,1.62,1.74,2407168,4306334
+2025-11-01,17:30,Almanya,Bundesliga,Union Berlin,Freiburg,0,0,0,0,2.35,2.81,2.44,X/X,1.92,1.49,2407216,4306333
+2025-11-01,17:30,Almanya,Bundesliga,RB Leipzig,Stuttgart,1,0,3,1,1.86,3.34,2.82,1/1,1.29,2.4,2407257,4306330
+2025-11-01,17:30,Almanya,Bundesliga,Heidenheim,Eintracht Frankfurt,1,0,1,1,3.52,3.59,1.59,1/X,1.37,2.17,2407626,4306335
+2025-11-01,17:30,Almanya,Bundesliga,Mainz 05,Werder Bremen,1,0,1,1,1.66,3.46,3.35,1/X,1.36,2.18,2407721,4306329
+2025-11-01,20:30,Almanya,Bundesliga,Bayern Münih,Bayer Leverkusen,3,0,3,0,1.11,5.72,8.6,1/1,1.22,2.69,2406953,4306328
+2025-11-01,18:30,Hollanda,Eredivisie,Ajax,Heerenveen,1,0,1,1,1.33,4.21,4.89,1/X,1.29,2.4,2407056,4295874
+2025-11-01,20:45,Hollanda,Eredivisie,NAC Breda,Go Ahead Eagles,0,0,1,0,1.98,3.22,2.65,X/1,1.44,2.01,2407390,4295873
+2025-11-01,22:00,Hollanda,Eredivisie,Feyenoord,Volendam,2,0,3,1,1.0,8.58,16.6,1/1,1.1,3.52,2408461,4295872
+2025-11-01,23:00,Hollanda,Eredivisie,Telstar,Excelsior,2,1,2,2,1.88,3.2,2.89,1/X,1.48,1.93,2408977,4295875
+2025-11-01,18:30,Portekiz,Premier Lig,Nacional,Famalicao,0,1,0,1,2.75,3.01,2.02,2/2,1.76,1.6,2407758,4309316
+2025-11-01,21:00,Portekiz,Premier Lig,Rio Ave,Estoril,0,2,0,4,1.98,2.94,2.88,2/2,1.7,1.65,2407076,4309314
+2025-11-01,21:00,Portekiz,Premier Lig,Casa Pia,Estrela,1,2,3,5,2.0,2.73,3.07,2/2,2.15,1.38,2407480,4309312
+2025-11-01,23:30,Portekiz,Premier Lig,Vitoria Guimaraes,Benfica,0,0,0,3,7.06,4.12,1.24,X/2,1.71,1.65,2408319,4309319
+2025-11-01,16:30,Suudi Arabistan,Pro Lig,Al Taawon,Al-Qadsiah,0,0,2,0,3.29,3.01,1.69,X/1,1.76,1.52,2412650,4354199
+2025-11-01,17:35,Suudi Arabistan,Pro Lig,Al Khaleej,Al Ittihad-Jeddah,3,0,4,4,2.89,3.27,1.74,1/X,1.35,2.06,2412644,4354200
+2025-11-01,20:30,Suudi Arabistan,Pro Lig,Al Nassr,Al Fayha,1,1,2,1,1.0,6.18,10.9,X/1,1.17,2.69,2437701,4354201
+2025-11-01,18:00,Belçika,Pro Lig,SV Zulte Waregem,Union Saint-Gilloise,0,2,1,4,4.45,3.71,1.43,2/2,1.5,1.89,2407887,4299705
+2025-11-01,20:15,Belçika,Pro Lig,Club Brugge,Dender EH,2,0,2,1,1.11,5.71,8.94,1/1,1.23,2.63,2407651,4299701
+2025-11-01,22:45,Belçika,Pro Lig,Anderlecht,Mechelen,2,1,3,1,1.35,4.03,4.89,1/1,1.37,2.16,2408581,4299702
+2025-11-01,15:30,İngiltere,Championship,West Bromwich,Sheffield Wednesday,0,0,0,0,1.32,3.9,5.68,X/X,1.64,1.72,2406454,4301948
+2025-11-01,15:30,İngiltere,Championship,Norwich City,Hull City,0,0,0,2,1.82,3.32,2.93,X/2,1.54,1.85,2406614,4301941
+2025-11-01,15:30,İngiltere,Championship,Leicester City,Blackburn Rovers,0,1,0,2,1.55,3.29,4.12,2/2,1.77,1.6,2406815,4301940
+2025-11-01,18:00,İngiltere,Championship,Stoke City,Bristol City,3,0,5,1,2.14,2.94,2.61,1/1,1.87,1.53,2406942,4301946
+2025-11-01,18:00,İngiltere,Championship,Oxford United,Millwall,1,1,2,2,2.32,2.89,2.41,X/X,1.98,1.46,2407010,4301942
+2025-11-01,18:00,İngiltere,Championship,Birmingham,Portsmouth,1,0,4,0,1.43,3.47,4.9,1/1,1.8,1.58,2407055,4301938
+2025-11-01,18:00,İngiltere,Championship,Southampton,Preston North End,0,1,0,2,1.53,3.39,4.14,2/2,1.7,1.65,2407313,4301945
+2025-11-01,18:00,İngiltere,Championship,Sheffield United,Derby County,0,1,1,3,1.6,3.09,4.11,2/2,2.01,1.44,2407315,4301944
+2025-11-01,18:00,İngiltere,Championship,Queens Park Rangers,Ipswich Town,1,1,1,4,2.91,3.08,1.9,X/2,1.64,1.72,2407461,4301943
+2025-11-01,18:00,İngiltere,Championship,Charlton Athletic,Swansea City,0,0,1,1,1.88,2.87,3.2,X/X,2.2,1.36,2407496,4301939
+2025-11-01,18:00,İngiltere,Championship,Watford,Middlesbrough,2,0,3,0,2.36,2.96,2.33,1/1,1.81,1.56,2407792,4301947
+2025-11-01,18:15,İspanya,2.Lig,Cultural Leonesa,Mirandes,1,1,3,2,1.68,3.05,3.71,X/1,1.86,1.53,2410319,4305677
+2025-11-01,20:30,İspanya,2.Lig,Albacete,Huesca,0,1,2,1,1.69,2.85,3.97,2/1,2.09,1.4,2408897,4305675
+2025-11-01,20:30,İspanya,2.Lig,Leganes,Burgos,1,2,1,2,1.91,2.69,3.37,2/2,2.52,1.26,2409718,4305681
+2025-11-01,23:00,İspanya,2.Lig,Almeria,Eibar,3,0,3,1,1.54,3.32,4.19,1/1,1.75,1.62,2410000,4305679
+2025-11-01,14:30,İtalya,Serie B,Avellino,Reggiana,1,1,4,3,1.93,2.91,3.04,X/1,1.82,1.55,2406249,4331319
+2025-11-01,17:00,İtalya,Serie B,Carrarese,Frosinone,0,1,0,2,2.26,2.94,2.43,2/2,1.68,1.68,2407142,4331321
+2025-11-01,17:00,İtalya,Serie B,Padova Calcio,Südtirol,0,1,1,1,2.2,2.65,2.77,2/X,2.14,1.38,2407914,4331325
+2025-11-01,19:15,İtalya,Serie B,Virtus Entella,Empoli,0,0,1,0,1.99,2.67,3.17,X/1,2.14,1.38,2406976,4331328
+2025-11-01,21:30,İtalya,Serie B,Palermo,Pescara,1,0,5,0,1.21,4.46,6.95,1/1,1.52,1.88,2408116,4331326
+2025-11-01,16:00,Fransa,Ligue 2,Amiens SC,Grenoble,0,2,2,3,2.6,2.83,2.21,2/2,1.9,1.5,2406441,4303451
+2025-11-01,16:00,Fransa,Ligue 2,Reims,Dunkerque,1,1,1,2,1.89,2.97,3.05,X/2,1.73,1.63,2406665,4303457
+2025-11-01,22:00,Fransa,Ligue 2,Red Star FC 93,Saint-Etienne,2,0,2,1,2.74,3.08,1.99,1/1,1.59,1.78,2409859,4303456
+2025-11-01,15:00,Almanya,2. Bundesliga,Karlsruher SC,Schalke 04,0,0,2,1,2.63,2.96,2.12,X/1,1.54,1.84,2406241,4306656
+2025-11-01,15:00,Almanya,2. Bundesliga,Nürnberg,Braunschweig,2,1,2,1,1.49,3.51,4.19,1/1,1.47,1.95,2406507,4306657
+2025-11-01,15:00,Almanya,2. Bundesliga,Hertha Berlin,Dynamo Dresden,2,0,2,0,1.55,3.43,3.88,1/1,1.33,2.25,2406651,4306658
+2025-11-01,22:30,Almanya,2. Bundesliga,Darmstadt 98,Arminia Bielefeld,2,1,2,2,1.83,3.36,2.87,1/X,1.44,2.02,2409515,4306659
+2025-11-01,18:30,Hollanda,Eerste Divisie,Roda,Utrecht II,0,0,1,1,1.33,3.95,4.59,X/X,1.32,2.14,2406980,4296223
+2025-11-01,22:00,Hollanda,Eerste Divisie,Cambuur,Ajax II,2,1,4,1,1.13,5.24,6.86,1/1,1.13,2.98,2399231,4296220
+2025-11-01,18:00,İskoçya,Premiership,Hearts,Dundee FC,2,0,4,0,1.1,5.31,10.35,1/1,1.44,2.01,2407267,4298318
+2025-11-01,18:00,İskoçya,Premiership,Falkirk,Kilmarnock,3,0,3,1,1.82,3.17,3.05,1/1,1.64,1.72,2407620,4298317
+2025-11-01,18:00,İskoçya,Premiership,Livingston,Hibernian,1,1,2,2,2.97,3.13,1.87,X/X,1.6,1.76,2467584,4298345
+2025-11-01,19:00,Avusturya,Bundesliga,Hartberg,Austria Wien,2,0,2,1,3.21,3.09,1.8,1/1,1.7,1.66,2406995,4306936
+2025-11-01,19:00,Avusturya,Bundesliga,Grazer AK,Rheindorf Altach,1,1,3,1,3.02,2.77,2.01,X/1,2.35,1.31,2407120,4306939
+2025-11-01,19:00,Avusturya,Bundesliga,Blau-Weiss Linz,LASK Linz,0,0,0,1,3.21,3.06,1.81,X/2,1.81,1.57,2407525,4306938
+2025-11-01,20:00,Danimarka,Süperlig,Kopenhag,FC Fredericia,1,0,3,2,1.1,5.9,8.61,1/1,1.21,2.72,2407492,4291376
+2025-11-01,19:00,Yunanistan,Süper Lig,Volos NFC,Panathinaikos,1,0,1,0,4.38,3.24,1.45,1/1,1.68,1.59,2407293,4312416
+2025-11-01,20:30,Yunanistan,Süper Lig,Atromitos,Kifisia,0,0,1,2,2.39,2.66,2.31,X/2,1.82,1.47,2406922,4312415
+2025-11-01,21:00,Yunanistan,Süper Lig,Olympiakos,Aris Saloniki,0,0,2,1,1.12,4.57,9.03,X/1,1.55,1.72,2410364,4312417
+2025-11-01,17:00,İsveç,Allsvenskan,Hacken,Malmö FF,0,1,1,1,2.07,3.46,2.39,2/X,1.32,2.31,2407663,4242983
+2025-11-01,19:30,İsveç,Allsvenskan,Norrköping,IK Sirius,0,0,1,2,2.42,3.52,2.02,X/2,1.3,2.36,2407557,4242984
+2025-11-01,20:00,İsviçre,Süper Lig,Thun,Sion,1,1,2,1,1.77,3.26,3.11,X/1,1.48,1.93,2407325,4299917
+2025-11-01,20:00,İsviçre,Süper Lig,Winterthur,Servette,0,1,4,2,4.07,3.77,1.47,2/1,1.38,2.14,2407657,4299914
+2025-11-01,22:30,İsviçre,Süper Lig,Zürich,Lausanne Sports,1,1,1,2,1.98,3.32,2.59,X/2,1.36,2.2,2410542,4299916
+2025-11-01,19:30,İrlanda,Premier Lig,Shamrock Rovers,Sligo Rovers,0,1,1,2,2.08,2.86,2.53,2/2,1.65,1.61,2406930,4256080
+2025-11-01,19:30,İrlanda,Premier Lig,Waterford FC,Galway United,1,1,1,1,2.38,2.7,2.29,X/X,1.64,1.62,2407118,4256082
+2025-11-01,19:30,İrlanda,Premier Lig,Shelbourne,St Patricks,0,0,0,0,2.18,2.82,2.42,X/X,1.71,1.56,2407379,4256081
+2025-11-01,19:30,İrlanda,Premier Lig,Cork City,Derry City,0,1,0,1,5.31,3.51,1.33,2/2,1.7,1.56,2407534,4256078
+2025-11-01,19:30,İrlanda,Premier Lig,Drogheda United,Bohemians,1,2,1,4,2.91,2.91,1.86,2/2,1.67,1.6,2407672,4256079
+2025-11-01,17:45,Rusya,Premier Lig,Rubin Kazan,Dinamo Moscow,0,0,0,0,3.13,3.11,1.81,X/X,1.61,1.75,2408290,4314494
+2025-11-01,17:45,Rusya,Premier Lig,Makhachkala,Krylya Sovetov,1,0,2,0,1.81,2.81,3.5,1/1,2.23,1.34,2408335,4314496
+2025-11-01,20:15,Rusya,Premier Lig,Rostov,Akron,0,0,0,1,1.48,3.46,4.33,X/2,1.62,1.74,2408237,4314490
+2025-11-01,20:15,Rusya,Premier Lig,Zenit St. Petersburg,Lokomotiv Moscow,1,0,2,0,1.4,3.78,4.77,1/1,1.54,1.85,2409675,4314489
+2025-11-01,20:30,İskoçya,Lig Kupası Yarı Final,Motherwell,St. Mirren,0,2,1,4,2.11,2.79,2.54,2/2,1.73,1.54,2410230,4397124
+2025-11-01,17:00,Çek Cumhuriyeti,Czech Liga,Jablonec,FC Fastav Zlin,0,3,1,3,1.45,3.18,4.5,2/2,1.85,1.46,2407027,4297328
+2025-11-01,17:00,Çek Cumhuriyeti,Czech Liga,FK Pardubice,Dukla Prag,1,0,1,1,1.76,2.76,3.38,1/X,2.06,1.35,2407064,4297324
+2025-11-01,17:00,Çek Cumhuriyeti,Czech Liga,Slovacko,Slovan Liberec,0,1,0,3,3.02,2.66,1.92,2/2,2.07,1.34,2407787,4297326
+2025-11-01,20:00,Çek Cumhuriyeti,Czech Liga,Slavia Prag,Banik Ostrava,0,0,2,0,1.11,4.91,8.32,X/1,1.33,2.09,2407520,4297331
+2025-11-01,18:00,Norveç,Eliteserien,Valerenga,Bodo/Glimt,2,0,3,1,4.68,4.48,1.33,1/1,1.14,3.15,2408998,4240720
+2025-11-01,20:00,Norveç,Eliteserien,Molde,Rosenborg,3,1,4,2,1.63,3.52,3.37,1/1,1.39,2.12,2409268,4240717
+2025-11-01,15:00,Ukrayna,Premier Lig,Kryvbas KR,SK Poltava,1,2,2,2,1.22,4.16,5.98,2/X,1.39,1.97,2407815,4306103
+2025-11-01,19:00,Ukrayna,Premier Lig,Epitsentr Dunayivtsi,Veres Rivne,0,1,2,3,2.0,2.78,2.73,2/2,1.85,1.46,2407634,4306097
+2025-11-01,18:30,Romanya,1.Lig,Unirea Slobozia,FC Arges,0,0,0,1,3.09,2.57,1.95,X/2,2.25,1.28,2407776,4307466
+2025-11-01,21:30,Romanya,1.Lig,Universitatea Cluj,FCSB,0,1,0,2,2.69,2.72,2.06,2/2,1.86,1.45,2407189,4307461
+2025-11-01,18:00,Sırbistan,Süper Lig,Javor Ivanjica,Spartak Subotica,0,0,1,1,1.68,2.81,3.62,X/X,2.16,1.31,2408742,4294509
+2025-11-01,20:00,Sırbistan,Süper Lig,Cukaricki Stankom,FK Partizan,2,0,4,1,3.36,3.2,1.62,1/1,1.54,1.75,2409131,4294515
+2025-11-01,07:00,Avustralya,A-Lig,Auckland,Adelaide United,1,1,2,1,1.54,3.46,3.89,X/1,1.41,2.07,2406677,4378383
+2025-11-01,09:00,Avustralya,A-Lig,Newcastle Jets,Sydney,1,1,1,4,2.47,3.53,1.98,X/2,1.22,2.67,2406465,4378384
+2025-11-01,11:35,Avustralya,A-Lig,Macarthur,Western Sydney Wanderers,1,0,1,1,2.3,3.27,2.21,1/X,1.38,2.14,2406739,4378385
+2025-11-01,07:05,Japonya,Lig Kupası Final,Kashiwa Reysol,Sanfrecce Hiroshima,0,3,1,3,2.52,2.76,2.3,2/2,1.95,1.47,2452804,4406841
+2025-11-01,15:00,Türkiye,3.Lig 1.Grup,Edirnespor,Silivrispor,2,1,3,1,7.18,4.33,1.17,1/1,1.39,1.99,2409846,4311039
+2025-11-01,10:30,Çin Halk Cumhuriyeti,Süper Lig,Shandong Taishan,Tianjin Teda,2,0,2,1,1.2,4.64,5.82,1/1,1.19,2.59,2406526,4250466
+2025-11-01,10:30,Çin Halk Cumhuriyeti,Süper Lig,Changchun YaTai,Beijing Guoan,0,2,0,4,2.16,3.37,2.14,2/2,1.28,2.22,2406576,4250465
+2025-11-01,14:35,Çin Halk Cumhuriyeti,Süper Lig,Meizhou Hakka,Dalian Yingbo,0,2,2,2,1.85,3.16,2.71,2/X,1.5,1.79,2406709,4250467
+2025-11-01,08:00,Güney Kore,K Lig 1 Şampiyonluk Turu,Daejeon Citizen,FC Seoul,0,0,3,1,2.24,3.14,2.34,X/1,1.48,1.93,2472717,4405572
+2025-11-01,08:00,Güney Kore,K Lig 1 Şampiyonluk Turu,Gangwon,Jeonbuk Motors,0,0,0,0,3.1,3.0,1.87,X/X,1.81,1.56,2472718,4405571
+2025-11-01,10:30,Güney Kore,K Lig 1 Şampiyonluk Turu,Gimcheon Sangmu,Pohang Steelers,0,0,0,1,2.8,3.08,1.95,X/2,1.77,1.59,2472716,4405573
+2025-11-01,10:30,Güney Kore,K Lig 1 Küme Düşme Turu,Anyang,Ulsan Hyundai,1,1,3,1,2.74,3.03,2.02,X/1,1.7,1.65,2472713,4405586
+2025-11-01,22:30,ABD,MLS Kupası 1.Tur,New York City FC,Charlotte,0,0,0,0,1.57,3.32,3.95,X/X,1.58,1.79,2472733,4404492
+2025-11-01,22:00,Brezilya,Serie A,Santos,Fortaleza,0,1,1,1,1.47,3.41,4.49,2/X,1.64,1.72,2342120,4270119
+2025-11-01,22:00,Brezilya,Serie A,Cruzeiro,Vitoria,3,1,3,1,1.26,4.02,6.67,1/1,1.67,1.68,2342152,4270121
+2025-11-01,01:00,Arjantin,Premier Lig 2. Aşama,San Lorenzo,Deportivo Riestra,0,0,1,0,1.87,2.42,4.12,X/1,3.52,1.1,2409833,4288600
+2025-11-01,03:15,Arjantin,Premier Lig 2. Aşama,Instituto Cordoba,Rosario Central,1,1,1,3,2.88,2.65,2.14,X/2,2.38,1.3,2409297,4288601
+2025-11-01,03:15,Arjantin,Premier Lig 2. Aşama,Newells Old Boys,Union Santa Fe,0,1,0,1,3.39,2.52,2.0,2/2,2.47,1.27,2409586,4288594
+2025-11-01,20:45,Arjantin,Premier Lig 2. Aşama,Atletico Aldosivi,Independiente Rivadavia,1,0,3,1,1.78,2.7,3.86,1/1,2.36,1.3,2409540,4288591
+2025-11-01,22:00,Arjantin,Premier Lig 2. Aşama,Barracas Central,Argentinos Juniors,1,0,2,0,2.92,2.63,2.13,1/1,2.44,1.27,2410311,4288595
+2025-11-01,23:00,Arjantin,Premier Lig 2. Aşama,Velez Sarsfield,Talleres Cordoba,0,0,0,1,1.86,2.77,3.4,X/2,2.43,1.28,2409821,4288603
+2025-11-01,04:00,Meksika,Liga MX Apertura,Necaxa,Santos Laguna,3,1,4,1,1.27,4.22,4.86,1/1,1.2,2.57,2406787,4291081
+2025-11-01,06:00,Meksika,Liga MX Apertura,Atletico San Luis,FC Juarez,0,0,1,2,1.95,2.91,2.68,X/2,1.62,1.64,2406392,4291083
+2025-11-01,06:05,Meksika,Liga MX Apertura,Puebla,Cruz Azul,0,1,0,3,4.16,3.47,1.43,2/2,1.48,1.81,2406609,4291082
+2025-11-01,13:00,Azerbaycan,Premier Lig,Karvan Evlakh,Zira,1,0,2,3,8.45,4.02,1.16,1/2,1.75,1.53,2399487,4375306
+2025-11-01,16:00,Azerbaycan,Premier Lig,Neftçi PFK,Kapaz,2,0,5,1,1.14,4.38,7.93,1/1,1.47,1.82,2399245,4375303
+2025-11-01,20:00,CAF Şampiyonlar Ligi,2.Ön Eleme Turu,RSB Berkane,Al Ahli Tripoli,1,1,2,1,1.26,3.5,6.99,X/1,1.92,1.41,2442235,4403681
+2025-11-01,14:00,Portekiz,2.Lig,Sporting CP II,CD Feirense,2,1,3,2,1.71,2.89,3.39,1/1,1.82,1.47,2410408,4316726
+2025-11-01,13:00,Bulgaristan,1.Lig,Dobrudzha 1919,Spartak Varna,1,0,2,0,1.81,2.9,3.04,1/1,1.75,1.54,2407213,4379661
+2025-11-01,18:30,Bulgaristan,1.Lig,Septemvri Sofia,Slavia Sofia,0,0,0,1,2.99,2.93,1.81,X/2,1.71,1.56,2407857,4379663
+2025-11-01,15:00,İngiltere,FA Cup 1.Tur,Chelmsford City,Braintree Town,3,1,4,1,3.18,3.14,1.68,1/1,1.61,1.66,2458981,4404742
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Buxton,Chatham Town,0,0,1,1,1.75,3.24,2.88,X/X,1.53,1.75,2458960,4404750
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Mansfield Town,Harrogate Town,1,0,3,2,1.25,4.04,5.66,1/1,1.43,1.9,2458961,4404756
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Bolton Wanderers,Huddersfield Town,1,0,2,1,1.79,3.15,2.86,1/1,1.56,1.7,2458962,4404741
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Peterborough United,Cardiff City,1,0,1,0,2.82,3.21,1.79,1/1,1.47,1.83,2458963,4404734
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Slough Town,Altrincham,2,0,2,1,3.67,3.48,1.5,1/1,1.38,2.01,2458966,4404746
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Rotherham United,Swindon Town,1,0,1,1,1.97,3.06,2.55,1/X,1.51,1.78,2458967,4404748
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Grimsby Town,Ebbsfleet United,0,1,3,1,1.19,4.31,6.56,2/1,1.37,2.01,2458968,4404749
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Burton Albion,St. Albans City,1,0,6,0,1.13,4.77,7.38,1/1,1.33,2.12,2458970,4404751
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Blackpool,Scunthorpe United,1,0,1,0,1.52,3.3,3.78,1/1,1.58,1.69,2458971,4404753
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Cambridge United,Chester,3,0,3,0,1.2,4.28,6.51,1/1,1.36,2.03,2458972,4404754
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Colchester,Milton Keynes Dons,1,1,2,3,2.01,3.12,2.45,X/2,1.49,1.81,2458973,4404726
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Spennymoor Town,Barrow,0,1,0,2,3.52,3.34,1.55,2/2,1.56,1.7,2458975,4404743
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Sutton United,AFC Telford United,1,0,2,1,1.92,3.21,2.54,1/1,1.41,1.94,2458976,4404740
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Halifax Town,Exeter City,0,2,0,2,2.98,3.05,1.78,2/2,1.57,1.69,2458977,4404745
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Fleetwood Town,Barnet,1,0,2,1,2.78,2.99,1.88,1/1,1.61,1.66,2458978,4404759
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Tranmere Rovers,Stockport County,0,0,1,3,3.98,3.48,1.46,X/2,1.4,1.95,2458979,4404727
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Stevenage,Chesterfield,0,0,0,1,1.47,3.46,3.88,X/2,1.49,1.8,2458980,4404738
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Oldham Athletic,Northampton Town,2,0,3,1,2.08,2.77,2.62,1/1,1.93,1.41,2458982,4404735
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Weston-super-Mare,Aldershot Town,0,1,1,1,1.74,3.18,2.98,2/X,1.48,1.81,2458983,4404724
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Wealdstone,Southend United,1,0,1,0,3.47,3.29,1.58,1/1,1.46,1.86,2458985,4404747
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Boreham Wood,Crawley Town,2,0,3,0,2.17,3.19,2.22,1/1,1.41,1.92,2458986,4404739
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,AFC Wimbledon,Gateshead,0,1,0,2,1.2,4.42,6.03,2/2,1.31,2.16,2458987,4404755
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Wigan Athletic,Hemel Hempstead Town,1,0,1,1,1.25,4.15,5.36,1/X,1.34,2.09,2458989,4404728
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Salford City,Lincoln City,0,1,1,1,2.48,3.03,2.03,2/X,1.6,1.67,2458990,4404722
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Barnsley,York City,1,1,3,2,1.61,3.46,3.2,X/1,1.3,2.19,2458991,4404731
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Reading,Carlisle United,1,0,2,2,1.29,3.89,5.11,1/X,1.38,2.0,2458992,4404732
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Cheltenham Town,Bradford City,1,0,1,0,3.85,3.18,1.54,1/1,1.6,1.67,2458993,4404730
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Crewe Alexandra,Doncaster Rovers,1,0,1,2,2.86,3.11,1.81,1/2,1.52,1.76,2458997,4404736
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Macclesfield,AFC Totton,3,3,6,3,1.65,3.18,3.26,X/1,1.53,1.75,2458998,4404757
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Bromley,Bristol Rovers,0,0,1,2,1.54,3.17,3.87,X/2,1.68,1.59,2458999,4404733
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Wycombe Wanderers,Plymouth Argyle,0,0,2,0,1.54,3.25,3.71,X/1,1.56,1.71,2459002,4404744
+2025-11-01,18:00,İngiltere,FA Cup 1.Tur,Newport County,Gillingham,1,1,1,1,2.86,2.93,1.87,X/X,1.72,1.55,2459003,4404729
+2025-11-01,20:30,İngiltere,FA Cup 1.Tur,Brackley Town,Notts County,1,1,2,2,3.39,3.25,1.61,X/X,1.51,1.78,2458995,4404752
+2025-11-01,16:00,Almanya,3. Lig,Erzgebirge Aue,Jahn Regensburg,1,1,4,3,1.81,3.28,2.97,X/1,1.54,1.85,2406280,4314747
+2025-11-01,16:00,Almanya,3. Lig,Ulm 1846,Stuttgart II,1,1,1,3,2.27,3.25,2.26,X/2,1.42,2.04,2406447,4314746
+2025-11-01,16:00,Almanya,3. Lig,1860 München,Energie Cottbus,2,0,3,0,2.06,3.38,2.44,1/1,1.42,2.05,2406778,4314753
+2025-11-01,16:00,Almanya,3. Lig,Havelse,Wehen Wiesbaden,0,1,0,2,3.15,3.51,1.7,2/2,1.38,2.16,2406820,4314750
+2025-11-01,16:00,Almanya,3. Lig,Osnabrück,MSV Duisburg,0,0,0,0,2.02,3.03,2.71,X/X,1.72,1.64,2406842,4314748
+2025-11-01,18:30,Almanya,3. Lig,Hansa Rostock,Verl,1,1,2,2,1.65,3.49,3.36,X/X,1.41,2.06,2407849,4314749
+2025-11-01,16:30,İtalya,Serie C Grup A,Pergolettese,Novara,0,1,2,2,2.24,2.63,2.5,2/X,2.22,1.29,2407862,4339848
+2025-11-01,19:30,İtalya,Serie C Grup A,Virtus Verona,Trento AC,0,2,0,3,2.45,2.86,2.14,2/2,1.68,1.58,2407695,4339850
+2025-11-01,16:30,İtalya,Serie C Grup B,Pineto,Pianese,1,1,1,1,1.55,3.01,3.97,X/X,1.88,1.44,2406948,4340224
+2025-11-01,16:30,İtalya,Serie C Grup B,Arezzo,Campobasso,1,0,5,1,1.29,3.6,5.79,1/1,1.72,1.55,2407759,4340221
+2025-11-01,19:30,İtalya,Serie C Grup B,Rimini,Bra,0,2,1,2,2.16,2.63,2.62,2/2,2.19,1.3,2407382,4340227
+2025-11-01,16:30,İtalya,Serie C Grup C,Audace Cerignola,Atalanta II,1,1,2,4,1.75,3.12,2.98,X/2,1.53,1.75,2407596,4340601
+2025-11-01,16:30,İtalya,Serie C Grup C,Casarano,SS Monopoli,1,0,1,3,1.93,2.77,2.89,1/2,1.81,1.48,2407700,4340604
+2025-11-01,16:30,İtalya,Serie C Grup C,Team Altamura,Cosenza Calcio,0,0,1,1,3.75,3.05,1.58,X/X,1.71,1.56,2407729,4340610
+2025-11-01,17:00,Fransa,Ligue 3,Rouen,Villefranche,1,1,2,1,1.37,3.4,4.98,X/1,1.69,1.57,2399203,4338446
+2025-11-01,15:00,İsveç,Superettan,Örgryte,Kalmar,0,1,0,2,2.35,3.08,2.1,2/2,1.44,1.88,2406297,4243226
+2025-11-01,15:00,İsveç,Superettan,Falkenbergs FF,Vasteras SK FK,0,0,0,1,3.91,3.62,1.44,X/2,1.4,1.95,2406726,4243220
+2025-11-01,17:00,İsveç,Superettan,Umea FC,Sandvikens IF,1,0,1,2,2.36,3.08,2.09,1/2,1.42,1.91,2407314,4243223
+2025-11-01,17:00,İsveç,Superettan,Helsingborgs IF,GIF Sundsvall,1,0,1,1,1.54,3.31,3.63,1/X,1.5,1.78,2407639,4243221
+2025-11-01,17:00,İsveç,Superettan,Varbergs,IK Brage,0,1,1,2,1.88,3.12,2.68,2/2,1.36,2.03,2407788,4243224
+2025-11-01,17:00,İsveç,Superettan,Östersunds FK,Trelleborgs FF,2,0,2,0,1.91,2.91,2.77,1/1,1.54,1.74,2407800,4243227
+2025-11-01,16:00,Danimarka,1.Lig,Middelfart,Aalborg,0,1,1,2,3.65,3.26,1.54,2/2,1.52,1.76,2406359,4297799
+2025-11-01,16:00,Danimarka,1.Lig,Aarhus Fremad,Hvidovre,0,0,0,0,1.99,3.12,2.48,X/X,1.49,1.8,2406410,4297796
+2025-11-01,16:00,Danimarka,1.Lig,Hillerod,Kolding IF,1,0,1,1,2.2,3.07,2.24,1/X,1.61,1.66,2406824,4297795
+2025-11-01,18:00,Hırvatistan,1.HNL,Dinamo Zagreb,Rijeka,1,0,2,1,1.35,3.52,4.92,1/1,1.63,1.63,2400430,4296522
+2025-11-01,20:45,Hırvatistan,1.HNL,Istra 1961,Vukovar,1,1,1,1,1.4,3.46,4.48,X/X,1.58,1.68,2406987,4296526
+2025-11-01,17:30,Galler,Premier Lig 1.Aşama,Caernarfon Town,Briton Ferry,2,1,4,1,1.13,5.07,7.11,1/1,1.19,2.62,2407162,4315362
+2025-11-01,17:30,Galler,Premier Lig 1.Aşama,Flint Town United,Penybont,1,1,3,4,3.29,3.39,1.6,X/2,1.45,1.86,2407810,4315364
+2025-11-01,17:30,Galler,Premier Lig 1.Aşama,Haverfordwest County,The New Saints,0,2,2,3,8.99,5.23,1.08,2/2,1.33,2.09,2407889,4315366
+2025-11-01,17:30,Galler,Premier Lig 1.Aşama,Cardiff MU,Connahs Quay,0,2,0,3,3.39,3.13,1.63,2/2,1.56,1.71,2407891,4315363
+2025-11-01,20:15,Galler,Premier Lig 1.Aşama,Colwyn Bay,Barry Town,1,2,1,4,1.92,2.94,2.73,2/2,1.67,1.6,2407113,4315365
+2025-11-01,16:00,İran,Persian Gulf Pro Lig,Paykan Qazvin,Fajr Sepasi,2,1,2,2,2.28,2.58,2.5,1/X,2.36,1.25,2486709,4376550
+2025-11-01,18:00,Kuzey İrlanda,Premiership,Dungannon Swifts,Crusaders FC,0,0,2,0,1.75,3.04,3.06,X/1,1.61,1.66,2407748,4301480
+2025-11-01,18:00,Kuzey İrlanda,Premiership,Coleraine FC,Glenavon FC,1,0,5,1,1.0,5.98,12.35,1/1,1.33,2.13,2407784,4301479
+2025-11-01,20:30,Kuzey İrlanda,Premiership,Ballymena United,Larne FC,0,2,0,2,3.39,2.97,1.68,2/2,1.76,1.52,2407532,4301476
+2025-11-01,18:00,Belçika,Challenger Pro Lig,KAA Gent II,AS Eupen,1,0,2,1,2.22,2.94,2.29,1/1,1.6,1.67,2407697,4315100
+2025-11-01,22:00,Belçika,Challenger Pro Lig,RWDM Brussels,KRC Genk II,1,0,1,1,1.14,4.81,6.99,1/X,1.27,2.31,2407942,4315094
+2025-11-01,22:00,Belçika,Challenger Pro Lig,Waasland-Beveren,Club Brugge II,1,0,2,1,1.11,5.03,8.14,1/1,1.28,2.23,2408010,4315093
+2025-11-01,22:00,Belçika,Challenger Pro Lig,Olympic Charleroi,RFC Liege,1,1,1,1,4.06,3.56,1.43,X/X,1.43,1.9,2409411,4315097
+2025-11-01,18:00,Mısır,Premier Lig,Ghazl El Mehalla,Modern Sport Club,0,0,0,0,3.09,2.34,2.11,X/X,2.57,1.2,2406955,4338255
+2025-11-01,21:00,Mısır,Premier Lig,Ismaily,Kahraba Ismailia,1,0,2,1,2.63,2.45,2.28,1/1,2.42,1.23,2407978,4338257
+2025-11-01,21:00,Mısır,Premier Lig,El Gounah,Pharco,0,1,0,1,1.95,2.38,3.4,2/2,2.98,1.13,2408608,4338256
+2025-11-01,22:00,Fas,Botola Pro,Yacoub El Mansour,CR Khemis Zemamra,1,0,2,0,2.19,2.7,2.5,1/1,2.07,1.34,2492618,4406615
+2025-11-01,14:00,Rusya,FNL,Ural,Sokol Saratov,1,0,2,0,1.28,3.59,6.02,1/1,1.77,1.51,2476515,4405521
+2025-11-01,18:00,Norveç,1.Lig,Start,Moss,2,1,2,1,1.25,4.25,5.29,1/1,1.27,2.29,2406950,4241109
+2025-11-01,18:00,Norveç,1.Lig,Ranheim,Skeid,0,0,4,2,1.13,5.05,7.28,X/1,1.21,2.48,2407473,4241106
+2025-11-01,18:00,Norveç,1.Lig,Egersunds,Hodd,0,0,0,0,1.37,3.66,4.48,X/X,1.43,1.89,2407513,4241103
+2025-11-01,18:00,Norveç,1.Lig,Odds BK,Sogndal,0,1,1,4,2.22,3.25,2.14,2/2,1.33,2.13,2407531,4241105
+2025-11-01,18:00,Norveç,1.Lig,Aalesund,Asane,1,0,3,0,1.13,4.92,7.36,1/1,1.27,2.3,2407543,4241110
+2025-11-01,18:00,Norveç,1.Lig,Kongsvinger,Lilleström,0,2,0,2,2.68,3.43,1.78,2/2,1.21,2.49,2407646,4241104
+2025-11-01,15:15,Macaristan,NB I,Kazincbarcika,Puskas FC,1,1,1,3,3.55,3.29,1.56,X/2,1.51,1.78,2209720,4296780
+2025-11-01,17:30,Macaristan,NB I,Györi ETO,Paksi SE,0,0,0,0,1.64,3.46,3.05,X/X,1.26,2.33,2407803,4296718
+2025-11-01,22:00,Macaristan,NB I,Ferencvaros,MTK Budapest,1,0,4,1,1.22,4.41,5.5,1/1,1.24,2.4,2407511,4296715
+2025-11-01,17:30,Slovakya,Süper Lig,Podbrezova,Slovan Bratislava,1,3,1,3,2.84,3.39,1.73,2/2,1.3,2.2,2406991,4300141
+2025-11-01,17:30,Slovakya,Süper Lig,Tatran Presov,Zilina,0,1,0,4,2.46,3.21,1.97,2/2,1.43,1.89,2407038,4300140
+2025-11-01,17:30,Slovakya,Süper Lig,Skalica,Ruzomberok,0,0,0,0,2.15,2.87,2.43,X/X,1.85,1.46,2407256,4300145
+2025-11-01,20:00,Slovakya,Süper Lig,Dunajska Streda,FK Kosice,1,1,3,1,1.27,4.09,5.21,X/1,1.31,2.16,2407795,4300144
+2025-11-01,14:00,Belarus,Premier Lig,Smorgon,Vitebsk,0,1,0,2,2.59,2.71,2.12,2/2,2.08,1.34,2400582,4259714
+2025-11-01,16:15,Belarus,Premier Lig,Slavia Mozyr,Naftan Novopolotsk,2,0,2,0,1.23,3.87,6.44,1/1,1.58,1.68,2399389,4259711
+2025-11-01,18:15,Belarus,Premier Lig,ML Vitebsk,Isloch Minsk,2,0,3,1,1.54,3.01,4.12,1/1,1.93,1.41,2400085,4259715
+2025-11-01,16:30,Cezayir,1.Lig,Olympique Akbou,MB Rouisset,1,0,2,1,1.68,2.7,3.8,1/1,2.29,1.27,2464229,4339686
+2025-11-01,20:00,Cezayir,1.Lig,MC Oran,CS Constantine,0,0,1,0,1.77,2.7,3.43,X/1,2.16,1.31,2464214,4339687
+2025-11-01,16:00,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Dhafra,Al Ittihad Kalba,1,0,3,0,2.7,3.07,1.88,1/1,1.5,1.78,2407707,4375871
+2025-11-01,18:45,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Jazira Abu Dhabi,Al Bataeh,1,0,1,0,1.2,4.37,6.19,1/1,1.35,2.06,2407802,4375872
+2025-11-01,17:30,Katar,Yıldızlar Ligi,Al Sailiya,Al Ahli,1,1,1,2,2.92,3.05,1.8,X/2,1.49,1.8,2407136,4341698
+2025-11-01,19:30,Katar,Yıldızlar Ligi,Umm Salal,Al Shamal,0,3,0,5,4.04,3.96,1.38,2/2,1.22,2.45,2407122,4341699
+2025-11-01,18:30,Ürdün,Premier Lig,Al Ramtha,Al Wihdat,0,1,1,1,2.93,2.66,1.96,2/X,2.06,1.35,2407510,4376468
+2025-11-01,20:00,İsviçre,Challenge Lig,Aarau,Rapperswil-Jona,1,1,2,1,1.29,3.93,5.03,X/1,1.35,2.04,2407170,4300033
+2025-11-01,20:00,İsviçre,Challenge Lig,Stade Ouchy,Stade Nyonnais,1,2,3,3,1.16,4.62,6.81,2/X,1.32,2.13,2407823,4300035
+2025-11-01,04:00,Peru,Premier Lig Clausura,Alianza Lima,Melgar,1,1,2,2,1.49,3.21,4.07,X/X,1.79,1.5,2437681,4401176
+2025-11-01,21:00,Peru,Premier Lig Clausura,Los Chankas CYC,Ayacucho FC,0,0,1,0,1.9,2.91,2.8,X/1,1.66,1.61,2437693,4401177
+2025-11-01,23:15,Peru,Premier Lig Clausura,Comerciantes Unidos,Sporting Cristal,1,1,1,4,3.15,2.97,1.75,X/2,1.66,1.61,2437684,4401178
+2025-11-01,16:30,Tunus,1.Lig,Ben Guerdane,Kairouan,2,0,2,0,1.4,3.02,5.45,1/1,2.29,1.27,2484338,4333901
+2025-11-01,16:30,Tunus,1.Lig,Etoile Du Sahel,ES Metlaoui,0,0,2,0,1.33,3.12,6.61,X/1,2.33,1.26,2484369,4333903
+2025-11-01,16:30,Tunus,1.Lig,Gabes,Monastir,0,0,1,1,4.56,2.71,1.56,X/X,2.66,1.18,2484376,4333906
+2025-11-01,16:30,Tunus,1.Lig,Club Africain,AS Slimane,0,1,1,1,1.0,4.96,14.55,2/X,1.75,1.52,2484413,4333908
+2025-11-01,15:45,Birleşik Arap Emirlikleri,1.Lig,Gulf United,Al Fujairah,1,0,1,2,2.46,3.1,2.01,1/2,1.47,1.82,2406380,4344648
+2025-11-01,15:45,Birleşik Arap Emirlikleri,1.Lig,Emirates,Dibba Al Hisn,0,0,2,2,2.74,3.02,1.89,X/X,1.56,1.71,2406813,4344646
+2025-11-01,15:45,Birleşik Arap Emirlikleri,1.Lig,Masfut,Al Jazira Al Hamra,1,2,1,3,1.77,3.09,2.97,2/2,1.62,1.64,2406901,4344647
+2025-11-01,17:10,Birleşik Arap Emirlikleri,1.Lig,Dubai United,Hatta Dubai,1,0,1,1,1.4,3.61,4.3,1/X,1.42,1.91,2406653,4344649
+2025-11-01,16:00,Çek Cumhuriyeti,FNL,Opava,MAS Taborsko,2,1,2,2,1.83,2.97,2.91,1/X,1.61,1.66,2406316,4317511
+2025-11-01,15:00,Moldova,Ulusal Lig,Politeh Chişinau,Dacia-Buiucani,1,0,1,0,3.1,3.36,1.65,1/1,1.38,1.99,2406335,4377498
+2025-11-01,18:00,İskoçya,Championship,St. Johnstone,Airdrieonians,1,0,3,0,1.06,5.21,10.35,1/1,1.4,1.94,2407132,4298518
+2025-11-01,18:00,İskoçya,Championship,Raith Rovers,Greenock Morton,1,0,1,1,1.61,3.05,3.64,1/X,1.83,1.47,2407244,4298517
+2025-11-01,18:00,İskoçya,Championship,Partick Thistle,Queens Park,2,0,5,0,1.26,3.79,6.11,1/1,1.59,1.68,2407426,4298516
+2025-11-01,18:00,İskoçya,Championship,Arbroath,Ross County,1,0,3,0,2.62,3.02,1.95,1/1,1.67,1.6,2407901,4298514
+2025-11-01,16:30,Avusturya,1.Lig,Wsc Hertha,Bregenz,1,1,1,1,1.81,3.22,2.73,X/X,1.42,1.9,2399185,4313823
+2025-11-01,16:30,Avusturya,1.Lig,First Vienna,Amstetten,0,1,2,3,2.24,2.99,2.24,2/2,1.61,1.65,2399202,4313819
+2025-11-01,16:30,Avusturya,1.Lig,St. Polten,Floridsdorfer AC,0,2,0,2,2.12,2.91,2.43,2/2,1.62,1.64,2399682,4313820
+2025-11-01,22:00,Avusturya,1.Lig,Austria Wien II,FC Liefering,0,0,0,2,2.65,3.22,1.86,X/2,1.51,1.78,2408550,4313825
+2025-11-01,22:00,Avusturya,1.Lig,Sturm Graz II,Admira Wacker,0,1,1,1,5.23,3.86,1.29,2/X,1.46,1.84,2410349,4313826
+2025-11-01,01:00,Brezilya,Serie B,Coritiba,CRB,0,0,0,0,1.54,2.99,4.17,X/X,1.91,1.42,2406684,4261180
+2025-11-01,01:00,Brezilya,Serie B,Atletico Goianiense,Paysandu,0,1,2,1,1.37,3.46,4.88,2/1,1.63,1.63,2406696,4261182
+2025-11-01,03:35,Brezilya,Serie B,Ferroviaria,Criciuma,0,0,0,0,2.44,2.68,2.25,X/X,1.99,1.39,2406641,4261188
+2025-11-01,22:00,Brezilya,Serie B,Goias,Atletico Paranaense,0,0,0,1,2.4,2.66,2.31,X/2,2.09,1.33,2409889,4261181
+2025-11-01,17:00,Slovenya,1.SNL,NK Bravo,Maribor,1,2,2,3,2.43,3.08,2.04,2/2,1.46,1.85,2407643,4301283
+2025-11-01,19:30,Slovenya,1.SNL,Celje,Aluminij,1,0,2,1,1.06,6.04,8.94,1/1,1.12,3.0,2407042,4301287
+2025-11-01,15:00,Slovakya,2.Lig,Liptovsky Mikulas,Petrzalka,1,1,4,2,1.5,3.48,3.65,X/1,1.54,1.74,2406254,4321175
+2025-11-01,15:00,Slovakya,2.Lig,Lokomotiva Zvolen,Samorin,0,2,1,3,1.69,3.34,2.98,2/2,1.43,1.89,2406585,4321176
+2025-11-01,15:00,Slovakya,2.Lig,Povazska Bystrica,Puchov,0,1,0,1,1.49,3.52,3.65,2/2,1.4,1.95,2406780,4321177
+2025-11-01,02:00,Uruguay,Premier Lig Clausura,Montevideo Wanderers,Boston River,0,1,2,2,2.84,2.59,2.05,2/X,2.11,1.33,2476518,4405560
+2025-11-01,16:00,Uruguay,Premier Lig Clausura,Progreso,Torque,0,3,0,5,2.91,3.03,1.81,2/2,1.62,1.64,2476488,4405561
+2025-11-01,22:30,Uruguay,Premier Lig Clausura,Liverpool FC (Montevideo),Juventud,0,0,0,1,1.62,2.99,3.65,X/2,1.81,1.48,2476523,4405562
+2025-11-01,02:00,Paraguay,Profesyonel Lig Clausura,2 de Mayo,Atletico Tembetary,0,1,0,1,1.42,3.31,4.57,2/2,1.78,1.51,2417764,4324416
+2025-11-01,23:30,Paraguay,Profesyonel Lig Clausura,Nacional Asuncion,Sportivo Trinidense,0,0,0,0,2.26,2.65,2.45,X/X,1.97,1.39,2418280,4324417
+2025-11-01,06:15,Avustralya,A-Lig Kadınlar,Sydney (K),Melbourne City (K),1,1,2,2,3.87,3.49,1.47,X/X,1.52,1.75,2406350,4378526
+2025-11-01,09:20,Avustralya,A-Lig Kadınlar,Brisbane Roar (K),Melbourne Victory (K),1,2,3,2,2.77,3.18,1.82,2/1,1.4,1.94,2406881,4378527
+2025-11-01,04:00,Meksika,Ascenso MX Apertura,Correcaminos UAT,Mineros de Zacatecas,0,1,0,2,4.55,3.73,1.35,2/2,1.39,1.97,2406412,4325053
+2025-11-01,04:00,Meksika,Ascenso MX Apertura,Irapuato,CD Tapatio,1,1,2,1,1.49,3.39,3.84,X/1,1.45,1.87,2406866,4325054
+2025-11-01,16:30,Güney Afrika,PSL,Mamelodi Sundowns,Orlando Pirates,1,1,1,1,1.86,2.49,3.51,X/X,2.52,1.2,2406958,4338943
+2025-11-01,16:30,Güney Afrika,PSL,Orbit College,Magesi,1,0,3,1,2.85,2.43,2.16,1/1,2.81,1.15,2407070,4338944
+2025-11-01,19:00,Güney Afrika,PSL,Polokwane City,Richards Bay,1,0,1,1,1.84,2.44,3.63,1/X,2.87,1.14,2407605,4338945
+2025-11-01,21:15,Güney Afrika,PSL,Chippa United,AmaZulu,0,1,0,3,2.66,2.41,2.29,2/2,2.6,1.19,2409789,4338946
+2025-11-01,10:00,Hong Kong,Premier Lig,Eastern District,Eastern Sports,0,0,1,0,3.51,3.28,1.57,X/1,1.43,1.89,2406438,4356516
+2025-11-01,17:30,Kuveyt,Premier Lig,Al Fahaheel,Kazma,0,1,1,1,3.25,3.14,1.67,2/X,1.61,1.66,2407831,4360817
+2025-11-01,19:45,Kuveyt,Premier Lig,Al Shabab,Al Salmiyah,0,0,0,0,2.75,2.93,1.92,X/X,1.67,1.6,2407530,4360818
+2025-11-01,19:00,Bahreyn,Premier Lig,Al Riffa,Khalidiya,0,2,0,2,2.22,2.93,2.31,2/2,1.7,1.56,2431901,4375559
+2025-11-01,15:00,Belarus,1.Lig,Lokomotiv Gomel,Osipovichy,1,0,3,0,1.17,4.11,7.9,1/1,1.42,1.91,2479314,4405787
+2025-11-01,11:30,Endonezya,Süper Lig,Bhayangkara United,Persita Tangerang,0,0,1,1,2.84,2.8,1.94,X/X,1.91,1.42,2406724,4337984
+2025-11-01,15:00,Endonezya,Süper Lig,Bali United,Persib Bandung,0,0,0,1,2.81,2.96,1.88,X/2,1.6,1.67,2406908,4337922
+2025-11-01,08:00,Güney Kore,K Lig 2,Gyeongnam FC,Seoul E-Land,0,0,0,0,3.99,3.33,1.48,X/X,1.54,1.74,2406368,4251491
+2025-11-01,08:00,Güney Kore,K Lig 2,Suwon Bluewings,Cheongju FC,0,0,2,0,1.15,4.71,7.01,X/1,1.32,2.13,2406446,4251492
+2025-11-01,10:30,Güney Kore,K Lig 2,Bucheon 1995,Ansan Greeners,1,0,2,0,1.51,3.13,4.07,1/1,1.79,1.5,2406358,4251493
+2025-11-01,10:30,Güney Kore,K Lig 2,Gimpo Citizen,Hwaseong,2,0,5,1,1.76,2.92,3.15,1/1,1.88,1.44,2406553,4251494
+2025-11-01,14:30,Tayland,1.Lig,Kanchanaburi,Ayutthaya United,1,0,1,2,1.66,3.17,3.25,1/2,1.53,1.75,2406756,4376321
+2025-11-01,15:00,Tayland,1.Lig,Buriram United,Nakhon Ratchasima,0,1,2,1,1.0,6.36,13.65,2/1,1.39,1.97,2406713,4376322
+2025-11-01,15:30,Tayland,1.Lig,Rayong FC,Sukhothai,1,0,2,0,1.65,3.21,3.24,1/1,1.46,1.85,2406402,4376323
+2025-11-01,17:00,Kuzey İrlanda,Championship,Queens University,Dundela,0,0,1,1,1.47,3.46,3.93,X/X,1.43,1.89,2407263,4301674
+2025-11-01,18:00,Kuzey İrlanda,Championship,Institute FC,Armagh City,0,1,2,1,1.66,3.17,3.25,2/1,1.46,1.85,2406936,4301676
+2025-11-01,18:00,Kuzey İrlanda,Championship,Loughgall FC,Annagh United,1,0,2,3,2.34,3.05,2.12,1/2,1.63,1.63,2407434,4301677
+2025-11-01,18:00,Kuzey İrlanda,Championship,Limavady United,Warrenpoint Town,3,1,3,3,1.39,3.56,4.44,1/X,1.49,1.8,2494563,4301756
+2025-11-01,18:09,Kuzey İrlanda,Championship,Newington Youth,Harland & Wolff Welders,2,1,2,1,2.11,3.32,2.22,1/1,1.33,2.12,2406990,4301678
+2025-11-01,17:15,Lübnan,Premier Lig,Al Ahed,Al Nejmeh,0,1,0,4,2.51,2.36,2.48,2/2,1.73,1.54,2408037,4388721
+2025-11-01,05:00,Kosta Rika,Premier Lig Apertura,Sporting San Jose,CS Herediano,0,1,0,1,1.89,2.86,2.86,2/2,1.84,1.47,2409482,4320848
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Qingdao Red Lions,Guangzhou E-Power,0,2,2,4,8.63,4.82,1.11,2/2,1.4,1.95,2406246,4262905
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Dingnan United,Shenzhen Juniors,1,0,1,1,1.76,2.96,3.12,1/X,1.77,1.51,2406329,4262908
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Chongqing Tongliang Long,Suzhou Dongwu,0,0,0,0,1.06,4.88,12.2,X/X,1.61,1.65,2406408,4262902
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Nanjing City,Liaoning Tieren,0,0,1,1,3.32,2.89,1.73,X/X,1.52,1.75,2406650,4262904
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Foshan Nanshi,Hebei Kungfu,0,0,0,0,2.72,2.74,2.02,X/X,1.91,1.42,2406667,4262907
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Guangxi Baoyun,Ningbo,2,0,2,1,1.32,3.49,5.51,1/1,1.83,1.47,2406694,4262903
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Dalian Huayi,Shaanxi Union,1,0,3,0,1.96,3.06,2.57,1/1,1.51,1.77,2406831,4262906
+2025-11-01,09:30,Çin Halk Cumhuriyeti,1.Lig,Nantong Zhiyun,Yanbian Longding,0,0,0,1,1.56,3.09,3.83,X/2,1.71,1.56,2406859,4262901
+2025-11-01,16:00,Almanya,Bölgesel Lig Kuzey,Bremer SV,Hannover 96 II,0,1,2,1,2.93,3.46,1.68,2/1,1.27,2.29,2409170,4319537
+2025-11-01,20:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Bochum II,2,1,4,1,3.91,3.36,1.48,1/1,1.43,1.89,2407782,4320579
+2025-11-01,16:00,Almanya,Bölgesel Lig Bayern,Aubstadt,Schwaben Augsburg,0,0,1,1,1.75,3.25,2.87,X/X,1.36,2.03,2406362,4319226
+2025-11-01,16:00,Almanya,Bölgesel Lig Güney Batı,SGV Freiberg,Lehnerz,1,1,1,1,1.5,3.48,3.66,X/X,1.37,2.02,2406785,4320127
+2025-11-01,16:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,Eintracht Trier,1,1,3,2,2.14,3.11,2.29,X/1,1.4,1.95,2406794,4320131
+2025-11-01,16:00,Almanya,Bölgesel Lig Güney Batı,Bahlinger SC,Balingen,1,1,4,3,1.97,3.39,2.36,X/1,1.36,2.03,2406912,4320133
+2025-11-01,16:00,Almanya,Bölgesel Lig Kuzey Doğu,Altglienicke,Greifswalder SV,1,1,1,2,1.52,3.4,3.66,X/2,1.59,1.68,2406506,4319816
+2025-11-01,16:00,Almanya,Bölgesel Lig Kuzey Doğu,FSV Zwickau,Luckenwalde,1,0,3,0,1.83,3.05,2.84,1/1,1.7,1.57,2406586,4319814
+2025-11-01,16:00,Almanya,Bölgesel Lig Kuzey Doğu,Eilenburg,Rot-Weiss Erfurt,0,0,1,1,4.19,3.68,1.4,X/X,1.39,1.98,2406754,4319820
+2025-11-01,16:00,İspanya,Primera Lig RFEF Grup 1,Pontevedra,Zamora CF,1,1,4,1,2.1,2.73,2.6,X/1,2.16,1.31,2408882,4356669
+2025-11-01,18:00,İspanya,Primera Lig RFEF Grup 1,CD Guadalajara,Merida AD,0,2,0,2,1.95,2.76,2.84,2/2,1.99,1.38,2408567,4356671
+2025-11-01,18:00,İspanya,Primera Lig RFEF Grup 1,Athletic Bilbao II,Unionistas,0,0,0,0,1.73,2.57,3.87,X/X,2.06,1.35,2408821,4356670
+2025-11-01,20:00,İspanya,Primera Lig RFEF Grup 1,Osasuna II,Celta Vigo II,0,0,1,1,2.18,2.74,2.49,X/X,1.9,1.43,2409726,4356674
+2025-11-01,20:30,İspanya,Primera Lig RFEF Grup 1,Racing Ferrol,Tenerife,0,1,0,2,2.59,2.57,2.22,2/2,2.36,1.25,2408667,4356668
+2025-11-01,18:00,İspanya,Primera Lig RFEF Grup 2,Juventud Torremolinos,Sabadell,0,1,1,1,2.95,2.61,1.98,2/X,2.23,1.28,2407940,4357055
+2025-11-01,18:15,İspanya,Primera Lig RFEF Grup 2,Eldense,Algeciras,1,0,3,2,1.66,2.87,3.64,1/1,2.09,1.33,2408247,4357057
+2025-11-01,20:00,İspanya,Primera Lig RFEF Grup 2,Cartagena,Villarreal II,0,0,0,2,1.47,3.14,4.39,X/2,1.81,1.48,2409405,4357049
+2025-11-01,23:00,İspanya,Primera Lig RFEF Grup 2,Europa,Atletico Sanluqueno,1,0,2,1,1.49,3.0,4.44,1/1,1.89,1.43,2410386,4357050
+2025-11-01,17:00,İsviçre,1.Lig Promotion,Breitenrain,Bulle,2,0,2,1,1.98,3.0,2.57,1/1,1.49,1.79,2407722,4326509
+2025-11-01,18:00,İskoçya,1.Lig,Inverness CT,Montrose,0,0,1,0,1.19,4.39,6.45,X/1,1.4,1.95,2407018,4299192
+2025-11-01,18:00,İskoçya,1.Lig,Queen Of The South,Stenhousemuir,1,0,1,1,2.08,2.84,2.55,1/X,1.75,1.53,2407362,4299193
+2025-11-01,18:00,İskoçya,1.Lig,Alloa Athletic,Kelty Hearts,2,0,3,0,1.39,3.56,4.5,1/1,1.54,1.73,2407403,4299189
+2025-11-01,18:00,İskoçya,1.Lig,East Fife,Hamilton,0,0,1,1,2.34,3.11,2.09,X/X,1.53,1.75,2407582,4299191
+2025-11-01,18:00,İskoçya,1.Lig,Cove Rangers,Peterhead,1,1,1,2,2.25,2.92,2.28,X/2,1.61,1.65,2407691,4299190
+2025-11-01,14:00,Vietnam,V-Lig 1,Da Nang,Song Lam Nghe An,0,0,1,1,1.8,2.81,3.17,X/X,2.03,1.36,2406546,4404020
+2025-11-01,15:15,Vietnam,V-Lig 1,Ho Chi Minh,Xi Mang Hai Phong,1,0,1,2,2.01,2.78,2.7,1/2,1.85,1.46,2406789,4404021
+2025-11-01,18:00,İskoçya,2.Lig,Stranraer,Forfar Athletic,1,0,3,1,2.32,2.84,2.26,1/1,1.89,1.43,2407125,4299367
+2025-11-01,18:00,İskoçya,2.Lig,Clyde,Dumbarton,1,1,3,1,1.82,3.27,2.68,X/1,1.41,1.93,2407265,4299364
+2025-11-01,18:00,İskoçya,2.Lig,Stirling Albion,Edinburgh City,0,1,0,1,2.89,3.28,1.74,2/2,1.37,2.02,2407679,4299366
+2025-11-01,18:00,İskoçya,2.Lig,Spartans,East Kilbride,2,0,2,1,2.25,3.17,2.15,1/1,1.4,1.95,2407717,4299368
+2025-11-01,18:00,İskoçya,2.Lig,Elgin City,Annan Athletic,1,0,2,0,1.89,3.12,2.64,1/1,1.59,1.68,2407873,4299365
+2025-11-01,16:00,Danimarka,2.Lig,Skive IK,VSK Arhus,1,0,1,1,1.85,3.01,2.83,1/X,1.69,1.58,2406330,4325262
+2025-11-01,16:00,Danimarka,2.Lig,Brabrand,Hellerup IK,2,0,2,0,2.48,3.02,2.03,1/1,1.55,1.71,2406357,4325260
+2025-11-01,16:00,Danimarka,2.Lig,Roskilde,Thisted,1,1,1,2,1.38,3.65,4.38,X/2,1.46,1.86,2406903,4325261
+2025-11-01,17:00,Danimarka,2.Lig,Vendsyssel FF,Ishoj,1,0,2,1,1.54,3.38,3.55,1/1,1.57,1.69,2407876,4325263
+2025-11-01,15:00,İsveç,1.Lig Güney,Rosengard,Hassleholms IF,0,2,1,2,2.75,3.06,1.87,2/2,1.59,1.68,2406761,4244065
+2025-11-01,15:00,İsveç,1.Lig Güney,Norrby IF,Husqvarna FF,0,1,4,1,1.4,3.74,4.07,2/1,1.37,2.02,2406880,4244069
+2025-11-01,18:00,İsveç,1.Lig Güney,Jönköpings Södra,Ariana,1,0,1,0,1.37,3.49,4.76,1/1,1.61,1.65,2407266,4244067
+2025-11-01,18:00,İsveç,1.Lig Güney,Angelholm,Oskarshamns AIK,0,1,1,2,1.88,3.22,2.6,2/2,1.44,1.88,2407680,4244071
+2025-11-01,18:00,İsveç,1.Lig Kuzey,Karlbergs BK,United Nordic,0,2,1,4,4.76,4.34,1.27,2/2,1.35,2.05,2407430,4243828
+2025-11-01,18:00,İsveç,1.Lig Kuzey,Arlanda,IF Karlstad,1,1,3,5,2.74,3.31,1.79,X/2,1.37,2.02,2407611,4243826
+2025-11-01,20:30,Bosna-Hersek,Premier Lig,Siroki Brijeg,Zrinjski Mostar,1,1,1,2,4.0,2.9,1.58,X/2,1.97,1.39,2407242,4304848
+2025-11-01,14:30,İtalya,Kadınlar Serie A,Parma (K),Napoli (K),0,1,1,1,2.06,2.98,2.47,2/X,1.6,1.67,2409044,4331620
+2025-11-01,17:00,İtalya,Kadınlar Serie A,AC Milan (K),Lazio (K),3,1,4,2,1.85,3.14,2.73,1/1,1.38,2.0,2408240,4331619
+2025-11-01,20:00,İtalya,Kadınlar Serie A,Como (K),Genoa (K),2,0,2,1,1.43,3.59,4.0,1/1,1.43,1.89,2410184,4331617
+2025-11-01,19:00,Fransa,Kadınlar 1.Lig,FC Nantes (K),Dijon (K),1,0,1,2,2.42,3.23,1.99,1/2,1.51,1.77,2407806,4363277
+2025-11-01,19:00,Fransa,Kadınlar 1.Lig,Saint-Etienne (K),Montpellier (K),2,2,4,2,3.52,3.38,1.54,X/1,1.56,1.71,2407917,4363281
+2025-11-01,14:00,Almanya,Kadınlar Bundesliga,Werder Bremen (K),Union Berlin (K),1,0,3,0,1.97,3.16,2.5,1/1,1.44,1.88,2406398,4332500
+2025-11-01,18:00,Almanya,Kadınlar Bundesliga,Wolfsburg (K),Hoffenheim (K),0,0,2,1,1.19,4.61,6.11,X/1,1.37,2.02,2407312,4332506
+2025-11-01,18:30,İspanya,2. Lig RFEF Grup 1,UD Ourense,RC Deportivo Fabril,0,1,2,1,3.36,2.84,1.74,2/1,2.02,1.36,2409009,4361660
+2025-11-01,13:30,İspanya,2. Lig RFEF Grup 2,Beasain,Basconia,0,0,2,0,1.98,2.91,2.65,X/1,1.73,1.54,2409147,4361969
+2025-11-01,20:00,İspanya,2. Lig RFEF Grup 2,Tudelano,SD Logrones,0,0,3,0,2.2,2.7,2.5,X/1,2.02,1.37,2408806,4361970
+2025-11-01,20:00,İspanya,2. Lig RFEF Grup 2,Amorebieta,Alfaro,2,0,3,0,1.47,3.11,4.43,1/1,1.92,1.41,2410263,4361971
+2025-11-01,20:30,İspanya,2. Lig RFEF Grup 5,CD Coria,Real Madrid III,0,1,2,1,1.92,2.74,2.93,2/1,1.95,1.4,2408234,4362881
+2025-11-01,08:00,Güney Kore,K3 Ligi,Gyeongju HNP,Yeoju Sejong,0,0,0,1,1.36,3.52,4.8,X/2,1.61,1.65,2406573,4261618
+2025-11-01,08:00,Güney Kore,K3 Ligi,Yangpyeong,Daejeon Korail,0,1,1,2,2.25,2.66,2.46,2/2,1.95,1.4,2406583,4261620
+2025-11-01,07:15,Avustralya,Championship Grup A,Sydney Olympic,South Melbourne,1,0,1,2,2.97,3.12,1.75,1/2,1.5,1.79,2444010,4386002
+2025-11-01,05:00,Avustralya,Championship Grup C,Canberra FC,Avondale Heights,0,0,1,4,5.37,4.34,1.24,X/2,1.2,2.55,2444020,4386026
+2025-11-01,17:00,Hindistan,AIFF Süper Kupa Grup B,FC Goa,NorthEast United,0,0,1,2,1.55,3.43,3.42,X/2,1.39,1.98,2414119,4405802
+2025-11-01,22:00,Bolivya,Premier Lig,Real Oruro,Gualberto Villarroel SJ,0,0,1,1,1.99,3.06,2.52,X/X,1.47,1.83,2476493,4406790
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Hereford FC,Curzon Ashton,0,3,3,3,1.91,3.2,2.55,2/X,1.35,2.05,2406988,4335639
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,Kidderminster Harriers,0,1,1,1,3.95,3.0,1.56,2/X,1.94,1.4,2407077,4335637
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Marine,AFC Fylde,0,0,0,1,3.38,3.26,1.61,X/2,1.5,1.78,2407172,4335641
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Southport,Kings Lynn Town,0,0,0,0,2.29,2.87,2.27,X/X,1.71,1.55,2407540,4335646
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Merthyr Town,Darlington 1883,2,0,3,1,1.88,3.3,2.54,1/1,1.3,2.2,2407856,4335642
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Peterborough Sports,Chorley,1,1,2,1,2.89,3.12,1.79,X/1,1.49,1.8,2407885,4335643
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Worksop Town,Scarborough Athletic,0,0,1,0,2.23,3.09,2.2,X/1,1.47,1.83,2407903,4335648
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Kuzey,Oxford City,Bedford Town,1,1,1,2,1.98,3.14,2.49,X/2,1.49,1.8,2467579,4335851
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Torquay United,AFC Hornchurch,1,1,1,2,1.92,2.96,2.72,X/2,1.65,1.61,2406935,4335086
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Tonbridge Angels,0,0,1,2,1.27,3.76,5.73,X/2,1.59,1.68,2406979,4335096
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Enfield Town,Eastbourne Borough,1,1,1,2,2.47,3.11,2.0,X/2,1.52,1.76,2407004,4335093
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Chesham United,Chippenham Town,1,0,2,1,1.4,3.44,4.61,1/1,1.61,1.66,2407054,4335090
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Bath City,Horsham,0,1,0,2,2.37,2.84,2.21,2/2,1.85,1.46,2407086,4335088
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Salisbury,Dorking Wanderers,0,0,0,2,3.09,3.03,1.75,X/2,1.59,1.68,2407395,4335085
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Dagenham & Redbridge,Farnborough,0,0,0,0,1.86,2.92,2.88,X/X,1.65,1.61,2407570,4335091
+2025-11-01,18:00,İngiltere,Ulusal Lig N / S Güney,Worthing,Hampton & Richmond,1,0,3,0,1.31,4.0,4.68,1/1,1.26,2.32,2413006,4335107
+2025-11-01,03:30,Bolivya,Profesyonel Lig Kupası Grup A,Blooming,Aurora,2,0,4,1,1.47,3.59,3.77,1/1,1.4,1.95,2406905,4391690
+2025-11-01,15:00,Danimarka,3.Lig,Odder,FA 2000,0,0,1,2,2.21,3.15,2.2,X/2,1.68,1.59,2406707,4326780
+2025-11-01,15:19,Danimarka,3.Lig,Holbaek,Horsholm-Usserod,1,2,4,4,1.57,3.37,3.43,2/X,1.39,1.98,2406429,4326779
+2025-11-01,16:00,Danimarka,3.Lig,Vanlose,Bronshoj BK,0,0,0,0,2.24,3.15,2.16,X/X,1.4,1.95,2406487,4326783
+2025-11-01,16:00,Danimarka,3.Lig,Vejgaard BK,Frem,0,1,1,4,2.55,3.02,1.99,2/2,1.64,1.62,2406729,4326781
+2025-11-01,17:00,Galler,FAW Championship Kuzey,Y Rhyl 1879,Penrhyncoch,2,0,3,1,1.6,3.41,3.25,1/1,1.34,2.09,2406692,4315743
+2025-11-01,17:00,Galler,FAW Championship Güney,Ynyshir Albions,Carmarthen Town,0,1,0,2,4.35,3.85,1.36,2/2,1.4,1.96,2407104,4315504
+2025-11-01,17:00,Galler,FAW Championship Güney,Cambrian & Clydach,Cardiff Draconians,4,2,5,2,1.33,3.89,4.59,1/1,1.37,2.02,2407193,4315500
+2025-11-01,17:00,Galler,FAW Championship Güney,Newport City,Ammanford,0,0,0,0,1.45,3.55,3.96,X/X,1.48,1.81,2407246,4315497
+2025-11-01,17:00,Galler,FAW Championship Güney,Treowen Stars,Llantwit Major,1,1,1,1,3.07,3.25,1.68,X/X,1.46,1.85,2407316,4315502
+2025-11-01,17:00,Galler,FAW Championship Güney,Trethomas Bluebirds,Aberystwyth Town,0,1,2,3,2.29,2.97,2.22,2/2,1.57,1.69,2407528,4315503
+2025-11-01,14:30,Malezya,Süper Lig,Sabah,Selangor FA,1,1,1,2,3.61,3.59,1.49,X/2,1.37,2.01,2406892,4339223
+2025-11-01,15:15,Malezya,Süper Lig,Kuala Lumpur FA,Kelantan United,0,0,2,1,1.11,5.04,8.04,X/1,1.37,2.02,2406730,4339224
+2025-11-01,16:00,Malezya,Süper Lig,PDRM,Kuching FA,0,4,0,5,4.94,3.92,1.3,2/2,1.36,2.03,2406719,4339225
+2025-11-01,21:00,Malta,Premier Lig Açılış,Hibernians FC,Marsaxlokk FC,2,0,2,2,3.06,2.97,1.78,1/X,1.75,1.53,2407148,4316334
+2025-11-01,21:00,Malta,Premier Lig Açılış,Floriana,Sliema Wanderers,1,1,2,2,2.61,2.69,2.13,X/X,2.03,1.36,2407591,4316331
+2025-11-01,21:00,Malta,Premier Lig Açılış,Birkirkara,Hamrun Spartans,0,2,0,2,3.09,2.77,1.85,2/2,2.15,1.32,2492619,4316332
+2025-11-01,02:30,Venezuela,Premier Lig Clausura Quadrangular Grup A,Deportivo La Guaira,Monagas,0,1,2,1,1.46,3.3,4.19,2/1,1.58,1.68,2445445,4403553
+2025-11-01,16:30,Güney Afrika,1.Lig,Leicesterfield,Milford,0,0,1,1,3.22,2.65,1.85,X/X,2.19,1.3,2407228,4352732
+2025-11-01,16:30,Güney Afrika,1.Lig,Midlands Wanderers,Kruger United,0,0,0,1,2.53,2.56,2.28,X/2,2.17,1.3,2407866,4352733
+2025-11-01,18:00,Nijerya,NPFL,Bendel Insurance,Warri Wolves,1,1,1,1,1.5,2.99,4.4,X/X,2.02,1.36,2492630,4352530
+2025-11-01,14:00,Letonya,1.Lig,JFK Ventspils,Marupe,0,0,1,0,1.61,3.37,3.28,X/1,1.5,1.79,2406288,4271290
+2025-11-01,14:00,Letonya,1.Lig,Progress / AFA Olaine,Leevon / PPK,1,0,1,1,4.2,3.95,1.36,1/X,1.18,2.63,2406321,4271291
+2025-11-01,14:00,Letonya,1.Lig,Tukums II,Riga FC II,1,1,2,1,2.09,3.14,2.33,X/1,1.4,1.96,2406505,4271288
+2025-11-01,14:00,Letonya,1.Lig,Augsdaugava,JDFS Alberts,0,0,0,2,11.9,5.9,1.0,X/2,1.26,2.33,2406676,4271287
+2025-11-01,14:00,Letonya,1.Lig,Smiltene,Rezekne / BJSS,1,1,2,2,1.43,4.02,3.59,X/X,1.16,2.72,2406764,4271285
+2025-11-01,14:00,Letonya,1.Lig,Riga Mariners,Rigas FS II,2,1,4,3,1.43,3.8,3.8,1/1,1.22,2.46,2406848,4271286
+2025-11-01,14:00,Letonya,1.Lig,Ogre United,Skanste,1,0,3,0,1.13,4.89,7.02,1/1,1.25,2.34,2406894,4271289
+2025-11-01,15:00,Litvanya,1.Lig,Ekranas,Atmosfera,0,1,0,3,3.39,3.59,1.54,2/2,1.37,2.02,2408532,4312347
+2025-11-01,16:30,Hollanda,Tweede Divisie,Hoek,ACV,1,1,2,1,1.31,3.72,5.12,X/1,1.43,1.9,2285850,4344316
+2025-11-01,15:00,Kenya,Premier Lig,Nairobi United,Sofapaka,0,1,0,3,2.01,2.73,2.77,2/2,2.16,1.31,2406871,4380053
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Stockton Town,Ilkeston Town,0,2,0,4,1.65,3.2,3.24,2/2,1.54,1.74,2407047,4337103
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Bamber Bridge,United of Manchester,0,0,0,2,2.36,2.98,2.16,X/2,1.66,1.61,2407143,4337096
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Rushall Olympic,Prescot Cables,0,2,0,2,2.1,2.99,2.4,2/2,1.71,1.55,2407421,4337101
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Hebburn Town,Warrington Town,2,0,8,0,1.94,2.99,2.65,1/1,1.58,1.68,2407478,4337098
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Guiseley,Hednesford Town,0,4,1,5,2.18,2.99,2.31,2/2,1.72,1.55,2407577,4337097
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Hyde United,Morpeth Town,1,0,2,0,1.7,3.41,2.9,1/1,1.38,2.0,2407635,4337099
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Ashton United,Cleethorpes Town,0,2,0,4,2.09,2.98,2.43,2/2,1.67,1.6,2407741,4337095
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Stocksbridge Park,Workington,0,0,0,1,1.59,3.32,3.38,X/2,1.57,1.7,2407860,4337102
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Rylands,Leek Town,2,0,2,0,1.59,3.35,3.34,1/1,1.44,1.88,2407875,4337104
+2025-11-01,18:00,İngiltere,Non League Premier Kuzey,Lancaster City,Whitby Town,0,0,0,0,1.72,3.32,2.92,X/X,1.51,1.77,2407890,4337100
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Poole Town,Gosport Borough,0,0,0,1,1.94,3.21,2.5,X/2,1.43,1.89,2406949,4336169
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Wimborne Town,Chertsey Town,0,1,4,1,1.99,3.2,2.43,2/1,1.49,1.79,2406966,4336174
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Uxbridge,Gloucester City,1,2,4,3,2.73,3.39,1.77,2/1,1.38,1.99,2407088,4336171
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Bracknell Town,Dorchester Town,0,1,2,2,2.16,3.26,2.18,2/X,1.39,1.98,2407150,4336166
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Sholing,Hungerford Town,2,1,5,3,1.61,3.46,3.17,1/1,1.52,1.76,2407292,4336170
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Hanwell Town,Taunton Town,0,3,0,4,1.79,3.28,2.76,2/2,1.45,1.87,2407427,4336167
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Weymouth,Yate Town,1,0,2,2,1.75,3.33,2.8,1/X,1.4,1.94,2407500,4336173
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Berkhamsted,Havant & Waterlooville,1,0,2,1,2.28,3.21,2.1,1/1,1.4,1.94,2407629,4336165
+2025-11-01,18:00,İngiltere,Non League Premier Güney,Plymouth Parkway,Evesham United,1,0,1,0,1.92,3.29,2.5,1/1,1.41,1.93,2407631,4336168
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,AFC Sudbury,Worcester City,0,2,0,6,2.8,3.14,1.81,2/2,1.59,1.68,2407109,4336626
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Bury Town,Banbury United,1,1,2,1,2.44,3.05,2.04,X/1,1.61,1.66,2407121,4336631
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Stratford Town,Real Bedford,0,2,2,3,2.26,3.19,2.13,2/2,1.51,1.77,2407191,4336636
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Kettering Town,St Ives Town,0,0,0,0,1.54,3.47,3.49,X/X,1.5,1.79,2407254,4336633
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Royston Town,Harborough Town,0,1,0,2,3.9,3.8,1.41,2/2,1.48,1.81,2407358,4336634
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Bishops Stortford,Quorn,2,1,3,4,2.02,3.44,2.27,1/2,1.38,2.0,2407364,4336629
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Barwell,Redditch United,0,1,0,1,2.52,2.97,2.02,2/2,1.6,1.68,2407552,4336628
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Stourbridge,Stamford,0,1,1,3,1.66,3.31,3.13,2/2,1.55,1.71,2407588,4336635
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Alvechurch,Spalding United,0,0,0,2,2.5,3.0,2.02,X/2,1.7,1.57,2407756,4336627
+2025-11-01,18:00,İngiltere,Non League Premier Güney Merkez,Bromsgrove Sporting,Leiston,1,0,2,1,2.51,3.26,1.92,1/1,1.37,2.01,2407765,4336630
+2025-11-01,18:02,İngiltere,Non League Premier Güney Merkez,Halesowen Town,Needham Market,0,0,2,0,2.11,3.21,2.27,X/1,1.54,1.74,2407720,4336632
+2025-11-01,13:00,İtalya,Primavera Şampiyonası 1,Napoli U20,Juventus U20,1,0,2,0,2.57,3.12,1.93,1/1,1.45,1.87,2406501,4342901
+2025-11-01,15:00,İtalya,Primavera Şampiyonası 1,Atalanta U20,Sassuolo U20,2,1,3,2,1.75,3.06,3.05,1/1,1.6,1.67,2406311,4342893
+2025-11-01,15:00,İtalya,Primavera Şampiyonası 1,Inter U20,Frosinone U20,1,0,4,0,1.2,4.17,6.31,1/1,1.4,1.95,2406864,4342897
+2025-11-01,18:00,Portekiz,3.Lig Grup A,Varzim,AD Marco 09,0,1,2,1,1.54,3.06,4.03,2/1,1.91,1.42,2410548,4338694
+2025-11-01,18:30,Portekiz,3.Lig Grup A,Sporting Braga II,Fafe,0,0,1,0,2.62,2.77,2.07,X/1,1.91,1.42,2408552,4338693
+2025-11-01,18:00,Portekiz,3.Lig Grup B,Lusitano Evora 1911,Dezembro,1,0,2,0,1.4,3.32,4.69,1/1,1.69,1.57,2408176,4338782
+2025-11-01,18:00,Portekiz,3.Lig Grup B,Academica,Caldas,0,0,0,0,1.68,3.0,3.32,X/X,1.68,1.58,2408639,4338784
+2025-11-01,03:00,Ekvador,Pro Lig Copa Sudamericana Play Off,Delfin,Deportivo Cuenca,0,0,2,0,3.28,2.88,1.75,X/1,1.84,1.47,2467581,4393897
+2025-11-01,22:00,Ekvador,Pro Lig Küme Düşme Grubu,Tecnico Universitario,Mushuc Runa,0,0,0,0,2.12,2.74,2.57,X/X,2.03,1.36,2464230,4393880
+2025-11-01,15:00,Hırvatistan,2.HNL,Hrvace,Orijent 1919,0,0,0,0,3.03,3.05,1.76,X/X,1.68,1.58,2406305,4342357
+2025-11-01,16:00,Hırvatistan,2.HNL,Bijelo Brdo,Radnik Sesvete,1,0,2,0,1.91,2.64,3.08,1/1,2.18,1.3,2406498,4342355
+2025-11-01,17:00,Cezayir,2.Lig Doğu,CR Beni Thour,AS Khroub,3,0,3,2,1.45,3.37,4.21,1/1,1.9,1.43,2482790,4406590
+2025-11-01,17:00,Cezayir,2.Lig Doğu,MO Constantine,Teleghma,1,0,1,0,1.66,2.89,3.6,1/1,2.07,1.34,2482798,4406592
+2025-11-01,16:00,Uganda,Premier Lig,Mbarara City,NEC,0,0,0,1,5.61,3.2,1.36,X/2,2.12,1.33,2407673,4387862
+2025-11-01,15:00,Macaristan,NB III Kuzeydoğu,Disgyor II,Tarpa,0,1,2,1,2.74,3.11,1.86,2/1,1.5,1.79,2409806,4323465
+2025-11-01,14:00,Almanya,U19 Bundesliga Grup A,Hamburger SV U19,St. Pauli U19,2,0,2,0,1.0,5.7,10.25,1/1,1.13,2.88,2406483,4329346

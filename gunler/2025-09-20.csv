@@ -1,0 +1,548 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2025-09-20,17:00,Türkiye,Süper Lig,Gençlerbirliği,Eyüpspor,1,0,1,0,2.04,2.98,2.71,1/1,1.78,1.57,2304127,4308372
+2025-09-20,20:00,Türkiye,Süper Lig,Trabzonspor,Gaziantep FK,0,1,1,1,1.51,3.42,4.1,2/X,1.56,1.8,2303528,4308367
+2025-09-20,20:00,Türkiye,Süper Lig,Antalyaspor,Kayserispor,0,0,1,1,2.03,2.93,2.77,X/X,1.64,1.71,2303866,4308366
+2025-09-20,16:00,Türkiye,TFF 1. Lig,Van Spor FK,Sivasspor,0,0,0,0,2.16,2.92,2.57,X/X,1.77,1.58,2303750,4308863
+2025-09-20,16:00,Türkiye,TFF 1. Lig,Keçiörengücü,Bodrum FK,1,0,2,1,3.33,3.23,1.71,1/1,1.68,1.67,2303836,4308862
+2025-09-20,19:00,Türkiye,TFF 1. Lig,Manisa FK,Esenler Erokspor,2,1,3,4,2.69,3.11,1.99,1/2,1.57,1.79,2303645,4308855
+2025-09-20,14:30,İngiltere,Premier Lig,Liverpool,Everton,2,0,2,1,1.33,3.92,5.26,1/1,1.41,2.05,2300533,4295442
+2025-09-20,17:00,İngiltere,Premier Lig,Brighton & Hove Albion,Tottenham,2,1,2,2,1.9,3.18,2.82,1/X,1.47,1.95,2300140,4295439
+2025-09-20,17:00,İngiltere,Premier Lig,Wolverhampton,Leeds United,1,3,1,3,2.6,2.71,2.26,2/2,2.04,1.42,2300353,4295446
+2025-09-20,17:00,İngiltere,Premier Lig,Burnley,Nottingham Forest,1,1,1,1,3.03,2.92,1.91,X/X,1.84,1.53,2300980,4295440
+2025-09-20,17:00,İngiltere,Premier Lig,West Ham United,Crystal Palace,0,1,1,2,2.67,3.01,2.04,2/2,1.58,1.77,2301076,4295445
+2025-09-20,19:30,İngiltere,Premier Lig,Manchester United,Chelsea,2,0,2,1,2.31,3.25,2.21,1/1,1.4,2.08,2300882,4295443
+2025-09-20,22:00,İngiltere,Premier Lig,Fulham,Brentford,2,1,3,1,1.87,2.91,3.16,1/1,1.8,1.56,2300543,4295441
+2025-09-20,15:00,İspanya,LaLiga,Girona,Levante,0,1,0,4,1.63,3.32,3.56,2/2,1.49,1.91,2303850,4305218
+2025-09-20,17:15,İspanya,LaLiga,Real Madrid,Espanyol,1,0,2,0,1.05,6.34,11.35,1/1,1.23,2.63,2303655,4305222
+2025-09-20,19:30,İspanya,LaLiga,Deportivo Alaves,Sevilla,1,1,1,2,2.13,2.59,2.93,X/2,2.32,1.31,2303474,4305214
+2025-09-20,19:30,İspanya,LaLiga,Villarreal,Osasuna,0,1,2,1,1.47,3.34,4.6,2/1,1.77,1.58,2303532,4305223
+2025-09-20,22:00,İspanya,LaLiga,Valencia,Athletic Bilbao,0,0,2,0,3.05,2.75,1.98,X/1,2.02,1.43,2303759,4305219
+2025-09-20,16:00,İtalya,Serie A,Bologna,Genoa,0,0,2,1,1.78,2.64,3.91,X/1,2.37,1.3,2303105,4291456
+2025-09-20,19:00,İtalya,Serie A,Hellas Verona,Juventus,1,1,1,1,5.59,3.65,1.35,X/X,1.74,1.61,2303369,4291465
+2025-09-20,21:45,İtalya,Serie A,Udinese,Milan,0,1,0,3,4.45,3.51,1.46,2/2,1.55,1.83,2303317,4291464
+2025-09-20,18:00,Fransa,Ligue 1,Nantes,Rennes,0,2,2,2,3.31,3.04,1.77,2/X,1.77,1.58,2303466,4303072
+2025-09-20,20:00,Fransa,Ligue 1,Brest,Nice,2,1,4,1,2.65,3.15,1.99,1/1,1.47,1.94,2304033,4303074
+2025-09-20,22:05,Fransa,Ligue 1,Lens,Lille,2,0,3,0,1.97,3.07,2.76,1/1,1.58,1.77,2303885,4303071
+2025-09-20,16:30,Almanya,Bundesliga,Hoffenheim,Bayern Münih,0,1,1,4,6.06,4.94,1.21,2/2,1.18,2.87,2300139,4306290
+2025-09-20,16:30,Almanya,Bundesliga,Hamburg,Heidenheim,1,0,2,1,1.56,3.48,3.73,1/1,1.44,2.0,2300189,4306291
+2025-09-20,16:30,Almanya,Bundesliga,Werder Bremen,Freiburg,0,1,0,3,2.13,3.17,2.44,2/2,1.45,1.97,2300447,4306287
+2025-09-20,16:30,Almanya,Bundesliga,Augsburg,Mainz 05,0,2,1,4,2.3,3.08,2.3,2/2,1.51,1.88,2300901,4306289
+2025-09-20,19:30,Almanya,Bundesliga,RB Leipzig,Köln,3,1,3,1,1.66,3.58,3.18,1/1,1.24,2.58,2300527,4306286
+2025-09-20,17:30,Hollanda,Eredivisie,Volendam,Excelsior,1,1,1,2,1.97,3.33,2.59,X/2,1.36,2.18,2301198,4295827
+2025-09-20,19:45,Hollanda,Eredivisie,Groningen,Telstar,1,0,2,0,1.38,3.65,4.99,1/1,1.57,1.79,2300266,4295828
+2025-09-20,21:00,Hollanda,Eredivisie,Fortuna Sittard,Utrecht,1,0,1,0,2.89,3.07,1.91,1/1,1.6,1.76,2301062,4295829
+2025-09-20,22:00,Hollanda,Eredivisie,NAC Breda,Heracles,0,1,2,1,1.64,3.28,3.54,2/1,1.56,1.81,2299894,4295830
+2025-09-20,17:30,Portekiz,Premier Lig,Santa Clara,Alverca,1,1,2,1,1.55,2.94,4.77,X/1,2.21,1.35,2300204,4309279
+2025-09-20,17:30,Portekiz,Premier Lig,Nacional,Arouca,0,0,1,2,2.52,2.84,2.24,X/2,1.84,1.53,2300987,4309280
+2025-09-20,20:00,Portekiz,Premier Lig,AVS,Benfica,0,1,0,3,11.8,6.06,1.06,2/2,1.36,2.19,2299966,4309275
+2025-09-20,22:30,Portekiz,Premier Lig,Vitoria Guimaraes,Sporting Braga,1,1,1,1,3.61,3.05,1.7,X/X,1.77,1.58,2300549,4309283
+2025-09-20,18:40,Suudi Arabistan,Pro Lig,Al Najma,Al Ittihad-Jeddah,0,0,0,1,4.88,4.49,1.24,X/2,1.17,2.71,2305792,4354166
+2025-09-20,18:40,Suudi Arabistan,Pro Lig,Al Hazm,Al Fateh,0,0,0,0,2.35,3.17,2.04,X/X,1.36,2.03,2305876,4354165
+2025-09-20,21:00,Suudi Arabistan,Pro Lig,Al Nassr,Al Riyadh,3,0,5,1,1.0,8.4,16.45,1/1,1.07,3.38,2305837,4354167
+2025-09-20,17:00,Belçika,Pro Lig,OH Leuven,La Louvière,1,2,1,2,1.85,2.86,3.27,2/2,1.92,1.48,2297909,4299665
+2025-09-20,19:15,Belçika,Pro Lig,Sporting Charleroi,SV Zulte Waregem,1,0,1,2,1.61,3.3,3.68,1/2,1.51,1.87,2297941,4299668
+2025-09-20,21:45,Belçika,Pro Lig,Anderlecht,Royal Antwerp,0,0,0,0,1.48,3.47,4.33,X/X,1.52,1.85,2298122,4299662
+2025-09-20,14:30,İngiltere,Championship,Leicester City,Coventry,0,0,0,0,2.17,3.14,2.4,X/X,1.47,1.94,2299781,4301859
+2025-09-20,14:30,İngiltere,Championship,Birmingham,Swansea City,0,0,1,0,1.75,2.89,3.59,X/1,2.12,1.38,2300305,4301854
+2025-09-20,14:30,İngiltere,Championship,Queens Park Rangers,Stoke City,0,0,1,0,2.56,2.91,2.17,X/1,1.75,1.61,2300617,4301864
+2025-09-20,17:00,İngiltere,Championship,Norwich City,Wrexham,1,0,2,3,1.78,3.19,3.11,1/2,1.56,1.81,2300551,4301862
+2025-09-20,17:00,İngiltere,Championship,Portsmouth,Sheffield Wednesday,0,1,0,2,1.48,3.35,4.5,2/2,1.76,1.6,2300572,4301863
+2025-09-20,17:00,İngiltere,Championship,Derby County,Preston North End,0,1,0,1,2.08,2.76,2.84,2/2,2.26,1.33,2300851,4301857
+2025-09-20,17:00,İngiltere,Championship,Sheffield United,Charlton Athletic,0,0,0,1,1.59,3.25,3.87,X/2,1.77,1.59,2301037,4301865
+2025-09-20,17:00,İngiltere,Championship,Hull City,Southampton,1,0,3,1,2.55,3.22,2.03,1/1,1.49,1.91,2301180,4301858
+2025-09-20,17:15,İspanya,2.Lig,Cultural Leonesa,CD Castellon,0,2,1,3,2.87,3.29,1.84,2/2,1.54,1.84,2303767,4305615
+2025-09-20,19:30,İspanya,2.Lig,FC Andorra,Mirandes,1,1,1,1,1.57,3.18,4.04,X/X,1.79,1.57,2303392,4305613
+2025-09-20,19:30,İspanya,2.Lig,Leganes,Las Palmas,0,0,0,1,2.14,2.67,2.83,X/2,2.11,1.38,2303673,4305611
+2025-09-20,22:00,İspanya,2.Lig,Almeria,Sporting Gijon,0,1,2,1,1.65,3.26,3.51,2/1,1.61,1.74,2304077,4305612
+2025-09-20,16:00,İtalya,Serie B,Reggiana,Catanzaro,1,1,2,2,2.04,2.8,2.88,X/X,1.89,1.51,2300121,4331256
+2025-09-20,16:00,İtalya,Serie B,Venezia,Cesena,0,0,1,2,1.73,2.92,3.61,X/2,1.96,1.46,2300498,4331258
+2025-09-20,16:00,İtalya,Serie B,Spezia,Juve Stabia,0,2,1,3,1.86,2.76,3.39,2/2,2.25,1.33,2300872,4331257
+2025-09-20,18:15,İtalya,Serie B,Monza,Sampdoria,0,0,1,0,1.67,2.86,4.03,X/1,2.17,1.37,2300436,4331252
+2025-09-20,20:30,İtalya,Serie B,Mantova,Modena,1,2,1,3,3.18,2.93,1.85,2/2,1.85,1.52,2300246,4331251
+2025-09-20,15:00,Fransa,Ligue 2,Troyes,Guingamp,3,1,5,2,1.62,3.33,3.59,1/1,1.53,1.84,2299929,4303387
+2025-09-20,15:00,Fransa,Ligue 2,Montpellier,Bastia,2,0,2,0,1.8,2.85,3.45,1/1,2.11,1.39,2300704,4303388
+2025-09-20,21:00,Fransa,Ligue 2,Saint-Etienne,Reims,2,1,3,2,1.77,3.2,3.17,1/1,1.57,1.78,2301220,4303386
+2025-09-20,14:00,Almanya,2. Bundesliga,Hertha Berlin,Paderborn,0,1,0,2,2.26,3.21,2.27,2/2,1.49,1.91,2300153,4306612
+2025-09-20,14:00,Almanya,2. Bundesliga,Braunschweig,Elversberg,1,2,1,4,3.05,3.22,1.8,2/2,1.51,1.89,2300798,4306613
+2025-09-20,14:00,Almanya,2. Bundesliga,Magdeburg,Schalke 04,0,1,0,2,2.11,3.11,2.51,2/2,1.41,2.05,2301088,4306608
+2025-09-20,21:30,Almanya,2. Bundesliga,Nürnberg,Bochum,0,0,2,1,1.91,3.25,2.77,X/1,1.46,1.96,2300881,4306611
+2025-09-20,21:00,Hollanda,Eerste Divisie,Vitesse,Helmond Sport,1,1,3,1,4.57,3.95,1.32,X/1,1.33,2.08,2359724,4376643
+2025-09-20,17:00,İskoçya,Premiership,Dundee FC,Livingston,1,0,3,2,2.64,2.94,2.1,1/1,1.9,1.5,2323925,4298311
+2025-09-20,18:00,Avusturya,Bundesliga,Austria Wien,Ried,0,2,3,2,1.91,3.01,2.96,2/1,1.72,1.63,2300247,4306907
+2025-09-20,18:00,Avusturya,Bundesliga,Salzburg,Sturm Graz,0,1,0,2,1.68,3.51,3.16,2/2,1.32,2.29,2300836,4306904
+2025-09-20,18:00,Avusturya,Bundesliga,Hartberg,Wolfsberger AC,1,2,2,2,3.52,3.09,1.71,2/X,1.88,1.51,2300837,4306906
+2025-09-20,19:00,Danimarka,Süperlig,Midtjylland,Viborg,0,0,2,0,1.53,3.71,3.67,X/1,1.31,2.32,2300867,4291344
+2025-09-20,18:00,Yunanistan,Süper Lig,Panserraikos,Atromitos,0,1,1,1,2.84,2.54,2.06,2/X,1.91,1.42,2301261,4312382
+2025-09-20,18:00,Yunanistan,Süper Lig,Kifisia,Aris Saloniki,0,0,0,1,3.7,2.88,1.64,X/2,1.99,1.37,2301270,4312379
+2025-09-20,20:00,Yunanistan,Süper Lig,Volos NFC,Asteras Tripolis,1,0,2,1,1.8,2.76,3.21,1/1,1.98,1.37,2300577,4312378
+2025-09-20,20:30,Yunanistan,Süper Lig,PAOK,Panaitolikos,0,0,0,0,1.0,6.19,17.4,X/X,1.49,1.79,2299851,4312383
+2025-09-20,16:00,İsveç,Allsvenskan,Malmö FF,Djurgarden,0,0,0,1,1.57,3.37,3.8,X/2,1.68,1.66,2299935,4242943
+2025-09-20,16:00,İsveç,Allsvenskan,GAIS,Elfsborg,1,0,2,0,1.86,3.11,2.98,1/1,1.63,1.72,2301294,4242941
+2025-09-20,18:30,İsveç,Allsvenskan,Mjallby,Östers,1,0,1,1,1.32,3.85,5.51,1/X,1.57,1.79,2299843,4242944
+2025-09-20,13:15,Polonya,Ekstraklasa,Radomiak Radom,Piast Gliwice,0,0,1,0,2.13,2.84,2.45,X/1,1.82,1.47,2300784,4290572
+2025-09-20,15:45,Polonya,Ekstraklasa,Arka Gdynia,Korona Kielce,0,0,0,0,2.51,2.91,2.06,X/X,1.65,1.6,2300885,4290568
+2025-09-20,18:30,Polonya,Ekstraklasa,Nieciecza,Lech Poznan,0,1,0,2,2.88,3.19,1.76,2/2,1.37,1.99,2299972,4290569
+2025-09-20,21:15,Polonya,Ekstraklasa,Rakow Czestochowa,Legia Varşova,1,1,1,1,2.03,2.93,2.53,X/X,1.71,1.55,2300878,4290575
+2025-09-20,14:30,Rusya,Premier Lig,Pari Nizhny Novgorod,FC Akhmat Grozny,0,1,1,2,3.28,2.98,1.8,2/2,1.9,1.5,2300034,4314452
+2025-09-20,16:45,Rusya,Premier Lig,Akron,Rubin Kazan,1,0,2,2,2.58,3.07,2.08,1/X,1.57,1.78,2299885,4314455
+2025-09-20,19:30,Rusya,Premier Lig,Makhachkala,Lokomotiv Moscow,0,0,1,1,2.94,2.84,1.98,X/X,1.98,1.44,2300456,4314454
+2025-09-20,17:00,İskoçya,Lig Kupası Çeyrek Final,Aberdeen,Motherwell,0,0,0,1,1.57,3.27,3.45,X/2,1.45,1.84,2316493,4360926
+2025-09-20,19:45,İskoçya,Lig Kupası Çeyrek Final,Rangers,Hibernian,2,0,2,0,1.37,3.84,4.12,1/1,1.27,2.24,2315692,4360927
+2025-09-20,16:00,Çek Cumhuriyeti,Czech Liga,FC Fastav Zlin,Hradec Kralove,1,2,1,2,2.8,2.7,1.99,2/2,1.91,1.41,2300418,4297285
+2025-09-20,16:00,Çek Cumhuriyeti,Czech Liga,Sigma Olomouc,Teplice,0,0,0,0,1.36,3.49,4.87,X/X,1.64,1.62,2300580,4297289
+2025-09-20,16:00,Çek Cumhuriyeti,Czech Liga,Karvina,Jablonec,0,1,1,2,2.17,2.98,2.31,2/2,1.47,1.83,2300632,4297290
+2025-09-20,16:00,Çek Cumhuriyeti,Czech Liga,FK Pardubice,Slovacko,0,1,1,1,2.0,2.87,2.62,2/X,1.7,1.56,2301200,4297291
+2025-09-20,19:00,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Viktoria Plzen,0,0,2,1,1.75,2.97,3.11,X/1,1.61,1.64,2300979,4297284
+2025-09-20,15:00,Norveç,Eliteserien,Fredrikstad,Bryne,1,0,1,1,1.54,3.25,4.2,1/X,1.77,1.59,2304102,4240673
+2025-09-20,17:00,Norveç,Eliteserien,Sandefjord,Brann,0,1,0,3,3.02,3.49,1.73,2/2,1.33,2.26,2303562,4240676
+2025-09-20,19:00,Norveç,Eliteserien,Valerenga,KFUM Oslo,0,0,1,1,2.18,3.12,2.41,X/X,1.64,1.71,2303844,4240680
+2025-09-20,18:00,Ukrayna,Premier Lig,Polessya,Kudrivka,0,0,2,0,1.33,3.49,5.18,X/1,1.77,1.51,2300915,4306057
+2025-09-20,18:45,Romanya,1.Lig,FC Arges,Universitatea Cluj,0,0,1,0,2.72,2.47,2.18,X/1,2.37,1.24,2301075,4307421
+2025-09-20,21:00,Romanya,1.Lig,Otelul Galati,Universitatea Craiova,1,0,1,0,2.88,2.83,1.89,1/1,1.79,1.49,2300025,4307427
+2025-09-20,16:00,Sırbistan,Süper Lig,Radnicki 1923 Kragujevac,Spartak Subotica,1,0,2,0,1.31,3.87,4.89,1/1,1.36,2.02,2300380,4294474
+2025-09-20,18:30,Sırbistan,Süper Lig,Novi Pazar,Vojvodina,1,0,1,0,2.52,2.9,2.04,1/1,1.64,1.61,2299859,4294471
+2025-09-20,20:00,Sırbistan,Süper Lig,FK Partizan,Kızılyıldız,0,1,1,2,3.45,3.59,1.51,2/2,1.37,2.02,2299903,4294473
+2025-09-20,20:30,Sırbistan,Süper Lig,Zeleznicar Pancevo,OFK Beograd,1,1,1,3,1.81,3.05,2.86,X/2,1.49,1.79,2301130,4294472
+2025-09-20,16:00,Türkiye,3.Lig 1.Grup,Büyükçekmece Gücü FK,Bulvarspor,2,0,4,0,1.73,3.14,2.99,1/1,1.51,1.75,2303800,4310989
+2025-09-20,10:30,Güney Kore,K Lig 1,Jeonbuk Motors,Gimcheon Sangmu,0,2,1,2,1.78,3.24,3.07,2/2,1.4,2.07,2299791,4251211
+2025-09-20,13:00,Güney Kore,K Lig 1,Daejeon Citizen,Daegu,2,0,3,2,1.52,3.58,3.87,1/1,1.42,2.04,2300442,4251212
+2025-09-20,14:00,Çin Halk Cumhuriyeti,Süper Lig,Changchun YaTai,Zhejiang G. FC,1,1,3,3,3.78,3.46,1.48,X/X,1.41,1.92,2301230,4250431
+2025-09-20,14:35,Çin Halk Cumhuriyeti,Süper Lig,Meizhou Hakka,Qingdao West Coast,1,1,1,2,2.25,3.05,2.18,X/2,1.45,1.85,2300861,4250432
+2025-09-20,15:00,Çin Halk Cumhuriyeti,Süper Lig,Qingdao Jonoon,Shandong Taishan,0,2,2,2,2.44,3.25,1.95,2/X,1.31,2.16,2301116,4250434
+2025-09-20,11:00,Japonya,J1 Lig,Nagoya Grampus,Shonan Bellmare,3,0,3,1,1.57,3.32,3.86,1/1,1.69,1.65,2300518,4227180
+2025-09-20,12:00,Japonya,J1 Lig,Tokyo Verdy,Fagiano Okayama,2,2,4,2,2.01,2.51,3.32,X/1,2.83,1.19,2299774,4227176
+2025-09-20,12:00,Japonya,J1 Lig,Yokohama FC,Albirex Niigata,0,0,1,0,2.02,2.78,2.93,X/1,1.94,1.47,2300291,4227179
+2025-09-20,12:30,Japonya,J1 Lig,Cerezo Osaka,Kashiwa Reysol,1,1,1,1,2.32,3.24,2.19,X/X,1.45,1.97,2300681,4227182
+2025-09-20,13:00,Japonya,J1 Lig,Kawasaki Frontale,FC Tokyo,0,1,0,1,1.57,3.58,3.57,2/2,1.38,2.11,2299932,4227177
+2025-09-20,13:00,Japonya,J1 Lig,Urawa Red Diamonds,Kashima Antlers,0,1,0,1,2.22,3.08,2.38,2/2,1.61,1.74,2300333,4227175
+2025-09-20,13:00,Japonya,J1 Lig,Yokohama F. Marinos,Avispa Fukuoka,2,0,2,0,2.3,2.81,2.47,1/1,1.97,1.45,2300793,4227178
+2025-09-20,13:00,Japonya,J1 Lig,Kyoto Sanga,Shimizu S-Pulse,0,0,0,1,1.95,3.05,2.84,X/2,1.73,1.62,2300958,4227181
+2025-09-20,19:00,ABD,MLS,New York City FC,Charlotte,1,0,2,0,1.53,3.55,3.84,1/1,1.41,2.06,2300752,4239870
+2025-09-20,21:30,ABD,MLS,Philadelphia Union,New England Revolution,0,0,1,0,1.35,4.08,4.81,X/1,1.34,2.23,2300171,4239871
+2025-09-20,23:30,ABD,MLS,Atlanta United,San Diego,0,1,1,1,2.24,3.38,2.2,2/X,1.31,2.29,2300088,4239872
+2025-09-20,22:00,Brezilya,Serie A,Vitoria,Fluminense,0,1,0,1,2.33,2.64,2.59,2/2,2.23,1.34,2304119,4270053
+2025-09-20,01:00,Arjantin,Premier Lig 2. Aşama,Huracan,Racing Club,0,1,0,2,1.76,2.7,3.9,2/2,2.7,1.21,2303024,4288522
+2025-09-20,01:15,Arjantin,Premier Lig 2. Aşama,San Martin San Juan,Velez Sarsfield,0,1,1,2,2.14,2.44,3.14,2/2,3.01,1.16,2303299,4288526
+2025-09-20,03:15,Arjantin,Premier Lig 2. Aşama,Lanus,Platense,2,0,2,1,2.39,2.41,2.76,1/1,2.99,1.17,2303332,4288527
+2025-09-20,20:30,Arjantin,Premier Lig 2. Aşama,Barracas Central,CA Sarmiento,0,1,0,1,1.91,2.56,3.58,2/2,2.78,1.19,2303022,4288530
+2025-09-20,22:45,Arjantin,Premier Lig 2. Aşama,Union Santa Fe,Independiente Rivadavia,1,1,2,2,1.66,3.01,3.84,X/X,1.95,1.46,2303354,4288521
+2025-09-20,13:00,Portekiz,Kupa 2.Tur,CF Os Belenenses,Maritimo,1,0,2,0,3.2,2.99,1.71,1/1,1.79,1.49,2349105,4360859
+2025-09-20,16:00,Portekiz,Kupa 2.Tur,Sintrense,Vizela,0,0,2,1,7.57,4.0,1.18,X/1,1.43,1.9,2300797,4355690
+2025-09-20,17:00,Portekiz,Kupa 2.Tur,Sanjoanense,Felgueiras 1932,0,3,0,4,3.67,3.11,1.57,2/2,1.72,1.54,2300485,4355698
+2025-09-20,17:00,Portekiz,Kupa 2.Tur,FC Castrense,Lusitania FC Lourosa,0,1,0,5,17.4,10.95,1.0,2/2,1.22,2.44,2349101,4360864
+2025-09-20,17:00,Portekiz,Kupa 2.Tur,Ovarense,Sporting Covilha,0,1,2,2,3.74,3.15,1.55,2/X,1.67,1.58,2349135,4360877
+2025-09-20,18:00,Portekiz,Kupa 2.Tur,Vitoria De Sernache,Portimonense,1,1,1,2,4.96,3.81,1.31,X/2,1.55,1.71,2300687,4355695
+2025-09-20,18:00,Portekiz,Kupa 2.Tur,Vidago,Farense,0,0,0,2,17.4,7.26,1.0,X/2,1.35,2.05,2300711,4355697
+2025-09-20,18:30,Portekiz,Kupa 2.Tur,Caldas,Fatima,1,0,3,0,1.45,3.07,4.67,1/1,1.71,1.55,2359718,4381846
+2025-09-20,22:00,Portekiz,Kupa 2.Tur,Paredes,Chaves,0,0,0,2,3.95,2.91,1.57,X/2,1.97,1.38,2301185,4355696
+2025-09-20,04:00,Meksika,Liga MX Apertura,Cruz Azul,FC Juarez,3,2,3,2,1.31,3.78,5.08,1/1,1.48,1.81,2300412,4291019
+2025-09-20,04:00,Meksika,Liga MX Apertura,Necaxa,Puebla,1,0,1,0,1.52,3.22,3.8,1/1,1.54,1.72,2301186,4291018
+2025-09-20,06:00,Meksika,Liga MX Apertura,Mazatlan,Atlas,0,0,1,1,1.97,3.01,2.58,X/X,1.5,1.78,2301161,4291021
+2025-09-20,06:05,Meksika,Liga MX Apertura,Tijuana,Leon,3,0,5,0,1.64,3.37,3.1,1/1,1.31,2.12,2299919,4291020
+2025-09-20,16:00,Azerbaycan,Premier Lig,Qabala,Kapaz,0,0,3,0,1.64,3.03,3.49,X/1,1.89,1.43,2328624,4375276
+2025-09-20,18:30,Azerbaycan,Premier Lig,Sabah,Turan Tovuz,0,0,2,0,2.11,2.77,2.54,X/1,1.96,1.39,2328623,4375271
+2025-09-20,14:30,İngiltere,1.Lig,Blackpool,Barnsley,0,0,1,0,1.96,3.34,2.38,X/1,1.31,2.13,2299865,4303776
+2025-09-20,14:30,İngiltere,1.Lig,Lincoln City,Luton Town,1,0,3,1,2.94,2.88,1.84,1/1,1.68,1.57,2300550,4303781
+2025-09-20,14:30,İngiltere,1.Lig,Bolton Wanderers,Wigan Athletic,3,0,4,1,1.63,3.12,3.39,1/1,1.58,1.67,2300593,4303777
+2025-09-20,17:00,İngiltere,1.Lig,Wycombe Wanderers,Northampton Town,1,0,2,0,1.63,2.93,3.65,1/1,1.86,1.44,2299796,4303787
+2025-09-20,17:00,İngiltere,1.Lig,Port Vale,Mansfield Town,0,0,2,1,1.84,2.88,2.94,X/1,1.82,1.47,2299963,4303783
+2025-09-20,17:00,İngiltere,1.Lig,Stevenage,Exeter City,1,1,2,1,1.49,3.05,4.33,X/1,1.93,1.4,2300114,4303786
+2025-09-20,17:00,İngiltere,1.Lig,Cardiff City,Bradford City,0,2,1,3,1.54,3.26,3.66,2/2,1.51,1.77,2300307,4303778
+2025-09-20,17:00,İngiltere,1.Lig,Plymouth Argyle,Peterborough United,0,1,0,1,1.77,3.11,2.93,2/2,1.47,1.81,2300475,4303782
+2025-09-20,17:00,İngiltere,1.Lig,Reading,Leyton Orient,1,0,2,1,2.11,2.96,2.39,1/1,1.58,1.67,2300690,4303784
+2025-09-20,17:00,İngiltere,1.Lig,Rotherham United,Stockport County,0,0,0,1,3.2,3.15,1.67,X/2,1.57,1.69,2300723,4303785
+2025-09-20,17:00,İngiltere,1.Lig,Doncaster Rovers,AFC Wimbledon,0,0,1,2,1.66,2.86,3.59,X/2,1.91,1.42,2301109,4303779
+2025-09-20,17:00,İngiltere,1.Lig,Huddersfield Town,Burton Albion,0,0,0,0,1.48,3.33,3.94,X/X,1.55,1.71,2301254,4303780
+2025-09-20,17:00,Bulgaristan,1.Lig,Dobrudzha 1919,Lokomotiv Sofia 1929,0,0,2,2,2.4,2.84,2.18,X/X,1.81,1.48,2300766,4379618
+2025-09-20,19:30,Bulgaristan,1.Lig,CSKA 1948 Sofia,Lokomotiv Plovdiv,1,0,4,0,1.46,3.32,4.08,1/1,1.62,1.64,2300650,4379619
+2025-09-20,15:00,CAF Şampiyonlar Ligi,1.Ön Eleme Turu,Ethiopian Insurance,Mlandege,1,0,2,0,1.47,3.14,4.35,1/1,1.84,1.46,2305872,4345405
+2025-09-20,18:00,CAF Şampiyonlar Ligi,1.Ön Eleme Turu,Bibiani Gold Stars,JS Kabylie,0,1,0,2,2.73,2.51,2.15,2/2,2.16,1.31,2305817,4345413
+2025-09-20,15:00,Almanya,3. Lig,Osnabrück,Erzgebirge Aue,0,0,3,1,1.63,3.32,3.58,X/1,1.57,1.79,2299911,4314689
+2025-09-20,15:00,Almanya,3. Lig,Ingolstadt,Wehen Wiesbaden,0,0,0,0,2.23,3.38,2.22,X/X,1.37,2.14,2300210,4314686
+2025-09-20,15:00,Almanya,3. Lig,Stuttgart II,Viktoria Köln,1,0,2,1,2.24,3.18,2.3,1/1,1.51,1.88,2300286,4314687
+2025-09-20,15:00,Almanya,3. Lig,Alemannia Aachen,Waldhof Mannheim,1,0,3,2,1.93,3.01,2.89,1/1,1.74,1.61,2300777,4314691
+2025-09-20,15:00,Almanya,3. Lig,Rot-Weiss Essen,Hansa Rostock,3,0,3,0,1.84,3.19,2.94,1/1,1.58,1.77,2301086,4314692
+2025-09-20,17:30,Almanya,3. Lig,1860 München,Hoffenheim II,0,2,1,5,1.45,3.78,4.16,2/2,1.37,2.13,2299979,4314693
+2025-09-20,16:00,İtalya,Serie C Grup B,Pineto,Juventus II,1,2,2,3,1.91,2.71,2.98,2/2,1.91,1.42,2299769,4340154
+2025-09-20,16:00,İtalya,Serie C Grup B,Sambenedettese,Athletic Carpi,0,0,0,1,1.97,2.68,2.87,X/2,2.11,1.32,2299837,4340158
+2025-09-20,16:00,İtalya,Serie C Grup B,Livorno,Ascoli,0,3,0,3,3.25,2.76,1.78,2/2,2.07,1.34,2300022,4340153
+2025-09-20,16:00,İtalya,Serie C Grup B,Sassari Torres,Ternana,1,0,1,1,2.44,2.68,2.24,1/X,2.08,1.33,2300813,4340159
+2025-09-20,16:00,İtalya,Serie C Grup B,Vis Pesaro,Pianese,0,0,0,0,1.95,2.66,2.93,X/X,2.06,1.34,2300896,4340160
+2025-09-20,16:00,İtalya,Serie C Grup B,Gubbio,Bra,0,0,1,0,1.37,3.25,5.29,X/1,1.91,1.42,2301150,4340152
+2025-09-20,18:30,İtalya,Serie C Grup C,Crotone,Siracusa,0,0,2,0,1.2,4.13,6.51,X/1,1.47,1.83,2299804,4340536
+2025-09-20,18:30,İtalya,Serie C Grup C,Casertana,Cosenza Calcio,1,0,1,1,2.44,2.71,2.22,1/X,1.82,1.47,2300273,4340534
+2025-09-20,18:30,İtalya,Serie C Grup C,Catania,Sorrento Calcio,0,0,0,0,1.13,4.45,8.45,X/X,1.52,1.74,2300817,4340535
+2025-09-20,18:30,İtalya,Serie C Grup C,Audace Cerignola,Foggia Calcio,0,0,0,0,1.3,3.59,5.52,X/X,1.65,1.6,2300860,4340531
+2025-09-20,18:30,İtalya,Serie C Grup C,US Latina,SS Monopoli,0,0,0,1,2.81,2.64,2.02,X/2,2.04,1.35,2303475,4340538
+2025-09-20,14:00,İsveç,Superettan,Helsingborgs IF,Örgryte,0,1,0,1,2.53,3.19,1.91,2/2,1.4,1.93,2300677,4243173
+2025-09-20,14:00,İsveç,Superettan,Varbergs,Trelleborgs FF,2,0,3,1,1.42,3.51,4.21,1/1,1.47,1.82,2301280,4243177
+2025-09-20,16:00,İsveç,Superettan,Utsiktens BK,Landskrona,0,0,4,0,2.44,2.99,2.06,X/1,1.51,1.76,2299816,4243176
+2025-09-20,16:00,İsveç,Superettan,IK Brage,Örebro,0,3,4,5,1.91,3.21,2.52,2/2,1.39,1.97,2300756,4243174
+2025-09-20,16:00,İsveç,Superettan,Kalmar,Sandvikens IF,2,0,4,0,1.22,4.13,5.95,1/1,1.38,1.97,2300844,4243175
+2025-09-20,14:00,Danimarka,1.Lig,Aarhus Fremad,Hobro IK,2,0,3,0,1.47,3.35,4.01,1/1,1.51,1.77,2300030,4297765
+2025-09-20,15:00,Danimarka,1.Lig,Hvidovre,Hillerod,2,0,3,1,2.34,3.02,2.12,1/1,1.52,1.74,2301209,4297768
+2025-09-20,15:00,Danimarka,1.Lig,Middelfart,Kolding IF,0,0,1,0,4.01,3.17,1.51,X/1,1.65,1.6,2301242,4297769
+2025-09-20,16:00,Danimarka,1.Lig,AC Horsens,Esbjerg,1,0,1,0,1.65,3.16,3.25,1/1,1.54,1.72,2300599,4297766
+2025-09-20,14:00,Finlandiya,Ykkösliiga,PK-35 ry,Klubi-04,1,0,2,1,2.11,3.67,2.08,1/1,1.1,3.08,2300244,4342221
+2025-09-20,20:00,İsviçre,Kupa 2.Tur,Wil 1900,St. Gallen,0,0,0,0,4.59,3.92,1.32,X/X,1.38,1.98,2327061,4360996
+2025-09-20,21:30,İsviçre,Kupa 2.Tur,Yverdon,Servette,0,0,1,0,2.44,3.37,1.91,X/1,1.41,1.91,2327195,4360998
+2025-09-20,18:00,Hırvatistan,1.HNL,Hajduk Split,Dinamo Zagreb,0,1,0,2,2.62,2.76,2.06,2/2,1.83,1.47,2300205,4296497
+2025-09-20,21:00,Hırvatistan,1.HNL,Lokomotiva Zagreb,NK Varazdin,0,0,1,0,2.48,2.7,2.19,X/1,1.84,1.46,2300736,4296498
+2025-09-20,16:30,Galler,Premier Lig 1.Aşama,Flint Town United,Barry Town,0,0,0,0,2.22,3.17,2.16,X/X,1.37,2.0,2300028,4315322
+2025-09-20,16:30,Galler,Premier Lig 1.Aşama,Haverfordwest County,Connahs Quay,1,1,1,3,2.36,3.06,2.09,X/2,1.62,1.64,2300462,4315324
+2025-09-20,16:30,Galler,Premier Lig 1.Aşama,Llanelli Town,Colwyn Bay,0,0,0,0,6.56,4.13,1.2,X/X,1.44,1.87,2301249,4315323
+2025-09-20,19:15,Galler,Premier Lig 1.Aşama,Caernarfon Town,Penybont,0,0,1,2,1.98,3.27,2.38,X/2,1.41,1.93,2299808,4315321
+2025-09-20,17:00,Kuzey İrlanda,Premiership,Dungannon Swifts,Cliftonville,2,0,2,1,2.88,3.15,1.77,1/1,1.51,1.76,2299799,4301443
+2025-09-20,17:00,Kuzey İrlanda,Premiership,Linfield FC,Glenavon FC,1,0,2,0,1.07,5.07,10.0,1/1,1.43,1.89,2300532,4301445
+2025-09-20,17:00,Kuzey İrlanda,Premiership,Crusaders FC,Ballymena United,0,0,1,1,2.33,3.1,2.09,X/X,1.61,1.64,2300744,4301442
+2025-09-20,17:00,Kuzey İrlanda,Premiership,Larne FC,Carrick Rangers,1,0,2,0,1.46,3.31,4.09,1/1,1.67,1.58,2300904,4301444
+2025-09-20,19:00,CAF Konfederasyon Kupası,1.Ön Eleme Turu,NEC,Nairobi United,0,1,2,2,1.44,3.01,4.85,2/X,2.02,1.37,2305789,4345466
+2025-09-20,19:00,CAF Konfederasyon Kupası,1.Ön Eleme Turu,Rayon Sports,Singida Black Stars,0,0,0,1,1.94,2.98,2.64,X/2,1.71,1.56,2305832,4345469
+2025-09-20,17:00,Belçika,Challenger Pro Lig,RFC Liege,RSC Anderlecht II,1,0,1,1,1.25,4.1,5.4,1/X,1.32,2.12,2298198,4315052
+2025-09-20,21:00,Belçika,Challenger Pro Lig,AS Eupen,Patro Eisden,0,0,0,0,2.18,2.8,2.42,X/X,1.83,1.47,2298119,4315050
+2025-09-20,21:00,Belçika,Challenger Pro Lig,RFC Seraing,KAA Gent II,0,1,0,2,2.17,3.09,2.24,2/2,1.47,1.82,2298242,4315051
+2025-09-20,21:00,Belçika,Challenger Pro Lig,Beerschot VA,Royal Francs Borains,1,0,4,1,1.4,3.48,4.33,1/1,1.5,1.77,2298348,4315049
+2025-09-20,18:00,Finlandiya,Suomen Kupası Final,HJK Helsinki,KuPS Kuopio,0,0,1,0,1.98,2.86,2.65,X/1,1.51,1.75,2377112,4383205
+2025-09-20,18:00,Fas,Botola Pro,Hassania Agadir,Maghreb Fes,0,2,0,2,2.34,2.28,2.75,2/2,2.61,1.18,2360957,4376482
+2025-09-20,20:00,Fas,Botola Pro,CODM Meknes,FUS Rabat,0,0,2,0,3.18,2.51,1.94,X/1,2.27,1.27,2360950,4376481
+2025-09-20,09:45,Rusya,FNL,Yenisey Krasnoyarsk,Fakel,1,1,1,1,3.13,2.57,1.91,X/X,2.14,1.31,2366401,4376574
+2025-09-20,15:00,Rusya,FNL,Chelyabinsk,FK Rodina Moskva,1,0,4,0,2.75,2.63,2.06,1/1,2.16,1.31,2366367,4376578
+2025-09-20,16:00,Rusya,FNL,Volga Ulyanovsk,Neftekhimik,0,2,1,4,1.78,2.8,3.2,2/2,2.0,1.37,2366428,4376572
+2025-09-20,16:00,Rusya,FNL,Sokol Saratov,Torpedo Moscow,1,0,1,0,3.35,2.53,1.86,1/1,2.17,1.31,2366442,4376576
+2025-09-20,17:00,Rusya,FNL,Chayka,Spartak Kostroma,1,2,2,4,4.74,3.17,1.42,2/2,2.04,1.36,2366365,4376577
+2025-09-20,17:00,Rusya,FNL,Arsenal Tula,FK Ufa,0,1,2,2,1.51,2.86,4.66,2/X,2.17,1.3,2366439,4376571
+2025-09-20,17:00,Norveç,1.Lig,Aalesund,Skeid,1,0,3,0,1.11,5.04,7.55,1/1,1.24,2.37,2303001,4241061
+2025-09-20,17:00,Norveç,1.Lig,Asane,Odds BK,0,0,0,2,2.06,3.05,2.4,X/2,1.44,1.88,2303140,4241062
+2025-09-20,17:00,Norveç,1.Lig,Hodd,Moss,1,0,2,1,2.04,3.09,2.41,1/1,1.43,1.89,2303143,4241055
+2025-09-20,17:00,Norveç,1.Lig,Lilleström,Mjondalen,1,0,4,1,1.0,8.01,16.25,1/1,1.1,3.07,2303295,4241057
+2025-09-20,19:00,Norveç,1.Lig,Start,Ranheim,0,0,2,3,1.47,3.65,3.63,X/2,1.35,2.05,2303345,4241060
+2025-09-20,17:00,Macaristan,NB I,Nyiregyhaza Spartacus,Paksi SE,0,0,1,1,2.95,3.36,1.69,X/X,1.33,2.08,2301045,4296683
+2025-09-20,19:00,Macaristan,NB I,Kazincbarcika,Ujpest,2,0,2,0,3.34,3.27,1.6,1/1,1.44,1.86,2300080,4296684
+2025-09-20,21:15,Macaristan,NB I,Puskas FC,Györi ETO,0,2,0,2,1.87,3.31,2.54,2/2,1.35,2.04,2300281,4296687
+2025-09-20,19:00,Slovakya,Süper Lig,Podbrezova,Trencin,1,0,2,0,1.54,3.41,3.5,1/1,1.4,1.93,2300468,4300115
+2025-09-20,19:00,Slovakya,Süper Lig,Skalica,FK Kosice,1,0,1,0,2.56,3.06,1.95,1/1,1.58,1.67,2301233,4300111
+2025-09-20,19:00,Slovakya,Süper Lig,Tatran Presov,Ruzomberok,0,2,1,3,1.92,2.84,2.8,2/2,1.84,1.45,2301239,4300112
+2025-09-20,21:30,Slovakya,Süper Lig,Slovan Bratislava,Dunajska Streda,1,1,3,2,1.66,3.23,3.15,X/1,1.37,2.0,2300828,4300113
+2025-09-20,21:30,İrlanda,1.Lig,Longford Town,Dundalk,1,1,3,2,6.46,4.25,1.19,X/1,1.41,1.93,2300282,4256242
+2025-09-20,20:30,Polonya,1.Lig,Polonia Bytom,Miedz Legnica,3,0,4,0,1.87,3.02,2.75,1/1,1.53,1.74,2300712,4316421
+2025-09-20,20:30,Polonya,1.Lig,Pogon Siedlce,Slask Wroclaw,2,1,2,3,3.12,3.04,1.72,1/2,1.57,1.69,2300759,4316420
+2025-09-20,20:30,Polonya,1.Lig,Polonia Warszawa,Puszcza Niepolomice,0,2,1,2,1.43,3.45,4.2,2/2,1.55,1.71,2301197,4316422
+2025-09-20,15:00,Belarus,Premier Lig,Isloch Minsk,Gomel,0,1,1,1,1.84,2.69,3.2,2/X,2.03,1.36,2297841,4259672
+2025-09-20,17:00,Belarus,Premier Lig,Vitebsk,Dinamo Minsk,1,2,1,2,4.31,3.11,1.48,2/2,1.76,1.51,2298171,4259673
+2025-09-20,19:00,Belarus,Premier Lig,Neman Grodno,ML Vitebsk,1,1,3,1,3.23,2.71,1.82,X/1,2.22,1.28,2298110,4259677
+2025-09-20,18:00,Cezayir,1.Lig,USM Khenchela,ES Ben Aknoun,0,0,1,1,1.72,2.67,3.62,X/X,2.29,1.26,2377139,4339646
+2025-09-20,18:00,Cezayir,1.Lig,El Bayadh,Belouizdad,0,0,1,1,3.39,2.51,1.86,X/X,2.44,1.22,2377183,4339648
+2025-09-20,19:30,Cezayir,1.Lig,JS Saoura,USM Alger,1,0,1,0,1.9,2.67,3.05,1/1,2.23,1.28,2377035,4339647
+2025-09-20,16:30,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Ain,Khorfakkan,1,0,3,0,1.17,4.76,6.16,1/1,1.19,2.54,2332739,4375848
+2025-09-20,16:30,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Dibba Al Fujairah,Al Ittihad Kalba,1,0,1,2,2.49,2.89,2.08,1/2,1.62,1.63,2332749,4375847
+2025-09-20,19:15,Birleşik Arap Emirlikleri,Arap Körfez Ligi,Al Nasr,Shabab Al Ahli,0,0,0,1,3.05,2.9,1.8,X/2,1.46,1.84,2332782,4375849
+2025-09-20,18:00,Katar,Yıldızlar Ligi,Al Arabi Doha,Al Duhail SC,1,4,1,8,3.19,3.67,1.56,2/2,1.21,2.46,2349160,4341673
+2025-09-20,18:00,Katar,Yıldızlar Ligi,Al Shamal,Al Gharafa,0,0,0,0,2.48,3.31,1.91,X/X,1.29,2.2,2349161,4341672
+2025-09-20,20:00,Katar,Yıldızlar Ligi,Al Sadd,Al Wakrah,2,0,2,2,1.45,3.65,3.71,1/X,1.27,2.25,2349090,4341670
+2025-09-20,18:00,Ürdün,Premier Lig,Shabab Al Ordon,Sama Al Sarhan,0,0,2,1,1.37,3.43,4.86,X/1,1.71,1.55,2356344,4376452
+2025-09-20,20:30,Ürdün,Premier Lig,Al Ahli,Al Ramtha,0,2,1,2,3.6,2.84,1.67,2/2,2.03,1.36,2352462,4376453
+2025-09-20,16:00,Gürcistan,Erovnuli Liga,Kolkheti 1913 Poti,Torpedo Kutaisi,1,0,2,4,4.09,3.29,1.47,1/2,1.71,1.55,2300856,4251634
+2025-09-20,19:00,Gürcistan,Erovnuli Liga,Gareji,Gagra,2,0,2,2,2.09,2.71,2.63,1/X,1.92,1.41,2300091,4251633
+2025-09-20,14:30,İngiltere,2.Lig,Harrogate Town,Shrewsbury,0,0,2,0,2.4,2.98,2.09,X/1,1.63,1.63,2300588,4304334
+2025-09-20,14:30,İngiltere,2.Lig,Cambridge United,Fleetwood Town,0,0,2,1,1.72,2.79,3.43,X/1,2.04,1.35,2300764,4304331
+2025-09-20,17:00,İngiltere,2.Lig,Walsall,Tranmere Rovers,2,1,4,2,1.7,2.87,3.43,1/1,1.95,1.39,2300109,4304339
+2025-09-20,17:00,İngiltere,2.Lig,Barrow,Crewe Alexandra,0,0,1,0,2.64,2.93,1.96,X/1,1.81,1.48,2300124,4304329
+2025-09-20,17:00,İngiltere,2.Lig,Colchester,Bristol Rovers,0,1,1,1,2.64,2.81,2.02,2/X,1.83,1.47,2300181,4304333
+2025-09-20,17:00,İngiltere,2.Lig,Milton Keynes Dons,Accrington Stanley,0,1,1,2,1.25,3.94,5.65,2/2,1.49,1.79,2300517,4304335
+2025-09-20,17:00,İngiltere,2.Lig,Cheltenham Town,Oldham Athletic,0,1,0,3,2.82,2.89,1.89,2/2,1.84,1.46,2300614,4304332
+2025-09-20,17:00,İngiltere,2.Lig,Notts County,Crawley Town,1,0,4,0,1.77,3.14,2.86,1/1,1.49,1.8,2300675,4304337
+2025-09-20,17:00,İngiltere,2.Lig,Barnet,Grimsby Town,1,0,3,0,1.91,3.09,2.62,1/1,1.58,1.67,2300691,4304328
+2025-09-20,17:00,İngiltere,2.Lig,Newport County,Gillingham,1,3,1,3,3.4,2.92,1.69,2/2,1.73,1.53,2300722,4304336
+2025-09-20,17:00,İngiltere,2.Lig,Salford City,Swindon Town,2,0,3,2,1.95,3.15,2.5,1/1,1.45,1.84,2300973,4304338
+2025-09-20,17:00,İngiltere,2.Lig,Bromley,Chesterfield,1,1,2,2,2.34,2.95,2.16,X/X,1.6,1.65,2301132,4304330
+2025-09-20,14:00,Norveç,2.Lig Grup 1,Sotra SK,Pors Grenland,4,0,5,0,1.15,4.7,6.72,1/1,1.27,2.24,2300982,4241398
+2025-09-20,17:00,Norveç,2.Lig Grup 1,Flekkeroy,Sandnes Ulf,0,2,0,2,8.55,5.59,1.07,2/2,1.16,2.75,2300417,4241396
+2025-09-20,17:00,Norveç,2.Lig Grup 1,Jerv,Notodden,1,0,2,2,1.18,4.45,6.34,1/X,1.3,2.18,2301122,4241397
+2025-09-20,14:00,Norveç,2.Lig Grup 2,Strindheim,Eidsvold Turn,1,2,2,3,4.72,4.25,1.28,2/2,1.17,2.64,2301039,4241576
+2025-09-20,15:00,Norveç,2.Lig Grup 2,Ullensaker / Kisa,Grorud IL,0,1,1,2,1.99,3.32,2.33,2/2,1.24,2.35,2300776,4241578
+2025-09-20,15:00,Norveç,2.Lig Grup 2,Strommen,Kjelsas,1,0,1,0,1.28,4.01,5.1,1/1,1.31,2.13,2300858,4241577
+2025-09-20,15:30,Norveç,2.Lig Grup 2,Asker,Alta,0,3,0,5,1.88,3.65,2.37,2/2,1.13,2.91,2300688,4241580
+2025-09-20,17:00,Norveç,2.Lig Grup 2,Levanger,Stjordals-Blink,1,1,4,2,2.01,3.17,2.4,X/1,1.31,2.15,2301024,4241574
+2025-09-20,02:00,Kolombiya,Primera A Clausura,Atletico Bucaramanga,Deportes Tolima,1,0,2,0,1.84,2.59,3.33,1/1,2.14,1.31,2298042,4312144
+2025-09-20,04:10,Kolombiya,Primera A Clausura,America de Cali,Once Caldas,0,1,2,1,1.35,3.3,5.34,2/1,1.88,1.44,2299901,4312145
+2025-09-20,22:00,Kolombiya,Primera A Clausura,Envigado,Alianza Petrolera,0,0,0,0,2.49,2.5,2.34,X/X,2.17,1.31,2300631,4312146
+2025-09-20,17:30,Tunus,1.Lig,Kairouan,Zarzis,1,4,1,4,2.84,2.44,2.14,2/2,2.66,1.17,2392844,4333862
+2025-09-20,17:30,Tunus,1.Lig,Gabes,CS Sfaxien,0,0,0,0,3.58,2.56,1.79,X/X,2.63,1.17,2393335,4333867
+2025-09-20,03:30,Venezuela,Premier Lig Clausura,Academia Anzoategui,Carabobo,0,0,0,0,3.42,2.83,1.71,X/X,2.14,1.31,2299947,4312984
+2025-09-20,22:30,Venezuela,Premier Lig Clausura,Rayo Zuliano,Monagas,1,0,3,1,2.74,2.8,1.97,1/1,1.68,1.57,2299916,4312987
+2025-09-20,16:25,Birleşik Arap Emirlikleri,1.Lig,Al Urooba,Al Arabi BAE,0,0,0,1,1.83,3.09,2.79,X/2,1.4,1.93,2300265,4344615
+2025-09-20,17:00,Çek Cumhuriyeti,FNL,MAS Taborsko,SK Artis Brno,0,0,0,0,2.11,2.8,2.51,X/X,1.77,1.51,2300523,4317473
+2025-09-20,17:30,Çek Cumhuriyeti,FNL,Hanacka,Ceske Budejovice,0,0,1,0,2.02,3.16,2.39,X/1,1.44,1.87,2300470,4317474
+2025-09-20,18:00,Çek Cumhuriyeti,FNL,Zbrojovka Brno,Jihlava,0,0,2,1,1.16,4.46,7.22,X/1,1.44,1.88,2300780,4317472
+2025-09-20,21:30,Arjantin,Ulusal Primera Lig Grup A,Arsenal Sarandi,Deportivo Maipu,0,1,1,2,1.57,2.84,4.12,2/2,2.13,1.31,2286106,4239058
+2025-09-20,23:30,Arjantin,Ulusal Primera Lig Grup B,Gimnasia Mendoza,San Telmo,1,0,2,0,1.24,3.52,6.92,1/1,1.95,1.39,2284788,4239369
+2025-09-20,19:00,Moldova,Ulusal Lig,Dacia-Buiucani,Petrocub,0,2,0,2,4.41,3.38,1.42,2/2,1.64,1.61,2349095,4377479
+2025-09-20,17:00,İskoçya,Championship,Arbroath,Greenock Morton,0,0,1,1,2.18,2.77,2.44,X/X,1.89,1.43,2300772,4298485
+2025-09-20,17:00,İskoçya,Championship,Ross County,Queens Park,1,1,1,2,1.32,3.75,4.82,X/2,1.45,1.85,2301003,4298487
+2025-09-20,17:00,İskoçya,Championship,Airdrieonians,Raith Rovers,0,0,0,0,3.24,2.98,1.71,X/X,1.77,1.5,2301250,4298484
+2025-09-20,15:30,Avusturya,1.Lig,Austria Salzburg,St. Polten,0,0,1,2,3.64,3.51,1.49,X/2,1.37,1.98,2300964,4313785
+2025-09-20,21:00,Avusturya,1.Lig,Sturm Graz II,Austria Wien II,0,2,1,2,2.38,3.32,1.97,2/2,1.34,2.07,2300820,4313786
+2025-09-20,01:00,Brezilya,Serie B,Novorizontino,Athletic Club,0,0,1,0,1.59,2.82,4.03,X/1,2.02,1.37,2308003,4261108
+2025-09-20,22:00,Brezilya,Serie B,Goias,Paysandu,0,0,1,0,1.53,2.92,4.23,X/1,1.91,1.42,2307976,4261101
+2025-09-20,18:30,Slovenya,1.SNL,Olimpija Ljubljana,NK Bravo,1,2,1,2,1.76,3.07,2.98,2/2,1.56,1.71,2301199,4301258
+2025-09-20,21:15,Slovenya,1.SNL,Domzale,Koper,1,1,1,3,4.9,3.87,1.31,X/2,1.38,1.97,2301208,4301262
+2025-09-20,16:00,Slovenya,2.SNL,Beltinci,Gorica,1,0,3,0,1.78,3.18,2.82,1/1,1.46,1.83,2303713,4307160
+2025-09-20,17:00,Slovenya,2.SNL,Bilje,Krsko,2,0,2,1,1.55,3.34,3.51,1/1,1.58,1.67,2303564,4307159
+2025-09-20,19:00,Slovenya,2.SNL,Nafta,Jesenice,1,1,5,1,1.1,5.11,8.05,X/1,1.37,2.02,2303416,4307158
+2025-09-20,19:00,Slovenya,2.SNL,Triglav,Krka,2,1,2,2,1.2,4.16,6.48,1/X,1.53,1.73,2303977,4307162
+2025-09-20,11:30,Slovakya,2.Lig,Petrzalka,Puchov,3,0,4,0,1.84,3.34,2.58,1/1,1.46,1.84,2303254,4321131
+2025-09-20,16:30,Slovakya,2.Lig,Inter Bratislava,Stara Lubovna,2,1,4,1,1.49,3.36,3.83,1/1,1.55,1.71,2300084,4321128
+2025-09-20,16:30,Slovakya,2.Lig,Banik Lehota p.Vtacnikom,Pohronie,3,2,4,3,3.39,3.87,1.48,1/1,1.44,1.87,2300875,4321127
+2025-09-20,16:40,Slovakya,2.Lig,Liptovsky Mikulas,Lokomotiva Zvolen,0,1,0,1,1.48,3.5,3.75,2/2,1.48,1.81,2299934,4321130
+2025-09-20,13:00,Polonya,2.Lig,Warta Poznan,Sokol Kleczew,2,1,3,2,1.71,3.11,3.07,1/1,1.5,1.77,2300293,4321380
+2025-09-20,16:00,Polonya,2.Lig,Hutnik Krakow,Rekord Bielsko-Biala,0,0,2,2,1.74,3.2,2.93,X/X,1.39,1.97,2300909,4321374
+2025-09-20,19:00,Polonya,2.Lig,Chojniczanka Chojnice,Slask Wroclaw II,1,0,2,4,1.69,3.19,3.09,1/2,1.44,1.88,2300185,4321373
+2025-09-20,19:15,Polonya,2.Lig,Podbeskidzie Bielsko,Unia Skierniewice,2,0,3,0,1.72,3.11,3.04,1/1,1.52,1.75,2300566,4321376
+2025-09-20,20:23,Polonya,2.Lig,Olimpia Grudziadz,Jastrzebie Zdroj,1,0,3,0,1.17,4.34,7.22,1/1,1.39,1.96,2300267,4321375
+2025-09-20,19:05,İzlanda,Urvalsdeild Küme Düşme Grubu,Vestri,İA Akranes,0,0,0,4,2.2,3.05,2.23,X/2,1.43,1.89,2386843,4379529
+2025-09-20,19:00,Uruguay,Premier Lig Clausura,Torque,Cerro Largo,0,0,1,0,1.44,3.08,4.7,X/1,1.89,1.43,2352453,4376624
+2025-09-20,21:30,Uruguay,Premier Lig Clausura,Boston River,Plaza Colonia,3,0,6,1,1.45,3.07,4.65,1/1,2.1,1.33,2352524,4376625
+2025-09-20,01:00,Paraguay,Profesyonel Lig Clausura,Club Olimpia,Sportivo Trinidense,1,1,1,1,1.74,2.98,3.11,X/X,1.67,1.58,2377022,4324378
+2025-09-20,22:30,Paraguay,Profesyonel Lig Clausura,Deportivo Recoleta,Atletico Tembetary,0,1,3,1,1.62,2.98,3.62,2/1,1.88,1.44,2377182,4324377
+2025-09-20,07:55,Japonya,J2 Lig,Fujieda MYFC,Jubilo Iwata,1,1,2,1,2.58,3.12,1.91,X/1,1.46,1.83,2300164,4227559
+2025-09-20,12:00,Japonya,J2 Lig,V-Varen Nagasaki,Kataller Toyama,0,1,1,1,1.17,4.3,6.93,2/X,1.44,1.87,2300143,4227563
+2025-09-20,12:00,Japonya,J2 Lig,Iwaki,Mito HollyHock,0,0,0,0,2.2,2.82,2.38,X/X,1.78,1.5,2300214,4227556
+2025-09-20,12:00,Japonya,J2 Lig,Vegalta Sendai,Montedio Yamagata,0,1,3,1,1.82,2.94,2.94,2/1,1.68,1.57,2301098,4227555
+2025-09-20,12:30,Japonya,J2 Lig,Ventforet Kofu,Blaublitz Akita,0,0,1,1,2.36,2.68,2.31,X/X,2.05,1.35,2301286,4227558
+2025-09-20,13:00,Japonya,J2 Lig,Oita Trinita,Renofa Yamaguchi,1,0,1,0,2.37,2.44,2.51,1/1,2.84,1.14,2300196,4227564
+2025-09-20,13:00,Japonya,J2 Lig,Omiya Ardija,Imabari,2,1,2,3,2.38,2.88,2.16,1/2,1.68,1.57,2300492,4227557
+2025-09-20,13:00,Japonya,J2 Lig,Ehime FC,JEF United,0,1,0,1,4.74,3.57,1.36,2/2,1.55,1.71,2300592,4227561
+2025-09-20,13:00,Japonya,J2 Lig,Tokushima Vortis,Consadole Sapporo,0,0,1,2,1.8,2.85,3.09,X/2,1.82,1.47,2300653,4227560
+2025-09-20,13:00,Japonya,J2 Lig,Sagan Tosu,Roasso Kumamoto,1,1,4,2,1.86,2.91,2.88,X/1,1.77,1.51,2300932,4227562
+2025-09-20,02:00,Meksika,Ascenso MX Apertura,CD Tapatio,Correcaminos UAT,1,0,2,2,1.63,3.4,3.11,1/X,1.37,2.0,2297988,4325011
+2025-09-20,04:00,Meksika,Ascenso MX Apertura,Tepatitlan de Morelos,Tlaxcala,0,1,1,2,1.4,3.58,4.23,2/2,1.42,1.91,2300101,4325012
+2025-09-20,06:00,Meksika,Ascenso MX Apertura,CA La Paz,Monarcas Morelia,3,0,3,0,2.54,3.34,1.86,1/1,1.36,2.03,2300895,4325013
+2025-09-20,16:00,Güney Afrika,PSL,Magesi,Siwelele,1,0,2,0,2.03,2.47,3.02,1/1,2.83,1.14,2300020,4338910
+2025-09-20,16:00,Güney Afrika,PSL,Sekhukhune United,Golden Arrows,0,0,1,0,1.43,2.95,5.22,X/1,2.25,1.27,2300369,4338911
+2025-09-20,18:30,Güney Afrika,PSL,Stellenbosch FC,Richards Bay,0,1,0,1,1.54,2.71,4.73,2/2,2.71,1.17,2300718,4338914
+2025-09-20,21:00,Güney Afrika,PSL,Mamelodi Sundowns,Durban City,2,1,3,1,1.12,4.2,10.1,1/1,1.82,1.47,2299798,4338912
+2025-09-20,21:00,Güney Afrika,PSL,Orbit College,Marumo Gallants,1,0,1,1,2.52,2.34,2.46,1/X,2.89,1.13,2300831,4338913
+2025-09-20,11:00,Hong Kong,Premier Lig,Lee Man,Kitchee,0,2,2,3,1.87,3.18,2.63,2/2,1.39,1.95,2307878,4356498
+2025-09-20,13:30,Hong Kong,Premier Lig,Eastern District,Hong Kong FC,2,0,3,0,1.37,3.92,4.02,1/1,1.43,1.9,2307885,4356500
+2025-09-20,19:00,Bahreyn,Premier Lig,Bahrain SC,Al Hadd,0,1,1,3,3.01,3.09,1.75,2/2,1.56,1.7,2349094,4375534
+2025-09-20,19:00,Bahreyn,Premier Lig,Al Riffa,Sitra,2,0,3,0,1.55,3.18,3.7,1/1,1.6,1.65,2349158,4375535
+2025-09-20,14:00,Belarus,1.Lig,ABFF U19,Uni Minsk,2,0,2,0,2.35,3.11,2.07,1/1,1.29,2.21,2386961,4378642
+2025-09-20,15:00,Endonezya,Süper Lig,Bali United,PSIM Yogyakarta,1,2,1,3,1.84,2.95,2.89,2/2,1.61,1.64,2300133,4337878
+2025-09-20,10:30,Güney Kore,K Lig 2,Suwon Bluewings,Gyeongnam FC,0,1,1,2,1.24,4.29,5.29,2/2,1.26,2.29,2300063,4251442
+2025-09-20,10:30,Güney Kore,K Lig 2,Bucheon 1995,Seoul E-Land,0,1,2,2,2.23,2.87,2.31,2/X,1.66,1.59,2300633,4251443
+2025-09-20,13:00,Güney Kore,K Lig 2,Incheon United,Gimpo Citizen,0,0,1,2,1.59,3.0,3.71,X/2,1.86,1.44,2299857,4251444
+2025-09-20,13:00,Güney Kore,K Lig 2,Seongnam,Asan Mugunghwa,1,0,3,0,1.94,2.9,2.71,1/1,1.71,1.56,2299982,4251445
+2025-09-20,14:00,Tayland,1.Lig,Lamphun Warrior,Nakhon Ratchasima,1,1,2,2,1.41,3.38,4.46,X/X,1.6,1.65,2327127,4376282
+2025-09-20,14:30,Tayland,1.Lig,Uthai Thani,Sukhothai,0,0,1,1,1.65,3.17,3.23,X/X,1.44,1.86,2327139,4376283
+2025-09-20,15:00,Tayland,1.Lig,Prachuap,Kanchanaburi,1,0,2,0,1.81,3.05,2.85,1/1,1.6,1.65,2327120,4376284
+2025-09-20,17:00,Kuzey İrlanda,Championship,Ballinamallard United,Dundela,1,1,2,1,1.53,3.36,3.61,X/1,1.43,1.89,2300152,4301639
+2025-09-20,17:00,Kuzey İrlanda,Championship,Limavady United,Harland & Wolff Welders,0,0,0,3,2.09,2.88,2.47,X/2,1.55,1.71,2300239,4301641
+2025-09-20,17:00,Kuzey İrlanda,Championship,Institute FC,Newington Youth,0,0,0,1,2.01,3.27,2.35,X/2,1.37,2.01,2300287,4301640
+2025-09-20,17:00,Kuzey İrlanda,Championship,Ards FC,Armagh City,2,1,2,1,1.54,3.41,3.46,1/1,1.35,2.05,2301300,4301638
+2025-09-20,14:30,İngiltere,Ulusal Lig,Brackley Town,Sutton United,0,0,1,0,1.62,3.15,3.41,X/1,1.56,1.7,2300848,4334468
+2025-09-20,17:00,İngiltere,Ulusal Lig,Altrincham,Carlisle United,1,2,1,2,2.77,3.13,1.82,2/2,1.45,1.84,2299997,4334470
+2025-09-20,17:00,İngiltere,Ulusal Lig,Boston United,Boreham Wood,0,0,0,2,3.47,3.27,1.57,X/2,1.54,1.72,2300103,4334471
+2025-09-20,17:00,İngiltere,Ulusal Lig,Morecambe,Wealdstone,3,1,4,3,3.03,3.45,1.64,1/1,1.38,1.97,2300123,4334474
+2025-09-20,17:00,İngiltere,Ulusal Lig,Scunthorpe United,Truro City,1,0,4,0,1.52,3.23,3.78,1/1,1.57,1.7,2300486,4334475
+2025-09-20,17:00,İngiltere,Ulusal Lig,Gateshead,Halifax Town,1,1,1,2,2.31,3.11,2.11,X/2,1.57,1.69,2300536,4334473
+2025-09-20,17:00,İngiltere,Ulusal Lig,Tamworth,Yeovil,0,0,1,0,1.83,2.87,3.0,X/1,1.76,1.51,2300683,4334476
+2025-09-20,17:00,İngiltere,Ulusal Lig,York City,Solihull Moors,0,0,0,1,1.15,4.71,6.94,X/2,1.26,2.28,2300997,4334478
+2025-09-20,17:00,İngiltere,Ulusal Lig,Eastleigh,Braintree Town,1,1,1,3,1.5,3.29,3.9,X/2,1.57,1.69,2301125,4334472
+2025-09-20,17:00,İngiltere,Ulusal Lig,Woking,Forest Green Rovers,0,1,0,2,3.6,3.12,1.58,2/2,1.64,1.61,2301138,4334477
+2025-09-20,17:00,İngiltere,Ulusal Lig,Aldershot Town,Hartlepool United,1,0,1,0,2.49,3.13,1.97,1/1,1.39,1.96,2301162,4334469
+2025-09-20,15:30,Lübnan,Premier Lig,Reyady Abaseya,Al Ahed,0,1,0,3,3.18,3.27,1.64,2/2,1.44,1.87,2307891,4345386
+2025-09-20,16:00,Lübnan,Premier Lig,Racing Beirut,Al Hikma,1,0,2,0,1.62,3.47,3.08,1/1,1.68,1.57,2352510,4345385
+2025-09-20,14:00,Çin Halk Cumhuriyeti,1.Lig,Suzhou Dongwu,Qingdao Red Lions,1,0,1,0,1.32,3.42,5.57,1/1,1.78,1.5,2299786,4262853
+2025-09-20,14:00,Çin Halk Cumhuriyeti,1.Lig,Shaanxi Union,Yanbian Longding,0,0,0,1,1.39,3.38,4.62,X/2,1.65,1.6,2300279,4262854
+2025-09-20,14:00,Çin Halk Cumhuriyeti,1.Lig,Ningbo,Dingnan United,0,1,0,2,2.28,2.6,2.45,2/2,2.03,1.36,2300758,4262855
+2025-09-20,14:30,Çin Halk Cumhuriyeti,1.Lig,Hebei Kungfu,Guangxi Baoyun,0,0,1,0,1.29,3.58,5.78,X/1,1.71,1.56,2301223,4262856
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,Mönchengladbach II,Wiedenbrück,1,1,1,1,1.56,3.56,3.27,X/X,1.37,2.02,2299872,4320380
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,FC Bocholt,Sportfreunde Lotte,2,0,4,1,1.58,3.39,3.3,1/1,1.36,2.03,2299994,4320379
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,Bonner SC,Rödinghausen,0,0,1,0,2.93,3.07,1.77,X/1,1.51,1.77,2300170,4320384
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,Wuppertaler SV,Sportfreunde Siegen,0,1,1,1,3.78,3.53,1.46,2/X,1.39,1.96,2300446,4320382
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,Gütersloh,Schalke 04 II,0,3,1,3,1.52,3.57,3.4,2/2,1.36,2.02,2300585,4339109
+2025-09-20,15:00,Almanya,Bölgesel Lig Batı,Bochum II,Paderborn 07 II,0,2,2,2,2.63,3.31,1.83,2/X,1.37,2.02,2300952,4320381
+2025-09-20,15:00,Almanya,Bölgesel Lig Bayern,Schwaben Augsburg,Memmingen,1,1,1,3,2.88,2.92,1.85,X/2,1.55,1.71,2298112,4319163
+2025-09-20,15:00,Almanya,Bölgesel Lig Bayern,Eichstatt,Ansbach 09,1,1,2,2,1.43,3.52,4.05,X/X,1.37,1.98,2300081,4319161
+2025-09-20,16:30,Almanya,Bölgesel Lig Bayern,Nürnberg II,Aubstadt,1,0,4,0,1.73,3.11,3.04,1/1,1.49,1.79,2300778,4319162
+2025-09-20,15:00,Almanya,Bölgesel Lig Güney Batı,Hessen Kassel,Stuttgarter Kickers,2,0,3,0,2.46,3.12,1.98,1/1,1.43,1.89,2300003,4320067
+2025-09-20,15:00,Almanya,Bölgesel Lig Güney Batı,Bahlinger SC,FSV Frankfurt,0,0,1,1,3.59,3.85,1.44,X/X,1.35,2.05,2300480,4320071
+2025-09-20,15:00,Almanya,Bölgesel Lig Güney Batı,Eintracht Trier,Sandhausen,1,0,3,1,2.23,3.45,2.04,1/1,1.36,2.04,2300735,4320070
+2025-09-20,15:00,Almanya,Bölgesel Lig Kuzey Doğu,Hallescher FC,BFC Preussen,0,0,0,1,1.18,4.35,6.52,X/2,1.39,1.97,2299913,4319767
+2025-09-20,17:00,Almanya,Bölgesel Lig Kuzey Doğu,Rot-Weiss Erfurt,Chemnitzer FC,1,0,2,2,1.71,3.02,3.17,1/X,1.62,1.63,2300403,4319768
+2025-09-20,05:00,Guatemala,Ulusal Lig Apertura,Xelaju MC,CSD Comunicaciones,1,0,3,0,1.66,2.9,3.53,1/1,1.82,1.47,2303250,4295090
+2025-09-20,17:15,İspanya,Primera Lig RFEF Grup 1,Arenteiro,Zamora CF,0,0,0,0,2.36,2.44,2.52,X/X,2.48,1.21,2303969,4356608
+2025-09-20,19:30,İspanya,Primera Lig RFEF Grup 1,Cacereno,Merida AD,0,0,2,1,2.31,2.58,2.44,X/1,2.35,1.24,2303569,4356610
+2025-09-20,19:30,İspanya,Primera Lig RFEF Grup 1,Athletic Bilbao II,Pontevedra,1,0,1,0,1.64,2.87,3.65,1/1,1.95,1.39,2304130,4356609
+2025-09-20,13:00,İspanya,Primera Lig RFEF Grup 2,Real Betis II,Atletico Madrid II,0,1,0,2,2.41,2.76,2.21,2/2,1.76,1.51,2304104,4356995
+2025-09-20,17:15,İspanya,Primera Lig RFEF Grup 2,Algeciras,Sabadell,0,2,1,2,2.44,2.58,2.31,2/2,2.11,1.32,2303744,4356993
+2025-09-20,19:30,İspanya,Primera Lig RFEF Grup 2,Alcorcon,Juventud Torremolinos,1,0,1,1,1.49,3.2,4.1,1/X,1.65,1.6,2303444,4356988
+2025-09-20,22:00,İspanya,Primera Lig RFEF Grup 2,Europa,Gimnastic Tarragona,0,0,2,0,1.86,2.72,3.07,X/1,1.9,1.43,2303884,4356992
+2025-09-20,22:00,Ekvador,Pro Lig,Mushuc Runa,Independiente Del Valle,1,1,2,2,2.81,2.79,1.94,X/X,1.78,1.49,2305952,4256489
+2025-09-20,17:00,İsviçre,1.Lig Promotion,Bavois,Paradiso,1,1,3,2,1.54,3.52,3.38,X/1,1.37,2.0,2300898,4326457
+2025-09-20,17:00,İskoçya,1.Lig,East Fife,Montrose,1,1,1,1,1.79,3.02,2.94,X/X,1.61,1.64,2299871,4299165
+2025-09-20,17:00,İskoçya,1.Lig,Kelty Hearts,Hamilton,0,3,0,4,4.58,3.6,1.37,2/2,1.45,1.84,2299971,4299166
+2025-09-20,17:00,İskoçya,1.Lig,Alloa Athletic,Cove Rangers,2,0,2,1,1.85,2.97,2.82,1/1,1.6,1.64,2300534,4299164
+2025-09-20,17:00,İskoçya,1.Lig,Queen Of The South,Inverness CT,0,1,0,2,3.42,3.11,1.63,2/2,1.57,1.68,2300714,4299167
+2025-09-20,17:00,İskoçya,1.Lig,Stenhousemuir,Peterhead,1,1,3,1,1.84,3.11,2.73,X/1,1.54,1.72,2301251,4299168
+2025-09-20,14:00,Vietnam,V-Lig 1,Thanh Hoa,Xi Mang Hai Phong,0,2,2,2,2.91,2.79,1.89,2/X,1.93,1.4,2299832,4343254
+2025-09-20,14:00,Vietnam,V-Lig 1,Pho Hien,Da Nang,1,2,2,2,2.11,2.61,2.69,2/X,2.13,1.31,2300941,4343253
+2025-09-20,15:15,Vietnam,V-Lig 1,Ha Noi T&T,Viettel,1,0,1,1,2.03,2.81,2.63,1/X,1.72,1.54,2299864,4343255
+2025-09-20,17:00,İskoçya,2.Lig,Forfar Athletic,Annan Athletic,1,0,1,0,1.62,3.17,3.39,1/1,1.61,1.64,2299821,4299346
+2025-09-20,17:00,İskoçya,2.Lig,East Kilbride,Dumbarton,1,0,1,1,1.43,3.78,3.79,1/X,1.27,2.26,2300473,4299345
+2025-09-20,17:00,İskoçya,2.Lig,Spartans,Stirling Albion,0,2,1,3,1.33,3.7,4.78,2/2,1.44,1.88,2300583,4299348
+2025-09-20,17:00,İskoçya,2.Lig,Clyde,Edinburgh City,1,1,2,1,2.02,3.13,2.4,X/1,1.41,1.91,2301015,4299344
+2025-09-20,17:00,İskoçya,2.Lig,Stranraer,Elgin City,0,0,1,1,2.76,3.06,1.85,X/X,1.59,1.66,2301183,4299347
+2025-09-20,14:00,Letonya,Virsliga,FK Tukums 2000,Metta / LU Riga,1,1,3,2,1.72,3.22,2.95,X/1,1.4,1.95,2300411,4263134
+2025-09-20,14:30,Danimarka,2.Lig,VSK Arhus,Ishoj,0,0,0,1,1.73,3.19,2.96,X/2,1.52,1.75,2301206,4325226
+2025-09-20,15:00,Danimarka,2.Lig,Skive IK,Brabrand,2,0,3,2,1.71,2.98,3.23,1/1,1.66,1.59,2300639,4325227
+2025-09-20,14:00,İsveç,1.Lig Güney,Torslanda IK,Eskilsminne,1,0,2,1,2.9,3.2,1.75,1/1,1.4,1.93,2300914,4244022
+2025-09-20,14:00,İsveç,1.Lig Güney,BK Olympic,Lunds BK,1,1,3,2,1.74,3.3,2.85,X/1,1.36,2.03,2301245,4244016
+2025-09-20,17:00,İsveç,1.Lig Güney,Rosengard,Skövde AIK,2,0,3,1,1.38,3.67,4.27,1/1,1.38,1.97,2300041,4244017
+2025-09-20,17:00,İsveç,1.Lig Güney,IFK Skövde,Hassleholms IF,0,0,0,1,4.56,3.83,1.33,X/2,1.38,1.97,2301028,4244018
+2025-09-20,17:00,İsveç,1.Lig Güney,Oskarshamns AIK,FC Trollhattan,1,0,2,0,2.64,3.21,1.85,1/1,1.38,1.97,2301160,4244021
+2025-09-20,14:00,İsveç,1.Lig Kuzey,Enköpings SK,United Nordic,0,2,1,3,2.51,3.23,1.91,2/2,1.44,1.86,2300597,4243777
+2025-09-20,14:00,İsveç,1.Lig Kuzey,Örebro Syrianska,Vasalund IF,0,2,0,5,5.29,4.11,1.25,2/2,1.36,2.04,2301276,4243783
+2025-09-20,20:00,Macaristan,NB II,BVSC,Kozarmisleny,0,0,0,1,1.68,2.84,3.55,X/2,1.82,1.47,2303834,4321660
+2025-09-20,14:30,Estonya,Premium Lig,FC Kuressaare,Trans Narva,0,0,0,0,4.02,3.54,1.43,X/X,1.41,1.92,2300394,4257871
+2025-09-20,14:30,Estonya,Premium Lig,Harju Jalgpallikool,Paide Linnameeskond,1,0,3,0,5.52,4.05,1.24,1/1,1.36,2.04,2300539,4257839
+2025-09-20,19:30,Bosna-Hersek,Premier Lig,FK Sarajevo,Velez Mostar,1,0,2,0,1.21,3.96,6.61,1/1,1.51,1.77,2301275,4304822
+2025-09-20,21:45,Bosna-Hersek,Premier Lig,Borac Banja Luka,Radnik Bijeljina,4,1,5,1,1.0,5.25,13.65,1/1,1.52,1.75,2300556,4304819
+2025-09-20,18:00,Fransa,Kadınlar 1.Lig,Dijon (K),Montpellier (K),0,1,2,1,1.62,3.3,3.25,2/1,1.44,1.86,2300094,4363255
+2025-09-20,18:00,Fransa,Kadınlar 1.Lig,Strasbourg (K),Lens (K),2,1,2,2,1.98,2.97,2.57,1/X,1.44,1.87,2300667,4363256
+2025-09-20,13:00,Almanya,Kadınlar Bundesliga,Union Berlin (K),Essen-Schönebeck (K),2,0,2,0,1.37,3.71,4.38,1/1,1.54,1.72,2301022,4332466
+2025-09-20,18:00,İspanya,2. Lig RFEF Grup 1,Real Oviedo II,Real Valladolid II,0,1,2,1,1.93,2.84,2.79,2/1,1.75,1.52,2303641,4361603
+2025-09-20,19:00,İspanya,2. Lig RFEF Grup 1,Atletico Astorga,Coruxo,0,1,0,2,2.11,2.63,2.66,2/2,2.17,1.31,2303434,4361604
+2025-09-20,19:00,İspanya,2. Lig RFEF Grup 1,Langreo,Real Avila,1,1,1,2,2.58,2.63,2.17,X/2,2.02,1.37,2303839,4361609
+2025-09-20,18:00,İspanya,2. Lig RFEF Grup 2,Alfaro,Basconia,0,0,1,1,2.6,2.9,2.0,X/X,1.89,1.43,2303489,4361909
+2025-09-20,19:00,İspanya,2. Lig RFEF Grup 2,Naxara,Gernika,0,1,1,4,1.71,2.9,3.3,2/2,1.96,1.39,2303662,4361910
+2025-09-20,20:00,İspanya,2. Lig RFEF Grup 2,Real Union,Mutilvera,1,0,3,1,1.19,3.92,7.23,1/1,1.66,1.59,2304001,4361911
+2025-09-20,19:30,İspanya,2. Lig RFEF Grup 3,Barbastro,Valencia II,1,1,2,1,2.24,2.31,2.86,X/1,1.92,1.41,2303654,4362215
+2025-09-20,19:30,İspanya,2. Lig RFEF Grup 3,Atletico Baleares,Sant Andreu,1,2,2,4,1.72,2.86,3.35,2/2,1.86,1.44,2304022,4362216
+2025-09-20,20:00,İspanya,2. Lig RFEF Grup 4,Lorca Deportiva,Union Malacitano,0,1,1,2,2.93,2.62,1.97,2/2,2.03,1.36,2303944,4362521
+2025-09-20,21:30,İspanya,2. Lig RFEF Grup 4,Estepona,Recreativo Huelva,0,0,0,1,2.38,2.66,2.3,X/2,2.0,1.37,2303433,4362522
+2025-09-20,18:00,İspanya,2. Lig RFEF Grup 5,Rayo Vallecano II,Real Madrid III,3,1,3,2,3.17,2.75,1.82,1/1,2.06,1.34,2304095,4362828
+2025-09-20,18:30,İspanya,2. Lig RFEF Grup 5,Colonia Moscardo,RSD Alcala,0,1,1,1,2.19,2.72,2.46,2/X,1.96,1.39,2304059,4362827
+2025-09-20,14:00,Kazakistan,Premier Lig,Ulytau,Aktobe,2,0,2,1,3.12,2.85,1.79,1/1,1.77,1.51,2207839,4258545
+2025-09-20,08:00,Güney Kore,K3 Ligi,Busan Transportation,Daejeon Korail,0,0,1,2,2.45,2.86,2.11,X/2,1.67,1.58,2299980,4261578
+2025-09-20,08:00,Güney Kore,K3 Ligi,Gangneung City,Yeoju Sejong,1,0,1,1,1.8,2.97,2.96,1/X,1.62,1.64,2300345,4261577
+2025-09-20,08:00,Güney Kore,K3 Ligi,Siheung Citizen,Jeonbuk Motors II,0,0,1,0,1.13,4.59,7.73,X/1,1.41,1.92,2300472,4261576
+2025-09-20,11:00,Güney Kore,K3 Ligi,Paju Citizen,Changwon City,0,0,0,0,2.62,2.51,2.23,X/X,2.16,1.31,2300008,4261579
+2025-09-20,16:00,Norveç,3.Lig Grup 3,Skjetten,Gjovik-Lyn,1,0,1,1,2.7,3.25,1.82,1/X,1.26,2.29,2300068,4242125
+2025-09-20,16:00,Norveç,3.Lig Grup 3,Elverum,Lillehammer,0,0,3,0,1.21,5.05,4.92,X/1,1.11,2.99,2300322,4242122
+2025-09-20,19:00,Norveç,3.Lig Grup 3,HamKam II,Bjorkelangen,0,1,0,1,1.74,3.58,2.66,2/2,1.14,2.84,2300971,4242120
+2025-09-20,22:00,Kanada,Premier Lig,HFX Wanderers,Pacific FC,0,0,3,0,1.28,3.93,5.1,X/1,1.39,1.96,2300230,4262653
+2025-09-20,08:00,Japonya,WE Ligi Kadınlar,Albirex Niigata (K),Cerezo Osaka (K),1,1,3,1,1.64,2.84,3.71,X/1,2.08,1.33,2300830,4297899
+2025-09-20,08:00,Japonya,WE Ligi Kadınlar,Nojima Stella (K),Parceiro Nagano (K),2,0,3,0,1.7,3.17,3.09,1/1,1.55,1.71,2301074,4297898
+2025-09-20,09:00,Japonya,WE Ligi Kadınlar,AS Elfen Saitama (K),Sanfrecce Hiroshima (K),1,0,2,2,3.71,3.13,1.56,1/X,1.77,1.51,2300149,4297896
+2025-09-20,02:00,Bolivya,Premier Lig,Aurora,Real Tomayapo,0,1,1,2,1.24,4.12,5.66,2/2,1.37,2.02,2377086,4377883
+2025-09-20,22:00,Bolivya,Premier Lig,Oriente Petrolero,Nacional Potosi,1,0,2,2,1.37,3.69,4.33,1/X,1.36,2.04,2377062,4377885
+2025-09-20,02:00,ABD,USL,Miami FC,Rhode Island,0,0,0,1,2.32,2.9,2.2,X/2,1.69,1.57,2294766,4240432
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Bedford Town,Spennymoor Town,0,2,0,3,2.5,3.07,1.98,2/2,1.53,1.73,2299770,4335567
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Hereford FC,Worksop Town,1,0,2,1,1.74,3.08,3.02,1/1,1.5,1.78,2299836,4335571
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Kidderminster Harriers,Buxton,1,0,2,2,1.44,3.32,4.32,1/X,1.63,1.63,2299900,4335572
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Merthyr Town,Radcliffe Borough,0,3,0,5,2.47,3.23,1.94,2/2,1.37,1.98,2300049,4335574
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Darlington 1883,Chester,0,0,1,1,2.5,3.09,1.98,X/X,1.51,1.77,2300163,4335570
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Alfreton Town,AFC Telford United,1,0,1,0,2.2,2.93,2.3,1/1,1.75,1.51,2300600,4335566
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Marine,Kings Lynn Town,0,1,1,1,2.84,2.9,1.88,2/X,1.79,1.49,2300839,4335573
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Scarborough Athletic,Oxford City,1,0,1,0,1.55,3.34,3.49,1/1,1.51,1.77,2301014,4335575
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Chorley,Macclesfield,1,0,3,2,1.63,3.15,3.38,1/1,1.57,1.68,2301094,4335568
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Kuzey,Curzon Ashton,South Shields,0,1,1,2,2.99,3.34,1.68,2/2,1.43,1.9,2301259,4335569
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Torquay United,Ebbsfleet United,1,0,1,0,1.75,3.23,2.87,1/1,1.53,1.73,2299827,4335022
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Worthing,Tonbridge Angels,0,1,0,1,1.21,4.27,5.96,2/2,1.31,2.12,2299930,4335024
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Dover Athletic,Hampton & Richmond,0,2,3,3,1.7,3.29,2.98,2/X,1.41,1.92,2299939,4335015
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Slough Town,AFC Hornchurch,1,1,2,5,2.72,3.11,1.85,X/2,1.51,1.77,2299959,4335021
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Horsham,AFC Totton,0,1,0,2,1.95,3.11,2.52,2/2,1.5,1.78,2300135,4335019
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Dorking Wanderers,Dagenham & Redbridge,0,0,0,0,1.48,3.49,3.76,X/X,1.43,1.89,2300641,4335014
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Bath City,Chelmsford City,0,0,0,1,2.31,2.82,2.26,X/2,1.81,1.48,2300770,4335013
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Eastbourne Borough,Salisbury,0,0,0,0,1.77,3.06,2.96,X/X,1.6,1.65,2300810,4335016
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Maidstone United,Maidenhead United,0,1,0,1,2.21,2.91,2.31,2/2,1.65,1.6,2300887,4335020
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Hemel Hempstead Town,Farnborough,1,0,1,0,1.81,3.06,2.84,1/1,1.54,1.72,2301052,4335018
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Enfield Town,Chippenham Town,1,0,1,0,1.78,3.0,2.97,1/1,1.62,1.64,2301277,4335017
+2025-09-20,17:00,İngiltere,Ulusal Lig N / S Güney,Weston-super-Mare,Chesham United,0,0,1,0,1.58,3.09,3.63,X/1,1.68,1.57,2301301,4335023
+2025-09-20,14:00,Danimarka,3.Lig,Odder,Horsholm-Usserod,1,0,2,0,2.04,3.31,2.29,1/1,1.35,2.04,2300373,4326743
+2025-09-20,14:30,Danimarka,3.Lig,Lyseng,FA 2000,0,2,0,2,3.08,3.37,1.64,2/2,1.46,1.83,2299853,4326744
+2025-09-20,15:00,Danimarka,3.Lig,Vanlose,Holbaek,0,1,1,3,2.71,3.15,1.84,2/2,1.51,1.77,2299938,4326745
+2025-09-20,15:00,Danimarka,3.Lig,Sundby,Bronshoj BK,1,2,3,3,2.11,3.18,2.25,2/X,1.47,1.82,2300352,4326748
+2025-09-20,15:00,Danimarka,3.Lig,Naesby,Nykobing,0,0,2,2,2.28,3.21,2.09,X/X,1.36,2.04,2300956,4326746
+2025-09-20,15:00,Danimarka,3.Lig,Frem,Vejgaard BK,1,0,1,0,1.57,3.47,3.31,1/1,1.39,1.95,2301241,4326747
+2025-09-20,16:00,Malezya,Süper Lig,PDRM,Kelantan United,2,1,3,1,1.61,3.48,3.12,1/1,1.4,1.94,2300729,4339201
+2025-09-20,18:00,Malta,Premier Lig Açılış,Hamrun Spartans,Gzira United,0,0,0,0,1.51,3.14,3.97,X/X,1.69,1.57,2292902,4316297
+2025-09-20,18:00,Malta,Premier Lig Açılış,Marsaxlokk FC,Floriana,0,1,1,2,2.91,2.82,1.88,2/2,1.65,1.6,2292948,4316298
+2025-09-20,20:15,Malta,Premier Lig Açılış,Hibernians FC,Naxxar Lions,1,0,2,0,1.39,3.26,4.84,1/1,1.67,1.58,2292865,4316296
+2025-09-20,20:15,Malta,Premier Lig Açılış,Tarxien Rainbows,Zabbar St. Patrick,0,1,1,1,3.03,3.4,1.65,2/X,1.63,1.63,2292938,4316300
+2025-09-20,14:00,İsveç,2.Lig Södra Götaland,Växjö Norra,Torns,5,0,7,0,1.49,3.55,3.61,1/1,1.36,2.04,2300808,4270537
+2025-09-20,15:00,İsveç,2.Lig Södra Götaland,Karlshamn,Hogaborgs BK,2,0,3,0,2.84,3.2,1.77,1/1,1.37,2.02,2300795,4270538
+2025-09-20,17:00,İsveç,2.Lig Norra Götaland,Vanersborgs IF,Haga,0,0,2,0,1.58,3.51,3.19,X/1,1.37,2.01,2300062,4271087
+2025-09-20,16:00,Güney Afrika,1.Lig,Black Leopards FC,Lerumo Lions,0,0,1,1,2.03,2.91,2.56,X/X,1.57,1.69,2327066,4352683
+2025-09-20,13:00,Letonya,1.Lig,Riga FC II,Marupe,0,0,1,0,3.04,3.43,1.64,X/1,1.43,1.89,2300455,4271250
+2025-09-20,17:30,Letonya,1.Lig,Ogre United,Riga Mariners,2,0,3,0,1.96,3.31,2.4,1/1,1.37,1.99,2299811,4271251
+2025-09-20,15:00,Litvanya,1.Lig,TransINVEST Vilnius,BFA,2,0,3,0,1.11,4.97,7.74,1/1,1.37,2.0,2300991,4312304
+2025-09-20,18:00,Litvanya,1.Lig,Lietava Jonava,Tauras Taurage,1,0,1,0,4.81,3.69,1.33,1/1,1.63,1.63,2301065,4312306
+2025-09-20,15:30,Hollanda,Tweede Divisie,Excelsior Maassluis,Jong Sparta,1,2,1,3,1.85,3.22,2.64,2/2,1.45,1.84,2300428,4344325
+2025-09-20,15:30,Hollanda,Tweede Divisie,HHC Hardenberg,Koninklijke HFC,2,0,2,0,1.46,3.08,4.49,1/1,1.47,1.82,2300763,4344327
+2025-09-20,15:30,Hollanda,Tweede Divisie,GVVV,SV Spakenburg,0,0,1,1,1.84,3.74,2.39,X/X,1.29,2.21,2301191,4344326
+2025-09-20,16:00,Hollanda,Tweede Divisie,Ijsselmeervogels,De Treffers,1,0,2,0,3.08,3.6,1.59,1/1,1.37,2.0,2300900,4344329
+2025-09-20,17:30,Tunus,2.Lig Grup A,Sfax Railways,Chebba,0,0,0,0,1.39,3.1,5.36,X/X,2.16,1.31,2352495,4383025
+2025-09-20,17:30,Tunus,2.Lig Grup A,Msaken,Megrine,1,1,2,1,2.51,2.7,2.18,X/1,2.03,1.36,2352530,4383026
+2025-09-20,04:30,El Salvador,Primera Lig Apertura,Aguila,Alianza,0,2,1,2,2.13,2.51,2.76,2/2,1.91,1.42,2336594,4317908
+2025-09-20,12:00,Japonya,J3 Lig,Azul Claro Numazu,Nara Club,0,0,1,0,2.82,3.18,1.78,X/1,1.57,1.69,2300310,4227919
+2025-09-20,12:00,Japonya,J3 Lig,Tochigi City,Kochi United,1,0,3,0,1.33,3.78,4.63,1/1,1.38,1.97,2300445,4227917
+2025-09-20,12:30,Japonya,J3 Lig,Vanraure Hachinohe,Fukushima United,1,0,1,0,1.24,3.86,5.96,1/1,1.51,1.77,2300515,4227915
+2025-09-20,13:00,Japonya,J3 Lig,Kagoshima United,Tegevajaro Miyazaki,0,0,2,0,1.57,3.16,3.65,X/1,1.71,1.55,2300389,4227924
+2025-09-20,13:00,Japonya,J3 Lig,Tochigi SC,Ryukyu,3,0,4,1,1.49,3.11,4.26,1/1,1.82,1.47,2300414,4227916
+2025-09-20,13:00,Japonya,J3 Lig,Gainare Tottori,ThespaKusatsu Gunma,0,0,3,1,2.37,2.99,2.11,X/1,1.61,1.64,2300443,4227922
+2025-09-20,13:00,Japonya,J3 Lig,FC Gifu,Parceiro Nagano,1,1,2,1,1.44,3.44,4.16,X/1,1.45,1.84,2301077,4227920
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Cleethorpes Town,Stockton Town,0,1,1,2,2.16,2.96,2.34,2/2,1.65,1.6,2299976,4337047
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Guiseley,Morpeth Town,1,0,3,1,1.44,3.58,3.95,1/1,1.51,1.77,2299984,4337049
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Workington,Prescot Cables,1,1,1,1,2.38,3.03,2.08,X/X,1.71,1.55,2299996,4337054
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Rylands,Hyde United,2,0,4,2,1.76,3.12,2.95,1/1,1.65,1.6,2300202,4337053
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Hednesford Town,Gainsborough Trinity,2,0,2,0,1.98,3.06,2.51,1/1,1.82,1.47,2300294,4337050
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Stocksbridge Park,Hebburn Town,1,0,1,2,2.0,3.05,2.48,1/2,1.64,1.61,2300351,4337052
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Ashton United,Lancaster City,0,2,1,3,1.83,3.13,2.77,2/2,1.58,1.67,2300857,4337045
+2025-09-20,17:00,İngiltere,Non League Premier Kuzey,Leek Town,Ilkeston Town,0,1,1,2,2.27,2.98,2.2,2/2,1.63,1.63,2300916,4337051
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Chertsey Town,Gosport Borough,1,0,1,3,1.97,3.17,2.44,1/2,1.54,1.72,2300053,4336101
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Berkhamsted,Plymouth Parkway,1,0,2,2,1.57,3.49,3.26,1/X,1.44,1.87,2300192,4336099
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Dorchester Town,Yate Town,1,0,2,0,1.56,3.47,3.33,1/1,1.47,1.82,2300231,4336102
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Basingstoke Town,Havant & Waterlooville,1,3,1,3,2.29,3.22,2.07,2/2,1.39,1.96,2300233,4336098
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Farnham Town,Taunton Town,3,0,4,0,1.75,3.31,2.82,1/1,1.49,1.79,2300252,4336103
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Tiverton Town,Uxbridge,0,1,1,1,2.37,3.1,2.06,2/X,1.57,1.7,2300569,4336106
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Weymouth,Gloucester City,0,3,0,3,2.71,3.21,1.82,2/2,1.51,1.75,2300755,4336107
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Hungerford Town,Poole Town,0,0,0,0,1.64,3.34,3.11,X/X,1.51,1.77,2300983,4336104
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Sholing,Hanwell Town,0,0,1,1,1.57,3.33,3.39,X/X,1.57,1.69,2301117,4336105
+2025-09-20,17:00,İngiltere,Non League Premier Güney,Wimborne Town,Evesham United,0,1,1,1,1.65,3.19,3.2,2/X,1.62,1.64,2301273,4336108
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Leiston,Harborough Town,1,1,2,2,2.69,3.36,1.78,X/X,1.62,1.64,2299815,4336566
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Worcester City,Real Bedford,1,1,1,3,1.76,3.46,2.7,X/2,1.49,1.79,2299848,4336570
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Halesowen Town,St Ives Town,0,0,1,0,1.67,3.37,2.98,X/1,1.45,1.84,2299876,4336564
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Kettering Town,Bishops Stortford,0,1,3,1,1.58,3.38,3.31,2/1,1.55,1.71,2299989,4336565
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Barwell,Bromsgrove Sporting,0,1,0,2,1.97,3.24,2.41,2/2,1.48,1.81,2300017,4336562
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Banbury United,Spalding United,2,0,4,1,2.46,3.21,1.96,1/1,1.62,1.64,2300313,4336561
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,AFC Sudbury,Stratford Town,1,1,1,1,2.31,3.1,2.11,X/X,1.54,1.72,2300319,4336560
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Needham Market,Stamford,1,0,4,1,1.54,3.21,3.74,1/1,1.73,1.53,2300421,4336567
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Redditch United,Stourbridge,1,0,3,1,2.32,3.03,2.13,1/1,1.64,1.61,2301205,4336569
+2025-09-20,17:00,İngiltere,Non League Premier Güney Merkez,Quorn,Royston Town,1,0,1,2,1.42,3.59,4.04,1/2,1.5,1.77,2301236,4336568
+2025-09-20,17:17,İngiltere,Non League Premier Güney Merkez,Bury Town,Alvechurch,0,0,0,1,2.56,3.01,1.97,X/2,1.77,1.51,2300502,4336563
+2025-09-20,12:00,İtalya,Primavera Şampiyonası 1,Fiorentina U20,Lecce U20,2,2,3,2,1.48,3.54,3.69,X/1,1.37,1.99,2301072,4342845
+2025-09-20,14:00,İtalya,Primavera Şampiyonası 1,Milan U20,Frosinone U20,0,1,1,1,1.45,3.61,3.78,2/X,1.36,2.04,2300064,4342849
+2025-09-20,16:00,İtalya,Primavera Şampiyonası 1,Juventus U20,Bologna U20,0,2,1,3,1.76,3.29,2.79,2/2,1.38,1.97,2299953,4342847
+2025-09-20,11:00,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Guangdong Mingtu,Hubei Istar,0,1,0,1,1.94,2.91,2.69,2/2,1.71,1.55,2318793,4351692
+2025-09-20,11:00,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Lanzhou Longyuan,Quanzhou Yassin,0,0,0,0,1.49,2.84,4.79,X/X,1.83,1.46,2318910,4351693
+2025-09-20,12:00,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Guangxi Lanhang,Xian Ronghai,0,0,1,1,6.56,4.29,1.18,X/X,1.51,1.77,2318833,4351739
+2025-09-20,14:30,Çin Halk Cumhuriyeti,2.Lig Küme Düşme Grubu,Wenzhou FC,Shanghai Port II,0,2,0,2,2.02,2.51,2.97,2/2,1.91,1.42,2318847,4351694
+2025-09-20,14:00,Çin Halk Cumhuriyeti,2.Lig Yükselme Grubu,Wuxi Wugou,Guangxi Hengchen,1,0,1,0,2.01,2.7,2.76,1/1,2.0,1.37,2318862,4351652
+2025-09-20,18:00,Irak,Premier Lig,Newroz,Naft Maysan,0,0,1,2,1.71,2.84,3.39,X/2,1.89,1.43,2366399,4377456
+2025-09-20,20:30,Irak,Premier Lig,Al Minaa Basra,Erbil,0,2,1,3,1.83,2.93,2.93,2/2,1.77,1.5,2366441,4377457
+2025-09-20,15:00,Hırvatistan,2.HNL,Radnik Sesvete,Jarun,0,0,1,0,1.64,2.8,3.79,X/1,1.97,1.38,2300467,4342322
+2025-09-20,17:00,Hırvatistan,2.HNL,Opatija,Dubrava Zagreb,1,1,1,2,1.56,3.12,3.74,X/2,1.79,1.49,2300454,4342321
+2025-09-20,17:00,Hırvatistan,2.HNL,HNK Cibalia,Orijent 1919,0,0,0,2,2.28,2.88,2.25,X/2,1.84,1.46,2300601,4342323
+2025-09-20,18:00,Cezayir,2.Lig Batı,GC Mascara,Temouchent,0,0,0,1,1.64,2.73,3.93,X/2,2.16,1.31,2377127,4377409
+2025-09-20,18:00,Cezayir,2.Lig Doğu,MSP Batna,Teleghma,0,1,0,1,1.63,2.84,3.81,2/2,2.08,1.33,2377015,4377425
+2025-09-20,18:00,Cezayir,2.Lig Doğu,Biskra,MO Constantine,0,0,1,0,1.37,2.59,8.58,X/1,1.96,1.39,2377024,4377423
+2025-09-20,18:00,Cezayir,2.Lig Doğu,IB Khemis El Khechna,CA Batna,0,0,0,2,2.04,2.6,2.82,X/2,2.09,1.33,2377060,4377429
+2025-09-20,18:00,Cezayir,2.Lig Doğu,AS Khroub,JS Bordj Menaiel,1,0,2,0,1.62,2.83,3.85,1/1,1.95,1.39,2377065,4377428
+2025-09-20,18:00,Cezayir,2.Lig Doğu,Annaba,MC Magra,0,1,2,1,1.7,3.09,3.15,2/1,2.04,1.35,2377079,4377427
+2025-09-20,18:00,Gana,Premier Lig,Hohoe United,Young Apostles,0,0,1,1,1.52,2.87,4.47,X/X,2.0,1.37,2318861,4377102
+2025-09-20,18:00,Portekiz,U23 Ulusal Şampiyonası Grup B,Benfica U23,Torreense U23,0,0,1,0,1.5,3.51,3.62,X/1,1.37,1.98,2366443,4341438
+2025-09-20,12:00,Macaristan,NB III Güneydoğu,Szeged-Csanad II,BSS Monor,0,1,1,3,3.6,3.5,1.5,2/2,1.4,1.93,2302927,4322933
+2025-09-20,12:00,Avustralya,NPL Başkent Bölgesi Büyük Final,Cooma Tigers,Monaro Panthers,3,0,3,0,2.51,3.42,1.85,1/1,1.19,2.54,2380448,4381870
+2025-09-20,11:45,Avustralya,NPL Batı Avustralya Yükselme/Düşme Play-off Final,Fremantle City,Joondalup City,0,0,2,1,1.85,3.31,2.57,X/1,1.37,1.98,2383439,4380487

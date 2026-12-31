@@ -1,0 +1,361 @@
+﻿tarih,saat,ulke,lig,ev_sahibi,deplasman,iy_ev_gol,iy_dep_gol,ms_ev_gol,ms_dep_gol,ms1,ms0,ms2,iyms,ust25,alt25,iddaa_kodu,mac_id
+2026-03-15,16:00,Türkiye,Süper Lig,Kasımpaşa,Eyüpspor,1,0,1,0,1.68,3.1,3.45,1/1,1.76,1.57,2721006,4308545
+2026-03-15,20:00,Türkiye,Süper Lig,Gençlerbirliği,Beşiktaş,0,0,0,2,4.59,3.65,1.4,X/2,1.5,1.86,2721296,4308547
+2026-03-15,20:00,Türkiye,Süper Lig,Samsunspor,Kayserispor,1,0,2,1,1.76,3.04,3.26,1/1,1.67,1.65,2722159,4308553
+2026-03-15,13:30,Türkiye,TFF 1. Lig,Sivasspor,Ümraniyespor,1,0,1,0,1.45,3.26,4.08,1/1,1.63,1.6,2722190,4309107
+2026-03-15,16:00,Türkiye,TFF 1. Lig,Sarıyer,Keçiörengücü,1,0,3,1,1.82,2.98,2.81,1/1,1.56,1.67,2721285,4309112
+2026-03-15,17:00,İngiltere,Premier Lig,Manchester United,Aston Villa,0,0,3,1,1.49,3.55,3.97,X/1,1.41,2.02,2717941,4295693
+2026-03-15,17:00,İngiltere,Premier Lig,Crystal Palace,Leeds United,0,0,0,0,2.39,2.81,2.33,X/X,1.83,1.52,2718160,4295691
+2026-03-15,17:00,İngiltere,Premier Lig,Nottingham Forest,Fulham,0,0,0,0,2.03,2.86,2.75,X/X,1.75,1.58,2718605,4295694
+2026-03-15,19:30,İngiltere,Premier Lig,Liverpool,Tottenham,1,0,1,1,1.15,5.33,7.0,1/X,1.18,2.81,2721429,4295692
+2026-03-15,16:00,İspanya,LaLiga,Mallorca,Espanyol,0,1,2,1,2.14,2.71,2.71,2/1,2.01,1.41,2721208,4305445
+2026-03-15,18:15,İspanya,LaLiga,Barcelona,Sevilla,3,1,5,2,1.12,5.48,7.75,1/1,1.21,2.64,2721090,4305450
+2026-03-15,20:30,İspanya,LaLiga,Real Betis,Celta Vigo,0,1,1,1,1.8,2.91,3.3,2/X,1.71,1.62,2721676,4305451
+2026-03-15,23:00,İspanya,LaLiga,Real Sociedad,Osasuna,2,0,3,1,1.68,3.11,3.45,1/1,1.66,1.66,2721687,4305448
+2026-03-15,14:30,İtalya,Serie A,Hellas Verona,Genoa,0,0,0,2,2.99,2.57,2.08,X/2,2.43,1.27,2721315,4291715
+2026-03-15,17:00,İtalya,Serie A,Pisa,Cagliari,1,0,3,1,2.27,2.53,2.72,1/1,2.34,1.28,2721075,4291711
+2026-03-15,17:00,İtalya,Serie A,Sassuolo,Bologna,0,1,0,1,2.11,2.76,2.7,2/2,1.74,1.58,2721370,4291712
+2026-03-15,20:00,İtalya,Serie A,Como,Roma,0,1,2,1,1.83,2.72,3.44,2/1,2.17,1.34,2721780,4291706
+2026-03-15,22:45,İtalya,Serie A,Lazio,Milan,1,0,1,0,3.94,3.07,1.6,1/1,1.8,1.54,2721009,4291709
+2026-03-15,17:00,Fransa,Ligue 1,RC Strasbourg,Paris FC,0,0,0,0,1.44,3.55,4.38,X/X,1.51,1.84,2721773,4303263
+2026-03-15,19:15,Fransa,Ligue 1,Le Havre,Lyon,0,0,0,0,3.04,2.89,1.88,X/X,1.8,1.54,2721638,4303262
+2026-03-15,19:15,Fransa,Ligue 1,Metz,Toulouse,2,3,3,4,3.4,2.94,1.75,2/2,1.89,1.48,2722086,4303264
+2026-03-15,22:45,Fransa,Ligue 1,Rennes,Lille,0,1,1,2,1.97,2.86,2.9,2/2,1.74,1.59,2721059,4303265
+2026-03-15,17:30,Almanya,Bundesliga,Werder Bremen,Mainz 05,0,1,0,2,1.98,3.03,2.72,2/2,1.5,1.86,2718264,4306485
+2026-03-15,19:30,Almanya,Bundesliga,Freiburg,Union Berlin,0,0,0,1,1.66,3.15,3.52,X/2,1.57,1.75,2717660,4306484
+2026-03-15,21:30,Almanya,Bundesliga,Stuttgart,RB Leipzig,0,0,1,0,2.12,3.45,2.26,X/1,1.15,2.93,2718520,4306486
+2026-03-15,14:15,Hollanda,Eredivisie,Twente,Utrecht,0,1,0,2,1.42,3.69,4.33,2/2,1.42,1.99,2722254,4296017
+2026-03-15,16:30,Hollanda,Eredivisie,AZ Alkmaar,Heracles,2,0,4,0,1.2,4.81,6.22,1/1,1.25,2.5,2721099,4296016
+2026-03-15,16:30,Hollanda,Eredivisie,Feyenoord,Excelsior,0,1,2,1,1.15,5.17,6.96,2/1,1.21,2.62,2721799,4296019
+2026-03-15,18:45,Hollanda,Eredivisie,Go Ahead Eagles,NAC Breda,3,0,6,0,1.86,3.08,2.91,1/1,1.56,1.76,2721881,4296020
+2026-03-15,18:30,Portekiz,Premier Lig,Nacional,Estoril,0,1,0,1,2.04,3.16,2.51,2/2,1.42,2.01,2721827,4309455
+2026-03-15,18:32,Portekiz,Premier Lig,AVS,Santa Clara,0,0,0,1,3.88,2.92,1.66,X/2,2.06,1.39,2722112,4309461
+2026-03-15,21:00,Portekiz,Premier Lig,Rio Ave,Estrela,1,0,2,1,2.03,2.87,2.74,1/1,1.93,1.45,2721582,4309456
+2026-03-15,23:30,Portekiz,Premier Lig,Porto,Moreirense,2,0,3,0,1.0,5.78,14.3,1/1,1.59,1.74,2722005,4309459
+2026-03-15,15:30,Belçika,Pro Lig,Genk,St. Truidense,1,0,1,0,1.93,3.16,2.7,1/1,1.46,1.92,2721388,4299830
+2026-03-15,18:00,Belçika,Pro Lig,Royal Antwerp,Standard Liege,0,0,1,1,2.06,2.68,2.89,X/X,2.03,1.4,2721701,4299832
+2026-03-15,20:30,Belçika,Pro Lig,Mechelen,Anderlecht,0,0,1,0,2.55,3.03,2.07,X/1,1.59,1.74,2721778,4299834
+2026-03-15,21:15,Belçika,Pro Lig,Cercle Brugge,La Louvière,0,1,1,3,1.74,3.06,3.31,2/2,1.64,1.68,2721661,4299833
+2026-03-15,16:00,İspanya,2.Lig,Cordoba,Real Sociedad II,0,2,0,2,1.53,3.47,3.81,2/2,1.4,2.03,2722266,4305876
+2026-03-15,18:16,İspanya,2.Lig,Granada,FC Andorra,1,1,1,1,1.8,3.01,3.14,X/X,1.85,1.5,2721976,4305873
+2026-03-15,20:30,İspanya,2.Lig,Eibar,Burgos,0,0,0,0,1.81,2.64,3.64,X/X,2.66,1.21,2721230,4305878
+2026-03-15,20:30,İspanya,2.Lig,Malaga,Huesca,2,1,5,3,1.49,3.2,4.57,1/1,1.92,1.47,2721768,4305881
+2026-03-15,23:00,İspanya,2.Lig,Sporting Gijon,CD Castellon,1,1,4,1,2.87,3.04,1.9,X/1,1.56,1.76,2721581,4305880
+2026-03-15,17:00,İtalya,Serie B,Virtus Entella,Avellino,0,2,1,2,2.34,2.47,2.68,2/2,2.07,1.39,2719005,4331518
+2026-03-15,19:15,İtalya,Serie B,Südtirol,Pescara,0,0,0,0,1.63,3.15,3.65,X/X,1.65,1.68,2719351,4331517
+2026-03-15,15:30,Almanya,2. Bundesliga,Kaiserslautern,Karlsruher SC,2,0,3,0,1.77,3.33,2.94,1/1,1.36,2.13,2717580,4306789
+2026-03-15,15:30,Almanya,2. Bundesliga,Schalke 04,Hannover 96,2,0,2,2,1.82,3.21,2.92,1/X,1.43,1.98,2717581,4306792
+2026-03-15,15:30,Almanya,2. Bundesliga,Dynamo Dresden,Preussen Münster,3,0,6,0,1.85,2.95,3.1,1/1,1.77,1.56,2718577,4306795
+2026-03-15,15:00,İskoçya,Premiership,St. Mirren,Rangers,0,1,0,1,5.37,3.92,1.31,2/2,1.51,1.84,2718235,4298435
+2026-03-15,17:00,İskoçya,Premiership,Dundee FC,Dundee United,0,0,2,2,2.15,2.92,2.53,X/X,1.81,1.53,2717586,4298432
+2026-03-15,17:00,Yunanistan,Süper Lig,Kifisia,Volos NFC,1,0,2,0,1.85,2.73,3.03,1/1,1.9,1.4,2721637,4312526
+2026-03-15,19:00,Yunanistan,Süper Lig,PAOK,Levadiakos,1,0,3,0,1.1,4.61,8.46,1/1,1.5,1.74,2721596,4312530
+2026-03-15,20:30,Yunanistan,Süper Lig,Atromitos,AEK Atina,1,0,2,2,6.56,3.8,1.21,1/X,1.63,1.59,2721569,4312525
+2026-03-15,22:00,Yunanistan,Süper Lig,Panathinaikos,Panaitolikos,0,0,0,0,1.28,3.54,5.7,X/X,1.76,1.49,2721292,4312528
+2026-03-15,16:30,Avusturya,Bundesliga Şampiyonluk Grubu,Salzburg,Rapid Wien,0,0,0,1,1.49,3.46,4.14,X/2,1.52,1.83,2793072,4452308
+2026-03-15,19:00,Avusturya,Bundesliga Şampiyonluk Grubu,Austria Wien,Sturm Graz,1,2,2,5,2.25,2.77,2.51,2/2,1.95,1.44,2793075,4452309
+2026-03-15,14:15,Polonya,Ekstraklasa,Arka Gdynia,Widzew Lodz,0,0,0,0,2.83,2.74,1.92,X/X,1.94,1.38,2714109,4290712
+2026-03-15,16:45,Polonya,Ekstraklasa,Zaglebie Lubin,Lech Poznan,0,1,0,1,3.33,3.05,1.63,2/2,1.41,1.87,2714712,4290714
+2026-03-15,19:30,Polonya,Ekstraklasa,Gornik Zabrze,Rakow Czestochowa,2,0,3,1,2.02,2.77,2.61,1/1,1.87,1.42,2714852,4290715
+2026-03-15,16:00,İsviçre,Süper Lig,Lausanne Sports,Young Boys,0,1,0,2,1.98,3.31,2.53,2/2,1.32,2.24,2722156,4427481
+2026-03-15,18:30,İsviçre,Süper Lig,Luzern,Winterthur,1,2,1,2,1.15,5.39,6.64,2/2,1.13,3.13,2721313,4427483
+2026-03-15,18:30,İsviçre,Süper Lig,Basel,Servette,1,0,3,1,1.97,3.21,2.61,1/1,1.37,2.1,2721392,4427482
+2026-03-15,16:00,Danimarka,Süperlig Şampiyonluk Grubu,Midtjylland,FC Nordsjaelland,0,0,0,1,1.24,4.6,5.6,X/2,1.21,2.61,2790266,4452401
+2026-03-15,18:00,Danimarka,Süperlig Şampiyonluk Grubu,SonderjyskE,AGF Aarhus,0,0,1,1,3.15,3.17,1.74,X/X,1.52,1.83,2790270,4452402
+2026-03-15,20:00,Danimarka,Süperlig Şampiyonluk Grubu,Brondby,Viborg,0,0,0,1,1.92,3.07,2.8,X/2,1.57,1.75,2790269,4452403
+2026-03-15,16:00,Danimarka,Süperlig Küme Düşme Grubu,Odense,Kopenhag,0,1,2,1,2.62,3.27,1.93,2/1,1.37,2.1,2790268,4452432
+2026-03-15,14:00,Rusya,Premier Lig,Akron,FC Akhmat Grozny,0,1,1,1,2.56,2.99,2.09,2/X,1.62,1.71,2721802,4314551
+2026-03-15,16:30,Rusya,Premier Lig,Pari Nizhny Novgorod,Krylya Sovetov,2,0,3,0,2.0,2.79,2.89,1/1,2.03,1.4,2720914,4314548
+2026-03-15,19:00,Rusya,Premier Lig,Rubin Kazan,Lokomotiv Moscow,1,0,3,0,3.11,2.8,1.9,1/1,2.01,1.41,2721254,4314547
+2026-03-15,15:00,Çek Cumhuriyeti,Czech Liga,Slovan Liberec,Teplice,0,0,1,1,1.5,2.99,4.22,X/X,1.85,1.43,2717664,4297423
+2026-03-15,17:30,Çek Cumhuriyeti,Czech Liga,Sigma Olomouc,Karvina,0,2,2,2,1.6,2.97,3.6,2/X,1.66,1.57,2717872,4297426
+2026-03-15,17:30,Çek Cumhuriyeti,Czech Liga,Viktoria Plzen,Bohemians 1905,1,0,2,0,1.25,3.87,5.55,1/1,1.48,1.78,2717876,4297421
+2026-03-15,20:30,Çek Cumhuriyeti,Czech Liga,Sparta Prag,Slovacko,2,1,5,2,1.19,4.14,6.29,1/1,1.49,1.76,2717750,4297425
+2026-03-15,16:30,Norveç,Eliteserien,Kristiansund BK,Brann,1,1,3,2,4.71,3.81,1.37,X/1,1.43,1.98,2721078,4428152
+2026-03-15,19:00,Norveç,Eliteserien,Aalesund,Lilleström,1,1,1,3,2.69,3.28,1.89,X/2,1.38,2.09,2720980,4428156
+2026-03-15,19:00,Norveç,Eliteserien,Valerenga,Sandefjord,1,0,1,0,1.69,3.45,3.09,1/1,1.37,2.11,2721101,4428155
+2026-03-15,19:00,Norveç,Eliteserien,KFUM Oslo,Start,0,0,2,0,1.74,2.94,3.43,X/1,1.84,1.51,2721845,4428153
+2026-03-15,21:15,Norveç,Eliteserien,Tromsö,Fredrikstad,1,0,4,0,1.47,3.26,4.58,1/1,1.86,1.5,2721251,4428157
+2026-03-15,14:00,Ukrayna,Premier Lig,Epitsentr Dunayivtsi,Rukh Vynnyky,0,0,2,0,1.5,2.91,4.29,X/1,2.08,1.32,2718319,4306174
+2026-03-15,16:30,Ukrayna,Premier Lig,Kolos Kovalivka,Zorya Luhansk,0,0,1,1,2.26,2.62,2.42,X/X,2.0,1.35,2718465,4306169
+2026-03-15,19:00,Ukrayna,Premier Lig,Shakhtar Donetsk,FC Kharkiv,0,0,1,0,1.32,3.45,5.23,X/1,1.74,1.5,2718304,4306175
+2026-03-15,15:00,Sırbistan,Süper Lig,Novi Pazar,Cukaricki Stankom,1,1,1,1,1.78,2.91,3.0,X/X,1.73,1.51,2718303,4294620
+2026-03-15,18:00,Sırbistan,Süper Lig,Zeleznicar Pancevo,Mladost Lucani,1,0,5,0,1.33,3.33,5.33,1/1,1.83,1.44,2717741,4294619
+2026-03-15,19:00,Sırbistan,Süper Lig,IMT Novi Beograd,Kızılyıldız,1,2,1,2,17.1,8.39,1.0,2/2,1.33,2.03,2718570,4294615
+2026-03-15,21:30,Sırbistan,Süper Lig,Radnicki 1923 Kragujevac,Vojvodina,0,0,0,1,2.44,2.84,2.09,X/2,1.71,1.53,2718495,4294617
+2026-03-15,11:00,Avustralya,A-Lig,Melbourne Victory,Macarthur,2,1,4,1,1.7,3.44,3.08,1/1,1.32,2.23,2720920,4378493
+2026-03-15,01:00,CAF Şampiyonlar Ligi,Çeyrek Final,RSB Berkane,Al Hilal Omdurman,0,1,1,1,1.19,3.72,7.64,2/X,1.97,1.37,2755546,4452153
+2026-03-15,16:00,CAF Konfederasyon Kupası,Çeyrek Final,Maniema Union,USM Alger,1,0,2,1,1.8,2.52,3.49,1/1,2.27,1.25,2755560,4452161
+2026-03-15,17:00,İsveç,Kupa Çeyrek Final,Hammarby,Djurgarden,0,0,1,0,1.56,3.2,3.49,X/1,1.4,1.9,2803215,4452371
+2026-03-15,19:15,İsveç,Kupa Çeyrek Final,IK Sirius,Göteborg,0,0,0,0,1.78,3.11,2.8,X/X,1.39,1.93,2803214,4452369
+2026-03-15,08:00,Güney Kore,K Lig 1,Jeju United,FC Seoul,0,0,1,2,3.1,2.87,1.87,X/2,1.87,1.5,2720933,4435127
+2026-03-15,08:00,Güney Kore,K Lig 1,Bucheon 1995,Ulsan Hyundai,1,1,1,2,3.23,2.94,1.8,X/2,1.86,1.5,2722026,4435126
+2026-03-15,10:30,Güney Kore,K Lig 1,Gangwon,Anyang,1,1,1,1,1.86,2.67,3.42,X/X,2.21,1.33,2721162,4435128
+2026-03-15,10:30,Güney Kore,K Lig 1,Pohang Steelers,Incheon United,0,1,1,1,2.34,2.62,2.52,2/X,2.25,1.32,2721260,4435129
+2026-03-15,10:30,Çin Halk Cumhuriyeti,Süper Lig,Henan Jianye,Yunnan Yukun,1,0,2,1,1.44,3.53,3.79,1/1,1.3,2.13,2755544,4446826
+2026-03-15,14:00,Çin Halk Cumhuriyeti,Süper Lig,Shanghai Port,Qingdao West Coast,0,0,4,1,1.14,4.68,6.8,X/1,1.29,2.16,2755551,4446827
+2026-03-15,14:35,Çin Halk Cumhuriyeti,Süper Lig,Chengdu Rongcheng,Qingdao Jonoon,0,0,1,0,1.09,4.98,7.87,X/1,1.29,2.15,2755476,4446828
+2026-03-15,01:15,ABD,MLS,Columbus Crew,Nashville SC,0,0,0,1,1.39,4.01,4.19,X/2,1.48,1.89,2718644,4419441
+2026-03-15,02:30,ABD,MLS,New York City FC,Colorado Rapids,2,1,3,1,1.31,3.97,5.3,1/1,1.46,1.92,2718943,4419442
+2026-03-15,02:30,ABD,MLS,Charlotte,Inter Miami,0,0,0,0,1.91,3.22,2.71,X/X,1.41,2.01,2719167,4419443
+2026-03-15,02:30,ABD,MLS,Orlando City,CF Montreal,2,1,2,1,1.65,3.39,3.28,1/1,1.37,2.1,2719440,4419444
+2026-03-15,03:30,ABD,MLS,FC Dallas,San Diego,1,2,3,3,1.96,3.32,2.55,2/X,1.44,1.95,2720903,4419445
+2026-03-15,03:30,ABD,MLS,Chicago Fire,DC United,0,0,1,2,1.43,3.57,4.49,X/2,1.54,1.8,2721571,4419446
+2026-03-15,03:30,ABD,MLS,Houston Dynamo,Portland Timbers,0,1,3,2,1.38,3.79,4.63,2/1,1.35,2.15,2721940,4445759
+2026-03-15,04:30,ABD,MLS,Real Salt Lake,Austin,1,1,2,1,1.52,3.39,3.95,X/1,1.62,1.7,2721396,4419448
+2026-03-15,04:30,ABD,MLS,Los Angeles Galaxy,Sporting Kansas City,0,1,1,2,1.39,3.98,4.35,2/2,1.28,2.36,2721749,4419447
+2026-03-15,05:30,ABD,MLS,Los Angeles FC,St. Louis City,0,0,2,0,1.27,4.25,5.41,X/1,1.34,2.17,2721190,4419449
+2026-03-15,21:30,ABD,MLS,New England Revolution,FC Cincinnati,3,1,6,1,2.02,3.07,2.61,1/1,1.65,1.67,2721882,4419451
+2026-03-15,23:30,ABD,MLS,Vancouver Whitecaps,Minnesota United,4,0,6,0,1.25,4.27,5.82,1/1,1.37,2.1,2722198,4419450
+2026-03-15,00:30,Brezilya,Serie A,Vitoria,Atletico Mineiro,1,0,2,0,2.07,2.7,2.85,1/1,2.15,1.35,2718988,4423087
+2026-03-15,02:30,Brezilya,Serie A,Botafogo,Flamengo,0,2,0,3,3.58,2.92,1.72,2/2,1.91,1.47,2718838,4423080
+2026-03-15,22:00,Brezilya,Serie A,Fluminense,Atletico Paranaense,2,1,3,2,1.61,3.0,4.0,1/1,1.88,1.49,2720995,4423079
+2026-03-15,22:00,Brezilya,Serie A,Santos,Corinthians,1,1,1,1,2.21,2.67,2.64,X/X,1.92,1.46,2721347,4423081
+2026-03-15,22:00,Brezilya,Serie A,Internacional,Bahia,0,1,0,1,1.57,3.31,3.74,2/2,1.54,1.8,2721864,4423085
+2026-03-15,01:00,Arjantin,Premier Lig 1. Aşama,Platense,Velez Sarsfield,0,1,0,2,2.57,2.43,2.47,2/2,2.8,1.18,2721841,4432817
+2026-03-15,03:00,Arjantin,Premier Lig 1. Aşama,Rosario Central,Banfield,0,1,2,1,1.43,3.24,5.1,2/1,1.99,1.43,2722179,4432823
+2026-03-15,21:15,Arjantin,Premier Lig 1. Aşama,Gimnasia La Plata,Independiente Rivadavia,2,2,2,3,2.53,2.66,2.31,X/2,2.1,1.37,2721994,4432822
+2026-03-15,23:30,Arjantin,Premier Lig 1. Aşama,Belgrano Cordoba,Talleres Cordoba,0,0,0,0,2.13,2.48,3.02,X/X,2.65,1.21,2721252,4432810
+2026-03-15,02:00,Meksika,Liga MX Clausura,Atletico San Luis,Pachuca,1,0,1,1,2.55,2.84,2.02,1/X,1.54,1.69,2719465,4418312
+2026-03-15,02:07,Meksika,Liga MX Clausura,Guadalajara,Santos Laguna,2,0,3,0,1.09,5.16,7.89,1/1,1.19,2.52,2718643,4418313
+2026-03-15,04:00,Meksika,Liga MX Clausura,Leon,Tijuana,0,3,0,3,1.53,3.33,3.48,2/2,1.37,1.97,2721857,4418314
+2026-03-15,04:00,Meksika,Liga MX Clausura,Toluca,Atlas,0,0,1,1,1.32,3.59,4.89,X/X,1.55,1.68,2722268,4418315
+2026-03-15,06:10,Meksika,Liga MX Clausura,Pumas UNAM,Cruz Azul,0,2,2,2,2.93,3.04,1.75,2/X,1.44,1.84,2722080,4418316
+2026-03-15,14:00,Azerbaycan,Premier Lig,Kapaz,Turan Tovuz,0,0,1,1,5.48,3.24,1.33,X/X,1.98,1.37,2714950,4375385
+2026-03-15,17:00,Azerbaycan,Premier Lig,Qabala,Neftçi PFK,1,1,1,3,3.8,2.96,1.56,X/2,1.91,1.39,2714885,4375386
+2026-03-15,20:00,Slovakya,Süper Lig Şampiyonluk Grubu,Slovan Bratislava,Zilina,0,0,0,1,1.21,4.28,5.7,X/2,1.27,2.21,2781172,4450031
+2026-03-15,17:30,Slovakya,Süper Lig Küme Düşme Grubu,Trencin,Skalica,1,0,2,1,2.14,2.74,2.45,1/1,1.69,1.54,2781193,4450061
+2026-03-15,00:10,Kolombiya,Primera A Apertura,Cucuta Deportivo,Deportivo Cali,0,0,0,2,2.82,2.59,2.0,X/2,1.84,1.44,2718950,4431321
+2026-03-15,02:20,Kolombiya,Primera A Apertura,Boyaca Chico,Millonarios,2,0,2,1,4.62,3.0,1.44,1/1,2.05,1.33,2719256,4431322
+2026-03-15,04:30,Kolombiya,Primera A Apertura,Santa Fe,Alianza Petrolera,1,0,1,1,1.29,3.41,5.89,1/X,1.87,1.42,2720921,4431323
+2026-03-15,23:30,Kolombiya,Primera A Apertura,Deportivo Pereira,Aguilas Doradas,0,0,0,1,2.93,2.69,1.9,X/2,2.0,1.35,2721235,4431324
+2026-03-15,14:00,Portekiz,2.Lig,Vizela,Lusitania FC Lourosa,2,1,4,3,1.73,2.86,3.23,1/1,1.84,1.44,2721999,4316870
+2026-03-15,17:00,Portekiz,2.Lig,Uniao De Leiria,Maritimo,1,2,1,2,2.56,2.73,2.08,2/2,1.74,1.5,2721477,4316876
+2026-03-15,21:00,Portekiz,2.Lig,CD Feirense,Penafiel,1,0,1,0,2.0,2.65,2.75,1/1,2.08,1.32,2721750,4316874
+2026-03-15,15:30,Bulgaristan,1.Lig,Cherno More Varna,Montana,0,0,1,0,1.2,3.77,7.06,X/1,1.74,1.5,2719209,4379755
+2026-03-15,18:00,Bulgaristan,1.Lig,Stara Zagora Beroe,Levski Sofia,0,0,0,1,8.55,4.48,1.11,X/2,1.56,1.67,2719004,4379756
+2026-03-15,13:00,Belarus,Kupa Çeyrek Final,ML Vitebsk,Dinamo Brest,0,0,2,0,1.24,3.78,5.93,X/1,1.63,1.59,2745368,4442055
+2026-03-15,15:30,Belarus,Kupa Çeyrek Final,Arsenal Dzyarzhynsk,Slavia Mozyr,0,0,0,2,5.55,3.63,1.27,X/2,1.68,1.55,2745356,4442056
+2026-03-15,15:30,Almanya,3. Lig,Stuttgart II,Hoffenheim II,0,0,1,0,2.21,3.37,2.21,X/1,1.27,2.4,2714679,4314906
+2026-03-15,18:30,Almanya,3. Lig,Verl,Schweinfurt,3,0,4,0,1.06,6.28,9.75,1/1,1.17,2.84,2714489,4314914
+2026-03-15,21:30,Almanya,3. Lig,Ulm 1846,Ingolstadt,0,1,1,3,2.15,3.2,2.34,2/2,1.39,2.04,2714115,4314907
+2026-03-15,16:30,İtalya,Serie C Grup A,Triestina,Pro Vercelli,0,2,2,3,2.27,2.71,2.33,2/2,1.84,1.44,2722129,4340047
+2026-03-15,19:30,İtalya,Serie C Grup A,Cittadella,Dolomiti Bellunesi,0,1,2,1,1.41,3.27,4.45,2/1,1.67,1.56,2721620,4340042
+2026-03-15,19:30,İtalya,Serie C Grup A,Virtus Verona,Renate,1,0,2,2,3.02,2.8,1.81,1/X,1.88,1.41,2721741,4340048
+2026-03-15,19:30,İtalya,Serie C Grup A,Lumezzane,Pro Patria,1,0,1,0,1.59,3.0,3.62,1/1,1.7,1.53,2722016,4340046
+2026-03-15,22:30,İtalya,Serie C Grup A,Lecco,Novara,0,0,0,0,2.01,2.54,2.87,X/X,2.18,1.28,2721677,4340045
+2026-03-15,14:30,İtalya,Serie C Grup B,Forli,Juventus II,1,0,2,2,1.86,2.88,2.8,1/X,1.7,1.53,2721210,4340426
+2026-03-15,16:30,İtalya,Serie C Grup B,Arezzo,Perugia,0,1,1,1,1.39,3.11,5.04,2/X,1.93,1.39,2721189,4340427
+2026-03-15,16:30,İtalya,Serie C Grup B,Gubbio,Ascoli,0,1,1,3,3.8,2.74,1.63,2/2,2.21,1.27,2721553,4340421
+2026-03-15,14:30,İtalya,Serie C Grup C,Crotone,Salernitana,0,0,0,1,1.86,2.7,2.99,X/2,1.9,1.4,2721221,4340807
+2026-03-15,16:30,İtalya,Serie C Grup C,Team Altamura,Catania,0,1,1,2,5.69,3.25,1.33,2/2,2.06,1.33,2721678,4340802
+2026-03-15,16:30,İtalya,Serie C Grup C,Benevento,Foggia Calcio,1,0,1,0,1.0,5.6,11.9,1/1,1.4,1.91,2722052,4340805
+2026-03-15,19:30,İtalya,Serie C Grup C,Casertana,SS Monopoli,0,0,2,1,1.91,2.67,2.93,X/1,2.21,1.27,2721459,4340806
+2026-03-15,19:30,İtalya,Serie C Grup C,Audace Cerignola,Sorrento Calcio,2,1,3,2,1.42,3.28,4.36,1/1,1.65,1.57,2721995,4340809
+2026-03-15,16:00,Danimarka,1.Lig,Esbjerg,Hillerod,2,0,2,2,1.92,3.01,2.58,1/X,1.56,1.66,2720950,4297831
+2026-03-15,18:00,Danimarka,1.Lig,Hvidovre,Kolding IF,0,0,0,0,1.8,2.86,3.0,X/X,1.69,1.54,2721698,4297832
+2026-03-15,17:00,Hırvatistan,1.HNL,Hajduk Split,Lokomotiva Zagreb,2,0,2,1,1.33,3.45,5.05,1/1,1.63,1.59,2718288,4296596
+2026-03-15,19:45,Hırvatistan,1.HNL,Rijeka,Istra 1961,0,2,0,2,1.36,3.33,4.92,2/2,1.72,1.52,2717917,4296594
+2026-03-15,16:00,Romanya,1.Lig Küme Düşme Grubu,SSC Farul,Petrolul 52,1,0,2,0,2.12,2.57,2.64,1/1,2.11,1.31,2793069,4452199
+2026-03-15,21:30,Romanya,1.Lig Küme Düşme Grubu,FCSB,Metaloglobus,0,0,0,0,1.0,7.87,17.1,X/X,1.15,2.74,2793046,4452198
+2026-03-15,18:00,Belçika,Challenger Pro Lig,Lokeren-Temse,KAA Gent II,3,0,4,1,1.8,3.08,2.78,1/1,1.45,1.81,2721047,4315242
+2026-03-15,18:00,Belçika,Challenger Pro Lig,Lommel United,Royal Francs Borains,3,1,3,1,1.41,3.42,4.16,1/1,1.47,1.79,2721772,4315241
+2026-03-15,11:30,Rusya,FNL,Ural,Arsenal Tula,1,0,2,0,1.57,2.99,3.7,1/1,1.81,1.45,2776740,4449426
+2026-03-15,15:00,Rusya,FNL,Volga Ulyanovsk,Chelyabinsk,0,0,2,2,2.21,2.6,2.48,X/X,2.11,1.31,2776748,4449424
+2026-03-15,16:00,Rusya,FNL,Shinnik,Yenisey Krasnoyarsk,0,0,1,1,2.12,2.42,2.82,X/X,2.13,1.3,2776743,4449425
+2026-03-15,14:00,Polonya,1.Lig,Pogon Siedlce,Znicz Pruszkow,0,0,1,0,2.03,2.81,2.57,X/1,1.76,1.49,2718310,4316551
+2026-03-15,16:30,Polonya,1.Lig,Tychy 71,Slask Wroclaw,0,3,2,4,2.87,3.01,1.79,2/2,1.5,1.74,2717528,4316552
+2026-03-15,19:00,Polonya,1.Lig,Lodzki KS,Odra Opole,0,1,1,1,1.64,2.82,3.6,2/X,1.97,1.37,2718513,4316546
+2026-03-15,14:00,Litvanya,A Ligi,FK Panevezys,FK Riteriai,2,1,2,1,1.38,3.3,4.72,1/1,1.71,1.52,2745396,4446563
+2026-03-15,15:15,Litvanya,A Ligi,Banga Gargzdai,Dziugas Telsiai,0,0,0,1,1.83,2.78,3.01,X/2,1.91,1.39,2745459,4446564
+2026-03-15,18:00,Litvanya,A Ligi,FA Siauliai,Kauno Zalgiris,0,2,0,5,9.19,5.06,1.07,2/2,1.34,2.03,2745401,4446565
+2026-03-15,17:00,Gürcistan,Erovnuli Liga,FC Iberia 1999,Dinamo Tbilisi,0,0,0,0,1.98,2.71,2.74,X/X,1.84,1.44,2721328,4435329
+2026-03-15,19:00,Gürcistan,Erovnuli Liga,FC Rustavi,Gagra,1,0,1,2,1.93,2.79,2.74,1/2,1.77,1.48,2721312,4435327
+2026-03-15,16:00,İsviçre,Challenge Lig,Neuchatel Xamax,Rapperswil-Jona,1,1,3,2,1.51,3.39,3.52,X/1,1.41,1.89,2721064,4416293
+2026-03-15,02:30,Uruguay,Premier Lig Apertura,Albion,CA Penarol,0,1,0,1,4.49,3.04,1.45,2/2,2.08,1.32,2779522,4445895
+2026-03-15,16:00,Uruguay,Premier Lig Apertura,Central Espanol,Cerro Largo,0,1,1,3,1.96,2.58,2.93,2/2,2.17,1.28,2779515,4445891
+2026-03-15,23:00,Uruguay,Premier Lig Apertura,Deportivo Maldonado,Defensor Sporting,0,0,1,0,1.91,2.75,2.84,X/1,1.92,1.39,2779562,4445892
+2026-03-15,02:00,Peru,Premier Lig Apertura,Deportivo Garcilaso,Alianza Lima,0,0,1,1,2.42,2.57,2.28,X/X,2.02,1.34,2771731,4437172
+2026-03-15,04:30,Peru,Premier Lig Apertura,Universitario,UTC Cajamarca,0,0,2,0,1.09,4.72,9.41,X/1,1.48,1.78,2771761,4437175
+2026-03-15,19:00,Peru,Premier Lig Apertura,Sporting Cristal,Sport Boys,1,0,3,0,1.29,3.63,5.3,1/1,1.58,1.65,2771825,4437174
+2026-03-15,21:15,Peru,Premier Lig Apertura,Melgar,Atletico Grau,0,0,0,0,1.2,3.81,7.16,X/X,1.68,1.56,2771787,4437171
+2026-03-15,23:30,Peru,Premier Lig Apertura,Alianza Atletico,Deportivo Moquegua,1,0,3,0,1.34,3.22,5.45,1/1,2.04,1.33,2771771,4437170
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Al Urooba,Al Thaid,0,1,2,1,1.92,2.83,2.74,2/1,1.72,1.52,2719117,4344744
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Al Arabi BAE,Dubai City FC,0,1,1,2,1.36,3.64,4.39,2/2,1.38,1.96,2719172,4344746
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Al Ittifaq,Al Hamriyah,0,0,0,0,3.44,3.3,1.55,X/X,1.39,1.93,2719206,4344745
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Masfut,Majd,0,0,1,1,1.62,3.06,3.37,X/X,1.59,1.63,2721027,4344748
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Gulf United,Al Jazira Al Hamra,0,0,0,0,2.15,2.98,2.27,X/X,1.4,1.9,2721050,4344749
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Emirates,Hatta Dubai,0,3,1,3,2.25,2.92,2.21,2/2,1.63,1.6,2721714,4344750
+2026-03-15,21:00,Birleşik Arap Emirlikleri,1.Lig,Dubai United,Al Fujairah,1,0,2,1,1.44,3.47,3.91,1/1,1.38,1.95,2722022,4344747
+2026-03-15,02:30,Şili,Premier Lig,Universidad Catolica,CD Everton,1,2,2,2,1.31,3.51,5.3,2/X,1.65,1.57,2719097,4435846
+2026-03-15,18:00,Şili,Premier Lig,Universidad Concepcion,Palestino,0,0,1,0,2.2,2.96,2.24,X/1,1.62,1.6,2721782,4435847
+2026-03-15,12:15,Çek Cumhuriyeti,FNL,Viktoria Zizkov,Opava,1,0,1,0,2.48,2.92,2.02,1/1,1.56,1.67,2721898,4317544
+2026-03-15,13:00,Çek Cumhuriyeti,FNL,Slavia Prag II,Prostejov,0,1,1,1,1.24,3.92,5.51,2/X,1.44,1.83,2721681,4317543
+2026-03-15,16:30,Çek Cumhuriyeti,FNL,Banik Ostrava II,MAS Taborsko,0,1,0,1,1.52,3.13,3.81,2/2,1.69,1.54,2721490,4317546
+2026-03-15,16:30,Çek Cumhuriyeti,FNL,Graffin Vlasim,Ceske Budejovice,1,0,1,1,1.53,3.17,3.7,1/X,1.6,1.62,2722222,4317548
+2026-03-15,12:30,Avusturya,1.Lig,First Vienna,Austria Wien II,0,1,0,2,2.02,2.82,2.57,2/2,1.74,1.5,2721705,4313892
+2026-03-15,19:30,Slovenya,1.SNL,Koper,Celje,0,1,0,1,2.11,3.17,2.21,2/2,1.36,1.99,2718918,4301344
+2026-03-15,22:15,Slovenya,1.SNL,ND Primorje,Aluminij,1,0,2,0,2.12,3.03,2.28,1/1,1.44,1.84,2718970,4301345
+2026-03-15,17:00,Slovenya,2.SNL,Beltinci,Rudar Velenje,0,1,2,1,1.46,3.18,4.14,2/1,1.66,1.57,2721937,4307254
+2026-03-15,17:00,Slovenya,2.SNL,NK Brinje,ND Slovan Ljubljana,2,1,2,1,1.14,4.45,7.43,1/1,1.37,1.97,2722163,4307253
+2026-03-15,17:36,Slovenya,2.SNL,Jadran Dekani,Jesenice,0,0,3,0,1.4,3.36,4.37,X/1,1.68,1.55,2721420,4307259
+2026-03-15,12:30,Slovakya,2.Lig,Slovan Bratislava II,Dukla Banska Bystrica,1,0,2,0,4.99,3.69,1.3,1/1,1.51,1.73,2721411,4321218
+2026-03-15,12:30,Slovakya,2.Lig,Zilina II,Petrzalka,1,1,1,1,2.29,3.09,2.09,X/X,1.5,1.74,2721549,4321219
+2026-03-15,12:30,Slovakya,2.Lig,Malzenice,Inter Bratislava,0,0,1,0,2.05,2.94,2.43,X/1,1.62,1.6,2721993,4321220
+2026-03-15,16:30,Polonya,2.Lig,NKP Podhale,Resovia Rzeszow,0,0,2,1,1.74,2.96,3.07,X/1,1.64,1.58,2717871,4321502
+2026-03-15,19:00,Polonya,2.Lig,Olimpia Grudziadz,Zaglebie Sosnowiec,1,1,7,1,1.95,2.92,2.6,X/1,1.68,1.56,2718324,4321505
+2026-03-15,00:30,Paraguay,Profesyonel Lig Apertura,Deportivo Recoleta,Club Olimpia,0,1,0,1,4.23,3.2,1.44,2/2,1.7,1.54,2721048,4430404
+2026-03-15,02:30,Paraguay,Profesyonel Lig Apertura,Cerro Porteno,Sportivo Trinidense,0,1,2,1,1.39,3.22,4.8,2/1,1.86,1.43,2722215,4430406
+2026-03-15,04:00,El Salvador,Primera Lig Clausura,Inter FA,Alianza,2,0,2,0,3.29,2.76,1.74,1/1,1.86,1.43,2719085,4432139
+2026-03-15,04:00,El Salvador,Primera Lig Clausura,Isidro Metapan,FAS,0,3,0,3,2.36,2.64,2.28,2/2,1.87,1.42,2719359,4432143
+2026-03-15,04:00,El Salvador,Primera Lig Clausura,Municipal Limeno,Luis Angel Firpo,2,0,2,1,2.52,2.71,2.1,1/1,1.8,1.46,2721416,4432075
+2026-03-15,06:00,Avustralya,A-Lig Kadınlar,Melbourne City (K),Canberra United (K),0,0,3,1,2.06,2.98,2.39,X/1,1.54,1.69,2722209,4378619
+2026-03-15,16:30,Güney Afrika,PSL,Kaizer Chiefs,Durban City,0,0,1,0,1.72,2.57,3.73,X/1,2.48,1.2,2721480,4339027
+2026-03-15,10:00,Hong Kong,Premier Lig,Wofoo Tai Po,Southern District RSA,1,0,1,0,1.53,3.43,3.39,1/1,1.34,2.03,2720930,4356567
+2026-03-15,14:30,Hindistan,Süper Lig,NorthEast United,Jamshedpur,0,0,2,1,2.43,2.87,2.09,X/1,1.67,1.56,2732404,4443153
+2026-03-15,17:00,Hindistan,Süper Lig,Inter Kashi,Mumbai City,0,1,1,2,3.33,2.75,1.74,2/2,2.09,1.32,2732168,4443154
+2026-03-15,04:00,Meksika,Ascenso MX Clausura,Monarcas Morelia,Tepatitlan de Morelos,1,2,3,2,2.38,2.82,2.15,2/1,1.68,1.55,2720890,4418181
+2026-03-15,04:00,Meksika,Ascenso MX Clausura,Cancun FC,CA La Paz,1,1,1,1,2.11,2.98,2.32,X/X,1.44,1.83,2721542,4418182
+2026-03-15,06:00,Meksika,Ascenso MX Clausura,Dorados De Sinaloa,Leones Negros Udeg,1,0,1,1,2.2,2.98,2.22,1/X,1.56,1.67,2722243,4418184
+2026-03-15,16:30,Endonezya,Süper Lig,Borneo FC,Persib Bandung,0,1,1,1,2.23,2.83,2.28,2/X,1.58,1.65,2745415,4338017
+2026-03-15,16:30,Endonezya,Süper Lig,Persija Jakarta,Dewa United,1,0,1,1,1.44,3.39,4.04,1/X,1.45,1.81,2755509,4338048
+2026-03-15,08:00,Güney Kore,K Lig 2,Asan Mugunghwa,Daegu,1,2,2,3,2.64,2.92,1.93,2/2,1.64,1.59,2720916,4442648
+2026-03-15,08:00,Güney Kore,K Lig 2,Ansan Greeners,Paju Citizen,1,2,1,2,2.13,2.75,2.46,2/2,1.8,1.45,2721220,4442649
+2026-03-15,10:30,Güney Kore,K Lig 2,Hwaseong,Cheonan City,0,1,2,2,1.9,2.74,2.87,2/X,1.9,1.4,2721546,4442650
+2026-03-15,14:00,Tayland,1.Lig,Bangkok United,Thai Port FC,1,0,1,1,1.85,3.05,2.7,1/X,1.45,1.82,2722019,4415021
+2026-03-15,14:30,Tayland,1.Lig,Kanchanaburi,Sukhothai,0,0,1,0,1.59,3.16,3.39,X/1,1.51,1.73,2721967,4415022
+2026-03-15,15:00,Tayland,1.Lig,Ratchaburi,Ayutthaya United,0,1,1,2,1.38,3.61,4.22,2/2,1.39,1.92,2722199,4415023
+2026-03-15,11:00,Çin Halk Cumhuriyeti,1.Lig,Shenzhen Juniors,Shaanxi Union,1,0,1,0,2.53,2.91,2.0,1/1,1.59,1.63,2781187,4451900
+2026-03-15,14:00,Çin Halk Cumhuriyeti,1.Lig,Suzhou Dongwu,Dalian Huayi,0,1,1,2,4.3,3.0,1.49,2/2,2.06,1.33,2781171,4451901
+2026-03-15,14:30,Çin Halk Cumhuriyeti,1.Lig,Nanjing City,Changchun YaTai,1,1,2,1,3.1,2.8,1.79,X/1,1.61,1.62,2781170,4451902
+2026-03-15,16:00,Almanya,Bölgesel Lig Kuzey,St. Pauli II,Schöningen,0,1,0,5,1.87,3.17,2.56,2/2,1.34,2.02,2721351,4319621
+2026-03-15,16:00,Almanya,Bölgesel Lig Kuzey,Bremer SV,Phönix Lübeck,0,1,1,1,2.55,2.86,2.02,2/X,1.74,1.5,2721357,4319620
+2026-03-15,16:00,Almanya,Bölgesel Lig Güney Batı,Mainz 05 II,Bayern Alzenau,0,0,2,0,1.37,3.74,4.16,X/1,1.33,2.03,2718330,4320213
+2026-03-15,16:00,Almanya,Bölgesel Lig Kuzey Doğu,Lokomotive Leipzig,Hertha Berlin II,1,0,4,0,1.36,3.69,4.27,1/1,1.37,1.97,2721418,4319920
+2026-03-15,16:00,Almanya,Bölgesel Lig Kuzey Doğu,Altglienicke,Babelsberg,0,1,1,1,1.74,3.12,2.9,2/X,1.4,1.9,2721792,4319925
+2026-03-15,14:00,Portekiz,3.Lig Yükselme Turu,Vitoria Guimaraes II,Trofense,0,1,1,2,1.81,2.81,3.0,2/2,1.89,1.41,2722236,4438504
+2026-03-15,23:15,Portekiz,3.Lig Yükselme Turu,Academica,Mafra,1,0,2,0,1.79,2.86,3.02,1/1,1.73,1.51,2721460,4438503
+2026-03-15,18:00,Portekiz,3.Lig Küme Düşme Turu Grup 1,Fafe,AD Marco 09,1,0,1,1,1.49,3.1,4.1,1/X,1.8,1.46,2721343,4438549
+2026-03-15,18:00,Portekiz,3.Lig Küme Düşme Turu Grup 1,Sao Joao Ver,Paredes,0,1,3,1,3.11,2.78,1.79,2/1,2.08,1.32,2721846,4438551
+2026-03-15,18:00,Portekiz,3.Lig Küme Düşme Turu Grup 1,Sanjoanense,Sporting Braga II,0,1,2,2,2.32,2.75,2.25,2/X,1.84,1.44,2722240,4438550
+2026-03-15,07:00,Avustralya,NPL Yeni Güney Galler,Wollongong Wolves,NWS Spirit,0,0,0,0,2.13,3.19,2.19,X/X,1.44,1.83,2720953,4420732
+2026-03-15,07:00,Avustralya,NPL Yeni Güney Galler,Blacktown City Demons,Marconi Stallions,0,1,0,1,3.04,3.28,1.65,2/2,1.44,1.83,2720956,4420731
+2026-03-15,09:00,Avustralya,NPL Yeni Güney Galler,Sydney United,Sydney II,0,0,1,0,1.7,3.0,3.14,X/1,1.39,1.93,2721742,4420733
+2026-03-15,14:00,İspanya,Primera Lig RFEF Grup 1,Osasuna II,Athletic Bilbao II,0,0,0,1,2.8,2.66,1.98,X/2,2.16,1.28,2721863,4356853
+2026-03-15,18:00,İspanya,Primera Lig RFEF Grup 1,Cacereno,Ponferradina,0,0,0,0,2.34,2.45,2.47,X/X,2.49,1.2,2721903,4356850
+2026-03-15,22:30,İspanya,Primera Lig RFEF Grup 1,Unionistas,Barakaldo,0,1,0,3,2.15,2.55,2.61,2/2,2.23,1.27,2721353,4356854
+2026-03-15,14:00,İspanya,Primera Lig RFEF Grup 2,Alcorcon,Algeciras,0,0,0,0,1.52,2.82,4.38,X/X,2.21,1.27,2721918,4357228
+2026-03-15,14:00,İspanya,Primera Lig RFEF Grup 2,Sevilla II,Antequera,0,1,1,1,2.55,2.51,2.23,2/X,2.37,1.22,2722000,4357236
+2026-03-15,18:00,İspanya,Primera Lig RFEF Grup 2,Tarazona,Atletico Madrid II,1,0,1,4,2.15,2.58,2.57,1/2,2.25,1.26,2722121,4357233
+2026-03-15,20:15,İspanya,Primera Lig RFEF Grup 2,Hercules,Real Murcia,0,0,2,0,2.03,2.64,2.72,X/1,2.09,1.31,2720898,4357229
+2026-03-15,20:15,İspanya,Primera Lig RFEF Grup 2,UD Ibiza,Marbella,0,0,0,1,1.32,3.34,5.48,X/2,1.83,1.44,2721506,4357230
+2026-03-15,00:30,Ekvador,Pro Lig,Delfin,Manta,0,1,0,1,2.0,2.62,2.78,2/2,2.02,1.34,2732034,4443915
+2026-03-15,03:00,Ekvador,Pro Lig,LDU Quito,Universidad Catolica,0,0,1,1,1.67,3.13,3.12,X/X,1.52,1.72,2732238,4443912
+2026-03-15,21:00,Ekvador,Pro Lig,Mushuc Runa,Macara,0,0,0,0,2.09,2.69,2.57,X/X,1.96,1.37,2732910,4443914
+2026-03-15,23:30,Ekvador,Pro Lig,Emelec,Orense,1,1,2,1,1.82,2.71,3.1,X/1,2.0,1.35,2732714,4443916
+2026-03-15,17:00,İsviçre,1.Lig Promotion,Lugano II,Brühl,2,0,4,2,2.45,3.07,1.98,1/1,1.39,1.92,2720989,4326581
+2026-03-15,15:15,Vietnam,V-Lig 1,Viettel,Xi Mang Hai Phong,0,0,1,0,1.34,3.63,4.6,X/1,1.45,1.81,2732282,4448091
+2026-03-15,15:15,Vietnam,V-Lig 1,Ho Chi Minh,Pho Hien,0,0,1,0,1.72,2.86,3.22,X/1,1.76,1.49,2733033,4448090
+2026-03-15,17:00,Letonya,Virsliga,Super Nova,FS Jelgava,0,1,1,1,2.46,2.9,2.04,2/X,1.68,1.55,2721406,4446641
+2026-03-15,20:00,Letonya,Virsliga,Ogre United,FK Tukums 2000,0,1,1,1,2.36,3.04,2.05,2/X,1.48,1.77,2721822,4446642
+2026-03-15,15:00,Danimarka,2.Lig,Naestved,Vendsyssel FF,1,1,1,1,2.07,2.77,2.52,X/X,1.86,1.43,2721135,4325286
+2026-03-15,15:00,Danimarka,2.Lig,FC Helsingor,VSK Arhus,0,1,0,1,1.91,2.91,2.69,2/2,1.62,1.61,2721275,4325287
+2026-03-15,17:00,Danimarka,2.Lig,Thisted,AB Gladsaxe,0,2,0,2,4.88,3.55,1.33,2/2,1.53,1.71,2721069,4325288
+2026-03-15,13:30,Estonya,Premium Lig,Paide Linnameeskond,Trans Narva,0,0,1,0,1.39,3.61,4.05,X/1,1.34,2.03,2721674,4449445
+2026-03-15,15:30,Estonya,Premium Lig,FC Flora Tallinn,Nomme JK Kalju,0,1,0,1,2.04,3.05,2.37,2/2,1.46,1.8,2722021,4449446
+2026-03-15,15:00,Bosna-Hersek,Premier Lig,Posusje,Zrinjski Mostar,0,0,1,0,5.67,3.0,1.37,X/1,2.14,1.29,2718106,4304908
+2026-03-15,17:15,Bosna-Hersek,Premier Lig,Siroki Brijeg,FK Sarajevo,0,0,1,0,2.45,2.55,2.28,X/1,1.97,1.37,2718331,4304907
+2026-03-15,22:00,Bosna-Hersek,Premier Lig,Rudar Prijedor,Velez Mostar,0,0,1,2,2.37,2.51,2.38,X/2,2.14,1.29,2717675,4304906
+2026-03-15,03:00,Kosta Rika,Premier Lig Clausura,Sporting San Jose,San Carlos,0,0,1,0,1.38,3.28,4.83,X/1,1.73,1.51,2721204,4427861
+2026-03-15,05:00,Kosta Rika,Premier Lig Clausura,CS Herediano,Municipal Liberia,0,1,1,2,1.47,3.19,4.08,2/2,1.65,1.57,2721794,4427858
+2026-03-15,20:00,Kosta Rika,Premier Lig Clausura,CS Cartagines,Deportivo Saprissa,0,1,2,1,2.73,2.8,1.93,2/1,1.74,1.5,2721115,4427857
+2026-03-15,14:55,İngiltere,Kadınlar Premier Lig,London City (K),Arsenal (K),0,1,0,2,7.09,4.64,1.13,2/2,1.35,1.99,2720969,4361230
+2026-03-15,14:55,İngiltere,Kadınlar Premier Lig,Tottenham Hotspur (K),Everton (K),0,1,1,2,1.39,3.68,4.01,2/2,1.35,2.01,2721214,4361231
+2026-03-15,14:55,İngiltere,Kadınlar Premier Lig,Liverpool (K),Leicester City WFC (K),1,0,2,0,1.32,3.53,5.04,1/1,1.61,1.62,2721472,4361229
+2026-03-15,14:30,İtalya,Kadınlar Serie A,Como (K),Ternana (K),0,0,0,0,1.59,3.21,3.36,X/X,1.54,1.69,2721318,4331694
+2026-03-15,16:00,İtalya,Kadınlar Serie A,Juventus (K),AC Milan (K),0,0,0,1,1.17,4.34,6.38,X/2,1.35,2.0,2721690,4331693
+2026-03-15,20:00,İtalya,Kadınlar Serie A,Roma (K),Fiorentina (K),0,1,1,1,1.57,3.24,3.37,2/X,1.47,1.79,2721548,4331689
+2026-03-15,14:15,Hollanda,Kadınlar Eredivisie,Utrecht (K),Ajax (K),0,0,0,2,6.16,4.39,1.18,X/2,1.34,2.02,2721243,4363206
+2026-03-15,18:45,Hollanda,Kadınlar Eredivisie,HERA United (K),ADO Den Haag (K),1,3,1,3,2.37,2.83,2.15,2/2,1.73,1.51,2719081,4363210
+2026-03-15,18:45,Hollanda,Kadınlar Eredivisie,NAC Breda (K),AZ (K),1,2,2,3,7.38,5.04,1.1,2/2,1.35,2.01,2721961,4363208
+2026-03-15,18:45,Hollanda,Kadınlar Eredivisie,PEC Zwolle (K),Heerenveen (K),0,1,1,1,1.44,3.5,3.84,2/X,1.34,2.01,2722020,4363209
+2026-03-15,16:00,Almanya,Kadınlar Bundesliga,Carl Zeiss Jena (K),Hamburger SV (K),1,1,1,1,3.15,3.2,1.64,X/X,1.44,1.83,2722164,4332587
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 1,Rayo Cantabria,Real Valladolid II,2,1,4,1,1.92,2.94,2.62,1/1,1.58,1.65,2721442,4361821
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 1,Real Oviedo II,Real Avila,0,1,0,2,1.7,2.86,3.3,2/2,1.81,1.45,2722069,4361824
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 1,Bergantinos,Lealtad,1,0,3,0,1.59,2.98,3.63,1/1,1.71,1.52,2721073,4361819
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 1,Marino De Luanco,Burgos Promesas 2000,0,0,0,0,1.67,2.81,3.51,X/X,1.98,1.36,2721130,4361827
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 1,Sarriana,Salamanca,1,0,1,0,3.63,3.02,1.58,1/1,1.78,1.48,2721860,4361825
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 1,Numancia,Atletico Astorga,0,1,0,1,1.32,3.53,5.12,2/2,1.62,1.61,2722062,4361826
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 1,Langreo,UD Ourense,1,0,1,0,2.09,2.54,2.72,1/1,2.14,1.3,2722138,4361820
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 2,Utebo,Zaragoza II,0,1,1,1,1.36,3.54,4.55,2/X,1.56,1.67,2721626,4362129
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 2,UD Logrones,Real Union,1,0,4,0,1.37,3.51,4.44,1/1,1.57,1.66,2721375,4362128
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 2,Naxara,Deportivo Alaves II,0,1,0,1,3.61,2.74,1.68,2/2,2.1,1.31,2721960,4362132
+2026-03-15,19:11,İspanya,2. Lig RFEF Grup 2,Ejea,Alfaro,0,1,2,2,1.51,3.1,3.92,2/X,1.75,1.5,2721209,4362133
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 3,Porreres,Terrassa,0,1,0,1,3.17,2.54,1.89,2/2,2.14,1.3,2720918,4362435
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 3,Atletico Baleares,Atletic Lleida,0,0,1,0,1.29,3.51,5.55,X/1,1.7,1.54,2721143,4362433
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 3,Valencia II,Ibiza Islas Pitiusas,0,0,1,1,1.8,2.77,3.1,X/X,1.77,1.49,2721632,4362439
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 3,Barbastro,Andratx,0,0,3,0,1.71,2.76,3.4,X/1,2.14,1.29,2722197,4362438
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 4,Antoniano,Almeria II,1,0,2,0,1.47,2.98,4.46,1/1,2.09,1.32,2721527,4362740
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 4,UCAM Murcia,Linares Deportivo,0,0,1,1,1.27,3.56,5.81,X/X,1.74,1.5,2721541,4362741
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 4,Xerez Deportivo,Melilla,0,0,2,1,1.84,2.69,3.09,X/1,2.07,1.32,2721597,4362745
+2026-03-15,14:30,İspanya,2. Lig RFEF Grup 4,Union Malacitano,Deportiva Minera,0,0,1,2,2.44,2.62,2.24,X/2,2.15,1.29,2720936,4362744
+2026-03-15,20:00,İspanya,2. Lig RFEF Grup 4,Lorca Deportiva,Estepona,0,0,0,2,2.55,2.71,2.09,X/2,2.03,1.33,2720964,4362739
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 5,Fuenlabrada,Getafe II,0,0,0,0,2.24,2.65,2.41,X/X,2.09,1.31,2721067,4363045
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 5,Navalcarnero,Elche II,1,1,2,1,1.61,3.06,3.44,X/1,1.65,1.58,2721169,4363050
+2026-03-15,14:00,İspanya,2. Lig RFEF Grup 5,Tenerife II,RSD Alcala,1,0,3,0,1.79,2.96,2.92,1/1,1.63,1.6,2721563,4363049
+2026-03-15,14:30,İspanya,2. Lig RFEF Grup 5,CD Coria,Intercity Alicante,1,0,1,0,1.86,2.9,2.8,1/1,1.75,1.5,2722147,4363043
+2026-03-15,15:00,İspanya,2. Lig RFEF Grup 5,Las Palmas II,SS Reyes,1,2,1,2,2.63,2.74,2.02,2/2,1.91,1.39,2721853,4363046
+2026-03-15,18:00,İspanya,2. Lig RFEF Grup 5,Rayo Vallecano II,Orihuela,0,0,0,0,3.43,3.12,1.59,X/X,1.52,1.71,2722093,4363051
+2026-03-15,19:00,İspanya,2. Lig RFEF Grup 5,Conquense,Colonia Moscardo,1,0,3,0,1.36,3.29,5.02,1/1,1.91,1.39,2721088,4363047
+2026-03-15,19:30,İspanya,2. Lig RFEF Grup 5,Quintanar del Rey,Real Madrid III,0,0,1,2,2.13,2.75,2.46,X/2,1.86,1.42,2721615,4363048
+2026-03-15,08:00,Güney Kore,K3 Ligi,Jeonbuk Motors II,Daejeon Korail,0,1,3,3,3.22,2.8,1.74,2/X,1.85,1.43,2745363,4442912
+2026-03-15,10:30,Hong Kong,HKFA 1.Lig,South China,Central & Western,1,0,3,0,1.95,3.13,2.45,1/1,1.39,1.93,2721159,4426164
+2026-03-15,00:00,ABD,USL,Colorado Springs,Las Vegas Lights,0,0,3,2,1.56,3.04,3.73,X/1,1.72,1.52,2718654,4449633
+2026-03-15,02:00,ABD,USL,Lexington,Sacramento Republic,0,0,0,0,2.04,2.75,2.58,X/X,1.92,1.39,2719385,4449634
+2026-03-15,03:00,ABD,USL,FC Tulsa,San Antonio,0,0,0,0,1.79,2.86,3.03,X/X,1.76,1.49,2721796,4449635
+2026-03-15,05:00,ABD,USL,Monterey Bay,El Paso Locomotive,0,1,0,3,2.32,2.85,2.19,2/2,1.68,1.55,2721732,4449638
+2026-03-15,05:00,ABD,USL,Phoenix Rising,Orange County SC,1,0,1,1,1.8,2.8,3.06,1/X,1.72,1.52,2722041,4449636
+2026-03-15,05:00,ABD,USL,Oakland Roots,New Mexico United,1,0,2,1,2.01,2.95,2.48,1/1,1.69,1.54,2722259,4449637
+2026-03-15,02:00,Guatemala,Ulusal Lig Clausura,Guastatoya,Mictlan,2,0,3,1,1.37,3.21,5.04,1/1,1.66,1.57,2721272,4425835
+2026-03-15,04:00,Guatemala,Ulusal Lig Clausura,Malacateco,Mixco,1,0,1,2,1.74,2.82,3.25,1/2,2.07,1.33,2722137,4425836
+2026-03-15,06:00,Guatemala,Ulusal Lig Clausura,Xelaju MC,Antigua GFC,1,1,1,1,1.62,2.91,3.6,X/X,1.9,1.4,2721041,4425837
+2026-03-15,20:00,Guatemala,Ulusal Lig Clausura,Coban Imperial,CSD Comunicaciones,2,0,2,0,1.75,2.95,3.04,1/1,1.79,1.47,2722045,4425840
+2026-03-15,17:00,Malezya,Süper Lig,Kuala Lumpur FA,Selangor FA,0,1,2,3,2.62,2.86,1.97,2/2,1.63,1.6,2721211,4339298
+2026-03-15,17:00,Malezya,Süper Lig,Melaka,Kelantan United,1,1,2,1,1.31,3.79,4.69,X/1,1.39,1.92,2721514,4339299
+2026-03-15,00:30,Venezuela,Premier Lig Apertura,UCV,Estudiantes De Merida,1,1,1,1,1.59,2.91,3.73,X/X,1.73,1.51,2714804,4435730
+2026-03-15,01:30,Venezuela,Premier Lig Apertura,Portuguesa FC,Caracas FC,0,0,1,1,1.84,2.79,2.98,X/X,1.83,1.44,2714552,4435731
+2026-03-15,02:30,Venezuela,Premier Lig Apertura,Monagas,Academia Anzoategui,0,0,1,0,1.72,2.98,3.11,X/1,1.63,1.6,2714986,4435726
+2026-03-15,00:00,Honduras,Ulusal Lig Clausura 1.Aşama,Marathon,Lobos UPNFM,0,0,2,0,1.21,3.99,6.24,X/1,1.53,1.7,2771724,4451385
+2026-03-15,02:15,Honduras,Ulusal Lig Clausura 1.Aşama,Olancho,Real Espana,0,0,3,0,2.21,2.71,2.39,X/1,1.69,1.54,2771718,4451386
+2026-03-15,16:30,Güney Afrika,1.Lig,Black Leopards FC,Leicesterfield,0,0,1,0,1.59,2.81,3.94,X/1,2.03,1.34,2721132,4352825
+2026-03-15,18:00,Nijerya,NPFL,Bayelsa United,Warri Wolves,1,0,2,1,1.22,3.48,7.31,1/1,2.1,1.31,2764787,4414781
+2026-03-15,18:00,Nijerya,NPFL,Enyimba,Plateau United,0,0,2,0,1.36,3.09,5.49,X/1,2.09,1.31,2764793,4414780
+2026-03-15,18:00,Nijerya,NPFL,Remo Stars,Nasarawa United,0,0,2,1,1.37,3.01,5.59,X/1,2.14,1.3,2764803,4414783
+2026-03-15,18:00,Nijerya,NPFL,Niger Tornadoes,Kano Pillars,0,0,0,0,1.26,3.29,7.14,X/X,1.98,1.36,2764818,4414779
+2026-03-15,15:00,Litvanya,1.Lig,Hegelmann II,Atmosfera,0,2,0,3,5.59,3.99,1.23,2/2,1.39,1.92,2794961,4452929
+2026-03-15,18:00,Kuzey İrlanda,Lig Kupası Final,Linfield FC,Glentoran FC,0,0,0,0,2.68,2.77,1.98,X/X,1.87,1.42,2724424,4453167
+2026-03-15,18:00,Faroe Adaları,Master Lig,EB Streymur,AB Argir,0,2,0,3,2.18,3.22,2.12,2/2,1.43,1.86,2721402,4434699
+2026-03-15,19:00,Moldova,Ulusal Lig Şampiyonluk Turu,Milsami,CSF Balti,0,0,0,0,1.56,3.15,3.56,X/X,1.51,1.73,2721310,4450847
+2026-03-15,10:30,Tayvan,Premier Lig,Taichung Futuro,Tainan City,0,0,0,1,2.84,3.01,1.8,X/2,1.53,1.7,2764828,4333958
+2026-03-15,02:00,ABD,USL Lig 1,Naples,Corpus Christi,1,1,2,2,1.74,2.84,3.21,X/X,1.69,1.54,2718966,4419104
+2026-03-15,02:00,ABD,USL Lig 1,One Knoxville,Forward Madison,1,2,1,2,1.68,2.85,3.43,2/2,1.89,1.4,2719049,4419101
+2026-03-15,02:00,ABD,USL Lig 1,Westchester SC,Charlotte Independence,1,0,1,1,2.77,3.04,1.82,1/X,1.43,1.86,2719428,4419103
+2026-03-15,02:00,ABD,USL Lig 1,Greenville Triumph,Chattanooga Red Wolves,1,1,1,2,1.98,2.56,2.91,X/2,1.86,1.42,2719479,4419099
+2026-03-15,02:30,ABD,USL Lig 1,Sarasota Paradise,Fort Wayne,1,2,2,2,1.82,2.92,2.88,2/X,1.69,1.54,2718952,4419105
+2026-03-15,15:30,Kenya,Premier Lig,Ulinzi Stars,Gor Mahia,0,1,1,3,4.55,2.92,1.47,2/2,1.93,1.39,2786351,4380208
+2026-03-15,16:00,Malta,Premier Lig Kapanış,Tarxien Rainbows,Zabbar St. Patrick,0,0,1,1,3.08,2.92,1.75,X/X,1.69,1.54,2714427,4452693
+2026-03-15,08:00,Japonya,J1 100. Yıl Vizyon Ligi Batı Grubu,V-Varen Nagasaki,Avispa Fukuoka,0,0,1,0,1.8,2.82,3.03,X/1,1.79,1.47,2722201,4437674
+2026-03-15,09:00,Avustralya,NPL Queensland,Brisbane Olympic FC,Gold Coast United,1,0,2,0,1.46,3.6,3.62,1/1,1.35,2.0,2721068,4420949
+2026-03-15,07:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Doğu-A,Blaublitz Akita,Tochigi SC,1,0,2,0,1.62,2.9,3.6,1/1,1.98,1.36,2721165,4439582
+2026-03-15,07:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Doğu-A,Vanraure Hachinohe,Tochigi City,0,1,0,1,2.13,2.65,2.55,2/2,1.98,1.36,2722134,4439581
+2026-03-15,08:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Doğu-A,Yokohama FC,ThespaKusatsu Gunma,2,0,3,0,1.5,3.01,4.12,1/1,1.76,1.49,2721414,4439583
+2026-03-15,13:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Doğu-B,FC Gifu,Fukushima United,0,1,2,1,1.5,3.27,3.69,2/1,1.45,1.82,2721289,4439673
+2026-03-15,07:05,Japonya,J2/J3 100. Yıl Vizyon Ligi Batı-A,Kataller Toyama,Zweigen Kanazawa,0,0,0,2,1.87,2.91,2.77,X/2,1.69,1.54,2721921,4439761
+2026-03-15,08:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Batı-A,Ehime FC,Osaka,0,0,0,1,2.03,2.83,2.53,X/2,1.76,1.49,2720987,4439763
+2026-03-15,08:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Batı-A,Tokushima Vortis,Kamatamare Sanuki,1,0,1,0,1.27,3.69,5.48,1/1,1.58,1.64,2721613,4439762
+2026-03-15,07:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Batı-B,Roasso Kumamoto,Gainare Tottori,0,0,0,1,1.86,2.8,2.88,X/2,1.74,1.5,2721361,4439852
+2026-03-15,08:00,Japonya,J2/J3 100. Yıl Vizyon Ligi Batı-B,Kagoshima United,MIO Biwako Shiga,1,0,1,0,1.43,3.22,4.33,1/1,1.67,1.56,2721735,4439853
+2026-03-15,14:45,Hırvatistan,2.HNL,Rudes,Opatija,1,0,2,0,1.86,2.69,3.04,1/1,2.03,1.33,2721900,4342409
+2026-03-15,17:00,Hırvatistan,2.HNL,Croatia Zmijavci,Bijelo Brdo,0,0,1,1,1.99,2.61,2.83,X/X,2.09,1.32,2721329,4342408
+2026-03-15,00:00,Cezayir,2.Lig Doğu,AS Khroub,CR Beni Thour,2,0,2,0,1.33,3.3,5.49,1/1,1.86,1.42,2794852,4452252
+2026-03-15,03:30,Copa Libertadores U20,Grup B,Universidad Católica U20,Olimpia Asuncion U20,0,0,0,1,2.1,3.18,2.22,X/2,1.37,1.96,2755533,4450888
