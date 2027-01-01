@@ -4,14 +4,14 @@ permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with: {ref: main, path: ana}
       - uses: actions/checkout@v4
         with: {ref: veri, path: veri-dal}
-      - env: {SURPRIZ_KEY: "${{ secrets.SURPRIZ_KEY }}"}
+      - env: {SURPRIZ_KEY: "${{ secrets.SURPRIZ_KEY }}", PX_SIFRE: "${{ secrets.PX_SIFRE }}"}
         run: |
-          node teshis/oku.mjs; git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pip install -q pillow; node --max-old-space-size=6000 teshis/dene.mjs 2>/tmp/h || { grep -oE "^[A-Za-z]*Error: .{0,120}" /tmp/h | head -3; exit 1; }; git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q --orphan c; git rm -rfq --cached .; cp /tmp/c.json c.json; git add -f c.json; git commit -qm c; git push -qf origin HEAD:teshis-cikti
