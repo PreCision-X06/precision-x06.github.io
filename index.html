@@ -779,7 +779,7 @@ function listeyiCiz(){
 /* ---------- ⭐ Günün Sürpriz Listesi: her gece 00:00'da yenilenir, veri üyelik anahtarıyla şifreli gelir ---------- */
 const SUR_AD={alti:'🔥 6+ GOL',ters:'🔄 1/2 · 2/1'};
 async function surprizCiz(){
-  if(SUR_G==='k'){if(!$('#krC'))kirilmaCiz();return}
+  if(SUR_G==='k'){if(!$('#krC'))kirilmaCiz();else if(document.activeElement!==$('#krMac'))$('#krMac').innerHTML=krListe(krMaclar());return}
   let J=null;try{const sj=await veriGetir('/surpriz.json');if(sj){const v=b64u(sj.v);
     J=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:v.slice(0,12)},ANAHTAR,v.slice(12))))}}catch(_){}
   if(MODE!==8||SUR_G==='k')return;const bugun=new Date(Date.now()+108e5).toISOString().slice(0,10),gt=d=>d.split('-').reverse().join('.');
@@ -2223,6 +2223,9 @@ body.rota #kaynakSec,body.rota #formKart,body.rota #yldKart,body.rota #tgGonder{
    Veri: veri dalı kv/rota_<gün>.json (veri/rota.mjs her oran değişimini yazar; 10–31 Aralık geçmiş kayıttan geri çıkarıldı). Nokta: [sn,1,X,2,ust,alt] */
 const RT_B=[['b3','Bet365','#257de0'],['bw','Bwin','#f47230'],['bf','Betfair','#00a383'],['pn','Pinnacle','#d08c00'],['cr','Crown','#d6538b'],['i','İddaa','#7a5cd6']];
 let RT={d:'',k:'',y:0,z:200,L:null},rtOyna=null;
+// Maç listesi (Kırılma Anı + Rota): hep saat sırasıyla; biten → oynanan → sıradaki → yarın. M: {t: başlama ms, bitti, y: yarın mı, h: option html}
+function macGrup(M){const n=Date.now(),A=[...M].sort((a,b)=>a.t-b.t),G=[['✓ Biten maçlar',[]],['● Oynanan maçlar',[]],['Sıradaki maçlar',[]],['Yarın',[]]];for(const m of A)G[m.y?3:m.bitti||n-m.t>35e5*3?0:m.t<=n?1:2][1].push(m.h);
+  const D=G.filter(g=>g[1].length);return D.length<2&&(!D.length||D[0]!==G[3])?A.map(m=>m.h).join(''):D.map(([a,o])=>`<optgroup label="${a}">${o.join('')}</optgroup>`).join('')}
 const rotaAcik=()=>MODE===3&&OA_GORUS==='r';
 function rotaAyar(){const a=rotaAcik();document.body.classList.toggle('rota',a);rtDur();if(a){rotaCiz();return true}return false}
 function rtDur(){clearInterval(rtOyna);rtOyna=null;const b=$('#rtOy');if(b)b.textContent='Oynat'}
@@ -2238,7 +2241,7 @@ async function rotaCiz(sessiz){if(!RT.d)RT.d=bulGun(0);const d=RT.d,b0=bulGun(0)
   const g=[];if(yarinAcik())g.push([bulGun(1),'Yarın']);g.push([b0,'Bugün']);for(let i=-1;i>=-30&&bulGun(i)>='2026-12-17';i--)g.push([bulGun(i),i===-1?'Dün':'']);
   const n=Date.now()/1e3;if(!RT.L.some(m=>m.k===RT.k)){const q=RT.L.filter(m=>m.h).sort((a,b)=>Math.abs(b.h[1])-Math.abs(a.h[1]));RT.k=((d===b0&&q.find(m=>m.ko>n))||q[0]||RT.L[0]||{}).k||'';RT.z=200}
   const en=RT.L.filter(m=>m.h&&Math.abs(m.h[1])>=.015&&(d!==b0||m.ko>n)).sort((a,b)=>Math.abs(b.h[1])-Math.abs(a.h[1])).slice(0,6),odak=document.activeElement&&document.activeElement.id;
-  $('#out').innerHTML=`<div class="rt"><div class="card"><select id="rtGun" aria-label="Gün seç">${g.map(([x,a])=>`<option value="${x}"${x===d?' selected':''}>${a?a+' · ':''}${x.split('-').reverse().join('.')}</option>`).join('')}</select>${RT.L.length?`<select id="rtMac" aria-label="Maç seç">${RT.L.map(m=>`<option value="${esc(m.k)}"${m.k===RT.k?' selected':''}>${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.bitti&&m.ms?' ✓ '+esc(m.ms):''}</option>`).join('')}</select><div id="rtB"></div>`:`<div class="mut">${L?'Bu gün için oran yolu kaydı yok.':'Oran yolları şu an alınamadı, biraz sonra tekrar dene.'}</div>`}</div>
+  $('#out').innerHTML=`<div class="rt"><div class="card"><select id="rtGun" aria-label="Gün seç">${g.map(([x,a])=>`<option value="${x}"${x===d?' selected':''}>${a?a+' · ':''}${x.split('-').reverse().join('.')}</option>`).join('')}</select>${RT.L.length?`<select id="rtMac" aria-label="Maç seç">${macGrup(RT.L.map(m=>({t:m.ko*1e3,bitti:m.bitti,h:`<option value="${esc(m.k)}"${m.k===RT.k?' selected':''}>${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)}${m.bitti&&m.ms?' ('+esc(m.ms)+')':''} · ${esc(m.lig)}</option>`})))}</select><div id="rtB"></div>`:`<div class="mut">${L?'Bu gün için oran yolu kaydı yok.':'Oran yolları şu an alınamadı, biraz sonra tekrar dene.'}</div>`}</div>
 ${RT.L.length?`<div class="kaynak rt-y" id="rtY">${['Ev (1)','Beraberlik (X)','Dep (2)'].map((a,i)=>`<button class="kb2${RT.y===i?' on':''}" data-ry="${i}">${a}</button>`).join('')}</div><div class="card"><svg id="rtC" role="img" aria-label="Büro büro oran yolu"></svg><div class="rt-z"><button id="rtOy">Oynat</button><input type="range" id="rtZ" min="0" max="200" aria-label="Zaman"></div><div class="mut" id="rtT"></div><table id="rtTb" style="margin-top:8px"></table></div>
 <div class="card" id="rtO" style="line-height:1.5"></div>${en.length?`<div class="card"><div class="rd-ttl">🧭 ${d===b0?'Sıradaki maçlarda':'O gün'} en çok oynayan oranlar</div>${en.map(m=>`<button class="rt-e" data-rk="${esc(m.k)}"><span class="mut">${esc(m.s)}</span><span>${esc(m.ev)} - ${esc(m.dep)}<small>${esc(m.lig)}${m.bitti&&m.ms?' · İY '+esc(m.iy||'-')+' MS '+esc(m.ms)+(bulBuyuk(m.T)?' 🔥':''):''}</small></span><span>${m.h[0]?'Dep':'Ev'} ${m.h[1]>0?'güçlendi':'zayıfladı'}<small>${m.h[1]>0?'+':'−'}${Math.abs(m.h[1]*100).toFixed(1).replace('.',',')} puan</small></span></button>`).join('')}</div>`:''}
 <div class="card mut">Oranlar yaklaşık 30 dakikada bir, maça 10 dakika kala bir kez daha okunur; yol maçın bültene girdiği andan başlar. Puan, büroların kazanma ihtimalindeki ortalama değişimdir. Oranın düşmesi o tarafın kazanacağı anlamına gelmez.</div>`:''}</div>`;
@@ -2271,6 +2274,8 @@ setInterval(()=>{if(rotaAcik()&&!document.hidden&&RT.d>=bulGun(0)&&RT.z>=200&&!r
 .kr-o{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.kr-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}.kr-3 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:13.5px;font-weight:600}.kr-3 b{display:block;font-size:27px;line-height:1.2;font-variant-numeric:tabular-nums}.kr-3 small{font-weight:400;font-size:12.5px;color:var(--mut)}.kr-3 i,.kr-an i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
 .kr-3 .kr-en{background:#22262c;border-color:#22262c;color:#fff}.kr-3 .kr-en small{color:#c6cad0}.kr svg{display:block;width:100%;height:220px;touch-action:pan-y}.kr text{font-size:12px;fill:var(--mut)}.kr input[type=range]{width:100%;height:36px;margin:4px 0;accent-color:var(--acc)}
 .kr-d{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.kr-d button,.yeni .kr-d button{flex:1 1 auto;width:auto;margin:0;min-height:44px;padding:9px 12px;font-size:14.5px;font-weight:600;border-radius:10px;background:var(--acc);color:#fff}.kr-d .s,.yeni .kr-d .s{background:var(--cip,#24252a);color:var(--fg);font-weight:500;flex-grow:0}.yeni .kr-d .s.on{box-shadow:inset 0 0 0 1.5px var(--acc)}
+.kr-sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 14px}.kr-sc span{display:flex;justify-content:space-between;align-items:baseline;gap:4px;background:var(--cip,#24252a);border-radius:10px;padding:9px 10px;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.kr-sc b{font-size:17px;color:var(--fg);white-space:nowrap}.kr-sc .ilk{box-shadow:inset 0 0 0 1.5px var(--acc)}
+.kr-yl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;font-size:15px}.kr-yl>b{grid-column:1/-1;font-size:14px}.kr-yl>b i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.kr-yl span:nth-of-type(even){text-align:right;color:var(--mut)}
 .kr-an{font-size:15px;line-height:1.45}.kr-an strong{display:block;font-size:17px;margin-bottom:2px}
 </style>
 <script data-g data-kr>
@@ -2292,16 +2297,22 @@ function krOlas(G,t,once){const K=CX.K,[h,a]=krSkor(G,t,once),st=t/5;let P=new F
   const son=(F,c)=>{for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];if(c<0&&i>j)x+=v;if(c>0&&j>i)y+=v;if(i+j>=6)z+=v}};
   if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,CX.NS),Math.sign(p-q))}
   else{P=krRun(P,st,9);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,CX.NS),c)}}return[x,y,z]}
+// O andan sonra olabilecek skorlar: ms / iy olasılıkları ve İY → MS yolları
+function krSkorlar(G,t){const K=CX.K,[h,a]=krSkor(G,t),st=t/5,ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
+  const bas=t>=45?[[krSkor(G,45),1,P]]:[];if(t<45){const H=krRun(P,st,9);for(let q=0;q<K*K;q++)if(H[q]>1e-5){const B=new Float64Array(K*K);B[q]=1;bas.push([[Math.floor(q/K),q%K],H[q],B])}}
+  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),CX.NS);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
+  const sira=M=>[...M].sort((a,b)=>b[1]-a[1]),en=f=>yol.filter(f).sort((a,b)=>b[4]-a[4]).slice(0,3);
+  return{ms:sira(ms),iy:sira(iy),s:[en(y=>y[0]<y[1]&&y[2]>y[3]),en(y=>y[0]>y[1]&&y[2]<y[3]),en(y=>y[2]+y[3]>=6)]}}
 function krMaclar(){const G=GUNLER.b||{},L=[];for(const g of[G.bugun,G.yarin])for(const m of(g&&g.maclar)||[]){let o=null,b='';for(const[k,ad]of KR_B){const q=k==='acilis'?m.acilis:m[k]&&m[k].acilis;if(q&&q.every(x=>x>1)){o=q;b=ad;break}}
     if(o)L.push({k:g.tarih+'|'+m.ev+'|'+m.dep,ev:m.ev,dep:m.dep,lig:(m.ulke?m.ulke+' · ':'')+m.lig,s:m.saat,o,b,y:g===G.yarin,bitti:m.durum==='bitti',ms:m.ms,t:koMs({tarih:g.tarih,saat:m.saat})})}return L}
 const KR_SEN=[['Favori geriye düşerse',d=>[[[20,1-d]],30]],['Favori öne geçerse',d=>[[[15,d]],30]],['İlk 20 dakikada iki gol',d=>[[[10,d],[20,1-d]],25]],['Golsüz ilk yarı',()=>[[],45]]];
 function krSenaryo(i){KR.sen=i;const o=KR.o.map(krSayi),d=o[0]<=o[2]?0:1,[g,m]=KR_SEN[i][1](d);KR.g=g;KR.m=m}
 const krSayi=x=>+String(x).replace(',','.'),krYz=x=>x<5e-4?'%0':'%'+(x*100).toFixed(x<.0995?1:0).replace('.',',');
 function krSec(k){const m=krMaclar().find(x=>x.k===k);KR.k=m?k:'';KR.elle=m?0:1;if(m)KR.o=m.o.map(x=>(+x).toFixed(2));krSenaryo(KR.sen<0?0:KR.sen)}
+const krListe=L=>'<option value="">✍️ Oranı elle yaz</option>'+macGrup(L.map(m=>({t:m.t,bitti:m.bitti,y:m.y,h:`<option value="${esc(m.k)}"${m.k===KR.k?' selected':''}>${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)}${m.bitti&&m.ms?' ('+esc(m.ms)+')':''} · ${esc(m.lig)}</option>`})));
 function kirilmaCiz(){const L=krMaclar(),n=Date.now();
   if(!KR.elle&&!L.some(m=>m.k===KR.k)){const ilk=L.filter(m=>m.t>n).sort((a,b)=>a.t-b.t)[0]||L[0];if(ilk)krSec(ilk.k);else{KR.elle=1;if(!KR.o[0]){KR.o=['2.10','3.40','3.40'];krSenaryo(0)}}}
-  const sira=[...L].sort((a,b)=>a.bitti-b.bitti||a.t-b.t);
-  $('#out').innerHTML=srSec()+`<div class="kr"><div class="card"><select id="krMac" aria-label="Maç seç"><option value="">✍️ Oranı elle yaz</option>${sira.map(m=>`<option value="${esc(m.k)}"${m.k===KR.k?' selected':''}>${m.y?'(yarın) ':''}${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.bitti?' ✓ '+esc(m.ms||''):''}</option>`).join('')}</select>
+  $('#out').innerHTML=srSec()+`<div class="kr"><div class="card"><select id="krMac" aria-label="Maç seç">${krListe(L)}</select>
 <div class="kr-o">${['1','X','2'].map((a,i)=>`<input id="krO${i}" type="text" inputmode="decimal" aria-label="${a} oranı" value="${esc(KR.o[i])}">`).join('')}</div><div class="mut" id="krNot" style="margin-top:8px"></div>
 <div class="kr-sk"><span id="krEv"></span><span><b id="krSk"></b><small id="krDk"></small></span><span id="krDep"></span></div></div>
 <div class="kr-3" id="krUc" aria-live="polite"></div>
@@ -2309,6 +2320,7 @@ function kirilmaCiz(){const L=krMaclar(),n=Date.now();
 <input type="range" id="krM" min="0" max="90" step="5" aria-label="Dakika"><div class="mut">Dakikayı kaydır, sonra gol ekle. Kesikli çizgi: o andan sonra gol olmazsa.</div>
 <div class="kr-d"><button data-gol="0">⚽ Ev golü</button><button data-gol="1">⚽ Dep golü</button><button class="s" data-sil>Sıfırla</button></div><div class="kr-d" id="krG"></div></div>
 <div class="card kr-an" id="krAn"></div>
+<div class="card" id="krSc"></div>
 <div class="card"><div class="rd-ttl">Hazır senaryolar</div><div class="kr-d" id="krS"></div></div>
 <div class="card mut">Bu bir senaryo hesabıdır, maçın canlı skoru değildir. Açılış oranı, dakika ve skor kullanılır; kırmızı kart ve baskı hesaba katılmaz. Devre arası hesabı 37.492 eski maçta sınandı: geri dönüş için %17,1 dediklerimizin %18,6'sı çıktı. Diğer dakikalar henüz ayrıca sınanmadı.</div></div>`;
   krYaz()}
@@ -2323,6 +2335,8 @@ function krYaz(){if(!$('#krC'))return;const o=KR.o.map(krSayi),t=o.reduce((s,x)=
   $('#krS').innerHTML=KR_SEN.map((x,i)=>`<button class="s${KR.sen===i?' on':''}" data-sen="${i}">${x[0]}</button>`).join('');
   let z=null;for(const t of new Set(KR.g.map(g=>g[0])))if(t<=KR.m){const e=krOlas(KR.g,t,true),s=krOlas(KR.g,t);s.forEach((v,i)=>{const f=v-e[i];if(f>.005&&(!z||f>z.f))z={f,i,t,e:e[i],s:v}})}
   $('#krAn').innerHTML=z?`<strong>⚡ Kırılma anı: ${z.t}. dakika</strong><i style="background:${KR_R[z.i]}"></i>Bu golle ${KR_AD[z.i]} ihtimali ${krYz(z.e)} iken ${krYz(z.s)} oldu${z.e>.002?` (${(z.s/z.e).toFixed(1).replace('.',',')} kat)`:''}.`:'<strong>⚡ Henüz kırılma yok</strong>Gol ekleyince ihtimalleri en çok değiştiren an burada görünür.';
+  const sc=krSkorlar(KR.g,KR.m),kut=(L,n)=>`<div class="kr-sc">${L.slice(0,n).map(([k,v],i)=>`<span${i?'':' class="ilk"'}><b>${k}</b>${krYz(v)}</span>`).join('')}</div>`,yl=sc.s.map((L,i)=>{const M=L.filter(y=>y[4]>=5e-4);return M.length?`<div class="kr-yl"><b><i style="background:${KR_R[i]}"></i>${KR_AD[i]} 🔥</b>${M.map(y=>`<span>İY ${y[0]}-${y[1]} → MS ${y[2]}-${y[3]}</span><span>${krYz(y[4])}</span>`).join('')}</div>`:''}).join('');
+  $('#krSc').innerHTML=KR.m>=90?`<div class="rd-ttl">🎯 Maç ${h}-${a} bitti</div><div class="mut">Skor senaryoları için dakikayı geri al.</div>`:`<div class="rd-ttl">🎯 Buradan nasıl biter?</div><div class="mut">En olası maç sonu skorları</div>${kut(sc.ms,6)}${sc.iy.length?`<div class="mut">En olası ilk yarı skorları</div>${kut(sc.iy,3)}`:''}${yl?`<div class="mut" style="margin-bottom:6px">Sürprize giden en olası yollar</div>${yl}`:''}`;
   const S=$('#krC'),W=S.clientWidth||320,H=220,l=36,r=8,u=10,d=24,p=[];for(let t=0;t<=90;t+=5){if(KR.g.some(g=>g[0]===t))p.push([t,krOlas(KR.g,t,true)]);p.push([t,krOlas(KR.g,t)])}
   const on=p.filter(x=>x[0]<=KR.m),G=KR.g.filter(g=>g[0]<=KR.m),sn=[on[on.length-1]];for(let t=KR.m+5;t<=90;t+=5)sn.push([t,krOlas(G,t)]);
   const mx=Math.max(.06,...[...on,...sn].flatMap(x=>x[1]))*1.08,ad=mx>.5?.2:mx>.25?.1:mx>.12?.05:.02,X=t=>l+(W-l-r)*t/90,Y=v=>H-d-(H-d-u)*v/mx;let s='';
