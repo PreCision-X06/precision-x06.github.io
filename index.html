@@ -960,6 +960,13 @@ async function v3PlusPanel(X,t,ad){
    20.12.2026 testi: takım formu (uzun dönem ve son 6 maç, MS + İY) açılış oranlarının üstüne isabet eklemedi; form bu yüzden tahmine
    katılmaz, kullanıcının kararı için ayrı gösterilir. */
 let GOL_SON=null,GOLG=null,GOLG_Z=0;
+/* Güncel gol düzeltmesi (01.01.2027): maçlar arşivin eski yıllarından gollü geçiyor. GOL_ES = eski dönemle (son 2 yıl hariç) eğitilmiş gol denklemi [ev, dep];
+   son 2 yılda gerçek gol / beklenen gol oranının logaritması (d) her arşiv maçının ağırlığına e^(d × gol) olarak girer, arşiv güncellendikçe kendiliğinden yenilenir.
+   Beş sezon ileriye dönük test, 12.000 maç: toplam gol, 1.5/2.5/3.5 Üst, KG, İY tahminleri daha isabetli; ortalama gol 2,66 → 2,70 (gerçek 2,72). veri/gun_test.mjs (test dalı) */
+const GOL_ES=[[.23034,.33382,.28691,-.12033,.05609,-.02693,-.00931,-.01124],[.25461,.35792,-.27003,-.11498,.01656,-.05062,.00347,.00208]];
+function golSapma(X){if(X._gsap!=null)return X._gsap;const H=v4Hazirla(X),L=lg25(X),S=X.S;let tm=0,a=0,b=0,c=0;for(let i=0;i<X.n;i++)if(X.dt[i]>tm)tm=X.dt[i];
+  for(let i=0;i<X.n;i++){const l=L[i];if(!H.gecerli[i]||X.dt[i]<tm-730||l!==l)continue;const d=H.a1[i]-H.a2[i],u=H.a1[i]+H.a2[i];for(const w of GOL_ES)b+=Math.exp(w[0]+w[1]*l+w[2]*d+w[3]*d*d/4+w[4]*u+w[5]*l*l+w[6]*l*Math.abs(d)+w[7]*l*d);a+=S[4*i+2]+S[4*i+3];c++}
+  return X._gsap=c>5000?Math.max(-.08,Math.min(.08,Math.log(a/b))):0}
 async function golGunYukle(){if(GOLG&&Date.now()-GOLG_Z<3e5)return GOLG;try{const r=await fetch(VERI_URL+'/gol_gun.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(r.ok){GOLG=await r.json();GOLG_Z=Date.now()}}catch(_){}return GOLG||{mac:{}}}
 function golDagilim(X,o,au){
   const H=v4Hazirla(X),S=X.S,n=X.n,L=au?lg25(X):null,[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX);
@@ -968,18 +975,18 @@ function golDagilim(X,o,au){
   const m=idx.length;if(m<50)return null;
   const d2=new Float64Array(m);for(let j=0;j<m;j++){const i=idx[j],a=H.a1[i]-q1,b=H.a2[i]-q2,e=au?(L[i]-ql)*c25:0;d2[j]=a*a+b*b+e*e}
   const k=Math.max(1,Math.min(V4.HAVUZ_K,m)),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kKucuk(d2,k)),V4.SIGMA_TABAN),s2=2*sigma*sigma;
-  const yeni=()=>({T:new Float64Array(11),I:new Float64Array(7),E:new Float64Array(8),D:new Float64Array(8),kg:0}),W=yeni(),G=yeni();let sw=0,sq=0;
+  const yeni=()=>({T:new Float64Array(11),I:new Float64Array(7),E:new Float64Array(8),D:new Float64Array(8),kg:0}),W=yeni(),G=yeni(),Y=yeni(),sp=golSapma(X),T=Float64Array.from({length:60},(_,g)=>Math.exp(sp*g));let sw=0,sq=0,sy=0;
   const ekle=(A,i,w)=>{const ih=S[4*i],ia=S[4*i+1],fh=S[4*i+2],fa=S[4*i+3];A.T[Math.min(fh+fa,10)]+=w;A.I[Math.min(ih+ia,6)]+=w;A.E[Math.min(fh,7)]+=w;A.D[Math.min(fa,7)]+=w;if(fh>0&&fa>0)A.kg+=w};
-  for(let j=0;j<m;j++){const i=idx[j],w=Math.exp(-d2[j]/s2)*H.z[i];ekle(G,i,1);if(!(w>0))continue;sw+=w;sq+=w*w;ekle(W,i,w)}
-  if(!(sw>0))return null;const ne=sw*sw/sq,yu=(a,g)=>(ne*a/sw+YUMUSAK_M*g/m)/(ne+YUMUSAK_M);
-  const P={},Gn={};for(const key of['T','I','E','D']){P[key]=W[key].map((v,q)=>yu(v,G[key][q]));Gn[key]=G[key].map(v=>v/m)}
-  return{P,G:Gn,kg:yu(W.kg,G.kg),gkg:G.kg/m,ne,m,plus:!!au}}
+  for(let j=0;j<m;j++){const i=idx[j],t=T[S[4*i+2]+S[4*i+3]]||1,w=Math.exp(-d2[j]/s2)*H.z[i]*t;ekle(G,i,1);ekle(Y,i,t*H.z[i]);sy+=t*H.z[i];if(!(w>0))continue;sw+=w;sq+=w*w;ekle(W,i,w)}
+  if(!(sw>0))return null;const ne=sw*sw/sq,yu=(a,g)=>(ne*a/sw+YUMUSAK_M*g/sy)/(ne+YUMUSAK_M);
+  const P={},Gn={};for(const key of['T','I','E','D']){P[key]=W[key].map((v,q)=>yu(v,Y[key][q]));Gn[key]=G[key].map(v=>v/m)}
+  return{P,G:Gn,kg:yu(W.kg,Y.kg),gkg:G.kg/m,ne,m,plus:!!au}}
 async function golCalis(){
   GOL_SON=null;
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
   if(t.length!==3||t.some(x=>!(x>1)))return WARN('⚽ Bültenden maç seç ya da açılış 1X2 oranlarını yaz: 2.10 3.30 3.40 (2.5 Üst/Alt kutusu da önerilir).');
   if(KAYNAK!=='b')return WARN('⚽ Gol Motoru Bet365 açılış arşiviyle çalışır.');
-  const au=au25(),m=MACLAR.find(x=>mkey(x)===SECKEY);if(au)await v25Yukle();
+  const au=au25(),m=MACLAR.find(x=>mkey(x)===SECKEY);await v25Yukle();
   const r=golDagilim(D,t,au);if(!r)return WARN('⚽ Bu oranlara yakın yeterli arşiv maçı yok.');
   const{P,G}=r,ort=A=>A.reduce((s,v,k)=>s+v*k,0),ust=(A,h)=>{let s=0;for(let k=Math.floor(h)+1;k<A.length;k++)s+=A[k];return s},yz=p=>`%${Math.round(p*100)}`,ad=x=>x>0.0005?(1/x).toFixed(2):'—';
   const mt=ort(P.T),mh=ort(P.E),ma=ort(P.D),mi=ort(P.I);GOL_SON={t:mt,h:mh,a:ma};
