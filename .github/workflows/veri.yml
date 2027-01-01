@@ -35,7 +35,7 @@ jobs:
         env:
           # CortenScore'u yeniden acmak icin: CS_KAPALI'yi '0' yap ve asagidaki satirlarin basindaki # isaretlerini kaldir
           CS_KAPALI: '1'
-          # Seçki karnesi gece (03-07) sitenin V3 Plus koduyla, şifreli arşivleri açarak hesaplanır
+          # Ikiz mac ve devre arasi tablolari sitenin koduyla, sifreli arsivleri acarak hesaplanir (site_motor.mjs)
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
           # 🚨 Canli IY gol sinyali (TEST): bu uc secret yoksa sinyal gruba gitmez, yalnizca kaydedilir
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
