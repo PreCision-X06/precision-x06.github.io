@@ -723,7 +723,7 @@ function defterCiz(){
 /* ---------- Arayüz ---------- */
 let MODE=0,KAYNAK='b',EKI=[],D4=null;
 const NOT_OA='Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).';
-const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).','iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.',NOT_OA,'iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.']};
+const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).','iddaa bültenindeki maçlar 7 büronun açılış oranlarıyla taranır.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.',NOT_OA,'iddaa bültenindeki maçlar 7 büronun açılış oranlarıyla taranır.']};
 for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir.';
 NOTLAR.w=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Bwin'));NOTLAR.f=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Betfair'));NOTLAR.p=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Pinnacle'));NOTLAR.c=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Crown'));NOTLAR.h=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'William Hill'));
 // Bwin: aynı bülten (bugun.json), oranlar maç.bwin alanından; analiz Bet365 arşiviyle yapılır
@@ -768,9 +768,9 @@ function listeyiCiz(){
   const sel=$('#mac');if(!sel)return;
   const G=GUNLER[KAYNAK]||{},bugun=G.bugun||{maclar:[]},dun=G.dun||{maclar:[]},yarin=(yarinAcik()&&[0,1,3,5].includes(MODE)&&G.yarin)||{maclar:[]};
   if(MODE===2)MACLAR=[...dun.maclar.map(m=>({...m,tarih:dun.tarih})),...bugun.maclar.map(m=>({...m,tarih:bugun.tarih}))].filter(canliMi);
-  else MACLAR=[...bugun.maclar.map(m=>({...m,tarih:bugun.tarih})),...yarin.maclar.map(m=>({...m,tarih:yarin.tarih}))].filter(m=>MODE===5||KAYNAK==='i'?(MODE!==3||m.acilis):!!m.acilis);
+  else MACLAR=[...bugun.maclar.map(m=>({...m,tarih:bugun.tarih})),...yarin.maclar.map(m=>({...m,tarih:yarin.tarih}))].map(m=>MODE===7?golMac(m):m).filter(m=>MODE===5||KAYNAK==='i'?(MODE!==3||m.acilis):!!m.acilis);
   const gun=String(bugun.tarih||'').split('-').reverse().join('.');
-  const kn=MODE===3?'🌊 Oran Akışı · '+KAYNAK_AD[KAYNAK]:KAYNAK_AD[KAYNAK],bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
+  const kn=MODE===3?'🌊 Oran Akışı · '+KAYNAK_AD[KAYNAK]:MODE===7?'Gol Motoru':KAYNAK_AD[KAYNAK],bas=MODE===2?`⚽ ${kn} · oynanan ve başlamamış · ${MACLAR.length} maç`:`⚽ ${kn} · ${gun} · ${MACLAR.length} maç`;
   sel.innerHTML=`<option value="">${bas}</option>`+MACLAR.map(m=>`<option value="${esc(mkey(m))}">${m.tarih!==bugun.tarih?(m.tarih===yarin.tarih?'(yarın) ':'(dün) '):''}${m.saat} ${esc(m.ev)} - ${esc(m.dep)} · ${esc(m.lig)}${m.durum==='bitti'?' ✓ '+esc(m.ms||''):m.durum==='basladi'?' ●':''}</option>`).join('');
   if(SECKEY&&MACLAR.some(m=>mkey(m)===SECKEY)){sel.value=SECKEY;macDoldur(false)}else if(SECKEY){SECKEY='';$('#macnot').textContent=''}
   $('#secim').classList.toggle('hide',MODE===4);
@@ -819,7 +819,7 @@ function macDoldur(calistir){
   if(MODE===3){if(!m.acilis){if(!OA_EL){OA_EL=true;oaElGoster()}$('#oaIlk').value='';$('#oaSimdi').value='';$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ${ELLE_NOT} (ilk + şimdiki)`;$('#out').innerHTML='';$('#oaIlk').focus();return}$('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat} — ilk oran ve şimdiki oran ${OA_EL?'aşağıya doldu, istersen değiştir':'otomatik'}`;if(OA_EL)oaElDoldur(m);if(calistir)run();return}
   let o,not;
   if(MODE===1){o=m.kapanis;not=m.kapanisKilitli?`kapanış (maç başında kilitlendi)`:m.kapanis?`güncel oran${m.kapanisSaat?' · son değişim '+m.kapanisSaat:''}${m.kontrolSaat?' · son kontrol '+m.kontrolSaat:''} (maç başlayınca kapanış olur)`:(KAYNAK!=='i'?elleNot().replace('açılış','kapanış'):'kapanış oranı henüz yok')}
-  else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':KAYNAK_AD[KAYNAK]+' açılış'):(KAYNAK!=='i'?elleNot():'açılış oranı henüz yok')}
+  else{o=m.acilis;not=o?(KAYNAK==='i'?'iddaa açılış':KAYNAK_AD[MODE===7?golKay():KAYNAK]+' açılış'):(KAYNAK!=='i'?elleNot():'açılış oranı henüz yok')}
   if(MODE===2&&m.iy&&!$('#iy').value)$('#iy').value=m.iy;
   $('#macnot').textContent=`${m.ulke?m.ulke+' · ':''}${m.lig} · ${m.saat}${m.ms?' · İY '+m.iy+' MS '+m.ms:''} — ${not}`;
   if(o){$('#q').value=fmt(o);if(calistir)run()}else{$('#q').value='';$('#out').innerHTML='';$('#q').focus()}}
@@ -832,7 +832,7 @@ document.querySelectorAll('.tab').forEach((b,i0)=>b.addEventListener('click',()=
   $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4||i===5);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.toggle('hide',i!==3);$('#acGorus').classList.toggle('hide',i>1);if(typeof agCiz==='function')agCiz();q25Goster();$('#kaynakSec').classList.toggle('hide',i===4||i===5||i===7);
   if((i===5&&KAYNAK==='i')||(i===7&&KAYNAK!=='b')){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   document.body.classList.toggle('sur',i>=8);if(i>=8)$('#acGorus').classList.add('hide');
-  bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(rotaAyar())return;if(i===8){surprizCiz();return}if(i===9){basketCiz();return}if(i===10){yakinCiz();return}if(i===11){bultenCiz();return}if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
+  if(i===7&&typeof ANAHTAR!=='undefined'&&ANAHTAR)golArsiv('c').catch(()=>{});bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(rotaAyar())return;if(i===8){surprizCiz();return}if(i===9){basketCiz();return}if(i===10){yakinCiz();return}if(i===11){bultenCiz();return}if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
 document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
   KAYNAK=b.dataset.k;document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x===b));if(KAYNAK!=='i')arsivSec(KAYNAK);
   SECKEY='';$('#macnot').textContent='';$('#q').value='';$('#iy').value='';$('#out').innerHTML='';bilgi();listeyiCiz();if(MODE===4){run();return}$('#q').focus()}));
@@ -956,16 +956,22 @@ async function v3PlusPanel(X,t,ad){
 <div class="mut" style="margin-top:4px">${v3PlusNot(r,0)} Testte 6+ gol ve gol pazarlarında V3'ten daha isabetli; 2/1 ve 1/2'de V3 ile aynı.</div></div>`+v4Panel(X,t,ad+' · V3 Plus',null,r)}
 
 /* ---------- ⚽ Gol Motoru: V3 Plus arşiv ikizlerinden gol dağılımı + Flashscore güncel form (bilgi) ----------
-   Tahmin: 1X2 + 2.5 açılışına en benzer Bet365 arşiv maçlarının (V3 Plus çekirdeği) gol dağılımı, arşiv geneline m=30 yumuşatılmış.
+   Tahmin: 1X2 + 2.5 açılışına en benzer arşiv maçlarının (V3 Plus çekirdeği) gol dağılımı, arşiv geneline m=30 yumuşatılmış.
    20.12.2026 testi: takım formu (uzun dönem ve son 6 maç, MS + İY) açılış oranlarının üstüne isabet eklemedi; form bu yüzden tahmine
    katılmaz, kullanıcının kararı için ayrı gösterilir. */
+/* Büro (02.01.2027): Crown oranı + Crown arşivi; maçta Crown yoksa Bet365. Aynı maçlarda, Temmuz 2025 sonrası sınav (veri/buro_test.mjs, test dalı):
+   7.000 maçta gol dağılımı kaybı Crown 1,8643, Bet365 1,8669 (fark 0,0026 ± 0,0011); 7.000 ayrı maçta Crown; Bwin, Betfair, Pinnacle ve William Hill'den de iyi. */
+const golTam=x=>!!(x&&Array.isArray(x.acilis)&&x.acilis.length===3&&x.acilis.every(v=>+v>1)&&Array.isArray(x.acilisAltUst)&&x.acilisAltUst.length===2&&x.acilisAltUst.every(v=>+v>1));
+const golMac=m=>{const c=m.crown;return c&&c.acilis&&(golTam(c)||!golTam(m))?{...m,acilis:c.acilis,acilisAltUst:c.acilisAltUst,gb:'c'}:{...m,gb:'b'}};
+const golKay=()=>{const m=MACLAR.find(x=>mkey(x)===SECKEY);return m&&m.gb||'c'};
+let GOL_CY=null;async function golArsiv(k){if(AKTIF===k)return D;if(ARS[k]&&!ARS[k].hata)return ARS[k].D;if(!GOL_CY)GOL_CY=buroYukle(k).finally(()=>{GOL_CY=null});const R=await GOL_CY;if(AKTIF===k)return D;if(!ARS[k]||ARS[k].hata)ARS[k]=R;return ARS[k].D}
 let GOL_SON=null,GOLG=null,GOLG_Z=0;
 /* Güncel gol düzeltmesi (01.01.2027): maçlar arşivin eski yıllarından gollü geçiyor. GOL_ES = eski dönemle (son 2 yıl hariç) eğitilmiş gol denklemi [ev, dep];
    son 2 yılda gerçek gol / beklenen gol oranının logaritması (d) her arşiv maçının ağırlığına e^(d × gol) olarak girer, arşiv güncellendikçe kendiliğinden yenilenir.
    Beş sezon ileriye dönük test, 12.000 maç: toplam gol, 1.5/2.5/3.5 Üst, KG, İY tahminleri daha isabetli; ortalama gol 2,66 → 2,70 (gerçek 2,72). veri/gun_test.mjs (test dalı) */
-const GOL_ES=[[.23034,.33382,.28691,-.12033,.05609,-.02693,-.00931,-.01124],[.25461,.35792,-.27003,-.11498,.01656,-.05062,.00347,.00208]];
+const GOL_ES=[[.23034,.33382,.28691,-.12033,.05609,-.02693,-.00931,-.01124],[.25461,.35792,-.27003,-.11498,.01656,-.05062,.00347,.00208]],GOL_ES_C=[[.29218,.3726,.29596,-.11066,-.03077,-.02964,.01465,-.03887],[.19366,.27736,-.28918,-.1209,.1089,-.02694,.00385,.04321]]; // Crown
 function golSapma(X){if(X._gsap!=null)return X._gsap;const H=v4Hazirla(X),L=lg25(X),S=X.S;let tm=0,a=0,b=0,c=0;for(let i=0;i<X.n;i++)if(X.dt[i]>tm)tm=X.dt[i];
-  for(let i=0;i<X.n;i++){const l=L[i];if(!H.gecerli[i]||X.dt[i]<tm-730||l!==l)continue;const d=H.a1[i]-H.a2[i],u=H.a1[i]+H.a2[i];for(const w of GOL_ES)b+=Math.exp(w[0]+w[1]*l+w[2]*d+w[3]*d*d/4+w[4]*u+w[5]*l*l+w[6]*l*Math.abs(d)+w[7]*l*d);a+=S[4*i+2]+S[4*i+3];c++}
+  for(let i=0;i<X.n;i++){const l=L[i];if(!H.gecerli[i]||X.dt[i]<tm-730||l!==l)continue;const d=H.a1[i]-H.a2[i],u=H.a1[i]+H.a2[i];for(const w of X.golC?GOL_ES_C:GOL_ES)b+=Math.exp(w[0]+w[1]*l+w[2]*d+w[3]*d*d/4+w[4]*u+w[5]*l*l+w[6]*l*Math.abs(d)+w[7]*l*d);a+=S[4*i+2]+S[4*i+3];c++}
   return X._gsap=c>5000?Math.max(-.08,Math.min(.08,Math.log(a/b))):0}
 async function golGunYukle(){if(GOLG&&Date.now()-GOLG_Z<3e5)return GOLG;try{const r=await fetch(VERI_URL+'/gol_gun.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(r.ok){GOLG=await r.json();GOLG_Z=Date.now()}}catch(_){}return GOLG||{mac:{}}}
 function golDagilim(X,o,au){
@@ -985,9 +991,9 @@ async function golCalis(){
   GOL_SON=null;
   const t=$('#q').value.replace(/(\d),(\d)/g,'$1.$2').split(/[\s,/;|]+/).filter(Boolean).map(Number);
   if(t.length!==3||t.some(x=>!(x>1)))return WARN('⚽ Bültenden maç seç ya da açılış 1X2 oranlarını yaz: 2.10 3.30 3.40 (2.5 Üst/Alt kutusu da önerilir).');
-  if(KAYNAK!=='b')return WARN('⚽ Gol Motoru Bet365 açılış arşiviyle çalışır.');
-  const au=au25(),m=MACLAR.find(x=>mkey(x)===SECKEY);await v25Yukle();
-  const r=golDagilim(D,t,au);if(!r)return WARN('⚽ Bu oranlara yakın yeterli arşiv maçı yok.');
+  const au=au25(),m=MACLAR.find(x=>mkey(x)===SECKEY),gk=golKay();let X;
+  try{if(gk==='b')await v25Yukle();X=await golArsiv(gk);if(gk==='c')X.golC=1}catch(e){return WARN('⚽ '+KAYNAK_AD[gk]+' arşivi şu an açılamadı, biraz sonra tekrar dene.')}
+  const r=golDagilim(X,t,au);if(!r)return WARN('⚽ Bu oranlara yakın yeterli arşiv maçı yok.');
   const{P,G}=r,ort=A=>A.reduce((s,v,k)=>s+v*k,0),ust=(A,h)=>{let s=0;for(let k=Math.floor(h)+1;k<A.length;k++)s+=A[k];return s},yz=p=>`%${Math.round(p*100)}`,ad=x=>x>0.0005?(1/x).toFixed(2):'—';
   const mt=ort(P.T),mh=ort(P.E),ma=ort(P.D),mi=ort(P.I);GOL_SON={t:mt,h:mh,a:ma};
   const[ta,tb,tm]=korAralik(Array.from(P.T)),ar=(a,b)=>a===b?`${a}`:`${a}-${b}${b===10?'+':''}`;
@@ -999,7 +1005,7 @@ async function golCalis(){
   const tak=(A,Gx)=>[0.5,1.5,2.5].map(h=>`<td style="text-align:center"><b>${yz(ust(A,h))}</b><br><small class="mut">${yz(ust(Gx,h))}</small></td>`).join('');
   const mac=m?`${esc(m.ev)} - ${esc(m.dep)}`:'Elle girilen oranlar';
   let h=`<div class="card"><div class="mut">⚽ GOL MOTORU · ${mac}</div>
-<div class="mut" style="margin-top:4px">Açılış ${t.map(x=>x.toFixed(2)).join(' ')}${au?` · 2.5 Ü/A ${au[0].toFixed(2)} ${au[1].toFixed(2)}`:''} · ${r.plus?'V3 Plus':'v68 V3 (2.5 oranı yok)'} · ${r.m.toLocaleString('tr-TR')} arşiv maçı</div>
+<div class="mut" style="margin-top:4px">${KAYNAK_AD[gk]} açılış ${t.map(x=>x.toFixed(2)).join(' ')}${au?` · 2.5 Ü/A ${au[0].toFixed(2)} ${au[1].toFixed(2)}`:''} · ${r.plus?'V3 Plus':'v68 V3 (2.5 oranı yok)'} · ${r.m.toLocaleString('tr-TR')} arşiv maçı</div>
 <div class="g g1" style="margin-top:8px"><div><span>Beklenen TOPLAM gol</span><b>${mt.toFixed(2)} <small class="mut">en olası ${ar(ta,tb)} (${yz(tm)})</small></b></div>
 <div><span>Ev sahibi gol</span><b>${mh.toFixed(2)}</b></div><div><span>Deplasman gol</span><b>${ma.toFixed(2)}</b></div>
 <div><span>İlk yarı gol</span><b>${mi.toFixed(2)}</b></div><div><span>KG Var</span><b>${yz(r.kg)} <small class="mut">(genel ${yz(r.gkg)})</small></b></div></div></div>
@@ -1609,7 +1615,7 @@ async function kisaResim(R,sec,m,rt){
   x.textBaseline='alphabetic';x.fillStyle='#fff';x.fillRect(0,0,W,c.height);
   const en=(t,f)=>{x.font=f;return x.measureText(t).width},yz=(t,X,Y,f,r=YZ)=>{x.font=f;x.fillStyle=r;x.fillText(t,X,Y)},orta=(t,X,Y,f,r)=>yz(t,X-en(t,f)/2,Y,f,r),sag=(t,X,Y,f,r)=>yz(t,X-en(t,f),Y,f,r),kis=(t,f,w)=>{if(en(t,f)<=w)return t;while(t&&en(t+'…',f)>w)t=t.slice(0,-1);return t.trim()+'…'};
   const kut=(X,Y,w,h,q,r)=>{x.beginPath();x.roundRect?x.roundRect(X,Y,w,h,q):x.rect(X,Y,w,h);if(r){x.fillStyle=r;x.fill()}},cizgi=Y=>{x.fillStyle=CZ;x.fillRect(M,Y,E-M,2)};
-  const kay=KAYNAK_AD[KAYNAK],iyc=$('#iy').value.trim(),orn=MODE===3?(OA_SON?fmt(OA_SON.k):''):$('#q').value.trim();
+  const kay=KAYNAK_AD[MODE===7?golKay():KAYNAK],iyc=$('#iy').value.trim(),orn=MODE===3?(OA_SON?fmt(OA_SON.k):''):$('#q').value.trim();
   x.fillStyle='#22262c';x.fillRect(0,0,W,BH);if(ust)x.drawImage(ust,0,0);
   yz(rt?'Rota, oranın maça kadarki yolu':[['Açılış','Kapanış','Canlı','Oran Akışı'][MODE],kay,MODE===2&&iyc?'İY '+iyc:''].filter(Boolean).join(', '),M,ub+62,F(500,30),'#e0a273');
   let bf=54;const bt=m?m.ev+' - '+m.dep:'Oranlar: '+orn;while(bf>40&&en(bt,F(700,bf))>E-M)bf-=2;yz(kis(bt,F(700,bf),E-M),M,ub+122,F(700,bf),'#fff');
@@ -1637,7 +1643,7 @@ async function tgGonder(){
     else bloblar=await tgYakala(out); // Radar'da yalnız seçili liste gider
     bloblar=bloblar.slice(0,10);
     const sm=smK,iy=$('#iy').value.trim();
-    const tgBas=rtG?'🧭 ROTA':MODE===7?'⚽ GOL MOTORU':MODE===5?'🚩 KORNER ANALİZİ':MODE===3?`🌊 ORAN AKIŞI · ${OA_GORUS==='x'?'Prx':'Panorama'}`:MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?`🔵 KAPANIŞ ANALİZİ${KP_GORUS==='p'&&au25()?' · V3 Plus':''}`:`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · Klasik Analiz':AC_GORUS==='p'?' · V3 Plus':''}`,kay=KAYNAK_AD[KAYNAK];
+    const tgBas=rtG?'🧭 ROTA':MODE===7?'⚽ GOL MOTORU':MODE===5?'🚩 KORNER ANALİZİ':MODE===3?`🌊 ORAN AKIŞI · ${OA_GORUS==='x'?'Prx':'Panorama'}`:MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?`🔵 KAPANIŞ ANALİZİ${KP_GORUS==='p'&&au25()?' · V3 Plus':''}`:`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · Klasik Analiz':AC_GORUS==='p'?' · V3 Plus':''}`,kay=KAYNAK_AD[MODE===7?golKay():KAYNAK];
     const RD_IK={alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥'};
     const yazi0=krG?sdR.yazi:sdR?`${sdR.ss?'📈 FAVORİ SARSILDI':'📉 SERT DÜŞENLER'} · ${RT.d.split('-').reverse().join('.')}\n${sdR.ss?'Favorisinin oranı sert çıkan ya da rakibininki sert düşen':'Favorisinin oranı açılıştan en az %20 düşen'} ${sdR.T} maç\n\n📊 PreCision-X`:MODE===4?`${tgBas} · iddaa bülteni\n${RD_IK[RD_SEKME]} ${RD_AD[RD_SEKME]} listesi · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${rtG?rtG.oz:kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.ulke?sm.ulke+' · ':''}${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${ter}\n\n📊 PreCision-X`;
     const yaziT=bs?`🏀 BASKETBOL ANALİZİ · ${bs.buro}\n⛹️ ${bs.ev} - ${bs.dep}\n🏆 ${bs.lig}${bs.z?' · '+bs.z:''}${ter}\n\n📊 PreCision-X · Oran Hafızası`:yazi0;
@@ -2313,7 +2319,7 @@ setInterval(()=>{if(MODE===11&&!document.hidden&&BUL.d===bulGun(0)&&!(document.a
   const oranHucre=(ad,o,alt,f)=>`<span class="${f?'f':''}"><small>${ad}</small><b>${o}</b>${alt?`<s>${alt}</s>`:''}</span>`;
   function baslik(bas){const sm=MACLAR.find(x=>mkey(x)===SECKEY),kp=bas.querySelector('.kp-o').textContent,bl=bas.querySelectorAll('.kp-t span')[1].textContent,sy=a=>{const m=kp.match(new RegExp('^'+a+'[^:\\n]*:\\s*(.+)$','m'));return m?m[1].trim().split(/\s+/):null};
     const yon=MODE===0?(AC_GORUS==='p'?'V3 Plus':AC_GORUS==='b'?'Klasik Analiz':'v68 V3'):MODE===1&&KP_GORUS==='p'?'V3 Plus':MODE===3?(OA_GORUS==='x'?'Prx':OA_GORUS==='p'?'Panorama':'Mercek'):MODE<3?'v68 V3':'',iy=MODE===2&&$('#iy').value.trim();
-    let h=`<div class="a">${esc([MODE<4?SEKME_AD[MODE]:cumle(bl.split(' · ')[0]),MODE===5?'':MODE===4?'iddaa bülteni':KAYNAK_AD[KAYNAK],yon,iy?'İY '+iy:''].filter(Boolean).join(', '))}</div>`;
+    let h=`<div class="a">${esc([MODE<4?SEKME_AD[MODE]:cumle(bl.split(' · ')[0]),MODE===5?'':MODE===4?'iddaa bülteni':KAYNAK_AD[MODE===7?golKay():KAYNAK],yon,iy?'İY '+iy:''].filter(Boolean).join(', '))}</div>`;
     if(MODE!==4)h+=`<div class="m">${sm?esc(sm.ev)+' - '+esc(sm.dep):'Oran sorgusu'}</div>`;else h+=`<div class="m">${esc(bl.split(' · ').slice(1).join(' · ')||bl)}</div>`;
     if(sm&&MODE!==4)h+=`<div class="a">${esc([sm.saat,sm.ulke,sm.lig].filter(Boolean).join(', '))}</div>`;
     if(MODE<3){const t=['1 ','X ','2 '].map(a=>+(sy(a)||[0])[0]),au=sy('2\\.5');if(t.every(x=>x>1)){const p=guc(...t),en=p.indexOf(Math.max(...p));h+=`<div class="rp-o">${t.map((x,i)=>oranHucre('1X2'[i],x.toFixed(2),'%'+Math.round(p[i]*100),i===en)).join('')}${au?['Üst','Alt'].map((a,i)=>oranHucre(a,(+au[i]).toFixed(2),'2.5')).join(''):''}</div>`}}
