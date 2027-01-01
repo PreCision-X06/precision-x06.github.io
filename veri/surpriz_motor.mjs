@@ -1,10 +1,10 @@
-// İkiz maç tabloları (sunucu): Bet365 açılışta V3 Plus, kapanışta V3; iddaa ikisinde de V3, Betfair açılışta V3 Plus, Crown ikisinde de V3 (kendi arşivleriyle).
+// İkiz maç tabloları (sunucu): Bet365 açılışta V3 Plus, kapanışta V3; iddaa ikisinde de V3, Betfair ve Crown açılışta V3 Plus (2.5 oranı yoksa V3), kapanışta V3 (kendi arşivleriyle).
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { motorKur } from './site_motor.mjs';
 
-// isler: [{id, kay:'b'|'i'|'f', faz:'ac'|'kp', o:[1,X,2], au:[üst,alt], gun:'YYYY-AA-GG'}] → {id: {r:[[takım,İY,MS,İY/MS,6+mı]], iy:[[skor,adet]], ms:[[skor,adet]]}}
+// isler: [{id, kay:'b'|'i'|'f'|'c', faz:'ac'|'kp', o:[1,X,2], au:[üst,alt], gun:'YYYY-AA-GG'}] → {id: {r:[[takım,İY,MS,İY/MS,6+mı]], iy:[[skor,adet]], ms:[[skor,adet]]}}
 export async function tablolar(kok, isler) {
   const { ctx } = await motorKur();
   const ekOku = f => { try { return JSON.parse(fs.readFileSync(path.join(kok, 'public', f), 'utf8')); } catch { return []; } };
@@ -23,7 +23,7 @@ export async function tablolar(kok, isler) {
       const s=o=>Object.entries(o).sort((p,q)=>q[1]-p[1]).slice(0,5);
       out[x.id]={r,iy:s(iy),ms:s(ms)}};
     for(const x of fj){const c=v3PlusHesapla(F0,...x.o,x.au);if(c)sakla(x,F0,c.liste)}
-    if(cj.length){const R=await buroYukle('c');for(const x of cj){const X=x.faz==='kp'?R.D2:R.D,c=v4Hesapla(X,...x.o);if(c)sakla(x,X,c.liste)}} // Crown: V3, kendi arşivi (2.5 oranı yok)
+    if(cj.length){const R=await buroYukle('c');const au=x=>Array.isArray(x.au)&&x.au.length===2&&x.au.every(v=>+v>1.01);for(const x of cj){const X=x.faz==='kp'?R.D2:R.D,p=x.faz==='ac'&&au(x)&&say25(X)>=P25_LISTE?v3PlusHesapla(X,...x.o,x.au):null,c=p&&p.liste.length>=10?p:v4Hesapla(X,...x.o);if(c)sakla(x,X,c.liste)}} // Crown: açılışta 1X2 + 2.5 (V3 Plus), kapanışta V3; kendi arşivi
     if(__is.some(x=>!id(x)&&x.faz==='ac')){await v25Yukle();await ligYukle()}
     if(__is.some(x=>!id(x)&&x.faz==='kp'))K0=await loadDB(DB2,DN2,N2);
     const hav={},havuz=x=>{const a=(x.kay||'b')+x.faz+x.gun;if(!hav[a]){const ek=(id(x)?__eki:__ek).filter(r=>r[0]<x.gun);hav[a]=x.faz==='ac'?ekle(id(x)?I0:D0,ek,8):ekle(id(x)?IK:K0,ek,11)}return hav[a]}; // maçın kendi günü arşive girmez
