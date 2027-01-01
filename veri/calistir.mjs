@@ -14,6 +14,7 @@ import { basketCalis } from './basket.mjs';
 import { basket365Calis } from './basket365.mjs';
 import { iymsCalis, pazarCalis } from './iyms.mjs';
 import { rotaCalis, rotaHavuz } from './rota.mjs';
+import { tumCalis } from './tum_oran.mjs';
 
 const kok = path.resolve(process.argv[2] || 'veri-dal');
 const kvDir = path.join(kok, 'kv'), pubDir = path.join(kok, 'public');
@@ -66,6 +67,7 @@ try { console.log('rota havuzu:', JSON.stringify(rotaHavuz(kok))); } catch (e) {
 try { console.log('basketbol:', JSON.stringify(await basketCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('basketbol hatası', e); }
 try { console.log('basketbol bet365:', JSON.stringify(await basket365Calis(kok))); } catch (e) { console.error('basketbol bet365 hatası', e); }
 try { console.log('iy/ms oran arşivi:', JSON.stringify(iymsCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('iy/ms arşiv hatası', e); }
+if (globalThis.PX_NESINE) try { console.log('bütün pazarlar:', JSON.stringify(tumCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('bütün pazarlar hatası', e); }
 try { console.log('sürpriz pazarları:', JSON.stringify(pazarCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('sürpriz pazarı hatası', e); }
 // Canlı istatistik kaydı + gol sinyali: veri.yml'de ayrı ve hızlı döngüde (canli_tur.mjs) çalışır; CANLI_AYRI=1 değilse burada
 if (process.env.CANLI_AYRI !== '1') { try { console.log('canlı kayıt:', JSON.stringify(await canliCalis(kok))); } catch (e) { console.error('canlı kayıt hatası', e); } }
