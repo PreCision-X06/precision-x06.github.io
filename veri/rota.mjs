@@ -61,7 +61,7 @@ export function rotaCalis(kok, now = Date.now()) {
 // ------------------------------------------------------------ benzer yol havuzu: public/rota_havuz.json
 // Biten her maç için büroların ortak (marjsız) ev / dep ihtimal yolu, maça kalan saat ızgarasında. Sitedeki rtSeri ile AYNI hesap olmalı.
 // { z, g: [saatler], m: [[gün, ev, dep, lig, iy, ms, [ev x1000 ...], [dep x1000 ...]], ...] }
-export const ROTA_GR = [24, 18, 12, 9, 6, 4, 3, 2, 1, .5, 0], ROTA_B = ['b3', 'bw', 'bf', 'pn', 'cr'];
+export const ROTA_GR = [24, 18, 12, 9, 6, 4, 3, 2, 1, .5, 0], ROTA_B = ['b3', 'bw', 'bf', 'pn', 'cr', 'wh'];
 const olas = n => { const a = 1 / n[1], b = 1 / n[2], c = 1 / n[3], t = a + b + c; return [a / t, c / t]; };
 export function rotaSeri(Y, son) { // Y: büro yolları, son: bitiş anı (sn); saatler maç saatine (son) göre
   const E = Y.map(y => olas(y[y.length - 1])), e = [0, 1].map(i => E.reduce((s, x) => s + x[i], 0) / E.length);
