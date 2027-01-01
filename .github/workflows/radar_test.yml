@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {is: [gol1, gol2]}
+      matrix: {is: [gol1-0, gol1-1, gol1-2, gol1-3, gol1-4, gol1-5, gol1-6, gol1-7, gol2-0, gol2-1, gol2-2, gol2-3]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
