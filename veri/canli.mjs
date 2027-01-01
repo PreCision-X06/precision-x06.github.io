@@ -21,9 +21,12 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', 'x-fsign': 'SW9D1eZo' };
 const HJ = { 'user-agent': UA, referer: 'https://www.flashscore.com/', origin: 'https://www.flashscore.com' };
 const FEED = d => `https://global.flashscore.ninja/2/x/feed/f_1_${d}_3_en_1`;
+// Maç listesi (FEED) sunucuda 2-4 dk bekletiliyor; maçın kendi skor akışı 1-3 sn'lik (01.01.2027 ölçümü: gol listede 4 dk 44 sn sonra göründü).
+// Alarm penceresindeki, sonucu beklenen ve devreye giren maçların skoru ve evresi buradan okunur.
+const DETAY = id => `https://global.flashscore.ninja/2/x/feed/dc_1_${id}`;
 const STAT = id => `https://global.flashscore.ninja/2/x/feed/df_st_1_${id}`;
 const ODDS = id => `https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId=${id}&projectId=2&geoIpCode=DE&geoIpSubdivisionCode=DE1`;
-const TZ = 3 * 3600e3, DK = 60e3, ARALIK = 110e3, ISTEK_MAX = 150, HIZLI_MAX = 40, BLOK_BEKLE = 5 * 60e3;
+const TZ = 3 * 3600e3, DK = 60e3, ARALIK = 110e3, ISTEK_MAX = 150, HIZLI_MAX = 90, DETAY_MAX = 36, LISTE_DOSYA = '/tmp/px_liste.txt', BLOK_BEKLE = 5 * 60e3;
 const istTarih = ms => new Date(ms + TZ).toISOString().slice(0, 10);
 // kaydedilen istatistikler (Flashscore adı → kısa ad)
 const ANAHTAR = { 'Expected goals (xG)': 'xg', 'xG on target (xGOT)': 'xgot', 'Ball possession': 'top', 'Total shots': 'sut', 'Shots on target': 'isb',
@@ -52,6 +55,19 @@ export function statAyristir(txt) {
     if (!(k in s)) s[k] = [sayi(x[2]), sayi(x[3])];
   }
   return sek;
+}
+// maçın kendi akışı → {ac, sk, bas} (oynanmıyorsa ya da okunamadıysa null)
+export function detayCoz(txt) {
+  const g = {}; for (const p of String(txt).split('~')[0].split('¬')) { const i = p.indexOf('÷'); if (i > 0) g[p.slice(0, i)] = p.slice(i + 1); }
+  if (g.DA !== '2' || !/^\d+$/.test(g.DB || '') || !/^\d+$/.test(g.DE || '') || !/^\d+$/.test(g.DF || '')) return null;
+  return { ac: +g.DB, sk: [+g.DE, +g.DF], bas: +g.DD || 0 };
+}
+// taze skoru listedeki kayda işler; evre değiştiyse listedeki eski ilk yarı skoru kullanılmaz
+export function tazele(f, t) {
+  if (!t) return f;
+  f.AG = String(t.sk[0]); f.AH = String(t.sk[1]);
+  if (+f.AC !== t.ac) { for (const k of ['BA', 'BB', 'BC', 'BD']) delete f[k]; if (t.ac === 38) { f.BA = f.AG; f.BB = f.AH; } f.AC = String(t.ac); if (t.bas) f.ADE = String(t.bas); }
+  return f;
 }
 // Radar'ın iddaa lig filtresi index.html'den okunur (site ile aynı kalsın)
 function ligFiltresi() {
@@ -98,9 +114,33 @@ export async function canliCalis(kok, yaz = kok) {
     return r.text();
   };
   const F = new Map();
-  for (const g of (new Date(now + TZ).getUTCHours() < 5 ? [-1, 0] : [0])) for (const f of feedHam(await al(FEED(g)))) F.set(f.AA, f);
+  for (const g of (new Date(now + TZ).getUTCHours() < 5 ? [-1, 0] : [0])) {
+    let ham = null; if (!tam && g === 0) try { if (now - fs.statSync(LISTE_DOSYA).mtimeMs < 50e3) ham = fs.readFileSync(LISTE_DOSYA, 'utf8'); } catch {} // liste zaten 2 dk'da bir yenileniyor
+    if (!ham) { ham = await al(FEED(g)); if (g === 0) try { fs.writeFileSync(LISTE_DOSYA, ham); } catch {} }
+    for (const f of feedHam(ham)) F.set(f.AA, f);
+  }
   const liste = [...F.values()].map(f => ({ id: f.AA, ko: +f.AD * 1000, ev: f.AE, dep: f.AF }));
   const kullanilan = new Set(Object.values(d.es));
+  const kimlik = m => { let id = d.es[m.kod]; if (!id) { const e = esle({ ko: m.ko, h: m.ev, a: m.dep }, liste, kullanilan); if (!e) return null; id = d.es[m.kod] = e.id; kullanilan.add(id); } return id; };
+  const detay = async id => {
+    if (istek >= (tam ? ISTEK_MAX : HIZLI_MAX)) return null; istek++;
+    try {
+      const r = await fetch(DETAY(id), { headers: H, signal: AbortSignal.timeout(6e3) });
+      if (r.status === 403 || r.status === 429) { d.blok = Date.now() + BLOK_BEKLE; kaydet(); return null; }
+      return r.ok ? detayCoz(await r.text()) : null;
+    } catch { return null; }
+  };
+  d.dc = d.dc || {}; const dt = [], gorulen = new Set();
+  for (const [L, g] of [[adaylar, 0], [tam || gzTur ? genis : [], 1]]) for (const m of L) {
+    const id = kimlik(m), f = id && F.get(id); if (!f || f.AB !== '2' || gorulen.has(id)) continue;
+    const dk = Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1, o = !g && onemliMac(m), gol = (+f.AG || 0) + (+f.AH || 0);
+    if (sig.acik(id) || (+f.AC === 12 && ((o && dk >= 11 && dk <= 33 && gol <= 1) || ((o || g) && dk >= 45)))) { dt.push(id); gorulen.add(id); }
+  }
+  dt.sort((a, b) => sig.acik(b) - sig.acik(a) || (d.dc[a] || 0) - (d.dc[b] || 0)); dt.length = Math.min(dt.length, DETAY_MAX);
+  let taze = 0; { const sira = [...dt], isci = async () => { for (let id; (id = sira.shift());) { const t = await detay(id); if (t) { tazele(F.get(id), t); taze++; } d.dc[id] = now; } }; await Promise.all([1, 2, 3, 4].map(isci)); }
+  for (const [k, t] of Object.entries(d.dc)) if (now - t > 4 * 3600e3) delete d.dc[k];
+  ozet.taze = `${taze}/${dt.length}`;
+  if (now < (d.blok || 0)) return { ...ozet, atlandi: 'Flashscore sınırı, bekleniyor' };
   if (genis.length && (tam || gzTur)) d.sonG = now;
   for (const m of genis) try {
     let id = d.es[m.kod]; if (!id) { const e = esle({ ko: m.ko, h: m.ev, a: m.dep }, liste, kullanilan); if (!e) continue; id = d.es[m.kod] = e.id; kullanilan.add(id); }
@@ -117,11 +157,11 @@ export async function canliCalis(kok, yaz = kok) {
   }
   isler.sort((a, b) => b.p - a.p); // sinyal penceresindeki maçlar önce: sinyal diğerlerini beklemesin
   ozet.canli = isler.filter(x => x.f.AB === '2').length;
-  if (isler.some(x => x.p) || sig.bekleyen()) fs.writeFileSync(PENCERE, '1'); else fs.rmSync(PENCERE, { force: true });
+  if (isler.some(x => x.p) || sig.bekleyen() || dt.length) fs.writeFileSync(PENCERE, '1'); else fs.rmSync(PENCERE, { force: true });
   for (const { m, id, f, p } of isler) {
     try {
       if (!tam) {
-        if (p) await sig.canli(m, id, f, statAyristir(await al(STAT(id))).Match || {});
+        if (p) await sig.canli(m, id, f, statAyristir(await al(STAT(id))).Match || {}, () => detay(id));
         else if (f.AB === '2' || f.AB === '3') await sig.canli(m, id, f, null); // istek yok: yalnız devre sonucu
         if (f.AB === '2' && onemliMac(m) && dv.bak(m, id, f)) await dv.devre(m, id, f, statAyristir(await al(STAT(id))).Match || {});
         else if (f.AB === '3') await dv.bitti(m, id, f);
@@ -130,7 +170,7 @@ export async function canliCalis(kok, yaz = kok) {
       if (f.AB === '2') {
         const st = statAyristir(await al(STAT(id)));
         snap.push({ t: now, kod: m.kod, id, ac: +f.AC, ade: +f.ADE || +f.AD, sk: [+f.AG || 0, +f.AH || 0], st: st.Match || {} });
-        try { await sig.canli(m, id, f, st.Match || {}); } catch (e) { console.error('sinyal hatası', e.message); }
+        try { await sig.canli(m, id, f, st.Match || {}, () => detay(id)); } catch (e) { console.error('sinyal hatası', e.message); }
         if (onemliMac(m) && dv.bak(m, id, f)) try { await dv.devre(m, id, f, st.Match || {}); } catch (e) { console.error('devre hatası', e.message); }
       } else if (f.AB === '3' && !d.bitti[id]) {
         try { await dv.bitti(m, id, f); } catch (e) { console.error('devre hatası', e.message); }

@@ -49,6 +49,9 @@ try {
     },
   };
   if (N.gonder) gonderTek = (g, y, r) => N.gonder(g.slice(0, 1), y, r); // albüm gitmezse ilk tablo tek başına
+  const { ekKapanis } = await import('./ek_kapanis.mjs'); // elle istenen maçların kapanışı
+  if (process.argv[4] === 'dene') { await ekKapanis({ ...N, gonder: null }, yaz, { dene: x => { console.log(x.yazi, '\n'); fs.writeFileSync('/tmp/dene.json', JSON.stringify(x.gorsel)); execFileSync('python3', [path.join(BU, 'surpriz_gorsel.py'), '/tmp/dene.json', `/tmp/dene_${x.gorsel.mac.replace(/\W+/g, '_')}.png`]); } }); process.exit(0); }
+  try { await ekKapanis(N, yaz); } catch (e) { console.error('ek kapanış hatası', e.message); }
   const o = await M.tur(N);
   if (o) console.log('sürpriz listesi:', JSON.stringify(o)); // yalnız sayılar
 } catch (e) { console.error('sürpriz listesi hatası', e.message); }
