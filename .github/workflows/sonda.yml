@@ -14,4 +14,4 @@ jobs:
           git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for b in titan-ham betfair-ham bwin-ham veri; do git fetch -q --depth 1 origin $b:refs/remotes/origin/$b; done
           pip install -q requests; python sonda/wh.py
-          git add -f sonda/sonuc.json && git commit -qm "sonda sonucu" && git push -q origin HEAD:wh-sonda
+          git add -f sonda/sonuc2.json && git commit -qm "sonda sonucu" && git push -q origin HEAD:wh-sonda

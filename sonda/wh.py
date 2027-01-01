@@ -54,49 +54,50 @@ def flash(ev, geo='GB'):
         elif t == 'BOTH_TEAMS_TO_SCORE': o['kg'] = [[y.get('bothTeamsToScore'), y['opening'], y['value']] for y in L]
     return o
 BUYUK = re.compile(r'^(English|Spanish|Italian|German|French|Turkey|Turkish|England|Spain|Italy|Germany|France|Holland|Portugal|Belgi)', re.I)
-# A) Titan geçmişi
-H = collections.defaultdict(list)
-for f in g('ls-tree', '--name-only', 'origin/titan-ham', 'ham/').split():
-    if f[-7:-5] not in ('02', '04', '09', '11'): continue
-    for i, r in json.loads(g('show', 'origin/titan-ham:' + f)).items(): H[f[4:8]].append((i, bool(BUYUK.match(r['lig'])), r['lig'], r['t']))
-R['titan'] = {}
-with ThreadPoolExecutor(3) as ex:
-    for y in sorted(H):
-        b = random.sample([x for x in H[y] if x[1]], 25); d = random.sample([x for x in H[y] if not x[1]], 25)
-        P = b + d; T = list(ex.map(lambda x: titan(x[0]), P)); O = list(ex.map(lambda x: titanou(x[0]), P[:12]))
-        v = [1 if 'wh' in t else 0 for t in T]; w = [t['wh'] for t in T if 'wh' in t]
-        R['titan'][y] = {'mac': len(H[y]), 'buyuk': sum(v[:25]), 'diger': sum(v[25:]), 'hareketli': sum(x[:3] != x[3:] for x in w), 'marj': round(sum(sum(1 / z for z in x[3:]) for x in w) / max(1, len(w)), 4), 'ou': sum(1 for x in O if x), 'ouOrnek': next((x for x in O if x), None), 'ornek': next(([p[2], p[3], t['wh'], t.get('b365')] for p, t in zip(P, T) if 'wh' in t), None)}
-        print(y, json.dumps(R['titan'][y], ensure_ascii=False), flush=True)
-R['titanAd'] = [x for x in ADLAR if re.search('will|bet|bw|lad|pin', x, re.I)][:40]; R['ouFirma'] = FIRMA.most_common(40); print(R['titanAd'], R['ouFirma'], DUR, flush=True)
-# B) Flashscore geçmişi (id'ler Betfair/Bwin taramalarından)
+dolu = lambda L: L if L and all(a is not None and o and v and float(o) > 1 and float(v) > 1 for a, o, v in [(1, *z[1:]) for z in L]) else None
+def fl(ev):
+    f = flash(ev)
+    return None if f is None else {k: v for k, v in f.items() if dolu(v) and len(v) == (3 if k == 'x' else 2)}
+ek = {'EN': ['england_premier-league', 'england_championship'], 'DIGER': []}
+# 1) Flashscore geçmişi: yıl başına, gerçekten dolu oranlar
 E = collections.defaultdict(list)
 for br in ('origin/bwin-ham', 'origin/betfair-ham'):
     L = g('ls-tree', '--name-only', br, 'ham/').split(); random.shuffle(L)
-    L = [f for f in L if re.search('england_(premier|champ)|spain_laliga|turkey_super|italy_serie-a|germany_bund', f)] + L[:140]
-    for f in L:
+    for f in L[:900]:
         try: d = json.loads(g('show', br + ':' + f))['satir']
         except Exception: continue
-        for i, r in d.items(): E[r['t'][:4]].append(i)
+        for i, r in d.items(): E[r['t'][:4]].append((i, r['t'], r['c'] + ' ' + r['l']))
 R['flash'] = {}
 with ThreadPoolExecutor(3) as ex:
     for y in sorted(E):
-        P = random.sample(sorted(set(E[y])), min(30, len(set(E[y])))); T = [x for x in ex.map(flash, P)]
-        ok = [x for x in T if x is not None]; R['flash'][y] = {'n': len(P), 'yanit': len(ok), 'x': sum('x' in x for x in ok), 'au': sum('au' in x for x in ok), 'kg': sum('kg' in x for x in ok), 'ornek': next((x for x in ok if 'au' in x), next((x for x in ok if x), None))}
-        print(y, json.dumps(R['flash'][y], ensure_ascii=False), flush=True)
-R['bm'] = BM.most_common(40); R['whid'] = WHID.most_common(); print(R['bm'], R['whid'], DUR, flush=True)
-# C) Bugün + yarın: bülten maçları
-R['canli'] = []
-for t in ('2027-01-01', '2027-01-02'):
-    try: M = list(json.loads(g('show', f'origin/veri:kv/gun_{t}.json'))['m'].values())
-    except Exception: continue
-    M = [m for m in M if m.get('fs') and not m.get('iptal')]; M = random.sample(M, min(30, len(M)))
-    for m in M:
-        f = flash(m['fs']); tt = titan(m['tt']) if m.get('tt') else None
-        R['canli'].append({'l': f"{m['c']} {m['l']}", 'ad': m['h'] + '-' + m['a'], 'fs': f, 'tt': (tt or {}).get('wh') if tt is not None else 'yok', 'fsH': m.get('fsH'), 'fsA': m.get('fsA')})
-# D) football-data.co.uk
-R['fd'] = {}
-for y in ('1920', '2223', '2425', '2526', '2627'):
-    t = al(f'https://www.football-data.co.uk/mmz4281/{y}/E0.csv', 'https://www.football-data.co.uk/')
-    rows = list(csv.DictReader(io.StringIO((t or '').lstrip('\ufeff')))); R['fd'][y] = {'mac': len(rows), **{k: sum(1 for r in rows if r.get(k)) for k in ('WHH', 'WHCH')}}
-R['dur'] = {str(k): v for k, v in DUR.items()}; print(R['fd'], R['dur'])
-json.dump(R, open('sonda/sonuc.json', 'w'), ensure_ascii=False, indent=1)
+        P = random.sample(sorted(set(E[y])), min(60, len(set(E[y])))); T = list(ex.map(lambda p: fl(p[0]), P)); ok = [x for x in T if x is not None]
+        R['flash'][y] = {'havuz': len(set(E[y])), 'n': len(ok), 'x': sum('x' in x for x in ok), 'au': sum('au' in x for x in ok), 'kg': sum('kg' in x for x in ok), 'hareket': sum('x' in x and any(z[1] != z[2] for z in x['x']) for x in ok)}
+        print(y, R['flash'][y], flush=True)
+# 2) Doğruluk: football-data WHCH/WHCD/WHCA ve WHH ile Flashscore / Titan
+R['dogru'] = []
+fd = {}
+for y, lig in (('2425', 'E0'), ('2425', 'E1'), ('2324', 'E0')):
+    t = al(f'https://www.football-data.co.uk/mmz4281/{y}/{lig}.csv', 'https://www.football-data.co.uk/')
+    for r in csv.DictReader(io.StringIO((t or '').lstrip('\ufeff'))):
+        if r.get('WHCH') and r.get('WHH'): dd = r['Date'].split('/'); fd[(f'{dd[2]}-{dd[1]}-{dd[0]}', r['HomeTeam'])] = [float(r[k]) for k in ('WHH', 'WHD', 'WHA', 'WHCH', 'WHCD', 'WHCA')] + [f"{r['FTHG']}-{r['FTAG']}"]
+TT = collections.defaultdict(list)
+for f in g('ls-tree', '--name-only', 'origin/titan-ham', 'ham/').split():
+    if '2023-08' <= f[4:11] <= '2025-05':
+        for i, r in json.loads(g('show', 'origin/titan-ham:' + f)).items():
+            if r['lig'].startswith('England') or r['lig'].startswith('English'): TT[r['t']].append((r['h'], i, r['ms']))
+FS = collections.defaultdict(list)
+for br in ('origin/bwin-ham', 'origin/betfair-ham'):
+    for s_ in ('england_premier-league__2024-2025', 'england_championship__2024-2025', 'england_premier-league__2023-2024'):
+        try: d = json.loads(g('show', f'{br}:ham/{s_}.json'))['satir']
+        except Exception: continue
+        for i, r in d.items(): FS[r['t']].append((r['h'], i, r['ms']))
+def bul(D, t, h, ms):
+    a = {i for n, i, m in D.get(t, []) if m == ms and n.split()[0][:4].lower() == h.split()[0][:4].lower()}; return a.pop() if len(a) == 1 else None
+K = list(fd.items()); random.shuffle(K); print('fd', len(K), 'tt', len(TT), 'fs', len(FS))
+def bir(x):
+    (t, h), o = x; i, j = bul(FS, t, h, o[6]), bul(TT, t, h, o[6])
+    if not i or not j: return None
+    return {'m': f'{t} {h}', 'fd': o[:6], 'fs': (fl(i) or {}).get('x'), 'tt': titan(j).get('wh')}
+with ThreadPoolExecutor(3) as ex: R['dogru'] = [x for x in ex.map(bir, K[:160]) if x]
+R['dur'] = {str(k): v for k, v in DUR.items()}; print(R['dur'], len(R['dogru']))
+json.dump(R, open('sonda/sonuc2.json', 'w'), ensure_ascii=False, indent=1)
