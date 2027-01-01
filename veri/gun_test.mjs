@@ -37,7 +37,7 @@ const pois=(F,Y)=>{const m=F[0].length;let w=new Float64Array(m);w[0]=Math.log(Y
 const nk=(w,f)=>{let z=0;for(let i=0;i<w.length;i++)z+=w[i]*f[i];return z};
 
 // Gol Motoru güncellik testi: her sezon yalnız öncesindeki maçlarla. NE: sezon-parça (0 = 2021/22 … 4 = 2025/26 ve sonrası)
-const[SZ,PR]=NE.split('-').map(Number),BAS=[2021,2022,2023,2024,2025].map(a=>Date.UTC(a,6,1)/864e5),T1=BAS[SZ],T2=SZ<4?BAS[SZ+1]:99999,ND=800;
+const SON=NE==='son',[SZ,PR]=SON?[4,0]:NE.split('-').map(Number),BAS=[2021,2022,2023,2024,2025].map(a=>Date.UTC(a,6,1)/864e5),T1=BAS[SZ],T2=SZ<4?BAS[SZ+1]:99999,ND=SON?60:800,KY=[];
 const R=(await yukle('b')).filter(x=>x.s.every(v=>v>=0)&&x.au),E=R.filter(x=>x.t<T1),Z=R.filter(x=>x.t>=T1&&x.t<T2),n=E.length;
 // sapma: eski verilerle kurulan gol denklemi son 365 / 730 günde ne kadar şaştı
 const F=E.map(x=>oz2(x.o,x.au)),sap=g=>{const I=[];for(let i=0;i<n;i++)if(E[i].t<T1-g)I.push(i);const f=I.map(i=>F[i]),w=[2,3].map(q=>pois(f,I.map(i=>E[i].s[q])));let a=0,b=0,c=0;for(let i=0;i<n;i++)if(E[i].t>=T1-g){b+=Math.exp(nk(w[0],F[i]))+Math.exp(nk(w[1],F[i]));a+=E[i].s[2]+E[i].s[3];c++}return[Math.log(a/b),c,w]},[d1,c1]=sap(365),[d2]=sap(730);
@@ -54,5 +54,13 @@ for(const x of X){if(Date.now()-tb>12*6e4)break;N_++;const[p,q,r]=guc(...x.o),q1
   const sg=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kK(D2,Math.min(V4.HAVUZ_K,n))),V4.SIGMA_TABAN),s2=2*sg*sg,I=[],K_=[];for(let i=0;i<n;i++)if(D2[i]<16*s2){I.push(i);K_.push(Math.exp(-D2[i]/s2))}
   let b0=0;const gt=Math.min(x.s[2]+x.s[3],10);yg+=x.s[2]+x.s[3];OL_.forEach((f,q)=>yy[q]+=f(x.s));
   for(let v=0;v<NV;v++){const A=new Float64Array(NO+11),W=wg[v];let sw=0,sq=0;for(let j=0;j<I.length;j++){const i=I[j],w=K_[j]*W[i],c=kod[i];sw+=w;sq+=w*w;for(let q=0;q<NO;q++)if(c>>q&1)A[q]+=w;A[NO+Tt[i]]+=w}const ne=sw*sw/sq,P=A.map((a,q)=>(ne*a/sw+30*gen[v][q])/(ne+30)),o=O[v];
-    for(let q=0;q<NO;q++){o.p[q]+=P[q];o.ll[q]-=Math.log(Math.max(1e-5,OL_[q](x.s)?P[q]:1-P[q]))}const l=-Math.log(Math.max(1e-6,P[NO+gt]));o.ll[NO]+=l;if(!v)b0=l;o.f+=l-b0;o.f2+=(l-b0)**2;for(let t=0;t<11;t++)o.g+=t*P[NO+t]}}
+    for(let q=0;q<NO;q++){o.p[q]+=P[q];o.ll[q]-=Math.log(Math.max(1e-5,OL_[q](x.s)?P[q]:1-P[q]))}if(SON&&ad[v]==='sapma 2y')KY.push([x,Array.from(P)]);const l=-Math.log(Math.max(1e-6,P[NO+gt]));o.ll[NO]+=l;if(!v)b0=l;o.f+=l-b0;o.f2+=(l-b0)**2;for(let t=0;t<11;t++)o.g+=t*P[NO+t]}}
 say('JSON '+JSON.stringify({sz:SZ,n:N_,ney:n,zn:Z.length,d1,d2,gz:[gb/Z.length,ga/Z.length],yg,yy,O:Object.fromEntries(ad.map((k,i)=>[k,O[i]])),sn:(Date.now()-tb)/1e3},(k,v)=>typeof v==='number'?+v.toFixed(4):v));
+
+if(SON){const tm=Math.max(...[R.reduce((m,x)=>Math.max(m,x.t),0)]),I=R.filter(x=>x.t<tm-730),f=I.map(x=>oz2(x.o,x.au)),w=[2,3].map(q=>pois(f,I.map(x=>x.s[q])).map(v=>+v.toFixed(5)));
+  let a=0,b=0;for(const x of R)if(x.t>=tm-730){const g=oz2(x.o,x.au);a+=x.s[2]+x.s[3];b+=Math.exp(nk(w[0],g))+Math.exp(nk(w[1],g))}
+  ctx.__w=w;js('GOL_ES[0]=__w[0];GOL_ES[1]=__w[1]');const t0=Date.now(),ds=js('golSapma(D)'),sure=Date.now()-t0,ORJ=js('D._gsap');
+  js(`for(let i=0,H=v4Hazirla(D);i<D.n;i++)if(!(D.dt[i]>0&&D.dt[i]<${T1}))H.gecerli[i]=0;D._sk25=null`);ctx.__d=d2;js('D._gsap=__d');const gd=js('golDagilim'),D=js('D');let mx=0,sm=0,bz=0;
+  for(const[x,P]of KY){const r=gd(D,x.o,x.au),y=[ust(r.P.T,1.5),ust(r.P.T,2.5),ust(r.P.T,3.5),ust(r.P.T,5.5),r.kg,ust(r.P.I,.5),ust(r.P.I,1.5)],e=Math.max(...y.map((v,i)=>Math.abs(v-P[i])));mx=Math.max(mx,e);sm+=e;const tt=Array.from(r.P.T).reduce((a,v)=>a+v,0);if(Math.abs(tt-1)>1e-6)bz++}
+  say(`son gün ${tm} (${new Date(tm*864e5).toISOString().slice(0,10)}) GOL_ES ${JSON.stringify(w)} · sapma test ${Math.log(a/b).toFixed(5)} site ${ds.toFixed(5)} (${sure} ms) · site = test? en büyük fark ${mx.toFixed(5)} ortalama ${(sm/KY.length).toFixed(5)} toplamı 1 olmayan ${bz} / ${KY.length}`)}
+function ust(A,h){let s=0;for(let k=Math.floor(h)+1;k<A.length;k++)s+=A[k];return s}
