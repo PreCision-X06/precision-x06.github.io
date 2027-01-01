@@ -224,8 +224,8 @@ export async function flashCalis(kok, now = Date.now(), al = fetch) {
 
 // ------------------------------------------------------------ 🚩 Korner: bültendeki takımların son maç kornerleri (Flashscore maç istatistikleri)
 // kv/kor_takim.json { takımId: { ad, z, mac: [id] } }   kv/kor_mac.json { maçId: [ko, evId, depId, evK, depK, evK1, depK1] | [ko, evId, depId] (istatistik yok) }
-// public/korner_gun.json { "Ev|Dep": { e: [attığı, yediği, n, maçToplamOrt, İYattığı, İYyediği], d: [...] } }  (üstel ağırlık, yarı ömür ~10 maç)
-const KOR_MAX = 110, KOR_SON = 20, KOR_AL = 0.07;
+// public/korner_gun.json { "Ev|Dep": { e: [attığı, yediği, n, maçToplamOrt, İYattığı, İYyediği], d: [...] } }  (son 20 maçın düz ortalaması; site yumuşatır)
+const KOR_MAX = 110, KOR_SON = 20;
 export function statKorner(txt) {
   const sek = {}; let ad = '';
   for (const b of String(txt).split('~')) {
@@ -274,16 +274,12 @@ async function kornerTopla(kv, pub, now, getir, gunler, oku, yaz) {
   // 3) eğilimler
   const egilim = id => {
     const x = T[id]; if (!x) return null;
-    const R = x.mac.map(mid => M[mid]).filter(v => v && v.length >= 5 && v[3] !== 'bekle').sort((a, b) => a[0] - b[0]);
-    if (R.length < 5) return null;
-    let fo = null, ag = null, f1 = null, a1 = null, top = 0;
-    for (const v of R) {
-      const ev = v[1] === id, k = ev ? v[3] : v[4], y = ev ? v[4] : v[3], k1 = ev ? v[5] : v[6], y1 = ev ? v[6] : v[5];
-      fo = fo === null ? k : fo + KOR_AL * (k - fo); ag = ag === null ? y : ag + KOR_AL * (y - ag); top += v[3] + v[4];
-      if (k1 != null) { f1 = f1 === null ? k1 : f1 + KOR_AL * (k1 - f1); a1 = a1 === null ? y1 : a1 + KOR_AL * (y1 - a1); }
-    }
-    const r2 = z => z === null ? null : Math.round(z * 100) / 100;
-    return [r2(fo), r2(ag), R.length, r2(top / R.length), r2(f1), r2(a1)];
+    const H = x.mac.map(mid => M[mid]).filter(v => v && v.length >= 5 && v[3] !== 'bekle');
+    // toplam 0-1 korner = Flashscore'da eksik tutulmuş istatistik: sayılmaz; takımın kayıtlarının dörtte biri böyleyse veri güvenilmez
+    const R = H.filter(v => v[3] + v[4] > 1);
+    if (R.length < 5 || R.length <= H.length * 0.75) return null;
+    const ort = f => { const s = R.map(f).filter(z => z != null); return s.length ? Math.round(100 * s.reduce((a, b) => a + b, 0) / s.length) / 100 : null; }, ev = v => v[1] === id;
+    return [ort(v => ev(v) ? v[3] : v[4]), ort(v => ev(v) ? v[4] : v[3]), R.length, ort(v => v[3] + v[4]), ort(v => ev(v) ? v[5] : v[6]), ort(v => ev(v) ? v[6] : v[5])];
   };
   const cikti = {};
   for (const m of maclar) { const e = egilim(m.fsT[0]), d = egilim(m.fsT[2]); if (e && d) cikti[m.h + '|' + m.a] = { e, d }; }

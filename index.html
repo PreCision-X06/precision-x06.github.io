@@ -963,7 +963,7 @@ let GOL_SON=null,GOLG=null,GOLG_Z=0;
 /* Güncel gol düzeltmesi (01.01.2027): maçlar arşivin eski yıllarından gollü geçiyor. GOL_ES = eski dönemle (son 2 yıl hariç) eğitilmiş gol denklemi [ev, dep];
    son 2 yılda gerçek gol / beklenen gol oranının logaritması (d) her arşiv maçının ağırlığına e^(d × gol) olarak girer, arşiv güncellendikçe kendiliğinden yenilenir.
    Beş sezon ileriye dönük test, 12.000 maç: toplam gol, 1.5/2.5/3.5 Üst, KG, İY tahminleri daha isabetli; ortalama gol 2,66 → 2,70 (gerçek 2,72). veri/gun_test.mjs (test dalı) */
-const GOL_ES=[[0],[0]];
+const GOL_ES=[[.23034,.33382,.28691,-.12033,.05609,-.02693,-.00931,-.01124],[.25461,.35792,-.27003,-.11498,.01656,-.05062,.00347,.00208]];
 function golSapma(X){if(X._gsap!=null)return X._gsap;const H=v4Hazirla(X),L=lg25(X),S=X.S;let tm=0,a=0,b=0,c=0;for(let i=0;i<X.n;i++)if(X.dt[i]>tm)tm=X.dt[i];
   for(let i=0;i<X.n;i++){const l=L[i];if(!H.gecerli[i]||X.dt[i]<tm-730||l!==l)continue;const d=H.a1[i]-H.a2[i],u=H.a1[i]+H.a2[i];for(const w of GOL_ES)b+=Math.exp(w[0]+w[1]*l+w[2]*d+w[3]*d*d/4+w[4]*u+w[5]*l*l+w[6]*l*Math.abs(d)+w[7]*l*d);a+=S[4*i+2]+S[4*i+3];c++}
   return X._gsap=c>5000?Math.max(-.08,Math.min(.08,Math.log(a/b))):0}

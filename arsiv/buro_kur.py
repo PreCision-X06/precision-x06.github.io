@@ -172,7 +172,7 @@ if __name__ == '__main__':
         if len(satir) < 200000: raise SystemExit(f'iddaa arşivi eksik ({len(satir)}), yazılmadı')
     elif kod == 'h':  # William Hill: yeterli maç birikmeden siteye kurulmaz (site düğmesi dosya varsa açılır)
         gol = True; satir = tekillestir(ham_oku(sys.argv[4], 'wh')); print('William Hill:', len(satir), 'maç')
-        if len(satir) < 50000 and not os.path.exists(cikti): raise SystemExit(0)
+        if len(satir) < 20000 and not os.path.exists(cikti): raise SystemExit(0)
     elif kod == 'b25': satir = [r for r in tekillestir(ham_oku(sys.argv[4], 'b365')) if dortlu(r.get('kp')) and dortlu(r.get('kpAU'))]; gol = True
     else: satir = tekillestir(ham_oku(sys.argv[4])); gol = True
     if '--kv' in sys.argv: birlestir(satir, kv_oku(sys.argv[sys.argv.index('--kv') + 1], {'w': 'bwin', 'f': 'betfair', 'h': 'williamhill'}[kod]))
