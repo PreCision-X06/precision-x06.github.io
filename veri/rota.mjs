@@ -57,3 +57,36 @@ export function rotaCalis(kok, now = Date.now()) {
   }
   return ozet;
 }
+
+// ------------------------------------------------------------ benzer yol havuzu: public/rota_havuz.json
+// Biten her maç için büroların ortak (marjsız) ev / dep ihtimal yolu, maça kalan saat ızgarasında. Sitedeki rtSeri ile AYNI hesap olmalı.
+// { z, g: [saatler], m: [[gün, ev, dep, lig, iy, ms, [ev x1000 ...], [dep x1000 ...]], ...] }
+export const ROTA_GR = [24, 18, 12, 9, 6, 4, 3, 2, 1, .5, 0], ROTA_B = ['b3', 'bw', 'bf', 'pn', 'cr'];
+const olas = n => { const a = 1 / n[1], b = 1 / n[2], c = 1 / n[3], t = a + b + c; return [a / t, c / t]; };
+export function rotaSeri(Y, son) { // Y: büro yolları, son: bitiş anı (sn); saatler maç saatine (son) göre
+  const E = Y.map(y => olas(y[y.length - 1])), e = [0, 1].map(i => E.reduce((s, x) => s + x[i], 0) / E.length);
+  const S = ROTA_GR.map(h => { const t = son - h * 3600, D = []; Y.forEach((y, k) => { let v = null; for (const n of y) { if (n[0] <= t) v = n; else break; } if (v) { const p = olas(v); D.push([p[0] - E[k][0], p[1] - E[k][1]]); } });
+    return D.length ? [0, 1].map(i => e[i] + D.reduce((s, x) => s + x[i], 0) / D.length) : null; });
+  let l = S.find(Boolean) || e; return S.map(x => (l = x || l));
+}
+export function rotaHavuz(kok, now = Date.now()) {
+  const kv = path.join(kok, 'kv'), f = path.join(kok, 'public', 'rota_havuz.json'), ist = new Date(now + 3 * 3600e3), bugun = ist.toISOString().slice(0, 10);
+  const oku = y => { try { return JSON.parse(fs.readFileSync(y, 'utf8')); } catch { return null; } };
+  const H = oku(f);
+  // arşiv kuralı: yalnız 00:00–07:00 arası yenilenir, gün içinde liste değişmez
+  if (H && (ist.getUTCHours() >= 7 || H.gun === bugun && now - H.z < 55 * 60e3)) return { atla: 1, mac: H.m.length };
+  if (!H && fs.existsSync(f)) return { hata: 'havuz okunamadı, dokunulmadı' };
+  const M = H ? H.m : [], var_ = new Set(M.map(x => x[0] + '|' + x[1] + '|' + x[2])), skor = /^\d+-\d+$/;
+  for (const d of fs.readdirSync(kv).map(x => (x.match(/^rota_(\d{4}-\d\d-\d\d)\.json$/) || [])[1]).filter(d => d && d < bugun).sort()) {
+    const G = oku(path.join(kv, `gun_${d}.json`)); if (!G || !G.m) continue;
+    const R = oku(path.join(kv, `rota_${d}.json`)); if (!R || !R.m) continue;
+    for (const [k, r] of Object.entries(R.m)) {
+      const g = G.m[k]; if (!g || !g.bitti || g.iptal || g.hz || !skor.test(g.ms || '') || !skor.test(g.iy || '') || var_.has(d + '|' + k)) continue;
+      const Y = ROTA_B.map(b => r.b[b]).filter(y => y && y.length); if (!Y.length || Math.max(...Y.map(y => y.length)) < 2) continue;
+      const S = rotaSeri(Y, r.ko); M.push([d, g.h, g.a, (g.c ? g.c + ' · ' : '') + g.l, g.iy, g.ms, S.map(x => Math.round(x[0] * 1000)), S.map(x => Math.round(x[1] * 1000))]);
+    }
+  }
+  M.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+  fs.writeFileSync(f + '.tmp', JSON.stringify({ z: now, gun: bugun, g: ROTA_GR, m: M })); fs.renameSync(f + '.tmp', f);
+  return { mac: M.length };
+}
