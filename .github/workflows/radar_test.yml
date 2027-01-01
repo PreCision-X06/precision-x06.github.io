@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: git fetch -q --depth 1 origin veri && mkdir kor && for f in kor_mac kor_gol; do git show FETCH_HEAD:kv/$f.json > kor/$f.json; done
+      - run: git fetch -q --depth 1 origin veri && mkdir kor && for f in kor_mac kor_gol; do git show FETCH_HEAD:kv/$f.json > kor/$f.json; done && git show FETCH_HEAD:public/arsiv.json > kor/arsiv.json
       - run: node --max-old-space-size=12000 veri/korner_buro_test.mjs ${{ matrix.is }}
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
