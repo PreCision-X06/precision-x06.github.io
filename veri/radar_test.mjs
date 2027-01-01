@@ -32,7 +32,7 @@ const ac=x=>[x.o,x.au,x.kg],kp=x=>[x.ko,x.kau,x.kkg];
 const B=['c','p','b','f','w','i'],M=new Map(),lgI=p=>Math.log(p/(1-p)),sg=z=>1/(1+Math.exp(-z)),uy=js('ligUygun'),mu=js('MAC_UYGUN');let m='';
 for(const k of B){const R=await yukle(k),A=[model(R,ac,V0)[0],model(R,ac,T0)[0]],K=k==='b'||k==='i'?[null,null]:[model(R,kp,V0)[0],model(R,kp,T0)[0]];
   for(const x of R){if(x.t<V0||!x.au)continue;const g=x.t<T0?0:1;if(!A[g])continue;const a=x.t+'|'+x.s.join('-')+'|'+sade(x.h);let v=M.get(a);if(!v)M.set(a,v={t:x.t,s:x.s,a:{},k:{}});
-    const f=oz(x.o,x.au);v.a[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],f))]));if(k==='i'){v.i=x;v.l=String(x.l).split('|').map(q=>q.trim()).join(' - ')}
+    const f=oz(x.o,x.au);v.a[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],f))]));if(k==='i'){v.i=x;v.l=String(x.l).split('|').map(q=>q.trim()).join(' - ').replace(/(\d)\.Lig/,'$1. Lig').replace('LaLiga','La Liga').replace('Portekiz - Premier Lig','Portekiz - Primeira Liga').replace('Belçika - Pro Lig','Belçika - 1. Lig A').replace('Eerste Divisie','2. Lig').replace('J1 Lig','Japon 1. Ligi')}
     if(K[g]&&x.ko&&x.kau){const q=oz(x.ko,x.kau);v.k[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(K[g][ol],q))]))}}}
 const tumI=[...M.values()].filter(v=>v.i),H=tumI.filter(v=>uy(v.l)&&mu(v.i.h,'',v.l,v.i.o)&&['c','p','b','f','w'].some(k=>v.a[k]));
 m+=`iddaa arşivinde ${tumI.length} maç, büro eşleşmeli + süzgeçten geçen ${H.length}; büro sayısı: ${[1,2,3,4,5].map(n=>n+':'+H.filter(v=>['c','p','b','f','w'].filter(k=>v.a[k]).length===n).length).join(' ')}\n`;
@@ -43,15 +43,11 @@ for(const v of H){v.z={};for(const ol of OL){const a=ort(v.a,ol,Bk),k=ort(v.k,ol
 // lig etkisi: önceki günlerin (gerçek − tahmin) sapması, küçültülmüş
 H.sort((x,z)=>x.t-z.t);for(const ol of OL){const Lg=new Map();let bek=[],g=-1;for(const v of H){if(v.t!==g){for(const[l,d]of bek){const e=Lg.get(l)||[0,0];e[0]+=d;e[1]++;Lg.set(l,e)}bek=[];g=v.t}const e=Lg.get(v.l)||[0,0],p=sg(v.z[ol].a);v.z[ol].lig=e[0]/(e[1]+100);bek.push([v.l,y(v.s,ol)-p])}}
 const grup=(a,b)=>{const G=new Map();for(const v of H)if(v.t>=a&&v.t<b)(G.get(v.t)||G.set(v.t,[]).get(v.t)).push(v);return[...G.values()]},D=[['doğrulama',grup(V0,T0)],['SINAV',grup(T0,99999)]];
-for(const ol of OL){m+=`\n[${ol}]\n`;for(const[ad,G]of D){const L=G.flat(),Y=L.map(v=>y(v.s,ol));m+=`${ad}: gün ${G.length} maç ${L.length} genel ${(100*Y.filter(Boolean).length/L.length).toFixed(1)}\n  açılış ort    ${olc(L.map(v=>sg(v.z[ol].a)),Y)}\n`;
-    const Lk=L.filter(v=>v.z[ol].k===v.z[ol].k),Yk=Lk.map(v=>y(v.s,ol));if(Lk.length>500)m+=`  kapanışı olan ${Lk.length}: açılış ${olc(Lk.map(v=>sg(v.z[ol].a)),Yk)}\n    kapanış ${olc(Lk.map(v=>sg(v.z[ol].k)),Yk)}\n`;
-    m+=`  iddaa kendi   ${olc(L.map(v=>sg(v.z[ol].i)),Y)}\n  büro+iddaa    ${olc(L.map(v=>sg((v.z[ol].a+v.z[ol].i)/2)),Y)}\n  lig düzeltme  ${olc(L.map(v=>Math.min(.99,Math.max(.001,sg(v.z[ol].a)+v.z[ol].lig))),Y)}\n`;
-    const T=js('RD_TABAN')[ol],ilk=(n,f,o=z=>z.a)=>L0=>L0.filter(v=>f(v.z[ol])).sort((x,z)=>o(z.z[ol])-o(x.z[ol])).slice(0,n),t=z=>sg(z.a)>=T;
-    const kural={'ilk1':ilk(1,t),'ilk2':ilk(2,t),'ilk3':ilk(3,t),'ilk3, 3+ büro onaylı':ilk(3,z=>t(z)&&z.ony>=3),'ilk3, bütün bürolar onaylı(3+)':ilk(3,z=>t(z)&&z.ne>=3&&z.ony===z.ne),'ilk3, oran destekliyor':ilk(3,z=>t(z)&&z.yon>0),'ilk3, oran karşı':ilk(3,z=>t(z)&&z.yon<0),'ilk3, kapanış da sınırda':ilk(3,z=>t(z)&&sg(z.k)>=T),'ilk3 kapanış sıralı':ilk(3,z=>sg(z.k)>=T,z=>z.k),'ilk3, iddaa da onaylı':ilk(3,z=>t(z)&&sg(z.i)>=T)};
-    for(const d of ol==='alti'?[.2,.25,.3]:ol==='ms35'?[.55,.6]:[.7,.75,.8])kural['ilk3 ≥%'+100*d]=ilk(3,z=>sg(z.a)>=d);
-    for(const[r,f]of Object.entries(kural)){const Sx=G.flatMap(f),n=Sx.length;if(!n)continue;const c=Sx.filter(v=>y(v.s,ol)).length,p=c/n;let kz='';if(ol==='ms25'){const od=v=>v.i.au[0];kz=` | iddaa oranı ${(Sx.reduce((s,v)=>s+od(v),0)/n).toFixed(2)} getiri %${(100*(Sx.reduce((s,v)=>s+(y(v.s,ol)?od(v):0),0)/n-1)).toFixed(1)}`}
-      m+=`    ${r}: ${n} maç ${(n/G.length).toFixed(2)}/gün tahmin ${(100*Sx.reduce((s,v)=>s+sg(v.z[ol].a),0)/n).toFixed(1)} gerçek ${(100*p).toFixed(1)} ±${(196*Math.sqrt(p*(1-p)/n)).toFixed(1)}${kz}\n`}}
+
+const yz=(S,n0)=>{const n=S.length;if(!n)return'0 maç';const c=S.filter(x=>x[1]).length,p=c/n;return`${n} maç ${(n/n0).toFixed(2)}/gün tahmin ${(100*S.reduce((a,x)=>a+x[0],0)/n).toFixed(1)} gerçek ${(100*p).toFixed(1)} ±${(196*Math.sqrt(p*(1-p)/n)).toFixed(1)}`};
+for(const ol of OL){m+=`\n[${ol}]\n`;const T=js('RD_TABAN')[ol],t=z=>sg(z.a)>=T,hep=z=>t(z)&&z.ne>=3&&z.ony===z.ne,kv=z=>z.k===z.k;
+  const kural={'taban':t,'hepsi onaylı 3+':hep,'hepsi 4+':z=>hep(z)&&z.ne>=4,'hepsi + destek':z=>hep(z)&&kv(z)&&z.yon>0,'hepsi + karşı':z=>hep(z)&&kv(z)&&z.yon<=0,'hepsi + kapanış sınırda':z=>hep(z)&&sg(z.k)>=T,'hepsi + kapanış sınır altı':z=>hep(z)&&sg(z.k)<T,'kapanış sınırda, açılış değil':z=>sg(z.k)>=T&&!t(z),'çoğunluk onaylı 3+':z=>t(z)&&z.ne>=3&&z.ony/z.ne>=.6};
+  for(const[ad,G]of D){const L=G.flat();m+=`${ad} gün ${G.length} maç ${L.length} genel ${(100*L.filter(v=>y(v.s,ol)).length/L.length).toFixed(1)}\n`;
+    for(const[r,f]of Object.entries(kural))for(const en of r.startsWith('hepsi onay')?[1,2,3,99]:[3]){const S=G.flatMap(L0=>L0.filter(v=>f(v.z[ol])).sort((a,b)=>b.z[ol].a-a.z[ol].a).slice(0,en)),X=S.map(v=>[sg(v.z[ol].a),y(v.s,ol)]);
+      m+=`  ${r} (ilk ${en}): ${yz(X,G.length)}${ol==='ms25'&&S.length?` getiri %${(100*(S.reduce((a,v)=>a+(y(v.s,ol)?v.i.au[0]:0),0)/S.length-1)).toFixed(1)}`:''}\n`}}
   say(m);m=''}
-// pazarlar karışık: günün en yüksek katlı / en yüksek yüzdeli seçimleri
-for(const[ad,G]of D){const t={};for(const ol of OL){const L=G.flat();t[ol]=L.filter(v=>y(v.s,ol)).length/L.length}m+=`\n${ad} gününde en az 1 tutan (ilk1..3 ms25): ${[1,2,3].map(n=>{let c=0,h=0,tam=0;for(const L of G){const S=L.filter(v=>sg(v.z.ms25.a)>=.65).sort((a,b)=>b.z.ms25.a-a.z.ms25.a).slice(0,n);if(S.length<n)continue;c++;const q=S.filter(v=>y(v.s,'ms25')).length;h+=q>0;tam+=q===n}return`${n} maç: gün ${c}, tümü tutan %${(100*tam/c).toFixed(1)}`}).join(' | ')}`}
-say(m);
