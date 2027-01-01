@@ -1,0 +1,15 @@
+// Oranı sert düşen / çıkan: favori ve zayıf taraf. Siteye yazmaz, yalnız toplu yüzdeler.
+import vm from 'node:vm';import{motorKur}from'./site_motor.mjs';
+const say=s=>{console.log(s);for(const p of String(s).match(/[\s\S]{1,3500}/g))console.log('::notice title=h::'+p.replace(/%/g,'%25').replace(/\n/g,'%0A'))};
+const{ctx}=await motorKur(),js=s=>vm.runInContext(s,ctx);await js('oaYukle()');const A=js('OA'),{n,S,OO,KK,dt,gecerli}=A;
+const AD=['İY1.5Ü','MS3.5Ü','kazanır','2+fark','berabere','6+','ters İY/MS'],M=[];let t0=1e9,t1=0;
+for(let i=0;i<n;i++){if(!gecerli[i])continue;const o=[0,2].map(q=>OO[q][i]),k=[0,2].map(q=>KK[q][i]),h=S[4*i],a=S[4*i+1],H=S[4*i+2],B=S[4*i+3];if([h,a,H,B].some(v=>v<0))continue;t0=Math.min(t0,dt[i]||1e9);t1=Math.max(t1,dt[i]);
+  for(const s of[0,1]){const f=(H-B)*(s?-1:1),iy=(h-a)*(s?-1:1);M.push({t:dt[i],i,fo:o[s]<o[1-s]||(o[s]===o[1-s]&&!s),fk:k[s]<k[1-s]||(k[s]===k[1-s]&&!s),o:o[s],k:k[s],r:k[s]/o[s],y:[h+a>1,H+B>3,f>0,f>1,f===0,H+B>=6,iy*f<0]})}}
+const mc=M.length/2,bin=m=>(m.fk?1000:0)+Math.round(Math.log(m.k)/.04),C=new Map();for(const m of M){const b=bin(m),c=C.get(b)||C.set(b,[0,...AD.map(()=>0)]).get(b);c[0]++;m.y.forEach((v,i)=>c[i+1]+=v)}
+const ort=[...M.reduce((a,m,j)=>{if(j%2===0)m.y.forEach((v,i)=>a[i]+=v);return a},AD.map(()=>0))].map(v=>100*v/mc);
+say(`${mc} maç · gün ${t0}-${t1} · genel İY1.5Ü ${ort[0].toFixed(1)} MS3.5Ü ${ort[1].toFixed(1)} berabere ${ort[4].toFixed(1)} 6+ ${ort[5].toFixed(1)}`);
+const G={'A favori düştü (kapanış favorisi)':m=>m.fk&&m.r<=.8001,'B favori çıktı ≥%20 (açılış favorisi)':m=>m.fo&&m.r>=1.1999,'B2 favori çıktı ≥%25':m=>m.fo&&m.r>=1.2499,'C zayıf düştü (açılışta zayıf)':m=>!m.fo&&m.r<=.8001,'D zayıf çıktı ≥%20':m=>!m.fo&&m.r>=1.1999,'D2 zayıf çıktı ≥%25':m=>!m.fo&&m.r>=1.2499};
+const oz=(X)=>{const nn=X.length;if(!nn)return'-';return AD.map((a,i)=>{const g=100*X.reduce((s,m)=>s+m.y[i],0)/nn,b=100*X.reduce((s,m)=>{const c=C.get(bin(m));return s+c[i+1]/c[0]},0)/nn;return`${a} ${g.toFixed(1)}(${(g-b>=0?'+':'')+(g-b).toFixed(1)})`}).join(' ')};
+const top=new Set(M.filter(G['A favori düştü (kapanış favorisi)']).map(m=>m.i)),BN=[1.3,1.6,2,2.3,2.6,3,3.5,4.5,6,9,15,1e9];
+for(const g in G){const X=M.filter(G[g]),sr=X.map(m=>m.t).sort((a,b)=>a-b),md=sr[sr.length>>1];let m_=`== ${g}: ${X.length} (her ${(mc/X.length).toFixed(1)} maçta bir) · favorisi düşenlerle ortak %${(100*X.filter(m=>top.has(m.i)).length/X.length).toFixed(0)} · hâlâ favori %${(100*X.filter(m=>m.fk).length/X.length).toFixed(0)} · kapanışta oynansa ${(100*X.reduce((s,m)=>s+(m.y[2]?m.k:0),0)/X.length-100).toFixed(1)}%\n hepsi   ${oz(X)}\n ilk yarı ${oz(X.filter(m=>m.t<md))}\n son yarı ${oz(X.filter(m=>m.t>=md))}\n`;let a=0;for(const b of BN){const Z=X.filter(m=>m.k>=a&&m.k<b);if(Z.length>=150)m_+=` <${b}: ${Z.length} ${oz(Z)}\n`;a=b}say(m_)}
+const X=M.filter(G['C zayıf düştü (açılışta zayıf)']),bi=new Set(M.filter(G['B favori çıktı ≥%20 (açılış favorisi)']).map(m=>m.i));say(`C ∩ B: C içinde %${(100*X.filter(m=>bi.has(m.i)).length/X.length).toFixed(0)} · C sonunda favori oldu %${(100*X.filter(m=>m.fk).length/X.length).toFixed(0)}`);
