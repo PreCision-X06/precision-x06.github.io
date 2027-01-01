@@ -107,9 +107,10 @@ export function sinyalBaslat(kok, now = Date.now()) {
 
   return {
     verildi: (id, f) => !!d.s[id] && d.s[id].l.some(s => s.tur === turu(f)),
+    acik: id => !!d.s[id] && !d.s[id].bitti,
     bekleyen: () => Object.values(d.s).some(k => !k.bitti && now - (k.ilk || 0) < 2 * 3600e3),
     // her canlı maç için her turda çağrılır. m: iddaa maçı, f: flash feed kaydı, st: maç istatistiği
-    async canli(m, id, f, st) {
+    async canli(m, id, f, st, sonBak) {
       const ac = +f.AC, sk = [+f.AG || 0, +f.AH || 0];
       const k = d.s[id];
       // sonuç: sinyal verilmiş maç ilk yarıdan çıktıysa
@@ -152,6 +153,8 @@ export function sinyalBaslat(kok, now = Date.now()) {
         `xG ${v.xg.toFixed(2)} | Şut ${v.sut} (isabetli ${v.isb}) | Büyük fırsat ${v.bf} | Korner ${v.krn}\n🎯 ${hedef}\n\n📊 PreCision-X`;
       if (ILK_YARI_KAPALI.includes(new Date(now + 3 * 3600e3).toISOString().slice(0, 10))) return; // yeni sinyal yok; gitmiş sinyalin sonucu yine yazılır
       const kisa = `🧪 TEST · ${baslik}\n⚽ ${m.ev} - ${m.dep}\n⏱ ${dk}' · ${sk[0]}-${sk[1]}\n🎯 ${hedef}\n\n📊 PreCision-X`;
+      // göndermeden hemen önce skora son kez bak: gol o anda girdiyse ya da devre bittiyse alarm gitmez, sonraki tur yeni skorla karar verir
+      const t = sonBak && await sonBak(); if (t && (t.ac !== 12 || t.sk[0] + t.sk[1] !== sk[0] + sk[1])) return;
       const msg = await gonderKart(text, kisa, () => baskiKarti(m, kr.tur, dk, sk, st, gecmis(id, f)));
       const kayit = d.s[id] = k || { l: [], son: sk, ilk: now };
       kayit.l.push({ tur: kr.tur, dk, sk, v, msg, t: now });
