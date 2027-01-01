@@ -148,7 +148,7 @@ def isle(yol, b, sid, sad):
             continue
         d = datetime.datetime.utcfromtimestamp(m['ko'] + 3 * 3600)
         eski['satir'][m['id']] = {'t': d.strftime('%Y-%m-%d'), 's': d.strftime('%H:%M'), 'c': b['ulke'], 'l': b['ad'], 'h': m['h'], 'a': m['a'],
-                                  'iy': m['iy'], 'ms': m['ms'], BK: bf, 'b365': oran(j, 16, m['jh'], m['ja'])}
+                                  'iy': m['iy'], 'ms': m['ms'], BK: bf, 'b365': oran(j, 16, m['jh'], m['ja']), **({'wh': oran(j, 15, m['jh'], m['ja'])} if GEO == 'GB' else {})}  # William Hill aynı GB yanıtında
         if len(eski['satir']) % 50 == 0: json.dump(eski, open(dosya, 'w'), ensure_ascii=False)
     json.dump(eski, open(dosya, 'w'), ensure_ascii=False)
     durum['bitti'][anahtar] = len(eski['satir']); kaydet()

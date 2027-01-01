@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       is:
-        description: 'anahtar | bwin | betfair | korner | titan | bwin25 | titan25'
+        description: 'anahtar | bwin | betfair | korner | titan | bwin25 | titan25 | wh'
         default: betfair
       dk:
         description: 'Betfair çekme süresi (dk)'
@@ -45,7 +45,7 @@ jobs:
       - name: Hafta başı zincir başlatma
         if: env.IZIN == '1' && env.IS == 'baslat'
         run: |
-          for x in betfair titan bwin25 titan25; do GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=$x -R "${{ github.repository }}" || echo "$x başlatılamadı"; done
+          for x in betfair titan bwin25 titan25 wh; do GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=$x -R "${{ github.repository }}" || echo "$x başlatılamadı"; done
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
@@ -55,7 +55,7 @@ jobs:
 
       # Her gün canlı kaydedilen oranlar (veri dalı kv/*_arsiv_*.json) büro arşivlerine burada eklenir
       - name: Günlük kayıtlar
-        if: env.IZIN == '1' && contains(fromJSON('["betfair","titan","bwin25","titan25"]'), env.IS)
+        if: env.IZIN == '1' && contains(fromJSON('["betfair","titan","bwin25","titan25","wh"]'), env.IS)
         run: git fetch -q --depth 1 origin veri && git worktree add -q --detach vk FETCH_HEAD
 
       - name: Bwin geçmiş 2.5 Alt/Üst (Flashscore)
@@ -79,6 +79,17 @@ jobs:
           GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=titan25 -R "${{ github.repository }}" || echo "zincir yok"
           python arsiv/titan_kur.py th/ham . --ou t25/ou --kv vk/kv && git add buro_p.bin buro_c.bin
           (git diff --cached --quiet || (git commit -qm "arşiv: Pinnacle / Crown 2.5 (şifreli)" && git pull -q --rebase -X theirs && git push -q))
+
+      - name: William Hill geçmiş arşivi (Flashscore)
+        if: env.IZIN == '1' && env.IS == 'wh'
+        run: |
+          for b in betfair bwin; do git fetch -q --depth 1 origin $b-ham && git worktree add -q --detach k_$b FETCH_HEAD; done
+          git fetch -q --depth 1 origin wh-ham && git worktree add -q -B wh-ham wh FETCH_HEAD || git worktree add -q --orphan -b wh-ham wh
+          python arsiv/wh_gecmis.py wh $DK k_betfair/ham k_bwin/ham || echo "çekme hatası"
+          (cd wh && git add -A && (git diff --cached --quiet || git commit -qm "william hill ham $(date -u +%Y-%m-%dT%H:%MZ)") && git push -q origin wh-ham) || echo "ham push yok"
+          if [ ! -f wh/TAMAM ]; then GH_TOKEN=${{ github.token }} gh workflow run arsiv.yml --ref main -f is=wh -R "${{ github.repository }}" || echo "zincir yok"; fi
+          git pull -q --rebase; (cd arsiv && python buro_kur.py h ../buro_h.bin --ham ../wh/ham --kv ../vk/kv)
+          if [ -f buro_h.bin ]; then git add buro_h.bin && (git diff --cached --quiet || (git commit -qm "arşiv: William Hill (şifreli)" && git pull -q --rebase -X theirs && git push -q)); fi
 
       - name: Taşıma anahtarı
         if: env.IZIN == '1' && env.IS == 'anahtar'
