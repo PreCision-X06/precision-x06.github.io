@@ -42,6 +42,18 @@ def coz(j, r):
     o = {k: v for k, v in o.items() if v}
     return o if 'ac' in o and 'kp' in o else None
 
+def yon_duzelt(o, r):
+    # Ev/deplasman sağlaması: aynı maçın Betfair / Bwin / Bet365 oranına göre açıkça ters duruyorsa çevrilir
+    fark = 0
+    for b in (r.get('bf'), r.get('bw'), r.get('b365')):
+        for k in ('ac', 'kp'):
+            x, y = (b or {}).get(k), o.get(k)
+            if x and y: fark += abs(1 / y[0] - 1 / x[0]) + abs(1 / y[2] - 1 / x[2]) - abs(1 / y[2] - 1 / x[0]) - abs(1 / y[0] - 1 / x[2])
+    if fark > .12:
+        for k in ('ac', 'kp'): o[k] = o[k][::-1]
+        say['yon_duzeltildi'] += 1
+    return o
+
 if __name__ == '__main__':
     OUT, DK = sys.argv[1], float(sys.argv[2]); BITIS = time.time() + DK * 60; os.makedirs(os.path.join(OUT, 'ham'), exist_ok=True)
     M = {}
@@ -73,15 +85,17 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(2) as ex:
         for ay in sorted(AY, reverse=True):
             yol = os.path.join(OUT, 'ham', ay + '.json'); V = json.load(open(yol, encoding='utf-8')) if os.path.exists(yol) else {'satir': {}, 'yok': []}
+            for i, v in V['satir'].items():
+                if i in M: yon_duzelt(v['wh'], M[i])
             yok = set(V['yok']); L = sorted((i for i in AY[ay] if i not in V['satir'] and i not in yok), key=lambda i: M[i]['t'], reverse=True)
             for k in range(0, len(L), 100):
                 if time.time() > BITIS or engel[0] >= 6: break
                 for i, o in ex.map(al, L[k:k + 100]):
                     if o is None: continue
-                    if o: V['satir'][i] = {**{z: M[i].get(z) for z in ('t', 's', 'c', 'l', 'h', 'a', 'iy', 'ms')}, 'wh': o}; say['yeni'] += 1
+                    if o: V['satir'][i] = {**{z: M[i].get(z) for z in ('t', 's', 'c', 'l', 'h', 'a', 'iy', 'ms')}, 'wh': yon_duzelt(o, M[i])}; say['yeni'] += 1
                     else: yok.add(i)
             V['yok'] = sorted(yok)
-            if L: json.dump(V, open(yol, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            if L or V['satir']: json.dump(V, open(yol, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
             top += len(V['satir']); kalan += sum(1 for i in AY[ay] if i not in V['satir'] and i not in yok)
     json.dump({'toplam': top, 'kalan': kalan, 'liste': len(M), 'say': {str(k): v for k, v in say.items()}}, open(os.path.join(OUT, 'durum.json'), 'w'))
     if not kalan: open(os.path.join(OUT, 'TAMAM'), 'w').write('tamam')
