@@ -1,0 +1,20 @@
+name: William Hill ilk kurulum (bir kez)
+on: {push: {branches: [wh-kur]}}
+permissions: {contents: write}
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env: {PX_SIFRE: "${{ secrets.PX_SIFRE }}"}
+        run: |
+          git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pip install -q cryptography
+          for b in wh-ham veri; do git fetch -q --depth 1 origin $b && git worktree add -q --detach /tmp/$b FETCH_HEAD; done
+          (cd arsiv && python buro_kur.py h /tmp/buro_h.bin --ham /tmp/wh-ham/ham --kv /tmp/veri/kv)
+          for D in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin main && git checkout -q -f -B main FETCH_HEAD
+            cp /tmp/buro_h.bin . && git add buro_h.bin && git commit -qm "arşiv: William Hill (şifreli)"; git push -q origin main && exit 0; sleep $((D*5))
+          done; exit 1
