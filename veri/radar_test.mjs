@@ -28,26 +28,41 @@ const olc=(P,Y)=>{const n=P.length,a=P.map((p,i)=>[p,Y[i]]).sort((x,z)=>x[0]-z[0
 const model=(R,al,bit)=>{const E=R.filter(x=>x.t<bit),W={};for(const kgli of[0,1]){const A=E.filter(x=>{const[o,au,kg]=al(x);return o&&au&&(!kgli||kg)});if(A.length<8000)continue;const F=A.map(x=>{const[o,au,kg]=al(x);return oz(o,au,kgli?kg:null)});W[kgli]={n:A.length};for(const ol of OL)W[kgli][ol]=egit(F,A.map(x=>+y(x.s,ol)))}return W};
 const ac=x=>[x.o,x.au,x.kg],kp=x=>[x.ko,x.kau,x.kkg];
 
-// ---- SEÇKİ: yalnız iddaa arşivinde de bulunan maçlar. Kural doğrulama yılında (Tem 2024-Haz 2025) seçilir, sınav Tem 2025 sonrası.
-const B=['c','p','b','f','w','i'],M=new Map(),lgI=p=>Math.log(p/(1-p)),sg=z=>1/(1+Math.exp(-z)),uy=js('ligUygun'),mu=js('MAC_UYGUN');let m='';
-for(const k of B){const R=await yukle(k),A=[model(R,ac,V0)[0],model(R,ac,T0)[0]],K=k==='b'||k==='i'?[null,null]:[model(R,kp,V0)[0],model(R,kp,T0)[0]];
-  for(const x of R){if(x.t<V0||!x.au)continue;const g=x.t<T0?0:1;if(!A[g])continue;const a=x.t+'|'+x.s.join('-')+'|'+sade(x.h);let v=M.get(a);if(!v)M.set(a,v={t:x.t,s:x.s,a:{},k:{}});
-    const f=oz(x.o,x.au);v.a[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],f))]));if(k==='i'){v.i=x;v.l=String(x.l).split('|').map(q=>q.trim()).join(' - ').replace(/(\d)\.Lig/,'$1. Lig').replace('LaLiga','La Liga').replace('Portekiz - Premier Lig','Portekiz - Primeira Liga').replace('Belçika - Pro Lig','Belçika - 1. Lig A').replace('Eerste Divisie','2. Lig').replace('J1 Lig','Japon 1. Ligi')}
-    if(K[g]&&x.ko&&x.kau){const q=oz(x.ko,x.kau);v.k[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],q))]))}}}
-const tumI=[...M.values()].filter(v=>v.i),H=tumI.filter(v=>uy(v.l)&&mu(v.i.h,'',v.l,v.i.o)&&['c','p','b','f','w'].some(k=>v.a[k]));
-m+=`iddaa arşivinde ${tumI.length} maç, büro eşleşmeli + süzgeçten geçen ${H.length}; büro sayısı: ${[1,2,3,4,5].map(n=>n+':'+H.filter(v=>['c','p','b','f','w'].filter(k=>v.a[k]).length===n).length).join(' ')}\n`;
-{const r={},g={};for(const v of tumI){const q=uy(v.l)?g:r;q[v.l]=(q[v.l]||0)+1}const en=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,40).map(e=>e.join(':')).join(', ');m+='geçen: '+en(g)+'\ngeçmeyen: '+en(r)+'\n'}
-if(H.length<5000){say(m);process.exit(1)}
-const ort=(o,ol,ks)=>{const a=ks.filter(k=>o[k]).map(k=>o[k][ol]);return a.length?a.reduce((s,x)=>s+x,0)/a.length:NaN},Bk=['c','p','b','f','w'],Kk=['c','p','f','w'];
-for(const v of H){v.z={};for(const ol of OL){const a=ort(v.a,ol,Bk),k=ort(v.k,ol,Kk),a2=ort(v.a,ol,Kk.filter(q=>v.k[q])),T=js('RD_TABAN')[ol];v.z[ol]={a,k,yon:k-a2,ne:Bk.filter(q=>v.a[q]).length,ony:Bk.filter(q=>v.a[q]&&sg(v.a[q][ol])>=T).length,i:v.a.i?v.a.i[ol]:NaN}}}
-// lig etkisi: önceki günlerin (gerçek − tahmin) sapması, küçültülmüş
-H.sort((x,z)=>x.t-z.t);for(const ol of OL){const Lg=new Map();let bek=[],g=-1;for(const v of H){if(v.t!==g){for(const[l,d]of bek){const e=Lg.get(l)||[0,0];e[0]+=d;e[1]++;Lg.set(l,e)}bek=[];g=v.t}const e=Lg.get(v.l)||[0,0],p=sg(v.z[ol].a);v.z[ol].lig=e[0]/(e[1]+100);bek.push([v.l,y(v.s,ol)-p])}}
-const grup=(a,b)=>{const G=new Map();for(const v of H)if(v.t>=a&&v.t<b)(G.get(v.t)||G.set(v.t,[]).get(v.t)).push(v);return[...G.values()]},D=[['doğrulama',grup(V0,T0)],['SINAV',grup(T0,99999)]];
 
-const yz=(S,n0)=>{const n=S.length;if(!n)return'0 maç';const c=S.filter(x=>x[1]).length,p=c/n;return`${n} maç ${(n/n0).toFixed(2)}/gün tahmin ${(100*S.reduce((a,x)=>a+x[0],0)/n).toFixed(1)} gerçek ${(100*p).toFixed(1)} ±${(196*Math.sqrt(p*(1-p)/n)).toFixed(1)}`};
-for(const ol of OL){m+=`\n[${ol}]\n`;const T=js('RD_TABAN')[ol],t=z=>sg(z.a)>=T,hep=z=>t(z)&&z.ne>=3&&z.ony===z.ne,kv=z=>z.k===z.k;
-  const kural={'taban':t,'hepsi onaylı 3+':hep,'hepsi 4+':z=>hep(z)&&z.ne>=4,'hepsi + destek':z=>hep(z)&&kv(z)&&z.yon>0,'hepsi + karşı':z=>hep(z)&&kv(z)&&z.yon<=0,'hepsi + kapanış sınırda':z=>hep(z)&&sg(z.k)>=T,'hepsi + kapanış sınır altı':z=>hep(z)&&sg(z.k)<T,'kapanış sınırda, açılış değil':z=>sg(z.k)>=T&&!t(z),'çoğunluk onaylı 3+':z=>t(z)&&z.ne>=3&&z.ony/z.ne>=.6};
-  for(const[ad,G]of D){const L=G.flat();m+=`${ad} gün ${G.length} maç ${L.length} genel ${(100*L.filter(v=>y(v.s,ol)).length/L.length).toFixed(1)}\n`;
-    for(const[r,f]of Object.entries(kural))for(const en of r.startsWith('hepsi onay')?[1,2,3,99]:[3]){const S=G.flatMap(L0=>L0.filter(v=>f(v.z[ol])).sort((a,b)=>b.z[ol].a-a.z[ol].a).slice(0,en)),X=S.map(v=>[sg(v.z[ol].a),y(v.s,ol)]);
-      m+=`  ${r} (ilk ${en}): ${yz(X,G.length)}${ol==='ms25'&&S.length?` getiri %${(100*(S.reduce((a,v)=>a+(y(v.s,ol)?v.i.au[0]:0),0)/S.length-1)).toFixed(1)}`:''}\n`}}
-  say(m);m=''}
+// ---- KIRILMA ANI: eski gol süreci (yalnız 1X2) ile yenisi (1X2 + 2.5, yeniden eğitilmiş) yarışı. NE: test (eğitim < Tem 2025) | son (bütün arşiv, katsayı basar)
+const SON=NE==='son',BIT=SON?99999:T0,B=['b','p','c','f','w'],K=10,NS=18,G1=.5,G2=.3;
+const oz2=(o,au)=>{const[p1,pX,p2]=guc(...o),q1=Math.log(p1/pX),q2=Math.log(p2/pX),d=q1-q2,u=q1+q2,a=Math.abs(d);if(!au)return[1,d,d*d/4,u,u*u/4,a,a*u/2,d*u/2];const L=lgt(guc2(...au)[0]);return[1,L,d,d*d/4,u,L*L,L*a,L*d]};
+const pois=(F,Y)=>{const m=F[0].length;let w=new Float64Array(m);w[0]=Math.log(Y.reduce((a,b)=>a+b,0)/Y.length);for(let it=0;it<15;it++){const H=Array.from({length:m},(_,i)=>{const r=new Float64Array(m);r[i]=1;return r}),g=Float64Array.from(w,v=>-v);
+    for(let n=0;n<F.length;n++){const f=F[n];let z=0;for(let i=0;i<m;i++)z+=w[i]*f[i];const p=Math.exp(z),e=Y[n]-p;for(let i=0;i<m;i++){g[i]+=e*f[i];const c=p*f[i],r=H[i];for(let j=0;j<=i;j++)r[j]+=c*f[j]}}
+    for(let i=0;i<m;i++)for(let j=0;j<i;j++)H[j][i]=H[i][j];const A=H.map((r,i)=>[...r,g[i]]);for(let i=0;i<m;i++)for(let j=i+1;j<m;j++){const c=A[j][i]/A[i][i];for(let k=i;k<=m;k++)A[j][k]-=c*A[i][k]}
+    const d=new Float64Array(m);for(let i=m-1;i>=0;i--){let v=A[i][m];for(let k=i+1;k<m;k++)v-=A[i][k]*d[k];d[i]=v/A[i][i]}let mx=0;w=w.map((v,i)=>{mx=Math.max(mx,Math.abs(d[i]));return v+d[i]});if(mx<1e-7)break}return Array.from(w)};
+const nk=(w,f)=>{let z=0;for(let i=0;i<w.length;i++)z+=w[i]*f[i];return z};
+// yeni süreç: th = [c, kp, j2, mh1..5, ma1..5, bh, ba, log(1/şekil)]; son terim: gidişattan takımın o günkü gücünü öğrenme (Gamma-Poisson)
+const SEKIL=(()=>{const f=[];for(let i=0;i<NS;i++){const t=(i+.5)*5;f.push(t<45?Math.exp(G1*(t-22.5)/45):Math.exp(G2*(t-67.5)/45))}const a=f.slice(0,9).reduce((x,y)=>x+y)/9,b=f.slice(9).reduce((x,y)=>x+y)/9;return f.map((v,i)=>i<9?v/a:v/b)})();
+function yeniM(th,x,y_){const[c,kp,j2]=th,mh=[0,...th.slice(3,8)],ma=[0,...th.slice(8,13)],bh=th[13],ba=th[14],ph=Math.exp(th[15]),r=x-y_,lH=Math.exp(c+kp*x)/NS,lA=Math.exp(c+kp*y_)/NS,Mh=new Float64Array(K*K),Ma=new Float64Array(K*K),e2=Math.exp(j2),top=(1+e2)/2;
+  for(let i=0;i<K;i++)for(let j=0;j<K;j++){const d=i-j,k=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5;Mh[i*K+j]=Math.exp(mh[k]+(d<0?bh*r:0));Ma[i*K+j]=Math.exp(ma[k]-(d>0?ba*r:0))}
+  const f=SEKIL.map((v,i)=>v*(i<9?1:e2)/top),bi=[0];for(let i=0;i<NS;i++)bi.push(bi[i]+f[i]);const pH=[],pA=[];
+  for(let st=0;st<NS;st++){const h=new Float64Array(K*K),a=new Float64Array(K*K),Eh=lH*(bi[st]+f[st]/2),Ea=lA*(bi[st]+f[st]/2);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const q=i*K+j;h[q]=1-Math.exp(-lH*f[st]*Mh[q]*(1+ph*i)/(1+ph*Eh));a[q]=1-Math.exp(-lA*f[st]*Ma[q]*(1+ph*j)/(1+ph*Ea))}pH.push(h);pA.push(a)}
+  return(P,a,b)=>{for(let st=a;st<b;st++){const N=new Float64Array(K*K),h=pH[st],w=pA[st];for(let i=0;i<K;i++)for(let j=0;j<K;j++){const q=i*K+j,v=P[q];if(v<1e-12)continue;const x1=h[q],y1=w[q],I=Math.min(i+1,K-1),J=Math.min(j+1,K-1);N[q]+=v*(1-x1)*(1-y1);N[I*K+j]+=v*x1*(1-y1);N[i*K+J]+=v*y1*(1-x1);N[I*K+J]+=v*x1*y1}P=N}return P}}
+const tek=(i,j)=>{const P=new Float64Array(K*K);P[i*K+j]=1;return P},kis=v=>Math.min(v,K-1),AD=.1;
+const veri=[];for(const k of B){const R=(await yukle(k)).filter(x=>x.s.every(v=>v>=0)),E=R.filter(x=>x.t<BIT),Ea=E.filter(x=>x.au),W={};for(const[a,X]of[['au',Ea],['duz',E]]){const F=X.map(x=>oz2(x.o,a==='au'?x.au:null));W[a]=[pois(F,X.map(x=>x.s[2])),pois(F,X.map(x=>x.s[3]))]}veri.push({k,R,W})}
+// hücreler: (ln ev, ln dep) ızgarası × İY × MS sayımı
+const C=new Map();for(const{R,W}of veri)for(const x of R){if(x.t>=BIT||!x.au)continue;const f=oz2(x.o,x.au),a=Math.round(nk(W.au[0],f)/AD),b=Math.round(nk(W.au[1],f)/AD),q=a+'|'+b;let c=C.get(q);if(!c)C.set(q,c={x:a*AD,y:b*AD,n:0,H:new Map()});c.n++;const h=kis(x.s[0])*K+kis(x.s[1]),F=c.H.get(h)||c.H.set(h,new Map()).get(h),m=kis(x.s[2])*K+kis(x.s[3]);F.set(m,(F.get(m)||0)+1)}
+const HC=[...C.values()].filter(c=>c.n>=40),NT=HC.reduce((a,c)=>a+c.n,0);
+const kayip=th=>{let L=0;for(const c of HC){const g=yeniM(th,c.x,c.y),P=g(tek(0,0),0,9);for(const[h,F]of c.H){let n=0;const Q=g(tek(Math.floor(h/K),h%K),9,18);for(const[m,v]of F){n+=v;L-=v*Math.log(Math.max(Q[m],1e-9))}L-=n*Math.log(Math.max(P[h],1e-9))}}return L/NT};
+let th=[0,1,.2,0,0,0,0,0,0,0,0,0,0,0,0,Math.log(.05)],fv=kayip(th);const t0=Date.now(),n_=th.length;let Hi=Array.from({length:n_},(_,i)=>Array.from({length:n_},(_,j)=>i===j?1:0));
+const grad=(t,f0)=>t.map((v,i)=>{const e=i===15?.02:1e-3,a=t.slice(),b=t.slice();a[i]+=e;b[i]-=e;return(kayip(a)-kayip(b))/(2*e)});let g=grad(th,fv),it=0;
+for(;it<60&&Date.now()-t0<11*6e4;it++){let d=Hi.map(r=>-r.reduce((a,v,j)=>a+v*g[j],0)),gd=d.reduce((a,v,i)=>a+v*g[i],0);if(gd>=0){Hi=Hi.map((r,i)=>r.map((_,j)=>i===j?1:0));d=g.map(v=>-v);gd=-g.reduce((a,v)=>a+v*v,0)}const mxd=Math.max(...d.map(Math.abs));let s=Math.min(1,.5/mxd),t2,f2;for(;;){t2=th.map((v,i)=>v+s*d[i]);f2=kayip(t2);if(f2<=fv+1e-4*s*gd||s<1e-6)break;s/=2}
+  if(fv-f2<1e-8)break;const g2=grad(t2,f2),sk=t2.map((v,i)=>v-th[i]),yk=g2.map((v,i)=>v-g[i]),sy=sk.reduce((a,v,i)=>a+v*yk[i],0);if(sy>1e-12){const Hy=Hi.map(r=>r.reduce((a,v,j)=>a+v*yk[j],0)),yHy=yk.reduce((a,v,i)=>a+v*Hy[i],0);Hi=Hi.map((r,i)=>r.map((v,j)=>v+(1+yHy/sy)*sk[i]*sk[j]/sy-(Hy[i]*sk[j]+sk[i]*Hy[j])/sy))}th=t2;fv=f2;g=g2}
+say(`${NE}: hücre ${HC.length}, eğitim satırı ${NT}, adım ${it}, kayıp ${fv.toFixed(5)}, ${((Date.now()-t0)/1e3).toFixed(0)} sn\nTH ${JSON.stringify(th.map(v=>+v.toFixed(4)))}\nGOL ${JSON.stringify(Object.fromEntries(veri.map(v=>[v.k,v.W])),(k,v)=>typeof v==='number'?+v.toFixed(4):v)}`);
+if(!SON){
+  const ESK=js('krMotor'),oku=(P,f)=>{let s=0;for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(f(i,j))s+=P[i*K+j];return s};
+  const bas=run=>{const H=run(tek(0,0),0,9);let t21=0,t12=0,al=0;for(const c of[-1,0,1]){const B_=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B_[i*K+j]=H[i*K+j];const F=run(B_,9,18);if(c<0)t21=oku(F,(i,j)=>i>j);if(c>0)t12=oku(F,(i,j)=>j>i);al+=oku(F,(i,j)=>i+j>=6)}return[t21,t12,al]};
+  const kal=(P,Y)=>{const a=P.map((p,i)=>[p,+Y[i]]).sort((x,z)=>x[0]-z[0]),n=a.length;return[0,1,2,3,4].map(q=>{const d=a.slice(Math.floor(n*q/5),Math.floor(n*(q+1)/5));return(100*d.reduce((s,x)=>s+x[0],0)/d.length).toFixed(1)+'→'+(100*d.reduce((s,x)=>s+x[1],0)/d.length).toFixed(1)}).join(' ')};
+  const TUM={};for(const{k,R,W}of veri){let s=7;const rnd=()=>(s=(s*1103515245+12345)%2147483648)/2147483648,X=R.filter(x=>x.t>=T0&&x.au).map(x=>[rnd(),x]).sort((a,b)=>a[0]-b[0]).slice(0,12000).map(x=>x[1]),T={};
+    const ek=(ad,m,p,v)=>{for(const o of[T,TUM]){const t=(o[ad]=o[ad]||{})[m]=o[ad][m]||[[],[]];t[0].push(p);t[1].push(v)}};
+    for(const x of X){const[a,b,c,d]=x.s,f=oz2(x.o,x.au),f0=oz2(x.o,null),M={eski:ESK(x.o),'yeni 2.5siz':yeniM(th,nk(W.duz[0],f0),nk(W.duz[1],f0)),yeni:yeniM(th,nk(W.au[0],f),nk(W.au[1],f))};
+      for(const m in M){const[p,q,r]=bas(M[m]);ek('başta 2/1',m,p,a<b&&c>d);ek('başta 1/2',m,q,a>b&&c<d);ek('başta 6+',m,r,c+d>=6);const F=M[m](tek(kis(a),kis(b)),9,18);if(a!==b)ek('İY geride → kazanır',m,oku(F,a<b?(i,j)=>i>j:(i,j)=>j>i),a<b?c>d:d>c);if(Math.abs(a-b)===1)ek('İY 1 fark geride → en az berabere',m,oku(F,a<b?(i,j)=>i>=j:(i,j)=>j>=i),a<b?c>=d:d>=c);if(a+b>=2)ek('İY 2+ gol → 6+',m,oku(F,(i,j)=>i+j>=6),c+d>=6);ek('İY → MS skoru (LL)',m,F[kis(c)*K+kis(d)],true)}}
+    const yaz=(ad,O)=>{let m=`== ${ad}\n`;for(const o in O){m+=`[${o}] ${O[o].yeni[0].length}\n`;for(const k in O[o]){const[P,Y]=O[o][k];m+=o.includes('LL')?`  ${k.padEnd(12)} ${(-P.reduce((s,p)=>s+Math.log(Math.max(p,1e-9)),0)/P.length).toFixed(4)}\n`:`  ${k.padEnd(12)} ${olc(P,Y)} | ${kal(P,Y)}\n`}}say(m)};
+    yaz(k,T);if(k===B.at(-1))yaz('HEPSİ',TUM)}
+}
