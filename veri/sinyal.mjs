@@ -58,6 +58,20 @@ async function kartCiz(g) {
   } finally { fs.rmSync(j, { force: true }); fs.rmSync(p, { force: true }); }
 }
 
+// 📊 Devre karnesi (1.1.2027): ilk yarı alarmları sonuçlanınca "kaç alarmdan kaçı tuttu" tek mesajda. Saf fonksiyon.
+// Açık alarm kalmayınca gider; başka saatin maçı hâlâ sürüyorsa en çok 20 dk beklenir. Yalnız gruba gitmiş alarmlar sayılır.
+export function karne(s, now, ad) {
+  const K = Object.entries(s), yeni = K.filter(([, k]) => k.bitti && !k.krn && now - k.bitti < 90 * 60e3);
+  if (!yeni.length) return null;
+  const acik = K.some(([, k]) => !k.bitti && now - (k.ilk || 0) < 2 * 3600e3), B = yeni.map(([, k]) => k.bitti);
+  if (now - Math.max(...B) < 45e3 || (acik && now - Math.min(...B) < 20 * 60e3)) return null;
+  const al = L => L.flatMap(([id, k]) => k.l.filter(x => x.msg && x.ok != null).map(x => ({ id, ...x }))), say = L => `${L.length} alarmdan ${L.filter(x => x.ok).length} tuttu`;
+  const D = al(yeni), gun = istTarih(Math.max(...yeni.map(([, k]) => k.ilk))), G = al(K.filter(([, k]) => k.bitti)).filter(x => istTarih(x.t) === gun), ids = yeni.map(x => x[0]);
+  if (!D.length || G.length < 2) return { ids, text: null }; // günün tek alarmı: sonucu zaten yanıt olarak yazıldı
+  D.sort((a, b) => b.ok - a.ok || a.t - b.t);
+  return { ids, text: `📊 DEVRE KARNESİ\n🎯 ${say(D)}\n\n${D.map(x => `${x.ok ? '✅' : '❌'} ${ad(x)} · İY ${x.iy[0]}-${x.iy[1]} (${x.tur === 'A' ? '0.5' : '1.5'} Üst)`).join('\n')}\n${G.length > D.length ? `\n📅 Bugün toplam: ${say(G)}\n` : ''}\n📊 PreCision-X` };
+}
+
 const dakika = (f, now) => Math.floor((now / 1000 - (+f.ADE || +f.AD)) / 60) + 1;
 const turu = f => { const g = (+f.AG || 0) + (+f.AH || 0); return g === 0 ? 'A' : g === 1 ? 'B' : null; };
 // Maç şu an bir sinyalin dakika/skor penceresinde mi (istatistik çekmeye değer mi)
@@ -108,7 +122,14 @@ export function sinyalBaslat(kok, now = Date.now()) {
   return {
     verildi: (id, f) => !!d.s[id] && d.s[id].l.some(s => s.tur === turu(f)),
     acik: id => !!d.s[id] && !d.s[id].bitti,
-    bekleyen: () => Object.values(d.s).some(k => !k.bitti && now - (k.ilk || 0) < 2 * 3600e3),
+    bekleyen: () => Object.values(d.s).some(k => k.bitti ? !k.krn && now - k.bitti < 90 * 60e3 : now - (k.ilk || 0) < 2 * 3600e3),
+    async karne() {
+      const r = karne(d.s, now, x => { try { return fs.readFileSync(path.join(dir, 'sinyal_' + istTarih(x.t) + '.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).find(y => y.olay === 'sinyal' && y.id === x.id).mac; } catch { return 'Maç'; } });
+      if (!r) return;
+      if (r.text && tg && !await gonder(r.text) && (d.krnD = (d.krnD || 0) + 1) < 3) return kaydet(); // gitmedi: en çok 3 deneme
+      d.krnD = 0; for (const id of r.ids) d.s[id].krn = now;
+      kaydet(); if (r.text) { fs.writeFileSync('/tmp/px_sinyal', '1'); log({ olay: 'karne', text: r.text, t: now }); ozet.karne = 1; }
+    },
     // her canlı maç için her turda çağrılır. m: iddaa maçı, f: flash feed kaydı, st: maç istatistiği
     async canli(m, id, f, st, sonBak) {
       const ac = +f.AC, sk = [+f.AG || 0, +f.AH || 0];
