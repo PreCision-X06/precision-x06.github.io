@@ -10,12 +10,12 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {is: [gol1-0, gol1-1, gol1-2, gol1-3, gol1-4, gol1-5, gol1-6, gol1-7, gol2-0, gol2-1, gol2-2, gol2-3]}
+      matrix: {is: ['0-0', '0-1', '0-2', '1-0', '1-1', '1-2', '2-0', '2-1', '2-2', '3-0', '3-1', '3-2', '4-0', '4-1', '4-2']}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: git fetch -q --depth 1 origin veri && mkdir kor && for f in kor_mac kor_gol; do git show FETCH_HEAD:kv/$f.json > kor/$f.json; done
-      - run: node --max-old-space-size=12000 veri/gk_test.mjs ${{ matrix.is }}
+      - run: node --max-old-space-size=12000 veri/gun_test.mjs ${{ matrix.is }}
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
