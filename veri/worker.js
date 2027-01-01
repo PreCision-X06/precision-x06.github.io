@@ -414,7 +414,7 @@ function gunListesi(g, now) {
     acilisAltUst: m.acAU || null, kapanisAltUst: m.kilit ? (m.kpAU || null) : (m.guAU || null),
     acilisKG: m.acKG || null, kapanisKG: m.kilit ? (m.kpKG || null) : (m.guKG || null),
     acilisKaynak: m.acKaynak || null, iddaa: m.iddaa || null, // iddaa (Nesine) kodu: Radar/Seçki yalnız Nesine bültenindeki maçları alır
-    bwin: buroAlan(m, m.bw, m.fsGuZ), betfair: buroAlan(m, m.bf, m.fsGuZ), pinnacle: buroAlan(m, m.pn, m.ttGuZ), crown: buroAlan(m, m.cr, m.ttGuZ),
+    bwin: buroAlan(m, m.bw, m.fsGuZ), betfair: buroAlan(m, m.bf, m.fsGuZ), pinnacle: buroAlan(m, m.pn, m.ttGuZ), crown: buroAlan(m, m.cr, m.ttGuZ), williamhill: buroAlan(m, m.wh, m.fsGuZ),
     iy: m.iy, ms: m.ms, iyms: iyms(m.iy, m.ms) || null, supheli: m.supheli || null,
   }));
 }

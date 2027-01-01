@@ -12,7 +12,7 @@ import path from 'node:path';
 const FEED = d => `https://global.flashscore.ninja/2/x/feed/f_1_${d}_3_en_1`;
 const ODDS = (id, geo = 'DE') => `https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId=${id}&projectId=2&geoIpCode=${geo}&geoIpSubdivisionCode=${geo}1`;
 // Ek bürolar: m[k] = { ac, gu, kp, acAU, guAU, kpAU, acAU35, ..., acKG, ... }. geo: Flashscore'un o büroyu gösterdiği ülke kodu
-const EK_BURO = [{ k: 'bw', ad: 'Bwin', id: 2, geo: 'DE' }, { k: 'bf', ad: 'Betfair', id: 429, geo: 'GB' }];
+const EK_BURO = [{ k: 'bw', ad: 'Bwin', id: 2, geo: 'DE' }, { k: 'bf', ad: 'Betfair', id: 429, geo: 'GB' }, { k: 'wh', ad: 'William Hill', id: 15, geo: 'GB' }];
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const H = { 'user-agent': UA, referer: 'https://www.flashscore.com/', origin: 'https://www.flashscore.com' };
 const TZ = 3 * 3600e3, DK = 60e3;
