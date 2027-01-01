@@ -1,0 +1,20 @@
+name: Radar testi (ayri dal, siteye dokunmaz)
+on:
+  push:
+    branches: ['claude/radar-test-wevxxx']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: {is: [b, w, f, p, c, i, havuz]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: node --max-old-space-size=12000 veri/radar_test.mjs ${{ matrix.is }}
+        env:
+          PX_SIFRE: ${{ secrets.PX_SIFRE }}
