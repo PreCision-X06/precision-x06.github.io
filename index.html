@@ -89,10 +89,9 @@ body:not(.icerde) #main,body:not(.icerde) .hd{visibility:hidden}
 .rzler{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.rz{font-size:12px;padding:3px 7px;border-radius:7px;border:1px solid var(--line)}
 .rz.ok{background:#1f3a2a;border-color:#2f6b45}.rz.no{background:#1b1c20;color:var(--mut)}.rz small{opacity:.7}
 .dsel{flex:1;padding:9px;font-size:14px;border-radius:9px}
-.rdgrid{display:grid;grid-template-columns:1fr 1fr 1fr}#rdGorus.hide,#rdOlay.hide{display:none}
-.rd-l td:not(:first-child),.rd-l th:not(:first-child){white-space:nowrap;padding-left:8px}.rd-l .rd-z>td{opacity:.55}.rd-d{margin-top:12px;font-size:13px;color:var(--mut);line-height:1.5}.rd-d summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.rd-d p{margin:8px 0 0}
-.rg,.rv{margin:0;padding:8px 2px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
-.rg.on,.rv.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
+.rd-l td:not(:first-child),.rd-l th:not(:first-child){white-space:nowrap;padding-left:8px}.rd-d{margin-top:12px;font-size:13px;color:var(--mut);line-height:1.5}.rd-d summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.rd-d p{margin:8px 0 0}
+.rg{margin:0;padding:8px 2px;font-size:13px;background:transparent!important;color:var(--mut)!important;border-radius:9px}
+.rg.on{background:#24252a!important;color:var(--acc2)!important;box-shadow:inset 0 0 0 1px #c27a4b55}
 .rd-g td:nth-child(2),.rd-g th:nth-child(2){text-align:left}.rd-g td small{white-space:nowrap}.rd-ok{color:#4ade80;font-weight:600}.rd-no{color:#f87171}.rd-ttl{font-weight:700;font-size:14px;color:var(--acc2);margin-bottom:6px}
 #out.kagit .rd-ttl{color:#000}#out.kagit .rd-bas{display:none}#out.kagit .rd-ok,#out.kagit .rd-no{color:#111}
 .ara-s{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;margin:0 0 4px;padding:9px 10px;font-size:14px;background:#1d1e22!important;color:var(--fg)!important;border:1px solid var(--line);border-radius:9px}
@@ -253,7 +252,7 @@ html.yeni{padding:0;--bg:#f1f2f4;--card:#fff;--line:#e3e6ea;--fg:#1f2329;--mut:#
 <div class="ust"><div class="hd"><img class="logo" src="data:image/webp;base64,UklGRgYRAABXRUJQVlA4IPoQAACQSgCdASrNAMAAPm0yk0ekIqGhJ5YLWIANiWc7f3TDcaWmmkydmBfaG9CO2n///RM9Ez1NO9B5CEy//E+FvkM8q+3v9k9qbLP1d6inyj7T/lf7h/b/+n8guyX48/2PqBfkf9C/z35gcPHZ70Ava37N/xP7P/dPd0mHeGf9f9o32Afy3+ef8/2C72igF/S/8r+wHsMf7v+U/yf7h+3T6W/7X+d+AX+bf2j9ivbc9hv7n///3X/3YNmFA1hRkEoQfJ+FAdslUjH3EwZYBT0KooPhgRF0ZZiuovj+Rjt994Md+F5L/Q0q4gb5eN9zeIESeeHqUoajII+jii4RrJz8R1XJhBo9fQa2zRh33fGay6LyqntWP/avVq5Gj6DZHXWLMK2DSl79s7czAK8fQh8aSCFrxkcMcQe2J67JMU5q9Rjmz4jWFPrJu5SIKeJ7Bs65Fr92B60IXTdHFm/r745QYtWxHwGzfAQVR0R5O24Z1wpLOXDvrs5x6O85uEC+lcOQm98mSp/pDyxJl9mSMPvKyihskO6rPz3KUcvZ0E8HwIeYFz9kOUCctuW51gH1N0K6i/F1qB97vK+k2z7nJH3HYZ+J3xlNQ3HwdCVH+Aa43Ep7Kx2HOTPn2FnU3o5KzsVb2e48rkUSX2dZln3UTD4rTKZG77JRkt5BoIQUFQBpFPKrp8ETTq/OH7khlIaYfIinv5TSMaEmoh8PvoRneCH7sN311YQatWVlCMfM1B5xpW2M3l95guSu48x0QV4ri09dK3PuIst36mWEjefrEVffPCr/ePbEOdCrPcV+6hTYAAD+/OIHDfwN8Odf87kg8wsQkSqwiF53dW8IyT4i/qgvT5jKWBg/OctBlfizSwrrFYIDTBv3Yw96HwoRXx+oBw/SmrPJOPF2UYH+pHHJ5FKqkDwxrPtYS3Wy1y/G906vxA3ro21cfFcY2D7lSmP6ZiOIJbh3+bVSkGLiz2N4ofdgs93ymNsIia37NIRn33QOFR8xwJVf+pqEND6wS689KBdTG1fgW8Fc6lrNyIvdq6Brm/TFrsWQ1VQn5pUmb0T1ynmJmGtfkMn935XQHanUyjQXsouBkWzfjKgmtV9fuDShTnYnTh4oNaNmeAAoDgiZe6P1TJVo2Q4PUOuBajBBg9NFkIrs8BFJH5XdM+r93aaThMRRCRnNae4XYEK/HF97VpSK0m3A0KMV/Cmq8VE1p0SJwwATAVncBeOIWMqu8t2i8b0yPpKk62TBfM4eyuA2Da/2HDtVMP2q5OU4fsxTFrxWI7j+Vx37Mxd7w2kUBsW9qA1EceiwASGtChwDFsGc8WRhhSqEYat767RUY8YbEImQZCE9MtidSgCTk2iNv+QBEjio1T/ProZUpGKzPw23sckpdhESNLAMiycP9yizaMjShReWVvYKOFd5G8IlpB10efN95J27br0gpXgdSomoWbnAKJJU9iaDCthBURdOhL51L2RgbYGVELWgr3c8Pi8EZ2h5EojA3KAVGTzp+rFfDeFwUBdXN5nRiWHwcmlp4ZYkui8ZhsEkKS2g8dgCnryLthy/j4IluRZ/Wh+NCxR5DEk131OdTrJupNyzRxAs8ExnHs70BHiJfdjp1Har5oh3ISSlGpuecBzY4Dcrosvk3HsiBvtNkSyWcQZKxFBCZ5CRbRQYIdHUkk25HqjceXSMoyAU38StyS7wZ70bjqF/PjRBiDMKdWQ6bH0xujCBzfFTjTXkUt5E1Wd9Aa+fcSo5hE6oFD9vtOU3WSqytSNV/OieHswnZXt/oz4+3Is+eaPkZSgB0BXQHuW8VqHYI3nEBTaLqkA3gFvIWwycDdcADfaYIfKRlmx6MVEE8HuwjCe+F+dqj4T3BfudOxnxFh8cXFLYYgbQduFAvMMezdv5shOahIIS5agVP+FXP8QflukrnzxRNOZmsygPAbTHwUlzk5ri7DLtlEvnQNzHYQx1ewoV5YiToA6kWE1BgK8HoBIMXFYCy8wZjJ6/wXU10Utemn0xWr14Wnd/phFL94rTUUJrhovkzXzNcinQA5vpd0tFJgd3RCm33ooJfGyKoa04I/iT3U9R8w2njvQ3RkMwEwRU/It9gd/9uPe1WWoUjM6igPmbwXEByqvnHKz1fbXp7OuchzsbGmTKOqqSLgqMbx6ZHbbVQAct8yQT128X2EfpRVe2se6ZHjGYuR2Udv54N745j5MAFq0cAuykcvBU0rCbG+m8Yu3QWJh8k0VzLF9BH9+JUUj94jQTjEci2yh24V/nK0s5Xd3NV3oUBNC2NurZL9i7GwnKYNsRmD/2Tqy0UY/7MxlhlfqSO1nx2G7mKCuJMCWDAdKsjzqxReLIOCIwbfVDgBynbLxtWK/g64ab2f4RC99YOKmSEaW5VFSOQ6SJQJoXk0dQTmxvyajZ03SMeuzs7LKE14otS1IaOXuvjpiFRo2tFX2qr7XS8RGr1dO+iMVD+VGCiiJmI8JWIRILJBuggz7eNC8yo3D91kxJ+xltNKNts/KHe/3TUcSSVsoFHwcmJETtdcbluyInjYUtCZweXOGwrLI4tL9XVihcdY6RWsLuTbssJL5TfK8+xuhrarCCfEkPTCHLh50F+otLrHRa2gFiAAq21PEYctquKWdB8P1ZJ1EYzJWo40jfLINWBnXygGDXJgNumtQKxA3rangLnrBFor5wjj5oBeSb2AWasx509Yt3O9YG4YHHkZbY04bzaDidGirgrRKTqZKy+Of1Q7y3QCdKGaJEIBikbaFZzo6sikt1zFrG/nnphFfzXAT68EiCrhfjJpZJ2iw2gKTkXhTgEmepw2T/r8mfvXSbyMvx3m13MurkFoKn7F6YDxr41pD1reT2z9hCw+p9sm81MGqvVJgaEmDarGbYrLs2xtYHKUa7J1qLJ9omOVLdjmVl+IRVHypUoVBLOb27+Ml9mRKIWqfWrMY5eHjRm7LWFpoybJmx3o0sMgwHCGEycfo/slBmIkVCbYXaXy+Zg2TVPvHwS6VkvoATvtf6acrJCvvOs7K5cVwBAaB4QuSI5Eh9GKD/IVS8H38QyABzjSaKEB7V9g6UolE6vInW2JrbtXJdjAYFvWRDxUMfBT5xXrOunlvySmB9L7lgi66eLqLB3UyKCcloLnH6JusOwZKhbsm8hJFLx8+9JtWhFhj+XZ77+G0rSh22e2M+A6YV7THIaC0pAJcgsx1xSr97abikq9ZzIOl+4dTp9YAMzyMNuHQlvzYJVFUzJr5Voil7Lv4jEAIrpwZ8nq/qR94v4RHxkNv0E5zykKO8113p/NVje/TV3YW9vixUUH+MPYWc4p/614XLIGbiOkIYpK+ialmieDN6aGq5wCbQfGpkpWoUYeyS4gJJFPIcunDbtd+pNvjOT0xpVtyXhNFlSAmXuYnuEqhe92nDV+8cdvBKY0hXkF2cmr+c51sC6hUykVz6R0rGnpAmI7rAbeJj12Pi4g8+QWvnwDZ67q26dlvjkCnDq3dOI0J+qVGxnCRmHMXvCePmWHf3pniO2I5N45dnVz8XQIuyoqzKnM2BDXx434MuzxBlpdXU+sM7JHcud+lf7N5+ESEcD3YgKlfXxN8/kdZOuugHPULpxHS/DackiTnG1AiMPgdSv/DndrwDt32QpQa6VpDupbRvszFXURKsyU+q85AMxyDcEKF5iwDZY9kDacOBw0tm/zjRSjfjbnyJpcWcUKxp9ji9KBTLxdeGhIko9Lv0y2Cfi5y6i7IfEgqEhMAq0FesIs6S4B0DtacQhhRhat3ZNSkaUHqzDVgggbDOMTM1buy2JtuYsgtF//coskDRDfbLouFSQh/dajSIHGePyXbln5/sBCFNoENYRwiVCrRdlkphYxpLGC9BFMnw1BdqAGdkvTBCP4/9qu6VmtIBYKb9MRdjI3TFRHwqgVpIB5rDTVlcH28Qrs1+n4k7KaD9WkRxmgAr7S1Ec9yoQIObuYONnBcyU2zWJ0ncGv/+RV+E4NmsB1HfyJzgmbo7n8FAjWrZDiFsXHWia7GQQnUIE/CmKTVJEQyJby6turdOsffuHIr2Ch6XTa13I5KZr68AHHI6KknpUL43ZhjRLuFbRF83KNPUD0hx83/dy7udUdussxOGuSoZdfWacS0K3ISIJHqzWQkHZzjjVRDZiIGHwDFO4jk5u6XqgHvSOuTi2AlzUPCw0qyUDrvyIwm6+/2smagoVY/KYwfM32XgCXA51ckrJo7yY/NnsARXLh8mcetRryDbjQvdRcxhd6UU/UwFQvzcyo9Eufo3rvSzMu0H01p9iaeLXjikZC382TaJFqSIiLSc9FDwlQJo/alSYXWMyFJHunLEMpIH2QkS+D31qFW0pp09+B3digbpcfIVND8rfH4VuN2eUOF8d3zSk/jkTJcdmF5chsIXXVHgr+ISuAw7p02G5USOVvTH9aXO7RHupL5BS2j1uMJyDP6wo3FUxpKjGuYOTAl6J8uUxTPbtg2r2txVAywvdStfqbW9EzByNt5NpLl0Xj3uPdmY94xWLnNi9IGZaVX4q/bmrNO7gzXXKvfx3jIixPnhB+gHhtQAn6lJctUI7KsMU7ZAhzQh/iANO3REb2tqSNNgPwgFgwlQ6p3AxStjHAhVJwKrwlhRNA/PAG3kLAoYyWZxdcG0UTkO12H2n2cSR5do0c2WxWUu93l85BvYxwdEIj6rkq4l0BorK2bG2dx9ZB2Tvf8IH0cnnpI6izLJlNvpTVXkuDbAAZXBDBdTLXXVF0bgsiIXLXbtCLvvCeNjZBjhZQouJNJSG/SrB3xP7t9Q47Z2VV1VncWEEOaCoshjNhLdxUF1cSKXC+mu3L43IuIv8wasAAdvI9U//Ye5mUrb1vrT7L5PEa0dHCGrJU/ivF49QhPHxUncq+xtCKs7XwkUYseABG04ed/UWTfsNAt+jPag5st3Z7QD6japFB5dNCUnaNCtVc1jRATXWjWo+mJD3zjrJMJ3aL0YiNYsHCa4fV3ULD8+v9n8fqyf1yW7M+u0dEVEtwGduO8NgWXo6GoVbbp8VRnj6HzdZiPWXHa4y+0Sj2c9yRksQ7Teclj4GOu3t3LDa0/N1pl+rTMVRiv+ubXjw+/4wcBh6Njc7ozFQS9dTGqw/35BXSjS6+r50Unnusv6x+WcR7GJ0xcD+7Va+gKXYB9XgnYEb53j7sV0fOMfr+PREwk9kUy2ycvwR+IsQft0KSGuWyH6JDM3cVaVUHGSpr4AaVR3I63YV0nN9dMYWCB1EDYJHQJ5Jvow1PdBrMnrxcK6UxEGeyIqTt7ch0GunjofRKEAdJhq+apNVJ5lcS8I+vrHh6e7e2laLT8qN4SYhVEbPlnPQF9rxUQGfb/PGxvviEzIIzNzDMrYnJemY5fTkpDx8W/iQwHK0WVdjSdxzhpYwht+0KqL/CZT6GHSQAxomvZ5rLULAp17R5ccOlSzceS/6wDEYv+SmuW6LfZ6KcLX5DCtiSmjDiBz72NObv/+AuvBUeWCfflTSkoBWD9I3Jl9NuYS1IzF6IEAPTITfMPlq0YoNHiREPtQgat9p77ya8u8bn7QhR5+fERVvnxl00QnL87+LreX80l7rYTBczvnxr/+7sjjxuTqbiK2m2w641IJD1l9t/eQhZluxsz6GVjbErXkFUh+lxRwRywSPd1fn2rqgEArh/tU5dEpgIDHTZ5EwvmOCtiszJwo5K7EJAsHPJpcTpXvt3j29zEmJ+/Uph8vy4gkJ/C0bmakw5dj1Fcf+D2LXLsR1AeR6YA0pzgVWCkNCiOhhQOkfu4daLsOiNmuqA2X3EpZCHJbt/KLwAAAAA==" alt=""><div class="hdt"><h1>Oran Hafızası</h1><small>PreCision-X · Veri Analitik</small></div><button id="alarmBtn" class="link" title="İddaa oran alarmı">🔔 Alarm</button><button id="defterBtn" class="link" title="Not defteri">📒 Defter</button><button id="cikis" class="link" title="Çıkış">Çıkış</button></div><div class="yalniz-yeni yilt"><b></b><span></span></div><div class="yalniz-yeni cam"><svg viewBox="270 -8 112 36" aria-hidden="true"><path d="M292 4L296.62 12.4H294.52L298.72 18.8H295.528L300.4 24H283.6L288.472 18.8H285.28L289.48 12.4H287.38Z" fill="#3b414a"/><path d="M312 -4L318.237 7.340000000000002H315.402L321.072 15.98H316.7628L323.34 23H300.66L307.2372 15.98H302.928L308.598 7.340000000000002H305.763Z" fill="#454c56"/><path d="M334 6L337.927 13.14H336.142L339.712 18.58H336.9988L341.14 23H326.86L331.0012 18.58H328.288L331.858 13.14H330.073Z" fill="#3b414a"/><path d="M367 -4L372.313 5.66H369.898L374.728 13.02H371.0572L376.66 19H357.34L362.9428 13.02H359.272L364.102 5.66H361.687Z" fill="#454c56"/></svg></div><svg class="yalniz-yeni tepe" viewBox="0 10 412 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30Q90 8 190 24T412 14V46H0Z" fill="#2e333a"/><path d="M0 40Q110 24 220 35T412 28V46H0Z" fill="#f1f2f4"/></svg></div>
 <div id="main">
 <div class="yalniz-yeni bolum" id="bolum"></div><div class="yalniz-yeni anSec" id="anSec"><button data-t="0">Açılış</button><button data-t="6">V3 Plus</button><button data-t="1">Kapanış</button></div>
-<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button><button class="tab">Radar</button><button class="tab">Korner</button><button class="tab tab-v3">V3 Plus</button><button class="tab tab-gol">⚽ Gol Motoru</button><button class="tab tab-sur">⭐ Günün Sürpriz Listesi</button><button class="tab tab-bsk">🏀 Basketbol</button><button class="tab tab-yak hide">📝 Yakın Maçlar</button><button class="tab tab-yak tab-bul">📋 Bülten</button></div><div class="hide" id="rdGorus"><div class="kaynak"><button class="rv on" data-v="liste">Günün listesi</button><button class="rv" data-v="ortak">5 büro ortak</button><button class="rv" data-v="secki">Seçki</button></div><div class="kaynak rdgrid" id="rdOlay"><button class="rg on" data-r="t21">🔄 2/1</button><button class="rg" data-r="t12">🔃 1/2</button><button class="rg" data-r="alti">🔥 6+ Gol</button><button class="rg" data-r="ms25">⚽ 2.5 Üst</button><button class="rg" data-r="ms35">💥 3.5 Üst</button><button class="rg" data-r="kg">🤝 KG Var</button></div></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="x">🧬 Prx</button></div><div class="kaynak" id="acGorus"><button class="ag" data-g="h">📊 v68 V3</button><button class="ag" data-g="p">➕ V3 Plus</button><button class="ag on" data-g="b">🎯 Klasik Analiz</button></div><div class="kaynak" id="ligSec"><button class="lg" data-l="g">🌍 Genel</button><button class="lg" data-l="l">🏟️ Lig</button></div><select id="ligMenu" class="hide"><option value="">🔄 Maçın ligi (otomatik)</option></select><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="w">Bwin</button><button class="kb" data-k="f">Betfair</button><button class="kb" data-k="p">Pinnacle</button><button class="kb" data-k="c">Crown</button><button class="kb hide" data-k="h">W. Hill</button><button class="kb" data-k="i">İddaa</button></div>
+<div class="tabs"><button class="tab on">Açılış</button><button class="tab">Kapanış</button><button class="tab">Canlı</button><button class="tab">Oran Akışı</button><button class="tab">Radar</button><button class="tab">Korner</button><button class="tab tab-v3">V3 Plus</button><button class="tab tab-gol">⚽ Gol Motoru</button><button class="tab tab-sur">⭐ Günün Sürpriz Listesi</button><button class="tab tab-bsk">🏀 Basketbol</button><button class="tab tab-yak hide">📝 Yakın Maçlar</button><button class="tab tab-yak tab-bul">📋 Bülten</button></div><div class="kaynak hide" id="rdGorus"><button class="rg on" data-r="alti">6+ Gol</button><button class="rg" data-r="ms25">2.5 Üst</button><button class="rg" data-r="ms35">3.5 Üst</button><button class="rg" data-r="kg">KG Var</button></div><div class="kaynak hide" id="oaGorus"><button class="og on" data-g="p">🌄 Panorama</button><button class="og" data-g="x">🧬 Prx</button></div><div class="kaynak" id="acGorus"><button class="ag" data-g="h">📊 v68 V3</button><button class="ag" data-g="p">➕ V3 Plus</button><button class="ag on" data-g="b">🎯 Klasik Analiz</button></div><div class="kaynak" id="ligSec"><button class="lg" data-l="g">🌍 Genel</button><button class="lg" data-l="l">🏟️ Lig</button></div><select id="ligMenu" class="hide"><option value="">🔄 Maçın ligi (otomatik)</option></select><div class="kaynak" id="kaynakSec"><button class="kb on" data-k="b">Bet365</button><button class="kb" data-k="w">Bwin</button><button class="kb" data-k="f">Betfair</button><button class="kb" data-k="p">Pinnacle</button><button class="kb" data-k="c">Crown</button><button class="kb hide" data-k="h">W. Hill</button><button class="kb" data-k="i">İddaa</button></div>
 <div class="card hide" id="yldKart"></div>
 <div class="card" id="formKart">
   <div id="secim" class="hide"><input id="macAra" type="search" placeholder="🔎 Takım ya da lig ara… (ör. Galatasaray)" autocomplete="off" spellcheck="false" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px;box-sizing:border-box"><div id="araSonuc" style="margin-bottom:6px"></div><select id="mac" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);margin-bottom:6px"></select><div class="mut" id="macnot" style="margin-bottom:8px"></div><div id="yldDug"></div></div>
@@ -724,7 +723,7 @@ function defterCiz(){
 /* ---------- Arayüz ---------- */
 let MODE=0,KAYNAK='b',EKI=[],D4=null;
 const NOT_OA='Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).';
-const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).','Günün Bet365 bülteni açılış oranlarıyla taranır. Listeyi üstteki düğmelerden seç.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.',NOT_OA,'Günün iddaa bülteni açılış oranlarıyla taranır. Listeyi üstteki düğmelerden seç.']};
+const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).','iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.',NOT_OA,'iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.']};
 for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir (19 lig).';
 NOTLAR.w=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Bwin'));NOTLAR.f=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Betfair'));NOTLAR.p=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Pinnacle'));NOTLAR.c=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Crown'));NOTLAR.h=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'William Hill'));
 // Bwin: aynı bülten (bugun.json), oranlar maç.bwin alanından; analiz Bet365 arşiviyle yapılır
@@ -830,7 +829,7 @@ setInterval(maclariYukle,120000);
 
 document.querySelectorAll('.tab').forEach((b,i0)=>b.addEventListener('click',()=>{const i=i0===6?0:i0;V3SEKME=i0===6;
   MODE=i;document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i0));
-  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4||i===5);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.toggle('hide',i!==3);$('#acGorus').classList.toggle('hide',i>1);if(typeof agCiz==='function')agCiz();q25Goster();$('#kaynakSec').classList.toggle('hide',i===5||i===7||(i===4&&RD_GOR==='ortak'));
+  $('#iy').classList.toggle('hide',i!==2);$('#q').classList.toggle('hide',i===3||i===4||i===5);$('#rdGorus').classList.toggle('hide',i!==4);$('#oaGorus').classList.toggle('hide',i!==3);$('#acGorus').classList.toggle('hide',i>1);if(typeof agCiz==='function')agCiz();q25Goster();$('#kaynakSec').classList.toggle('hide',i===4||i===5||i===7);
   if((i===5&&KAYNAK==='i')||(i===7&&KAYNAK!=='b')){KAYNAK='b';SECKEY='';$('#macnot').textContent='';document.querySelectorAll('.kb').forEach(x=>x.classList.toggle('on',x.dataset.k==='b'))}
   document.body.classList.toggle('sur',i>=8);if(i>=8)$('#acGorus').classList.add('hide');
   bilgi();$('#out').innerHTML='';tgDugme();listeyiCiz();if(rotaAyar())return;if(i===8){surprizCiz();return}if(i===9){basketCiz();return}if(i===10){yakinCiz();return}if(i===11){bultenCiz();return}if(i===4){run();return}if(SECKEY)macDoldur(true);else $('#q').focus()}));
@@ -840,10 +839,10 @@ document.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>{
 async function run(){
   if(MODE===5){$('#go').disabled=true;$('#go').textContent='Hesaplanıyor…';let h;try{h=await kornerCalis()}catch(err){h=WARN('Hata: '+err.message)}
     $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
-  if(KAYNAK!=='i'&&AKTIF!==KAYNAK&&!(await arsivSec(KAYNAK))){$('#out').innerHTML=WARN('🏦 '+esc(KAYNAK_AD[KAYNAK])+' arşivi şu an açılamadı: '+esc((ARS[KAYNAK]||{}).hata||'')+'. Bu büro yalnız kendi arşiviyle analiz edilir; arşiv hazırlanınca tekrar dene.');return}
+  if(MODE!==4&&KAYNAK!=='i'&&AKTIF!==KAYNAK&&!(await arsivSec(KAYNAK))){$('#out').innerHTML=WARN('🏦 '+esc(KAYNAK_AD[KAYNAK])+' arşivi şu an açılamadı: '+esc((ARS[KAYNAK]||{}).hata||'')+'. Bu büro yalnız kendi arşiviyle analiz edilir; arşiv hazırlanınca tekrar dene.');return}
   if(MODE===7){$('#go').disabled=true;$('#go').textContent='Hesaplanıyor…';await new Promise(r=>setTimeout(r,30));let h;try{h=await golCalis()}catch(err){h=WARN('Hata: '+err.message)}
     $('#go').disabled=false;$('#go').textContent='Sorgula';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
-  if(MODE===4){$('#go').disabled=true;$('#go').textContent='Bülten taranıyor…';let h;const no=RD_NO+1;try{h=await radarCalis()}catch(err){h=WARN('Hata: '+err.message)}if(h===null){if(no===RD_NO){$('#go').disabled=false;$('#go').textContent=MODE===4?'🛰️ Radarı yenile':'Sorgula'}return}
+  if(MODE===4){$('#go').disabled=true;$('#go').textContent='Bülten taranıyor…';let h;try{h=await radarCalis()}catch(err){h=WARN('Hata: '+err.message)}if(h===null){$('#go').disabled=false;$('#go').textContent='Sorgula';return}
     $('#go').disabled=false;$('#go').textContent='🛰️ Radarı yenile';try{h=kagitSar(h,...kagitBaslik(null))}catch(_){}$('#out').innerHTML=h;tgDugme();return}
   if(rotaAcik())return rotaCiz();
   if(MODE===3){$('#go').disabled=true;let h;try{h=await oaCalis()}catch(err){h=WARN('Hata: '+err.message)}
@@ -1449,7 +1448,7 @@ function kagitBaslik(t){
   const sm=MACLAR.find(x=>mkey(x)===SECKEY),mac=sm?`${sm.saat} ${sm.ev} - ${sm.dep}`:'';
   if(MODE===7){const g=GOL_SON;return['GOL MOTORU · V3 Plus + güncel form',mac,g?`Beklenen gol : ${g.t.toFixed(2)}\nEv ${g.h.toFixed(2)} · Dep ${g.a.toFixed(2)}`:'']}
   if(MODE===5){const k=KOR_SON;return['KORNER ANALİZİ',mac,k?`Beklenen korner : ${k.t.toFixed(1)}\nEv ${k.h.toFixed(1)} · Dep ${k.a.toFixed(1)}`:'']}
-  if(MODE===4){const r=RADAR_SON;return[`GÜNÜN RADARI · ${rdBaslik()}`,`${RD_GOR==='ortak'?'5 büro':KAYNAK_AD[KAYNAK]} açılış · ${r?r.gun:''}`,r?`Taranan maç : ${r.n}`:'']}
+  if(MODE===4){const r=RADAR_SON;return[`GÜNÜN RADARI · ${RD_AD[RD_SEKME]}`,`iddaa bülteni · 6 büro açılış · ${r?r.gun:''}`,r?`Taranan maç : ${r.n}`:'']}
   if(MODE===3){const o=OA_SON?OA_SON.o:sm&&sm.acilis?sm.acilis:[0,0,0],k=OA_SON?OA_SON.k:sm&&(sm.kapanis||sm.acilis)||o;
     return[`ORAN AKIŞI · ${OA_GORUS==='x'?'PRX':OA_GORUS==='p'?'PANORAMA':'MERCEK'}`,mac||KAYNAK_AD[KAYNAK],
       `          1      X      2\nİlk   : ${o.map(o2).join('  ')}\nŞimdi : ${k.map(o2).join('  ')}`+(OA_GORUS==='x'&&$('#q25').value.trim()?`\n2.5 Ü/A (ilk)   : ${$('#q25').value.trim()}`:'')+(OA_GORUS==='x'&&$('#q25k').value.trim()?`\n2.5 Ü/A (şimdi) : ${$('#q25k').value.trim()}`:'')]}
@@ -1464,143 +1463,49 @@ function kagitBaslik(t){
 const RD_DIS=/Kadın|W-Lig|Gençler|U1\d|U2\d|Rezerv|Premier Lig 2|Premier Lig Kupası|Non League|Bölgesel|Trophy/;
 const RD_IZIN=new RegExp('^(?:'+[String.raw`İngiltere - (Premier Lig|Championship|1\. Lig|2\. Lig|FA Kupası|Lig Kupası|EFL Kupası)`,String.raw`İspanya - (La Liga|2\. Lig|Kral Kupası)`,String.raw`İtalya - (Serie A|Serie B|İtalya Kupası)`,String.raw`Almanya - (Bundesliga|2\. Bundesliga|3\. Lig|DFB Kupası|Almanya Kupası)`,String.raw`Fransa - (Ligue 1|Ligue 2|Ulusal Lig 1|Fransa Kupası)`,String.raw`Türkiye - (Süper Lig|TFF 1\. Lig|Türkiye Kupası)`,String.raw`Yunanistan - (Süper Lig|Süper Lig 2)`,String.raw`Avusturya - (Bundesliga|2\. Liga)`,String.raw`Hollanda - (Eredivisie|2\. Lig)`,String.raw`İskoçya - (Premiership|Championship)`,String.raw`Portekiz - (Primeira Liga|2\. Lig)`,String.raw`Belçika - 1\. Lig A`,String.raw`Polonya - (Ekstraklasa|1\. Lig)`,String.raw`Norveç - (Eliteserien|1\. Lig|OBOS.*)`,String.raw`Finlandiya - (Veikkausliiga|Premier Lig)`,String.raw`Macaristan - NB I`,String.raw`Japonya - Japon 1\. Ligi`,String.raw`Meksika - (Liga MX|Lig MX).*`,String.raw`Güney Kore - (K ?Lig(i)? 1|K League 1|1\. Lig|Play-off 1/2)`,String.raw`Suudi Arabistan - Pro Lig`,String.raw`Avustralya - A Lig`,String.raw`Brezilya - (Serie A|Serie B|Brasileir.*)`,String.raw`Arjantin - (Lig Profesyonel.*|Primera.*|Copa de la Liga.*)`,String.raw`(ABD|Amerika) - (MLS|Major League Soccer)`,String.raw`(İsviçre - Süper Lig|Danimarka - Süper ?[Ll]ig|İsveç - (Allsvenskan|Superettan)|Çek Cumhuriyeti - Czech Liga)`,String.raw`(Avrupa|UEFA) - .*(Şampiyonlar|Avrupa Ligi|Konferans|Uluslar|Avrupa Şampiyonası|Eleme)`,String.raw`(Dünya|FIFA) - .*(Dünya Kupası|Kulüpler Kupası|Eleme)`,String.raw`Asya - .*(AFC|Şampiyonlar)`,String.raw`Güney Amerika - .*(Libertadores|Sudamericana|Eleme)`].join('|')+')$');
 const ligUygun=l=>!!l&&!RD_DIS.test(l)&&RD_IZIN.test(l.trim());
-let RD_SEKME='t21',RD_GOR='liste',RADAR_SON=null; // olay · görünüm: liste / ortak / secki
-const RD_AD={t21:'İY/MS 2/1',t12:'İY/MS 1/2',alti:'6+ GOL',ms25:'2.5 ÜST',kg:'KG VAR',ms35:'3.5 ÜST'};
-const RD_LISTE={t21:5,t12:5,alti:10,ms25:10,kg:10,ms35:10},RD_ESIK={t21:1.3,t12:1.3,alti:1.5}; // liste uzunluğu · altındaki kat soluk yazılır
-// Geriye dönük test (hafıza 1 Tem 2025 öncesi, test sonrası): [bütün maçlar %, günlük ilk n %, n]. Yalnız o büroda, bugünkü yöntemle ölçülenler
-const RD_TEST={b:{t21:[2.8,4.2,5],t12:[2.3,3.5,5],alti:[6.7,13.9,10],ms25:[52.8,67.3,10],kg:[53.4,60.4,10],ms35:[30.5,44.8,10]},i:{t21:[2.8,4.6,5],t12:[2.3,3.9,5]}};
-/* ---------- ⚽ v68 REVERSAL PRO İDEAL — gol piyasası motoru (Eray'ın kodu) ----------
-   1X2 + 2.5 Ü/A oranları power method ile arındırılır; benzerlik olasılık uzayında (her piyasa eşit ağırlık).
-   Gauss çekirdek, bant genişliği etkin örneklem ≈ 1000 olacak şekilde; havuz 2.5 Üst piyasa olasılığına kalibre edilir. */
-const IDEAL_DOSYA='ideal.bin?v=1';let IDEAL=null,IDEAL_YUK=null;
+let RD_SEKME='alti',RADAR_SON=null;
+const RD_AD={alti:'6+ GOL',ms25:'2.5 ÜST',ms35:'3.5 ÜST',kg:'KG VAR'};
+const RD_TABAN={alti:.15,ms25:.65,ms35:.50,kg:.60}; // bu olasılığın altındaki maç havuza girmez
+const RD_TEST={alti:[7.9,24.7,24.8],ms25:[53.6,76.4,77.0],ms35:[32.0,60.1,60.2],kg:[53.1,67.2,68.6]}; // [genel %, tabanı geçenlerde tahmin %, gerçekleşen %]
+// marjsız 2'li olasılık (power) ve logit
 function guc2(o1,o2){const l=[Math.log(1/o1),Math.log(1/o2)];let lo=1,hi=8;for(let k=0;k<50;k++){const c=(lo+hi)/2;if(Math.exp(l[0]*c)+Math.exp(l[1]*c)>1)lo=c;else hi=c}const c=(lo+hi)/2,a=Math.exp(l[0]*c),b=Math.exp(l[1]*c);return[a/(a+b),b/(a+b)]}
-const lgt=p=>{p=Math.min(Math.max(p,1e-4),1-1e-4);return Math.log(p/(1-p))},alrK=x=>Math.min(Math.max(x,-4.5),4.5);
-async function idealYukle(){
-  if(IDEAL)return IDEAL;if(IDEAL_YUK)return IDEAL_YUK;
-  return IDEAL_YUK=(async()=>{
-    const r=await fetch(IDEAL_DOSYA);if(!r.ok)throw new Error('İdeal arşivi alınamadı ('+r.status+')');
-    const u=await coz(new Uint8Array(await r.arrayBuffer()));
-    const ham=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
-    const n=new Uint32Array(ham.buffer,0,1)[0],O=k=>new Uint16Array(ham.buffer,4+k*n*2,n),S=new Int8Array(ham.buffer,4+10*n,4*n);
-    return IDEAL=idealKur(n,[O(0),O(1),O(2),O(3),O(4)],S)})()}
-function idealKur(n,o,S){
-    const a1=new Float32Array(n),a2=new Float32Array(n),lg=new Float32Array(n),bit=new Uint8Array(n);
-    let m=[0,0,0],v=[0,0,0];
-    for(let i=0;i<n;i++){const[p1,pX,p2]=guc(o[0][i]/100,o[1][i]/100,o[2][i]/100),[pu]=guc2(o[3][i]/100,o[4][i]/100);
-      a1[i]=alrK(Math.log(p1/pX));a2[i]=alrK(Math.log(p2/pX));lg[i]=lgt(pu);
-      const fh=S[4*i+2],fa=S[4*i+3];bit[i]=(fh+fa>=3?1:0)|(fh+fa>=4?2:0)|(fh>0&&fa>0?4:0)|(fh+fa>=6?8:0);
-      m[0]+=a1[i];m[1]+=a2[i];m[2]+=lg[i];v[0]+=a1[i]*a1[i];v[1]+=a2[i]*a2[i];v[2]+=lg[i]*lg[i]}
-    const sd=m.map((x,k)=>Math.max(Math.sqrt(v[k]/n-(x/n)**2),1e-6));
-    return{n,a1,a2,lg,bit,sd,d:new Float64Array(n),t:new Float64Array(n),ix:new Int32Array(20000)}}
-function idealHesap(I,o,au){ // o: 1X2, au: [2.5 Üst, 2.5 Alt] → [p2.5Ü, p3.5Ü, pKG, nEff, piyasa2.5Ü]
-  const[p1,pX,p2]=guc(o[0],o[1],o[2]),[qu]=guc2(au[0],au[1]),x1=alrK(Math.log(p1/pX)),x2=alrK(Math.log(p2/pX)),xl=lgt(qu);
-  const{n,a1,a2,lg,bit,sd,d,t,ix}=I,P=ix.length;
-  for(let i=0;i<n;i++){const u=(a1[i]-x1)/sd[0],v=(a2[i]-x2)/sd[1],w=(lg[i]-xl)/sd[2];d[i]=(u*u+v*v)/2+w*w;t[i]=d[i]}
-  const kes=rdSec(t,P-1);let c=0;for(let i=0;i<n&&c<P;i++)if(d[i]<=kes)ix[c++]=i;
-  let lo=1e-12,hi=kes/6.25+1e-12;
-  for(let it=0;it<40;it++){const h2=it?Math.sqrt(lo*hi):(lo+hi)/2;let a=0,b=0;for(let j=0;j<c;j++){const x=d[ix[j]];if(x>6.25*h2)continue;const w=Math.exp(-0.5*x/h2);a+=w;b+=w*w}if((b>0?a*a/b:0)<1000)lo=h2;else hi=h2}
-  let So=0,Su=0,Wo=0,Wu=0;const Eo=[0,0,0,0],Eu=[0,0,0,0];
-  for(let j=0;j<c;j++){const i=ix[j],x=d[i];if(x>6.25*hi)continue;const w=Math.exp(-0.5*x/hi),b=bit[i];
-    if(b&1){So+=w;Wo+=w*w;for(let k=0;k<4;k++)if(b>>k&1)Eo[k]+=w}else{Su+=w;Wu+=w*w;for(let k=0;k<4;k++)if(b>>k&1)Eu[k]+=w}}
-  const q=Math.min(Math.max(qu,0.01),0.99),fo=So>0?q/So:0,fu=Su>0?(1-q)/Su:0; // 2.5 Üst piyasa olasılığına kalibrasyon
-  const pr=[0,1,2,3].map(k=>Eo[k]*fo+Eu[k]*fu),ne=1/(Wo*fo*fo+Wu*fu*fu||1);
-  return[pr[0],pr[1],pr[2],ne,qu,pr[3]]} // [2.5Ü, 3.5Ü, KG, nEff, piyasa2.5Ü, 6+]
-function rdSec(a,k){let l=0,r=a.length-1;while(l<r){const x=a[(l+r)>>1];let i=l,j=r;while(i<=j){while(a[i]<x)i++;while(a[j]>x)j--;if(i<=j){const t=a[i];a[i]=a[j];a[j]=t;i++;j--}}if(k<=j)r=j;else if(k>=i)l=i;else break}return a[k]}
-/* ---------- 🛰️ Radar çekirdeği (01.01.2027): bütün listeler aynı süzgeç ve aynı hesapla çıkar ----------
-   1) rdBulten: günün maçları, tek süzgeç  2) rdTahmin: maç başına 6 olay  3) rdTara: büronun bütün bülteni
-   2/1 ve 1/2: 1X2 havuzu (V3). Gol olayları: 1X2 + 2.5 Alt/Üst (Bet365: İdeal motor · diğerleri: kendi havuzu 2.5 oranına göre kaydırılır, V3 Plus'taki gibi).
-   Kat = tahmin ÷ genel; genel her zaman tahminin çıktığı arşivden ve aynı zaman ağırlığıyla alınır. */
-const rdIsaret=x=>x.ev+'|'+x.dep,RD_ON=new Map();
-async function rdArsiv(k){ // ekrandaki büroyu (KAYNAK, D) değiştirmeden büronun açılış arşivi
-  if(k==='i'){if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}return D4}
-  if(k!==AKTIF&&(!ARS[k]||ARS[k].hata))try{const R=await buroYukle(k);if(k!==AKTIF)ARS[k]=R}catch(e){if(k!==AKTIF)ARS[k]={hata:e.message};return null}
-  const X=k===AKTIF?D:ARS[k].D;
-  if(k==='b'&&!Array.isArray(X.ligDizi))try{ligDizi(X,await ligOku())}catch(_){} // hazırlık maçları lig adından ayıklanır
-  return X}
-function rdKur(X){ // arşivin sıkı hali: geçerli maçlar, olay bitleri, zaman ağırlıklı genel
-  const H=v4Hazirla(X);if(X._rd&&X._rd.H===H)return X._rd;
-  let m=0;for(let i=0;i<X.n;i++)m+=H.gecerli[i];
-  const a=new Float64Array(m),b=new Float64Array(m),z=new Float64Array(m),g=new Uint8Array(m),bit=new Uint16Array(m),e=new Uint8Array(OLN),G=new Float64Array(OLN);let j=0,sz=0;
-  for(let i=0;i<X.n;i++){if(!H.gecerli[i])continue;a[j]=H.a1[i];b[j]=H.a2[i];z[j]=H.z[i];g[j]=Math.min(15,X.S[4*i+2]+X.S[4*i+3]);olayDoldur(X.S,i,e);let v=0;
-    for(let q=0;q<OLN;q++)if(e[q]){v|=1<<q;G[q]+=z[j]}bit[j]=v;sz+=z[j];j++}
-  for(let q=0;q<OLN;q++)G[q]/=sz||1;
-  return X._rd={H,m,a,b,z,g,bit,G,d:new Float64Array(m),t:new Float64Array(m)}}
-function rdHavuz(X,o,au){ // V3 çekirdeği; au varsa gol dağılımı 2.5 oranına göre kaydırılır (v3EgimHesapla ile aynı sonuç)
-  const R=rdKur(X),{m,a,b,z,g,bit,G,d,t}=R;if(m<50)return null;
-  const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX);
-  for(let j=0;j<m;j++){const x=a[j]-q1,y=b[j]-q2;t[j]=d[j]=x*x+y*y}
-  const sg=Math.max(V4.SIGMA_CARPANI*Math.sqrt(rdSec(t,Math.min(V4.HAVUZ_K,m)-1)),V4.SIGMA_TABAN),s2=2*sg*sg,uzak=40*s2;
-  const C=new Float64Array(16),T=Array.from({length:16},()=>new Float64Array(OLN));let sw=0,sq=0;
-  for(let j=0;j<m;j++){if(d[j]>uzak)continue;const w=Math.exp(-d[j]/s2)*z[j],k=g[j],v=bit[j],S=T[k];sw+=w;sq+=w*w;C[k]+=w;for(let q=0;q<OLN;q++)if(v>>q&1)S[q]+=w}
-  if(!(sw>0))return null;
-  const ne=sw*sw/sq,top=E=>{let s=0;const r=new Float64Array(OLN);for(let k=0;k<16;k++){const c=E?E[k]:1;s+=c*C[k];for(let q=0;q<OLN;q++)r[q]+=c*T[k][q]}return r.map((v,q)=>yumusat(v/s,ne,G[q]))};
-  const E=au?egimBul(C,au):null;return{duz:top(null),gol:E?top(E):null,G,ne}}
-const RD_OL={t21:8,t12:9,alti:10,ms25:5,ms35:6,kg:7},RD_ID={ms25:[0,1],ms35:[1,2],kg:[2,4],alti:[5,8]}; // OLAYLAR sırası · İdeal: [çıktı sırası, olay biti]
-function rdIdealGenel(I){if(!I.genel){I.genel={};for(const[ol,[,b]]of Object.entries(RD_ID)){let c=0;for(let i=0;i<I.n;i++)if(I.bit[i]&b)c++;I.genel[ol]=c/I.n}}return I.genel}
+const lgt=p=>{p=Math.min(Math.max(p,1e-4),1-1e-4);return Math.log(p/(1-p))};
+/* ---------- 🛰️ Radar (01.01.2027): bütün bürolar tek havuzda, yalnız iddaa bültenindeki maçlar ----------
+   Formül: büronun açılış 1X2 + 2.5 Alt/Üst oranlarının marjsız olasılıklarından lojistik denklem; katsayılar her büronun kendi arşivinden.
+   Test (veri/radar_test.mjs, claude/radar-test-wevxxx dalı): eğitim 1 Tem 2025 öncesi, sınav sonrası. V3, V3 Plus, İdeal ve Chrono-X ile aynı maçlarda yarıştı:
+   ayırma gücü en iyi grupta, yüzdeleri gerçekleşene en yakınlardan. KG oranını eklemek isabeti artırmadı. Siteye konan katsayılar bütün arşivle yeniden eğitildi.
+   Havuz: her büro en yüksek yüzdeli 3 maçını verir; eşleşen maç sırada önce gelen büroda kalır, diğerinden düşer, yerine maç konmaz; tabanın altındakiler girmez. */
+const RD_KAT={ // [sabit, L, |s|, s²/4, q1+q2, L², L·|s|, s]  L = logit(2.5 Üst), q1 = ln(p1/pX), q2 = ln(p2/pX), s = q1−q2
+  c:{alti:[-2.9235,1.47,.0287,.0632,.042,-.1643,-.0607,.0125],ms25:[-.0417,.9164,.0371,.0219,.0271,-.0264,-.0469,.0147],ms35:[-.9884,1.0147,.0288,.0195,.0293,-.0707,-.0339,.0074],kg:[.2141,.5798,-.1107,-.2244,.0046,-.0266,-.0187,.0079]},
+  p:{alti:[-2.9111,1.3623,.0582,.0155,.0896,-.1711,-.0538,.015],ms25:[-.063,.8568,.0061,.0583,.0897,-.0259,-.0696,.0193],ms35:[-1.0042,.9618,.0161,.0365,.091,-.0731,-.0629,.0146],kg:[.1806,.5254,-.1441,-.1708,.0694,-.0255,-.0569,.0021]},
+  b:{alti:[-3.0515,1.3603,.0202,.0313,.2575,-.2134,-.0446,.0044],ms25:[-.0958,.9227,.03,.026,.0647,-.072,-.046,.0229],ms35:[-1.0742,1.0079,.0165,.0265,.1349,-.1102,-.0492,.02],kg:[.2526,.6867,-.0664,-.2637,-.1417,-.0545,-.037,.0145]},
+  f:{alti:[-3.0154,1.312,.0409,.0371,.1956,-.1596,-.0505,.0132],ms25:[-.1205,.8362,.0558,.0169,.1411,-.0168,-.0558,.0047],ms35:[-1.0637,.9392,.0316,.0208,.1364,-.0749,-.0446,.0085],kg:[.2951,.6987,-.1341,-.0995,-.1795,-.0231,-.067,.0097]},
+  w:{alti:[-2.8643,1.5469,.0183,.0545,.01,-.1738,-.0437,.0076],ms25:[-.0398,.9761,.0327,.0115,.0419,-.0013,-.0622,.0139],ms35:[-1.003,1.0676,-.0032,.071,.076,-.0506,-.0727,.0139],kg:[.334,.7232,-.1293,-.2282,-.1945,-.0569,-.0034,.0108]},
+  i:{alti:[-3.0694,1.1134,0,.0246,.1978,-.1326,-.0392,.0004],ms25:[-.1077,.7169,.0233,-.0028,.092,-.0107,-.0213,.0073],ms35:[-1.0702,.8104,.0121,.0021,.1114,-.0468,-.0337,.0043],kg:[.2195,.5015,-.0879,-.1774,-.017,-.0123,-.0125,.0084]}}; // iddaa: geçmiş 2.5 yalnız kapanışta var, kapanıştan eğitildi
+const RD_SIRA=['c','p','b','f','w','i']; // sağlamlık: ortak maçlarda tahmin hatası en küçük büro önce (Bwin ve iddaa açılışı bu kıyasa yetecek kadar sınanamadı, sonda)
 const rdOran=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(v=>+v>1.01)?a.map(Number):null;
-function rdTahmin(k,X,I,m){ // {p:{olay:olasılık}, g:{olay:genel}, yon}
-  const o=rdOran(m.acilis,3),au=rdOran(m.acilisAltUst,2),ak=[k,X.n,I?1:0,o,au].join('|');let s=RD_ON.get(ak);if(s)return s;
-  const h=rdHavuz(X,o,I?null:au);if(!h)return null;s={p:{},g:{},yon:au&&(I||h.gol)?'2.5':'1X2',pay:au?guc2(au[0],au[1])[0]:null};
-  for(const[ol,q]of Object.entries(RD_OL)){s.p[ol]=(h.gol&&q!==8&&q!==9?h.gol:h.duz)[q];s.g[ol]=h.G[q]}
-  if(I&&au){const r=idealHesap(I,o,au),G=rdIdealGenel(I);for(const ol in RD_ID){s.p[ol]=r[RD_ID[ol][0]];s.g[ol]=G[ol]}}
-  if(RD_ON.size>4000)RD_ON.clear();RD_ON.set(ak,s);return s}
-async function rdBulten(k){ // tek süzgeç: açılış oranı var + Nesine bülteninde + seçili lig + kadın/genç/hazırlık değil + favori oranı en az 1.10 + tekrarsız
-  if(!(GUNLER[k]&&GUNLER[k].bugun))await maclariYukle();
-  const B=radarGunu(k);if(!B||!B.maclar)return{hata:'Günün bülteni alınamadı, biraz sonra tekrar dene.'};
-  const ac=B.maclar.filter(m=>rdOran(m.acilis,3));if(!ac.length)return{hata:B.maclar.length?`${KAYNAK_AD[k]} açılış oranları henüz gelmedi. Üstten başka bir büro seç ya da biraz sonra tekrar dene.`:'Bu gün için bültende maç yok.'};
-  const uy=await radarFiltre(B,k),gor=new Set();
-  return{tarih:B.tarih,gun:String(B.tarih).split('-').reverse().join('.'),top:ac.length,L:ac.filter(m=>{if(!uy(m)||gor.has(rdIsaret(m)))return false;gor.add(rdIsaret(m));return true})}}
-const RD_IPTAL={iptal:1};
-async function rdTara(k,iptal,yaz){
-  const B=await rdBulten(k);if(B.hata)return B;
-  const X=await rdArsiv(k);if(!X)return{hata:KAYNAK_AD[k]+' arşivi şu an açılamadı.'};
-  let I=null;if(k==='b')try{I=await idealYukle()}catch(e){console.warn(e)}
-  const L=[];let z=performance.now();
-  for(const m of B.L){const s=rdTahmin(k,X,I,m);if(s)L.push({...m,r:s});
-    if(performance.now()-z>40){yaz(`${KAYNAK_AD[k]} taranıyor… ${L.length}/${B.L.length}`);await new Promise(r=>setTimeout(r,0));if(iptal())throw RD_IPTAL;z=performance.now()}}
-  if(iptal())throw RD_IPTAL;return{...B,L}}
-const rdZayif=(kat,ol)=>+kat.toFixed(1)<(RD_ESIK[ol]||0),rdKat=(x,ol)=>x.r.p[ol]/x.r.g[ol],rdSira=(L,ol)=>L.slice().sort((a,b)=>b.r.p[ol]-a.r.p[ol]).slice(0,RD_LISTE[ol]);
-// Sonuç: true/false, belli değilse null. İlk yarı skoru yoksa 2/1 ve 1/2, uzatmalı/şüpheli skorda hepsi belirsizdir
-function rdOlay(x,ol){const ms=skorAyir(x.ms),iy=skorAyir(x.iy);if(!ms||x.durum!=='bitti'||x.supheli)return null;const[c,d]=ms,t=c+d;
-  if(ol==='t21'||ol==='t12'){if(!iy)return null;return ol==='t21'?iy[0]<iy[1]&&c>d:iy[0]>iy[1]&&c<d}
-  return{alti:t>=6,ms25:t>=3,ms35:t>=4,kg:c>0&&d>0}[ol]}
+function rdFormul(k,o,au){const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),L=lgt(guc2(au[0],au[1])[0]),d=q1-q2,s=Math.abs(d),f=[1,L,s,s*s/4,q1+q2,L*L,L*s,d],r={};
+  for(const ol in RD_KAT[k])r[ol]=1/(1+Math.exp(-RD_KAT[k][ol].reduce((t,w,i)=>t+w*f[i],0)));return r}
+function rdHavuz(BL,ol){ // BL: {büro:[{kod,...,p}]} → havuzdaki maçlar, yüzdeye göre
+  const H=new Map();for(const k of RD_SIRA)for(const x of(BL[k]||[]).slice().sort((a,b)=>b.p[ol]-a.p[ol]).slice(0,3)){if(x.p[ol]<RD_TABAN[ol])continue;const v=H.get(x.kod);if(v)v.es.push(k);else H.set(x.kod,{x,k,es:[k]})}
+  return[...H.values()].sort((a,b)=>b.x.p[ol]-a.x.p[ol])}
+async function rdBulten(){ // tek süzgeç: iddaa bülteninde + seçili lig + kadın/genç/hazırlık değil + favori oranı en az 1.10 + 1X2 ve 2.5 açılış oranı var
+  if(!(GUNLER.b&&GUNLER.b.bugun&&GUNLER.i&&GUNLER.i.bugun))await maclariYukle();
+  const K=await nesineKodlar();if(!K)return{hata:'iddaa bülteni alınamadı, biraz sonra tekrar dene.'};
+  const BL={},tarih=(radarGunu('b')||radarGunu('i')||{}).tarih,say=new Set();if(!tarih)return{hata:'Günün bülteni alınamadı, biraz sonra tekrar dene.'};
+  for(const k of RD_SIRA){const B=radarGunu(k);if(!B||!B.maclar||B.tarih!==tarih)continue;const gor=new Set();
+    for(const m of B.maclar){const kod=String(k==='i'?m.kod:m.iddaa),o=rdOran(m.acilis,3),au=rdOran(m.acilisAltUst,2);if(!o||!au||!K.has(kod)||gor.has(kod)||!SECKI_UYGUN(m.ev,m.dep,m.lig,o))continue;
+      gor.add(kod);say.add(kod);(BL[k]=BL[k]||[]).push({...m,kod,p:rdFormul(k,o,au)})}}
+  return{BL,n:say.size,gun:String(tarih).split('-').reverse().join('.')}}
+// Sonuç: true/false; uzatmalı ya da şüpheli skorda null
+function rdOlay(x,ol){const ms=skorAyir(x.ms);if(!ms||x.durum!=='bitti'||x.supheli)return null;const[c,d]=ms,t=c+d;return{alti:t>=6,ms25:t>=3,ms35:t>=4,kg:c>0&&d>0}[ol]}
 const rdSonuc=(x,ol)=>{const y=rdOlay(x,ol);return y!==null?`<span class="${y?'rd-ok':'rd-no'}">${y?'✓':'✗'} ${esc(x.ms)}</span>`:`<span class="mut">${x.durum==='bitti'?esc(x.ms||'')+' ?':x.durum==='basladi'?'●':esc(x.saat)}</span>`};
-const rdMacAd=(x,ek)=>`<b>${esc(x.ev)} - ${esc(x.dep)}</b><br><small class="mut">${esc(x.lig)}${ek?' · '+ek:''}</small>`;
-const rdYuzde=p=>p<.2?(p*100).toFixed(1):String(Math.round(p*100)),rdNot=(a,t)=>`<details class="rd-d tg-gizle"><summary>${a}</summary>${t.filter(Boolean).map(x=>`<p>${x}</p>`).join('')}</details>`;
-const rdAltNot=(ol,zayif)=>[`Kat = bu maçın tahmini ÷ aynı arşivin genel oranı. 1.0x sıradan maç demektir.${zayif?` Soluk satırlar ${RD_ESIK[ol]}x altında: listede yer doldurur, güçlü sinyal değildir.`:''}`,
-  ol==='t21'||ol==='t12'?'İY/MS dönüşü oranlardan çok az tahmin edilebilir: en iyi maçta bile tutmama ihtimali %90\'ın çok üstündedir.':''];
-async function radarListe(iptal,yaz){
-  const ol=RD_SEKME,Z=await rdTara(KAYNAK,iptal,yaz);if(Z.hata)return WARN(Z.hata);RADAR_SON={gun:Z.gun,n:Z.L.length};
-  const S=rdSira(Z.L,ol);if(!S.length)return WARN('Bugün bu liste için uygun maç yok.');
-  const gol=ol!=='t21'&&ol!=='t12',az=gol?S.filter(x=>x.r.yon!=='2.5').length:0,g=S[0].r.g[ol],T=(RD_TEST[KAYNAK]||{})[ol];
-  const ek=x=>[x.acilis.map(v=>(+v).toFixed(2)).join(' '),ol==='ms25'&&x.r.pay?`piyasa %${Math.round(x.r.pay*100)}`:ol==='kg'&&rdOran(x.acilisKG,2)?`piyasa %${Math.round(guc2(+x.acilisKG[0],+x.acilisKG[1])[0]*100)}`:'',gol&&x.r.yon!=='2.5'?"2.5 oranı yok":''].filter(Boolean).join(' · ');
-  return`<div class="card"><div class="rd-ttl">${RD_AD[ol]} · ilk ${S.length} <span class="mut" style="font-weight:400">· genel %${rdYuzde(g)}</span></div>
-<table class="rd-l"><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(x=>`<tr${rdZayif(rdKat(x,ol),ol)?' class="rd-z"':''}><td>${rdMacAd(x,ek(x))}</td><td><b>%${rdYuzde(x.r.p[ol])}</b></td><td>${rdKat(x,ol).toFixed(1)}x</td><td>${rdSonuc(x,ol)}</td></tr>`).join('')}</table>
-${rdNot('Nasıl hesaplanıyor?',[gol?(KAYNAK==='b'?'1X2 ve 2.5 Alt/Üst açılış oranı bu maça en çok benzeyen Bet365 maçlarının sonuçlarından.':`${KAYNAK_AD[KAYNAK]} arşivinde 1X2 açılışı benzeyen maçların sonuçlarından; gol dağılımı bu maçın 2.5 Alt/Üst oranına göre düzeltilir.`):`${KAYNAK_AD[KAYNAK]} arşivinde 1X2 açılışı benzeyen maçların sonuçlarından. Alt/Üst oranı dönüş tahminini iyileştirmediği için katılmaz.`,
-    az?`${az} maçta 2.5 oranı yok, tahmin yalnız 1X2'den; bu maçlarda hata payı belirgin biçimde daha büyük.`:'',...rdAltNot(ol,S.some(x=>rdZayif(rdKat(x,ol),ol))),
-    `Taranan: ${Z.L.length} maç (oranı gelen ${Z.top} maçtan; kadın, genç, hazırlık, favorisi 1.10 altı ve seçili ligler dışındakiler çıkarıldı).`,
-    T?`Geriye dönük test: bütün maçlarda %${T[0]}, günlük ilk ${T[2]} maçta %${T[1]}.`:`${KAYNAK_AD[KAYNAK]} için bu listenin geriye dönük testi henüz yok.`])}</div>`}
-/* ---------- 🎯 Ortak: aynı olayın listesi büro büro çıkarılır, maçı kaç büronun listelediği sayılır ---------- */
-const RD_ORTAK=['b','w','f','p','c'];
-async function radarOrtak(iptal,yaz){
-  const ol=RD_SEKME,M=new Map(),yok=[],K=[];let Z0=null;
-  for(const k of RD_ORTAK){yaz(KAYNAK_AD[k]+' arşivi açılıyor…');const Z=await rdTara(k,iptal,yaz);if(iptal())throw RD_IPTAL;if(Z.hata){yok.push(KAYNAK_AD[k]);continue}
-    Z0=Z0||Z;K.push(k);const S=new Set(rdSira(Z.L,ol).map(rdIsaret));
-    for(const x of Z.L){const a=rdIsaret(x),v=M.get(a)||{x,p:0,kat:0,n:0,sec:[]};v.n++;v.p+=x.r.p[ol];v.kat+=rdKat(x,ol);if(S.has(a))v.sec.push(k);M.set(a,v)}}
-  if(K.length<2)return WARN('🎯 Ortak liste için en az iki büronun oranı ve arşivi gerekiyor. Şu an açılamayan: '+yok.join(', '));
-  RADAR_SON={gun:Z0.gun,n:M.size};
-  const S=[...M.values()].filter(v=>v.sec.length>=2&&v.sec.length>v.n/2).sort((a,b)=>b.sec.length-a.sec.length||b.kat/b.n-a.kat/a.n).slice(0,10);
-  return`<div class="card"><div class="rd-ttl">${RD_AD[ol]} · büroların ortak maçları (${S.length})</div>
-${S.length?`<table class="rd-l"><tr><th>Maç</th><th>Büro</th><th>Tahmin</th><th>Kat</th><th></th></tr>${S.map(v=>`<tr${rdZayif(v.kat/v.n,ol)?' class="rd-z"':''}><td>${rdMacAd(v.x)}</td><td><b>${v.sec.length}/${v.n}</b></td><td>%${rdYuzde(v.p/v.n)}</td><td>${(v.kat/v.n).toFixed(1)}x</td><td>${rdSonuc(v.x,ol)}</td></tr>`).join('')}</table>`:'<div class="mut">Bugün büroların yarısından fazlasının listelediği maç yok.</div>'}
-${rdNot('Nasıl hesaplanıyor?',[`Her büro kendi arşivi ve kendi oranıyla günlük ilk ${RD_LISTE[ol]} maçını çıkarır. Büro sütunu: listeleyen büro / o maça oran veren büro. Tahmin ve kat bu büroların ortalamasıdır.`,'Bürolar birbirinin oranını izler; 5/5 çıkması beş ayrı kanıt değil, aynı görüşün teyididir.',...rdAltNot(ol,S.some(v=>rdZayif(v.kat/v.n,ol))),yok.length?'Katılamayan: '+yok.join(', ')+'.':''])}</div>`}
-// Yeni istek eskisini düşürür: büro, liste ya da sekme değişince yarım kalan tarama ekrana yazılmaz
-let RD_NO=0,RD_IS=Promise.resolve();
-const rdDurum=()=>[MODE,KAYNAK,RD_GOR,RD_SEKME].join('|');
-function radarCalis(){ // iptal edilirse null döner
-  const no=++RD_NO,d=rdDurum(),iptal=()=>no!==RD_NO||d!==rdDurum(),yaz=t=>{if(!iptal())$('#go').textContent=t};
-  const is=RD_IS.then(async()=>{if(iptal())return null;try{const h=await(RD_GOR==='ortak'?radarOrtak:RD_GOR==='secki'?radarSecki:radarListe)(iptal,yaz);return iptal()?null:h}catch(e){if(e===RD_IPTAL||iptal())return null;throw e}});
-  RD_IS=is.catch(()=>{});return is}
-const rdBaslik=()=>RD_GOR==='secki'?'GÜNÜN SEÇKİSİ':(RD_GOR==='ortak'?'ORTAK · ':'')+RD_AD[RD_SEKME];
+async function radarCalis(){
+  const Z=await rdBulten();if(MODE!==4)return null;if(Z.hata)return WARN('🛰️ '+Z.hata);
+  const ol=RD_SEKME,S=rdHavuz(Z.BL,ol),T=RD_TEST[ol],yz=p=>'%'+Math.round(p*100),b=S.map(v=>rdOlay(v.x,ol)).filter(y=>y!==null);RADAR_SON={gun:Z.gun,n:Z.n};
+  return`<div class="card"><div class="rd-ttl">${RD_AD[ol]} · ${S.length} maç${b.length?` <span class="mut" style="font-weight:400">· biten ${b.length}, tutan ${b.filter(Boolean).length}</span>`:''}</div>
+${S.length?`<table class="rd-l"><tr><th>Maç</th><th>Büro</th><th>Tahmin</th><th></th></tr>${S.map(v=>`<tr><td><b>${esc(v.x.ev)} - ${esc(v.x.dep)}</b><br><small class="mut">${esc(v.x.lig)}</small></td><td>${KAYNAK_AD[v.k]}${v.es.length>1?`<br><small class="mut">+${v.es.length-1} büro</small>`:''}</td><td><b>${yz(v.x.p[ol])}</b></td><td>${rdSonuc(v.x,ol)}</td></tr>`).join('')}</table>`:`<div class="mut">Bugün iddaa bülteninde ${yz(RD_TABAN[ol])} sınırını geçen maç yok. Zorlama maç konmaz.</div>`}
+<details class="rd-d tg-gizle"><summary>Nasıl hesaplanıyor?</summary><p>Her büro, iddaa bültenindeki maçlardan kendi açılış oranlarına (1X2 ve 2.5 Alt/Üst) göre en yüksek yüzdeli 3 maçını verir. Aynı maçı birden çok büro verirse testte en sağlam çıkan büroda kalır, diğerlerinden düşer ve yerine maç konmaz. "+2 büro": maçı iki büro daha vermişti.</p><p>${yz(RD_TABAN[ol])} altındaki maç listeye girmez. Genelde maçların %${T[0]} kadarında gerçekleşir.</p><p>Geriye dönük test (Temmuz 2025 sonrası, 550 gün, dünya bülteni): bu kurala giren maçlarda ortalama tahmin %${T[1]}, gerçekleşen %${T[2]}. iddaa bülteni daha dar olduğu için günlük sonuç farklı olabilir.</p><p>Taranan: ${Z.n} maç (kadın, genç, hazırlık, favorisi 1.10 altı, seçili ligler dışı ve 2.5 oranı olmayanlar hariç).</p></details></div>`}
 
 /* ---------- 🔔 İddaa oran alarmı (yalnız bu cihazda; site açıkken çalar) ---------- */
 const AL_ANAHTAR='px_alarm',AL_PAZAR=[['ms1','MS 1',m=>m.kapanis&&m.kapanis[0]],['msx','MS X',m=>m.kapanis&&m.kapanis[1]],['ms2','MS 2',m=>m.kapanis&&m.kapanis[2]],
@@ -1662,7 +1567,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 setInterval(alKontrol,60e3);alSayac();setTimeout(alKontrol,3000);
 
 
-/* ---------- 💎 Günün Seçkisi: Chrono-X kat eşiklerini geçen az sayıda maç; kapanışta yeniden onay ----------
+/* ---------- 💎 Günün Seçkisi (ekranı 01.01.2027'de kalktı; aşağıdaki hesabı yalnız sunucudaki karne, veri/secki.mjs kullanır): Chrono-X kat eşiklerini geçen az sayıda maç; kapanışta yeniden onay ----------
    Eşikler Bwin arşivinde 2024–2026 (922 gün) walk-forward testiyle seçildi; site Chrono-X ölçeğine çevrildi.
    Testte: 6+ ≈ %28 (sabah) / %30 (kapanış onaylı), 2/1 ≈ %4.6, 1/2 ≈ %3.8 / %4.8. veri/secki.mjs aynı eşikleri buradan okur. */
 const SECKI_YENI_GUN='2026-12-21';let SECKI_YENI=true; // bu tarihten önceki bültenlerde eski kural (Chrono-X, Nesine süzgeçsiz)
@@ -1674,7 +1579,6 @@ const SECKI_ESIK={sabah:{alti:2.6,t21:1.591,t12:2.0},sabahV3:{alti:2.6,t21:1.573
    Eşik "kat" = olasılık / arşiv genel oranı. sabahV3 = 2.5 açılışı olmayan maçlar ve diğer bürolar; kapanış onayı kapanış arşivinde v68 V3 (1/2: Chrono-X). */
 // Seçkiye girmeyenler: kadın/genç/rezerv maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar (amatör kupa eşleşmeleri)
 const SECKI_UYGUN=(ev,dep,lig,o)=>!(RD_DIS.test(lig||'')||/\((K|W|U\d{2})\)|\bU\d{2}\b|Kadın|Women|Ladies/i.test((ev||'')+' '+(dep||'')+' '+(lig||''))||HAZIRLIK_RE.test(lig||'')||Math.min(+o[0],+o[2])<1.10);
-let SECKI_KARNE=null,SECKI_KZ=0;
 // 20.12.2026: Radar ve Seçki'de büro bültenleri (Maçkolik kaynaklı) Nesine bültenine göre süzülür: maç iddaa koduyla Nesine'de olmalı,
 // ligi Radar'ın iddaa lig filtresinden geçmeli; kadın/genç/hazırlık maçları ve favori oranı 1.10'un altındaki maçlar girmez.
 let NES_KOD=null,NES_Z=0;
@@ -1682,9 +1586,7 @@ async function nesineKodlar(){if(NES_KOD&&Date.now()-NES_Z<3e5)return NES_KOD;co
   for(const f of['iddaa_dun.json','iddaa_bugun.json','iddaa_yarin.json']){try{const r=await fetch(VERI_URL+'/'+f+'?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)continue;const j=await r.json();ok=true;
     for(const m of j.maclar||[])if(ligUygun(m.lig||'')&&SECKI_UYGUN(m.ev,m.dep,m.lig,[9,9,9]))S.add(String(m.kod))}catch(_){}}
   if(ok){NES_KOD=S;NES_Z=Date.now()}return NES_KOD}
-async function radarFiltre(B,k){if(k==='i')return m=>ligUygun(m.lig)&&SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis||[9,9,9]);const K=await nesineKodlar(),kodlu=(B.maclar||[]).some(m=>m.iddaa!=null);
-  return m=>SECKI_UYGUN(m.ev,m.dep,m.lig,m.acilis||[9,9,9])&&(!K||!kodlu||(m.iddaa!=null&&K.has(String(m.iddaa))))}
-async function seckiKarne(){if(SECKI_KARNE&&Date.now()-SECKI_KZ<30*60e3)return SECKI_KARNE;try{const t=await veriTaban();const r=await fetch(t+'/secki_karne.json?v='+Math.floor(Date.now()/6e5),{cache:'no-store'});if(r.ok){SECKI_KARNE=await r.json();SECKI_KZ=Date.now()}}catch(_){}return SECKI_KARNE}
+
 function seckiKat(o,kap){const r=chronoHesapla(o.map(Number),kap),B=CHRONO.base,b6=kap?CHRONO.baseK6:B['6'];return{r,kat:{alti:r.kal.alti/b6,t21:r.kal.t21/B['21'],t12:r.m.t12/B['12']},p:{alti:r.kal.alti,t21:r.kal.t21,t12:r.m.t12}}}
 async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya da kapanış arşivi
   if(KAYNAK==='i'){if(kap||typeof DB4==='undefined'){if(!D3){D3=await loadDB(DB3,DN3,N3);if(EKI.length)D3=ekle(D3,EKI,11)}return D3}
@@ -1722,31 +1624,8 @@ async function seckiSunucu(k,ac,kp,au){KAYNAK=k;SECKI_YENI=true;const m={acilis:
     if(faz==='kapanis'&&!(out.sabah&&(out.sabah.alti||out.sabah.t21||out.sabah.t12)))continue; // onay yalnız sabah seçilenlere bakılır
     const s=await seckiKat2(m,faz==='kapanis');out[faz]={};for(const ol of['alti','t21','t12'])out[faz][ol]=faz==='sabah'?s.kat[ol]>=seckiEsik(s,ol):s.kat[ol]>=seckiKapEsik(ol)}
   return out}
-async function radarSecki(iptal,yaz){
-  const B=await rdBulten(KAYNAK);if(B.hata)return WARN(B.hata);
-  SECKI_YENI=String(B.tarih)>=SECKI_YENI_GUN;const L=[],simdi=Date.now();let z0=performance.now();
-  for(const m of B.L){const s=await seckiKat2(m,false);L.push({...m,tarih:m.tarih||B.tarih,s});
-    if(performance.now()-z0>40){yaz(`Seçki taranıyor… ${L.length}/${B.L.length}`);await new Promise(z=>setTimeout(z,0));if(iptal())throw RD_IPTAL;z0=performance.now()}}
-  RADAR_SON={gun:B.gun,n:L.length};if(!L.length)return WARN('Bugün süzgeçten geçen maç yok.');
-  const K=await seckiKarne(),kk=K&&K.kaynak&&K.kaynak[KAYNAK];
-  const yz=(a)=>a&&a[0]?`%${(100*a[1]/a[0]).toFixed(1)} <small class="mut">(${a[1]}/${a[0]})</small>`:'<span class="mut">—</span>';
-  const durum=(x,ol)=>{const ko=koMs(x),bekle=x.durum==='bekliyor'&&ko-simdi>10*60e3;
-    if(!(x.kapanis&&x.kapanis.every(v=>+v>1.01)))return`<span class="mut">${x.durum==='bekliyor'?'⏳ kapanış':'—'}</span>`;if(bekle)return'<span class="mut">⏳ kapanış</span>';
-    const k=x.sk&&x.sk[ol];if(k==null)return'<span class="mut">—</span>';return k>=seckiKapEsik(ol)?'<span class="rd-ok">✅ onaylı</span>':'<span class="rd-no">❌ elendi</span>'};
-  let h='';
-  for(const[ol,ad,test]of[['alti','6+ GOL',SECKI_YENI?'%23 (genel %6.2)':'%24 (genel %7.4)'],['t21','İY/MS 2/1',SECKI_YENI?'%3.4, kapanış onaylıda %5 (genel %2.8)':'%4.6 (genel %2.6)'],['t12','İY/MS 1/2','%3.8, onaylıda %4.8 (genel %2.1)']]){
-    const S=L.filter(x=>x.s.kat[ol]>=seckiEsik(x.s,ol)).sort((a,b)=>b.s.kat[ol]-a.s.kat[ol]);
-    for(const x of S){if(!(x.kapanis&&x.kapanis.every(v=>+v>1.01))||(x.durum==='bekliyor'&&koMs(x)-simdi>10*60e3))continue;
-      if(!x.sk||x.sk[ol]==null){const k=await seckiKat2(x,true);if(iptal())throw RD_IPTAL;x.sk={...(x.sk||{}),...k.kat}}}
-    const z=kk&&kk[ol],esik=[...new Set(L.map(x=>seckiEsik(x.s,ol)))].map(v=>v.toFixed(1)+'x').filter((v,i,a)=>a.indexOf(v)===i).join(' / ');
-    h+=`<div class="card"><div class="rd-ttl">${ad} · ${S.length} maç <span class="mut" style="font-weight:400">· en az ${esik}</span></div>
-${S.length?`<table class="rd-l"><tr><th>Maç</th><th>Tahmin</th><th>Kat</th><th>Kapanış</th><th></th></tr>${S.map(x=>`<tr><td>${rdMacAd(x,x.acilis.map(v=>(+v).toFixed(2)).join(' '))}</td><td>%${(x.s.p[ol]*100).toFixed(1)}</td><td><b>${x.s.kat[ol].toFixed(1)}x</b></td><td>${durum(x,ol)}</td><td>${rdSonuc(x,ol)}</td></tr>`).join('')}</table>`:'<div class="mut">Bugün bu eşiği geçen maç yok.</div>'}
-<div class="mut tg-gizle" style="margin-top:6px">Son ${K&&K.gunler?K.gunler.length:0} gün · seçki ${yz(z&&z.sabah)} · kapanış onaylı ${yz(z&&z.onayli)} · bütün maçlar ${yz(z&&z.tum)}</div>
-${rdNot('Nasıl seçiliyor?',[`Listeden farkı: sabit sayıda maç değil, yalnız eşiği geçen maçlar girer; boş kalması normaldir. Maça 10 dk kala kapanış oranıyla yeniden bakılır (✅ onaylı / ❌ elendi).`,ol==='t12'?'1/2 Chrono-X modelinden gelir. Eşik çok yüksektir: Aralık 2026 kayıtlarında yaklaşık 400 maçtan 1\'i geçti, liste çoğu gün boş kalır.':"Tahmin: Bet365'te 1X2 + 2.5 açılışı (V3 Plus), diğer bürolarda kendi arşivinde 1X2 (V3).",`Kuralın arşiv testi: ${test}. Kesin olan yukarıdaki canlı karnedir; maç sayısı azken şansla oynar.`])}</div>`}
-  return h}
-
 document.querySelectorAll('.rg').forEach(b=>b.addEventListener('click',()=>{RD_SEKME=b.dataset.r;document.querySelectorAll('.rg').forEach(x=>x.classList.toggle('on',x===b));run()}));
-document.querySelectorAll('.rv').forEach(b=>b.addEventListener('click',()=>{RD_GOR=b.dataset.v;document.querySelectorAll('.rv').forEach(x=>x.classList.toggle('on',x===b));$('#rdOlay').classList.toggle('hide',RD_GOR==='secki');$('#kaynakSec').classList.toggle('hide',RD_GOR==='ortak');run()}));
+
 
 /* ---------- 📤 Telegram: sadece yöneticinin cihazında (token localStorage'da, kodda yok) ----------
    Ayar ekranı: siteyi sonuna #yonetici ekleyerek aç. Canlı sekmesinde analizden sonra "Gönder" düğmesi çıkar. */
@@ -1758,7 +1637,7 @@ async function tgPost(t,m,fd){
   try{const r=await fetch(tgApi(t,m),{method:'POST',body:fd});const j=await r.json();if(!j.ok)throw new Error(j.description||'Telegram hatası');return j}
   catch(e){if(e instanceof TypeError){await fetch(tgApi(t,m),{method:'POST',body:fd,mode:'no-cors'});return{ok:true,belirsiz:true}}throw e}}
 function tgPanelAc(){const a=tgOku()||{};$('#tgToken').value=a.t||'';$('#tgChat').value=a.c||'';$('#tgKonu').value=a.k||'';$('#tgDurum').textContent='';$('#tgBulList').textContent='';$('#tgPanel').classList.remove('hide')}
-function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=5||MODE===7||(MODE===9&&typeof BSK_SON!=='undefined'&&BSK_SON))&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?`📤 ${rdBaslik()} listesini gruba gönder`:MODE===5?'📤 Korner analizini gruba gönder':MODE===7?'📤 Gol analizini gruba gönder':MODE===9?'📤 Basketbol analizini gruba gönder':rotaAcik()?'📤 Rotayı gruba gönder':'📤 Telegram grubuna gönder'}
+function tgDugme(){const b=$('#tgGonder');b.classList.toggle('hide',!((MODE<=5||MODE===7||(MODE===9&&typeof BSK_SON!=='undefined'&&BSK_SON))&&tgOku()&&$('#out').querySelector('.card')));b.textContent=MODE===4?`📤 ${RD_AD[RD_SEKME]} listesini gruba gönder`:MODE===5?'📤 Korner analizini gruba gönder':MODE===7?'📤 Gol analizini gruba gönder':MODE===9?'📤 Basketbol analizini gruba gönder':rotaAcik()?'📤 Rotayı gruba gönder':'📤 Telegram grubuna gönder'}
 $('#tgKapat').addEventListener('click',()=>{$('#tgPanel').classList.add('hide');if(location.hash==='#yonetici')history.replaceState(null,'',location.pathname+location.search)});
 $('#tgKaydet').addEventListener('click',()=>{const t=$('#tgToken').value.trim(),c=$('#tgChat').value.trim();if(!t||!c){$('#tgDurum').textContent='Token ve grup ID gerekli.';return}
   const k=$('#tgKonu').value.trim().replace(/\D/g,'');try{localStorage.setItem('px_tg',JSON.stringify({t,c,k}))}catch(_){}$('#tgDurum').textContent='✅ Kaydedildi. Canlı sekmesinde analizden sonra Gönder düğmesi çıkacak.';tgDugme()});
@@ -1896,8 +1775,8 @@ async function tgGonder(){
     bloblar=bloblar.slice(0,10);
     const sm=smK,iy=$('#iy').value.trim();
     const tgBas=rtG?'🧭 ROTA':MODE===7?'⚽ GOL MOTORU':MODE===5?'🚩 KORNER ANALİZİ':MODE===3?`🌊 ORAN AKIŞI · ${OA_GORUS==='x'?'Prx':'Panorama'}`:MODE===4?`🛰️ GÜNÜN RADARI · ${RADAR_SON?RADAR_SON.gun:''}`:MODE===2?`🔴 CANLI · İY ${iy||'?'}`:MODE===1?`🔵 KAPANIŞ ANALİZİ${KP_GORUS==='p'&&au25()?' · V3 Plus':''}`:`🟢 AÇILIŞ ANALİZİ${AC_GORUS==='b'?' · Klasik Analiz':AC_GORUS==='p'?' · V3 Plus':''}`,kay=KAYNAK_AD[KAYNAK];
-    const RD_IK={t21:'🔄',t12:'🔃',alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥'};
-    const yazi0=MODE===4?`${tgBas} · ${RD_GOR==='ortak'?'5 büro':kay}\n${RD_GOR==='secki'?'💎':RD_IK[RD_SEKME]} ${rdBaslik()} listesi · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${rtG?rtG.oz:kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.ulke?sm.ulke+' · ':''}${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${ter}\n\n📊 PreCision-X`;
+    const RD_IK={alti:'🔥',ms25:'⚽',kg:'🤝',ms35:'💥'};
+    const yazi0=MODE===4?`${tgBas} · iddaa bülteni\n${RD_IK[RD_SEKME]} ${RD_AD[RD_SEKME]} listesi · açılış oranlarıyla\n\n📊 PreCision-X · Oran Hafızası`:`${tgBas} · ${rtG?rtG.oz:kay}\n${sm?`⚽ ${sm.ev} - ${sm.dep}\n🏆 ${sm.ulke?sm.ulke+' · ':''}${sm.lig||''} · ${sm.saat||''}`:MODE===3&&OA_SON?'⚽ İlk: '+fmt(OA_SON.o)+' → Şimdi: '+fmt(OA_SON.k):'⚽ Oranlar: '+$('#q').value.trim()}${ter}\n\n📊 PreCision-X`;
     const yaziT=bs?`🏀 BASKETBOL ANALİZİ · ${bs.buro}\n⛹️ ${bs.ev} - ${bs.dep}\n🏆 ${bs.lig}${bs.z?' · '+bs.z:''}${ter}\n\n📊 PreCision-X · Oran Hafızası`:yazi0;
     const yazi=document.documentElement.classList.contains('yl')?yaziT+'\n🎄 '+(Date.now()<Date.parse('2027-01-01T00:00:00+03:00')?'Mutlu yıllar!':'Hoş geldin 2027!'):yaziT;
     b.textContent='Gönderiliyor…';const fd=new FormData();fd.append('chat_id',a.c);tgKonuEkle(fd,a);
@@ -2485,7 +2364,7 @@ setInterval(()=>{if(MODE===11&&!document.hidden&&BUL.d===bulGun(0)&&!(document.a
   const oranHucre=(ad,o,alt,f)=>`<span class="${f?'f':''}"><small>${ad}</small><b>${o}</b>${alt?`<s>${alt}</s>`:''}</span>`;
   function baslik(bas){const sm=MACLAR.find(x=>mkey(x)===SECKEY),kp=bas.querySelector('.kp-o').textContent,bl=bas.querySelectorAll('.kp-t span')[1].textContent,sy=a=>{const m=kp.match(new RegExp('^'+a+'[^:\\n]*:\\s*(.+)$','m'));return m?m[1].trim().split(/\s+/):null};
     const yon=MODE===0?(AC_GORUS==='p'?'V3 Plus':AC_GORUS==='b'?'Klasik Analiz':'v68 V3'):MODE===1&&KP_GORUS==='p'?'V3 Plus':MODE===3?(OA_GORUS==='x'?'Prx':OA_GORUS==='p'?'Panorama':'Mercek'):MODE<3?'v68 V3':'',iy=MODE===2&&$('#iy').value.trim();
-    let h=`<div class="a">${esc([MODE<4?SEKME_AD[MODE]:cumle(bl.split(' · ')[0]),MODE===5?'':MODE===4&&RD_GOR==='ortak'?'5 büro':KAYNAK_AD[KAYNAK],yon,iy?'İY '+iy:''].filter(Boolean).join(', '))}</div>`;
+    let h=`<div class="a">${esc([MODE<4?SEKME_AD[MODE]:cumle(bl.split(' · ')[0]),MODE===5?'':MODE===4?'iddaa bülteni':KAYNAK_AD[KAYNAK],yon,iy?'İY '+iy:''].filter(Boolean).join(', '))}</div>`;
     if(MODE!==4)h+=`<div class="m">${sm?esc(sm.ev)+' - '+esc(sm.dep):'Oran sorgusu'}</div>`;else h+=`<div class="m">${esc(bl.split(' · ').slice(1).join(' · ')||bl)}</div>`;
     if(sm&&MODE!==4)h+=`<div class="a">${esc([sm.saat,sm.ulke,sm.lig].filter(Boolean).join(', '))}</div>`;
     if(MODE<3){const t=['1 ','X ','2 '].map(a=>+(sy(a)||[0])[0]),au=sy('2\\.5');if(t.every(x=>x>1)){const p=guc(...t),en=p.indexOf(Math.max(...p));h+=`<div class="rp-o">${t.map((x,i)=>oranHucre('1X2'[i],x.toFixed(2),'%'+Math.round(p[i]*100),i===en)).join('')}${au?['Üst','Alt'].map((a,i)=>oranHucre(a,(+au[i]).toFixed(2),'2.5')).join(''):''}</div>`}}
