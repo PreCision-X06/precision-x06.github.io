@@ -1,17 +1,18 @@
-name: Surpriz Crown (bir kez)
+name: Surpriz Crown yayin (bir kez)
 on: {push: {branches: [teshis]}}
 permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with: {ref: main, path: ana}
-      - uses: actions/checkout@v4
-        with: {ref: veri, path: veri-dal}
-      - env: {SURPRIZ_KEY: "${{ secrets.SURPRIZ_KEY }}", PX_SIFRE: "${{ secrets.PX_SIFRE }}"}
+      - env: {SURPRIZ_KEY: "${{ secrets.SURPRIZ_KEY }}"}
         run: |
-          pip install -q pillow; node --max-old-space-size=6000 teshis/dene.mjs 2>/tmp/h || { grep -oE "^[A-Za-z]*Error: .{0,120}" /tmp/h | head -3; exit 1; }; git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan c; git rm -rfq --cached .; cp /tmp/c.json c.json; git add -f c.json; git commit -qm c; git push -qf origin HEAD:teshis-cikti
+          node teshis/y.mjs; cd ana; git config user.name "px-arsiv-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for D in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin main && git checkout -q -f -B main FETCH_HEAD
+            cp /tmp/surpriz.enc veri/surpriz.enc; cp /tmp/motor.mjs veri/surpriz_motor.mjs; git add veri/surpriz.enc veri/surpriz_motor.mjs; git commit -qm "Sürpriz listesi: iddaa yerine Crown (açılışta V3 Plus, kapanışta V3); Crown yoksa iddaa"; git push -q origin main && exit 0; sleep $((D*4))
+          done; exit 1
