@@ -724,7 +724,7 @@ function defterCiz(){
 let MODE=0,KAYNAK='b',EKI=[],D4=null;
 const NOT_OA='Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).';
 const NOTLAR={b:['Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Açılış ve kapanış oranlarında AiScore\'daki Bet365 oranlarını baz alın.','Not: Bet365 açılış oranını girin, ardından ilk yarı skorunu yazın.','Maçı seç: ilk oran ve şimdiki oran otomatik gelir. Panorama: benzer akıştaki en yakın 20 maç · Prx: Panorama + ilk ve şimdiki 2.5 Alt/Üst (2.5 kutuları otomatik dolar, yoksa elle yaz).','iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.'],i:['Not: iddaa açılış oranını girin (bültende ilk görülen oran).','Not: iddaa kapanış oranını girin (maç başlamadan önceki son oran).','Not: iddaa açılış oranını girin, ardından ilk yarı skorunu yazın.',NOT_OA,'iddaa bültenindeki maçlar 6 büronun açılış oranlarıyla taranır.']};
-for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir (19 lig).';
+for(const k of['b','i'])NOTLAR[k][5]='Bültenden maçı seç: korner sayısı takımların korner eğilimi ve açılış oranlarıyla tahmin edilir.';
 NOTLAR.w=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Bwin'));NOTLAR.f=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Betfair'));NOTLAR.p=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Pinnacle'));NOTLAR.c=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'Crown'));NOTLAR.h=NOTLAR.b.map(x=>x.replace(/AiScore\'daki /g,'').replace(/Bet365/g,'William Hill'));
 // Bwin: aynı bülten (bugun.json), oranlar maç.bwin alanından; analiz Bet365 arşiviyle yapılır
 const bwGun=(g,alan='bwin')=>g&&{...g,maclar:(g.maclar||[]).map(m=>{const w=m[alan]||{};return{...m,acilis:w.acilis||null,kapanis:w.kapanis||null,kapanisSaat:w.kapanisSaat||null,kontrolSaat:w.kontrolSaat||null,acilisAltUst:w.acilisAltUst||null,kapanisAltUst:w.kapanisAltUst||null,acilisKG:w.acilisKG||null,kapanisKG:w.kapanisKG||null,acilisKaynak:'flashscore'}})};
@@ -1730,8 +1730,13 @@ $('#oaElBtn').addEventListener('click',()=>{OA_EL=!OA_EL;try{localStorage.setIte
 ['#oaIlk','#oaSimdi'].forEach(s=>$(s).addEventListener('keydown',e=>{if(e.key==='Enter')run()}));
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',oaElGoster));oaElGoster();
 $('#iy').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
-/* ---------- 🚩 Korner: takım korner eğilimi + açılış oranları → ev/dep Poisson, toplam negatif binom ----------
-   Model ve takım verisi korner.json'da (GitHub her gün football-data'dan günceller). Geriye dönük test: lig ortalamasından %1.7 daha isabetli. */
+/* ---------- 🚩 Korner: takımların son 20 maçı + açılış oranları → ev/dep Poisson, toplam negatif binom ----------
+   KOR_F (01.01.2027): Flashscore korner kayıtlarından eğitildi; ln(korner) = [sabit, güç farkı, |güç farkı|, 2.5 Üst, ev attığı, ev yediği, dep attığı, dep yediği].
+   Takım ortalaması 10 maçlık genel ortalamayla yumuşatılır. İleriye dönük sınav (2.553 maç, toplam korner hatası): yeni 1,200 · sabit ortalama 1,240 · önceki formül 1,340.
+   Flashscore verisi yoksa yedek: korner.json (football-data, 19 lig, kendi formülü). Test: veri/gk_test.mjs (test dalı) */
+const KOR_F={ev:[1.5782,.1711,-.0452,.0826,.3716,.0427,-.0318,.366],dep:[1.5756,-.1498,-.0556,.0817,-.0356,.5343,.3011,.0119],fi:.0207,fiEv:.09,fiDep:.0867,ort:4.8,m:10,genel:9.65,iy:.471,fiIy:.03};
+function korFormul(o,au,e,d){const[p1,,p2]=guc(o[0],o[1],o[2]),q=Math.log(p1/p2),y=(s,i)=>Math.log((s[2]*s[i]+KOR_F.m*KOR_F.ort)/(s[2]+KOR_F.m)/KOR_F.ort),f=[1,q,Math.abs(q),au?lgt(guc2(au[0],au[1])[0]):0,y(e,0),y(e,1),y(d,0),y(d,1)];
+  return[KOR_F.ev,KOR_F.dep].map(w=>Math.exp(w.reduce((t,c,i)=>t+c*f[i],0)))}
 let KOR=null,KOR_SON=null;const KOR_LIG={E0:'İngiltere Premier Lig',E1:'Championship',E2:'League One',E3:'League Two',SC0:'İskoçya Premiership',SC1:'İskoçya Championship',D1:'Bundesliga',D2:'2. Bundesliga',I1:'Serie A',I2:'Serie B',SP1:'LaLiga',SP2:'LaLiga 2',F1:'Ligue 1',F2:'Ligue 2',N1:'Eredivisie',B1:'Belçika Pro Lig',P1:'Portekiz Liga',T1:'Süper Lig',G1:'Yunanistan Süper Lig'};
 let KORG=null,KORG_Z=0;async function korGunYukle(){if(KORG&&Date.now()-KORG_Z<3e5)return KORG;try{const r=await fetch(VERI_URL+'/korner_gun.json?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(r.ok){KORG=await r.json();KORG_Z=Date.now()}}catch(_){}return KORG||{mac:{}}}
 async function korYukle(){if(KOR)return KOR;const r=await fetch('korner.json?v='+Math.floor(Date.now()/36e5));if(!r.ok)throw new Error('Korner verisi alınamadı ('+r.status+')');return KOR=await r.json()}
@@ -1753,44 +1758,41 @@ async function kornerCalis(){
   const K=await korYukle(),KG=await korGunYukle(),fg=KG.mac[m.ev+'|'+m.dep];
   const[fsE,fsD]=String(m.fs||'').split(' - ');let te=korTakim(K,fsE,m.ev),td=korTakim(K,fsD,m.dep),kayn='football-data';
   // Flashscore: bültendeki her takımın son 20 maçının korner istatistiği (tüm ligler ve kupalar)
-  if(fg){const lg=(t,f)=>t?K.lig[t[1][0]]:null,l1=lg(te),l2=lg(td),prox=(fg.e[3]+fg.d[3])/2;
-    te=[m.ev,[te?te[1][0]:'',fg.e[0],fg.e[1],fg.e[2]]];td=[m.dep,[td?td[1][0]:'',fg.d[0],fg.d[1],fg.d[2]]];
-    te.lgm=td.lgm=(l1&&l2)?(l1+l2)/2:l1&&!l2?(l1+prox)/2:l2&&!l1?(l2+prox)/2:prox;kayn='Flashscore son maçlar'}
-  if(!te||!td)return WARN(`🚩 <b>${esc(m.ev)} - ${esc(m.dep)}</b>: ${!te&&!td?'iki takım da':!te?esc(m.ev):esc(m.dep)} için korner verisi henüz hazır değil. Bültendeki her takımın son 20 maçının kornerleri Flashscore'dan sırayla toplanıyor; birkaç dakika sonra tekrar dene.`);
+  const son=s=>s?K.ligSon[s[1][0]]:null,l1=son(te),l2=son(td),lgVar=!!(l1&&l2),lgm=lgVar?(l1+l2)/2:KOR_F.genel,lgAd=lgVar?'lig':'genel';
+  if(fg){te=[m.ev,[te?te[1][0]:'',fg.e[0],fg.e[1],fg.e[2]]];td=[m.dep,[td?td[1][0]:'',fg.d[0],fg.d[1],fg.d[2]]];kayn='Flashscore son maçlar'}
+  if(!te||!td)return WARN(`🚩 <b>${esc(m.ev)} - ${esc(m.dep)}</b>: ${!te&&!td?'iki takım da':!te?esc(m.ev):esc(m.dep)} için güvenilir korner verisi yok. Kayıtlar Flashscore'dan sırayla toplanıyor, birkaç dakika sonra tekrar dene; Flashscore bazı küçük liglerde kornerleri eksik tutuyor, o takımlara tahmin verilmiyor.`);
   const G=(KAYNAK!=='i'&&GUNLER[KAYNAK]&&GUNLER[KAYNAK].bugun?GUNLER[KAYNAK]:GUNLER.b)||{};
   const bul=g=>(g&&g.bugun&&g.bugun.maclar||[]).concat(g&&g.dun&&g.dun.maclar||[]).find(x=>x.ev===m.ev&&x.dep===m.dep);
   let mo=null;for(const g of[G,GUNLER.b,GUNLER.w,GUNLER.f]){const x=bul(g);if(x&&x.acilis&&x.acilis.every(v=>+v>1)){mo=x;break}}
   if(!mo)return WARN('🚩 Bu maçın açılış oranı yok; korner modeli takım eğilimiyle birlikte 1X2 açılış oranını da kullanır.');
-  const o=mo.acilis.map(Number),iv=o.map(x=>1/x),sm=iv[0]+iv[1]+iv[2],[ph,pd,pa]=iv.map(x=>x/sm);
-  let lo=0,var25=0;const au=(mo.acilisAltUst||[]).map(Number);if(au.length===2&&au.every(v=>v>1)){const u=1/au[0]/(1/au[0]+1/au[1]);lo=Math.log(u/(1-u));var25=1}
-  const[ae,se]=te,[ad,sd]=td,lgm=te.lgm||(K.lig[se[0]]+K.lig[sd[0]])/2,cl=x=>Math.log(Math.max(0.5,x));
-  const x=[cl(se[1]),cl(se[2]),cl(sd[1]),cl(sd[2]),Math.log(ph/pa),pd,Math.log(lgm),lo,1]; // 2.5 oranı yoksa %50 sayılır; eski 0 işareti kornerı çok şişiriyordu
-  const lin=b=>Math.exp(b[0]+x.reduce((t,v,i)=>t+b[i+1]*v,0)),mh=lin(K.model.ev),ma=lin(K.model.dep),mt=mh+ma;
-  const PT=nbDag(mt,K.model.fi),PH=nbDag(mh,K.model.fiEv),PA=nbDag(ma,K.model.fiDep),PB=nbDag(lgm,K.model.fi);
+  const o=mo.acilis.map(Number),au=(mo.acilisAltUst||[]).map(Number),var25=au.length===2&&au.every(v=>v>1),se=te[1],sd=td[1];
+  let mh,ma,F;if(fg){[mh,ma]=korFormul(o,var25?au:null,fg.e,fg.d);F=KOR_F}
+  else{const iv=o.map(x=>1/x),sm=iv[0]+iv[1]+iv[2],[ph,pd,pa]=iv.map(x=>x/sm),u=var25?1/au[0]/(1/au[0]+1/au[1]):.5,cl=x=>Math.log(Math.max(0.5,x)); // yedek: football-data formülü; 2.5 oranı yoksa %50
+    const x=[cl(se[1]),cl(se[2]),cl(sd[1]),cl(sd[2]),Math.log(ph/pa),pd,Math.log((K.lig[se[0]]+K.lig[sd[0]])/2),Math.log(u/(1-u)),1],lin=b=>Math.exp(b[0]+x.reduce((t,v,i)=>t+b[i+1]*v,0));mh=lin(K.model.ev);ma=lin(K.model.dep);F=K.model}
+  const mt=mh+ma,PT=nbDag(mt,F.fi),PH=nbDag(mh,F.fiEv),PA=nbDag(ma,F.fiDep),PB=nbDag(lgm,F.fi);
   KOR_SON={t:mt,h:mh,a:ma};
   const[ta,tb,tm]=korAralik(PT),[ha,hb]=korAralik(PH),[aa,ab]=korAralik(PA),ar=(a,b)=>a===b?`${a}`:`${a}-${b}`,yz=p=>`%${Math.round(p*100)}`;
   const HAT=[7.5,8.5,9.5,10.5,11.5,12.5,13.5],deng=HAT.reduce((b,h)=>Math.abs(korUst(PT,h)-0.5)<Math.abs(korUst(PT,b)-0.5)?h:b,HAT[0]);
   const ok=(p,b)=>{const f=p-b;return f>=0.06?'<span style="color:#4ade80">▲▲</span>':f>=0.03?'<span style="color:#4ade80">▲</span>':f<=-0.06?'<span style="color:#f87171">▼▼</span>':f<=-0.03?'<span style="color:#f87171">▼</span>':'<span class="mut">·</span>'};
-  const bant=[[0,7,'0-7'],[8,9,'8-9'],[10,11,'10-11'],[12,13,'12-13'],[14,30,'14+']].map(([a,b,l])=>{let s=0,t=0;for(let k=a;k<=b;k++){s+=PT[k];t+=PB[k]}return`<div><span>${l}</span><b>${yz(s)} <small class="mut">(lig ${yz(t)})</small></b></div>`}).join('');
+  const bant=[[0,7,'0-7'],[8,9,'8-9'],[10,11,'10-11'],[12,13,'12-13'],[14,30,'14+']].map(([a,b,l])=>{let s=0,t=0;for(let k=a;k<=b;k++){s+=PT[k];t+=PB[k]}return`<div><span>${l}</span><b>${yz(s)} <small class="mut">(${lgAd} ${yz(t)})</small></b></div>`}).join('');
   const lg=l=>KOR_LIG[l]||l||'',tk=(ad,s)=>`<div><span>${esc(ad)} <small class="mut">${s[0]?'· '+esc(lg(s[0])):''}${fg?' · son '+s[3]+' maç':''}</small></span><b>${s[1].toFixed(1)} / ${s[2].toFixed(1)}</b></div>`;
-  let iyKart='';if(fg&&fg.e[4]!=null&&fg.d[4]!=null){const pay=(fg.e[4]+fg.e[5]+fg.d[4]+fg.d[5])/(fg.e[0]+fg.e[1]+fg.d[0]+fg.d[1]),mi=mt*pay,PI=nbDag(mi,K.model.fi);
-    iyKart=`<div class="card"><div class="mut">⏱️ İLK YARI KORNER · beklenen ${mi.toFixed(1)}</div><div class="g g1" style="margin-top:6px">${[2.5,3.5,4.5,5.5].map(h=>`<div><span>İY ${h} Üst</span><b>${yz(korUst(PI,h))}</b></div>`).join('')}</div><div class="mut" style="margin-top:6px">İlk yarı payı iki takımın son maçlarındaki İY kornerlerinden (%${Math.round(pay*100)}); toplam modelden oranlanır, ayrı test edilmedi.</div></div>`}
+  const mi=mt*KOR_F.iy,PI=nbDag(mi,KOR_F.fiIy),iyKart=`<div class="card"><div class="mut">⏱️ İLK YARI KORNER · beklenen ${mi.toFixed(1)}</div><div class="g g1" style="margin-top:6px">${[2.5,3.5,4.5,5.5].map(h=>`<div><span>İY ${h} Üst</span><b>${yz(korUst(PI,h))}</b></div>`).join('')}</div><div class="mut" style="margin-top:6px">Kornerlerin ortalama %47'si ilk yarıda atılıyor (11.342 maç); takımın kendi ilk yarı payı testte isabeti düşürdüğü için kullanılmıyor.</div></div>`;
   return`<div class="card"><div class="mut">🚩 KORNER ANALİZİ · ${esc(m.ev)} - ${esc(m.dep)}</div>
 <div class="mut" style="margin-top:4px">Açılış ${o.map(v=>v.toFixed(2)).join(' ')}${var25?` · 2.5 Ü/A ${au.map(v=>v.toFixed(2)).join(' ')}`:''}<span class="tg-gizle"> · ${esc(KAYNAK_AD[KAYNAK==='i'?'b':KAYNAK])} bülteni</span></div>
 <div class="g g1" style="margin-top:8px"><div><span>Beklenen TOPLAM korner</span><b>${mt.toFixed(1)} <small class="mut">en olası ${ar(ta,tb)} (${yz(tm)})</small></b></div>
 <div><span>Ev sahibi korner</span><b>${mh.toFixed(1)} <small class="mut">en olası ${ar(ha,hb)}</small></b></div>
 <div><span>Deplasman korner</span><b>${ma.toFixed(1)} <small class="mut">en olası ${ar(aa,ab)}</small></b></div>
-<div><span>Lig ortalaması</span><b>${lgm.toFixed(1)}</b></div></div><div class="mut tg-gizle" style="margin-top:6px">Takım verisi: ${kayn}</div></div>
+<div><span>${lgVar?'Lig ortalaması':'Genel ortalama'}</span><b>${lgm.toFixed(1)}</b></div></div><div class="mut tg-gizle" style="margin-top:6px">Takım verisi: ${kayn}</div></div>
 <div class="card"><div class="mut">🟢 TOPLAM KORNER ÜST / ALT · adil oran</div>
-<table><tr><th>Çizgi</th><th>Üst</th><th>Alt</th><th>Lig Üst</th><th></th><th>Adil Ü/A</th></tr>${HAT.map(h=>{const p=korUst(PT,h),b=korUst(PB,h);return`<tr${h===deng?' style="background:#c27a4b22"':''}><td>${h}</td><td><b>${yz(p)}</b></td><td>${yz(1-p)}</td><td class="mut">${yz(b)}</td><td>${ok(p,b)}</td><td><small>${(1/Math.max(p,0.01)).toFixed(2)} / ${(1/Math.max(1-p,0.01)).toFixed(2)}</small></td></tr>`}).join('')}</table>
-<div class="mut" style="margin-top:6px">Vurgulu satır: Üst/Alt dengesi %50'ye en yakın çizgi (${deng}). ▲/▼ = lig ortalamasına göre 3+ puan, ▲▲/▼▼ = 6+ puan sapma.</div></div>
+<table><tr><th>Çizgi</th><th>Üst</th><th>Alt</th><th>${lgVar?'Lig':'Genel'} Üst</th><th></th><th>Adil Ü/A</th></tr>${HAT.map(h=>{const p=korUst(PT,h),b=korUst(PB,h);return`<tr${h===deng?' style="background:#c27a4b22"':''}><td>${h}</td><td><b>${yz(p)}</b></td><td>${yz(1-p)}</td><td class="mut">${yz(b)}</td><td>${ok(p,b)}</td><td><small>${(1/Math.max(p,0.01)).toFixed(2)} / ${(1/Math.max(1-p,0.01)).toFixed(2)}</small></td></tr>`}).join('')}</table>
+<div class="mut" style="margin-top:6px">Vurgulu satır: Üst/Alt dengesi %50'ye en yakın çizgi (${deng}). ▲/▼ = ${lgVar?'lig ortalamasına':'genel ortalamaya'} göre 3+ puan, ▲▲/▼▼ = 6+ puan sapma.</div></div>
 ${iyKart}<div class="card"><div class="mut">📊 TOPLAM KORNER ARALIKLARI</div><div class="g g1" style="margin-top:6px">${bant}</div></div>
 <div class="card"><div class="mut">🚩 TAKIM KORNERLERİ · Üst olasılığı</div>
 <table><tr><th></th>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<th>${h}</th>`).join('')}</tr>
 <tr><td>Ev ${mh.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PH,h))}</td>`).join('')}</tr>
 <tr><td>Dep ${ma.toFixed(1)}</td>${[2.5,3.5,4.5,5.5,6.5].map(h=>`<td>${yz(korUst(PA,h))}</td>`).join('')}</tr></table>
 <div class="mut" style="margin-top:6px">Takım korner eğilimi (son maçlar, attığı / yediği):</div><div class="g g1" style="margin-top:4px">${tk(m.ev,se)}${tk(m.dep,sd)}</div></div>
-<div class="card tg-gizle"><div class="mut">ℹ️ Model: takımların son maçlardaki korner eğilimi + açılış oranları (ev ve deplasman için ayrı Poisson, toplam için negatif binom). ${K.model.egitim.toLocaleString('tr-TR')} maçla eğitildi; geriye dönük testte lig ortalamasından %1.7, oranlara dayalı ikiz maç yönteminden %2 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir. Model verisi: football-data · son maç ${esc(K.son_mac)}.</div></div>`}
+<div class="card tg-gizle"><div class="mut">ℹ️ Hesap: takımların son 20 maçta attığı ve yediği korner + açılış oranları. Formülün görmediği 2.553 maçta toplam kornerde sabit ortalamadan %3 daha isabetli. Korner şansın çok karıştığı bir sayıdır: %45-55 arası çizgiler belirsizdir.${fg?'':' Bu maçta Flashscore korner verisi yok; takım verisi football-data\'dan (son maç '+esc(K.son_mac)+').'}</div></div>`}
 
 /* ---------- 🏀 Basketbol: iddaa bülteni + takım hücum/savunma eğilimi → toplam, fark, ilk yarı, İY/MS ----------
    Takım verisi basket.json (GitHub her gün kurar), bülten ve oranlar veri dalında basket_bulten.json */
