@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {is: ['A-0','A-1','A-2','C-0','C-1','C-2','C-3','H-0','H-1','H-2','G-0','K-0','K-1','K-2','K-3']}
+      matrix: {is: ['A-3','A-4','A-5','A-6','A-7','A-8','A-9','A-10']}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
