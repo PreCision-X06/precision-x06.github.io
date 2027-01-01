@@ -1,0 +1,15 @@
+name: Sonda skor hizi
+on:
+  push:
+    branches: [sonda-skor]
+permissions:
+  contents: read
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node sonda.mjs
