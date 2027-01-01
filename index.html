@@ -1865,7 +1865,7 @@ async function arsivSec(k){
   if(k==='i'||k===AKTIF)return true;
   if(!ARS[k]||ARS[k].hata){$('#info').textContent=KAYNAK_AD[k]+' arşivi açılıyor…';try{ARS[k]=await buroYukle(k)}catch(e){ARS[k]={hata:e.message};bilgi();return false}}
   ARS[AKTIF]={D,D2,OA,LIG,EK};({D,D2,OA,LIG,EK}=ARS[k]);AKTIF=k;
-  INFO0=(k==='b'?'':KAYNAK_AD[k]+' arşivi · ')+D.n.toLocaleString('tr-TR')+' maç hazır';bilgi();if(typeof ligGorunum==='function')ligGorunum();return true}
+  INFO0=(k==='b'?'':KAYNAK_AD[k]+' arşivi · ')+D.n.toLocaleString('tr-TR')+' maç hazır'+(k==='h'&&D.n<150000?' · 🌱 arşiv büyüyor, yeni maçlar ekleniyor':'');bilgi();if(typeof ligGorunum==='function')ligGorunum();return true}
 // William Hill düğmesi, arşivi siteye kurulunca (yeterli maç birikince) kendiliğinden açılır
 const whAc=()=>fetch('buro_h.bin',{method:'HEAD'}).then(r=>{if(r.ok)document.querySelectorAll('.kb[data-k="h"]').forEach(b=>{b.classList.remove('hide');b.parentNode.classList.add('yedi')})}).catch(()=>{});
 async function baslat(){
