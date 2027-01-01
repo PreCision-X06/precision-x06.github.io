@@ -7,10 +7,11 @@ for(let i=0;i<n;i++){if(!gecerli[i])continue;const o=[0,2].map(q=>OO[q][i]),k=[0
   for(const s of[0,1]){const f=(H-B)*(s?-1:1),iy=(h-a)*(s?-1:1);M.push({t:dt[i],i,fo:o[s]<o[1-s]||(o[s]===o[1-s]&&!s),fk:k[s]<k[1-s]||(k[s]===k[1-s]&&!s),o:o[s],k:k[s],r:k[s]/o[s],y:[h+a>1,H+B>3,f>0,f>1,f===0,H+B>=6,iy*f<0]})}}
 
 const P=[];for(let j=0;j<M.length;j+=2){const a=M[j],b=M[j+1],f=a.fo?a:b,z=a.fo?b:a;P.push([f,z])}
-const S_=P.filter(([f,z])=>f.r>=1.1999||z.r<=.8001),BN=[1.6,1.8,2,2.2,2.4,2.6,2.8,3,3.3,3.7,4.5,6,1e9],yz=(X,g)=>+(100*X.filter(g).length/X.length).toFixed(1);let a=0;const T=[];
-for(const b of BN){const X=S_.filter(([f])=>f.k>=a&&f.k<b);T.push([b>1e8?999:b,X.length,yz(X,([f])=>f.y[2]),yz(X,([f])=>f.y[4]),yz(X,([,z])=>z.y[2]),yz(X,([f])=>f.y[0]),yz(X,([f])=>f.y[1])]);a=b}
-say(`sarsılan ${S_.length} / ${P.length} · favori değişti %${yz(S_,([f])=>!f.fk)} · genel ${yz(S_,([f])=>f.y[2])} ${yz(S_,([f])=>f.y[4])} ${yz(S_,([,z])=>z.y[2])}\n${JSON.stringify(T)}`);
-// "sert düşüş İY 1.5 üstünü artırır" denetimi: Haziran 2023 sonrası, aynı kapanış oranı ve favorilikteki bütün maçlara göre
-const g0=Date.UTC(2023,5,1)/864e5,Y=M.filter(m=>m.t>=g0&&m.fk),C=new Map(),bn=m=>Math.round(Math.log(m.k)/.04);for(const m of Y){const c=C.get(bn(m))||C.set(bn(m),[0,0]).get(bn(m));c[0]++;c[1]+=m.y[0]}
-let s='Haz 2023+ favori düşen, İY1.5Ü fark:';a=0;for(const b of[1.1,1.2,1.3,1.4,1.5,1.6,1.8,2,2.3,3,1e9]){const X=Y.filter(m=>m.r<=.8001&&m.k>=a&&m.k<b);if(X.length)s+=` <${b}: n${X.length} ${yz(X,m=>m.y[0])} (${(yz(X,m=>m.y[0])-100*X.reduce((q,m)=>{const c=C.get(bn(m));return q+c[1]/c[0]},0)/X.length).toFixed(1)})`;a=b}
-const X=Y.filter(m=>m.r<=.8001);say(s+` | hepsi n${X.length} ${(yz(X,m=>m.y[0])-100*X.reduce((q,m)=>{const c=C.get(bn(m));return q+c[1]/c[0]},0)/X.length).toFixed(2)}`);
+
+const SR=([f,z])=>f.r>=1.1999||z.r<=.8001,BN=[1.15,1.25,1.35,1.45,1.6,1.8,2,2.2,2.4,2.6,2.8,3,3.3,3.7,4.5,6,1e9],yz=(X,g)=>+(100*X.filter(g).length/X.length).toFixed(1);
+const S_=P.filter(SR),T=[];let a=0,s='favorinin kapanışı: sarsılan n, 6+ | sakin aynı oran (ikisi de ±%10 içinde), 6+ | yalnız rakip düştü (fav <%20), 6+\n';
+// eş karşılaştırma: favorinin VE rakibin kapanış oranı aynı olan sakin maçlar
+const sk=P.filter(([f,z])=>Math.abs(f.r-1)<.1&&Math.abs(z.r-1)<.1),bn=([f,z])=>Math.round(Math.log(f.k)/.05)+'|'+Math.round(Math.log(z.k)/.12),C=new Map();for(const q of sk){const c=C.get(bn(q))||C.set(bn(q),[0,0,0]).get(bn(q));c[0]++;c[1]+=q[0].y[5];c[2]+=q[0].y[1]}
+for(const b of BN){const I=([f])=>f.k>=a&&f.k<b,X=S_.filter(I),K=sk.filter(I),Z=X.filter(([f])=>f.r<1.1999),E=Z.filter(q=>(C.get(bn(q))||[0])[0]>=50);T.push([b>1e8?999:b,X.length,yz(X,([f])=>f.y[2]),yz(X,([f])=>f.y[4]),yz(X,([,z])=>z.y[2]),yz(X,([f])=>f.y[1]),yz(X,([f])=>f.y[5])]);
+  s+=`<${b>1e8?'∞':b}: ${X.length} %${yz(X,([f])=>f.y[5])} | ${K.length} %${yz(K,([f])=>f.y[5])} | ${Z.length} %${Z.length?yz(Z,([f])=>f.y[5]):'-'}${E.length>100?` eşli ${E.length}: 6+ %${yz(E,([f])=>f.y[5])} sakin eşi %${(100*E.reduce((v,q)=>{const c=C.get(bn(q));return v+c[1]/c[0]},0)/E.length).toFixed(1)}`:''}\n`;a=b}
+say(s);say(JSON.stringify(T)+' toplam '+S_.length+' genel 6+ '+yz(P,([f])=>f.y[5]));
