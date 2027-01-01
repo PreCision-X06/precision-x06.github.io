@@ -10,12 +10,12 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {is: ['son']}
+      matrix: {is: ['A-0','A-1','A-2','C-0','C-1','C-2','C-3','H-0','H-1','H-2','G-0','K-0','K-1','K-2','K-3']}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: git fetch -q --depth 1 origin veri && mkdir kor && for f in kor_mac kor_gol; do git show FETCH_HEAD:kv/$f.json > kor/$f.json; done
-      - run: node --max-old-space-size=12000 veri/wh_test.mjs ${{ matrix.is }}
+      - run: node --max-old-space-size=12000 veri/buro_test.mjs ${{ matrix.is }}
         env:
           PX_SIFRE: ${{ secrets.PX_SIFRE }}
