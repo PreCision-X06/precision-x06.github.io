@@ -1875,18 +1875,22 @@ function kisaSatir(out){for(const t of out.querySelectorAll('table')){const h=[.
     for(const tr of t.rows){const c=[...tr.cells].map(x=>x.textContent.trim()),a=skorAyir(c[i]),b=skorAyir(c[m]);if(!a||!b)continue;const f=(x,y)=>x>y?'1':x<y?'2':'X';R.push({ad:c[0].replace(/^★ /,''),s:[...a,...b],iy:a.join('-'),ms:b.join('-'),h:f(...a)+'/'+f(...b)});if(R.length===20)break}
     if(R.length)return R}return[]}
 // Rota resmi: kısa grup resminin aynısı, üstte ek olarak oran yolu çizimi (rt: {y: taraf, Y: [{ad,c,v}], t0, t1, bas, son})
-function rotaYolCiz(x,rt,M,E,y,{yz,sag,F,YZ,MU,CZ}){
-  yz(['Ev','Beraberlik','Deplasman'][rt.y]+' oranının yolu',M,y,F(700,40),YZ);sag(rt.Y.length+' büro',E,y,F(400,28),MU);y+=30;
-  const k=rt.y+1,L=M+84,W=E-L-16,H=300,A=rt.Y.flatMap(q=>q.v.map(n=>n[k]));let lo=Math.min(...A),hi=Math.max(...A);const pay=Math.max((hi-lo)*.1,.03);lo-=pay;hi+=pay;
-  const X=t=>L+W*Math.min(1,Math.max(0,(t-rt.t0)/(rt.t1-rt.t0))),Y=v=>y+H-H*(v-lo)/(hi-lo);
-  for(let i=0;i<4;i++){const v=lo+(hi-lo)*i/3;x.fillStyle=CZ;x.fillRect(L,Y(v),W,2);sag(v.toFixed(2),L-14,Y(v)+9,F(400,26),MU)}
-  x.lineWidth=5;x.lineJoin='round';for(const q of rt.Y){x.strokeStyle=q.c;x.beginPath();q.v.forEach((n,i)=>{if(!i)x.moveTo(X(n[0]),Y(n[k]));else{x.lineTo(X(n[0]),Y(q.v[i-1][k]));x.lineTo(X(n[0]),Y(n[k]))}});x.lineTo(X(rt.t1),Y(q.v[q.v.length-1][k]));x.stroke()}
-  for(const q of rt.Y){x.beginPath();x.arc(X(rt.t1),Y(q.v[q.v.length-1][k]),9,0,7);x.fillStyle=q.c;x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.stroke()}
-  y+=H+36;yz(rt.bas,L,y,F(400,26),MU);sag(rt.son,L+W,y,F(400,26),MU);y+=54;
-  const g=(E-M+28)/2;rt.Y.forEach((q,i)=>{const X0=M+(i%2)*g,Y0=y+54*Math.floor(i/2),a=q.v[0][k],b=q.v[q.v.length-1][k];x.beginPath();x.roundRect?x.roundRect(X0,Y0-21,22,22,6):x.rect(X0,Y0-21,22,22);x.fillStyle=q.c;x.fill();yz(q.ad,X0+36,Y0,F(500,31),YZ);
-    const f=b-a,t=b.toFixed(2);x.font=F(700,32);const w=x.measureText(t).width,o=Math.abs(f)<.005?'=':f<0?'▼':'▲',e=X0+g-28;sag(o,e,Y0,F(400,24),f<-.004?'#1f7046':f>.004?'#a8433a':MU);sag(t,e-34,Y0,F(700,32),YZ);sag(a.toFixed(2)+' →',e-34-w-12,Y0,F(400,28),MU)});
+const rotaBoy=rt=>rt.y===3?{h:170,ara:58,n:3,sat:58}:{h:300,ara:0,n:1,sat:54};
+function rotaYolCiz(x,rt,M,E,y,{yz,sag,orta,F,YZ,MU,CZ}){
+  const B=rotaBoy(rt),uc=B.n===3,AD=['Ev','Beraberlik','Deplasman'],L=M+84,W=E-L-16,X=t=>L+W*Math.min(1,Math.max(0,(t-rt.t0)/(rt.t1-rt.t0)));
+  yz(uc?'Üç oranın yolu':AD[rt.y]+' oranının yolu',M,y,F(700,40),YZ);sag(rt.Y.length+' büro',E,y,F(400,28),MU);y+=30;
+  for(let g=0;g<B.n;g++){const k=(uc?g:rt.y)+1,H=B.h,A=rt.Y.flatMap(q=>q.v.map(n=>n[k]));let lo=Math.min(...A),hi=Math.max(...A);const pay=Math.max((hi-lo)*.1,.03);lo-=pay;hi+=pay;
+    if(uc){y+=g?B.ara:34;yz(['Ev (1)','Beraberlik (X)','Dep (2)'][g],L,y-16,F(700,28),YZ)}const u=y,Y=v=>u+H-H*(v-lo)/(hi-lo),c=uc?2:3;
+    for(let i=0;i<=c;i++){const v=lo+(hi-lo)*i/c;x.fillStyle=CZ;x.fillRect(L,Y(v),W,2);sag(v.toFixed(2),L-14,Y(v)+9,F(400,25),MU)}
+    x.lineWidth=uc?4:5;x.lineJoin='round';for(const q of rt.Y){x.strokeStyle=q.c;x.beginPath();q.v.forEach((n,i)=>{if(!i)x.moveTo(X(n[0]),Y(n[k]));else{x.lineTo(X(n[0]),Y(q.v[i-1][k]));x.lineTo(X(n[0]),Y(n[k]))}});x.lineTo(X(rt.t1),Y(q.v[q.v.length-1][k]));x.stroke()}
+    for(const q of rt.Y){x.beginPath();x.arc(X(rt.t1),Y(q.v[q.v.length-1][k]),uc?7.5:9,0,7);x.fillStyle=q.c;x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.stroke()}y+=H}
+  y+=36;yz(rt.bas,L,y,F(400,26),MU);sag(rt.son,L+W,y,F(400,26),MU);y+=54;
+  const kare=(q,X0,Y0)=>{x.beginPath();x.roundRect?x.roundRect(X0,Y0-21,22,22,6):x.rect(X0,Y0-21,22,22);x.fillStyle=q.c;x.fill();yz(q.ad,X0+36,Y0,F(500,31),YZ)},ok=(a,b)=>Math.abs(b-a)<.005?['=',MU]:b<a?['▼','#1f7046']:['▲','#a8433a'];
+  if(uc){const K=[452,684,916];['1','X','2'].forEach((t,i)=>orta(t,K[i],y,F(400,28),MU));x.fillStyle=CZ;x.fillRect(M,y+16,E-M,2);y+=B.sat;
+    rt.Y.forEach((q,i)=>{const Y0=y+B.sat*i;kare(q,M,Y0);[1,2,3].forEach((k,j)=>{const a=q.v[0][k],b=q.v[q.v.length-1][k],[o,r]=ok(a,b);x.font=F(700,32);sag(a.toFixed(2)+' →',K[j]-4,Y0,F(400,26),MU);yz(b.toFixed(2),K[j]+6,Y0,F(700,32),YZ);x.font=F(700,32);yz(o,K[j]+14+x.measureText(b.toFixed(2)).width,Y0,F(400,22),r)})});return y+B.sat*(rt.Y.length-1)}
+  const g=(E-M+28)/2,k=rt.y+1;rt.Y.forEach((q,i)=>{const X0=M+(i%2)*g,Y0=y+54*Math.floor(i/2),a=q.v[0][k],b=q.v[q.v.length-1][k],[o,r]=ok(a,b),t=b.toFixed(2),e=X0+g-28;kare(q,X0,Y0);x.font=F(700,32);const w=x.measureText(t).width;sag(o,e,Y0,F(400,24),r);sag(t,e-34,Y0,F(700,32),YZ);sag(a.toFixed(2)+' →',e-34-w-12,Y0,F(400,28),MU)});
   return y+54*(Math.ceil(rt.Y.length/2)-1)}
-const rotaYolBoy=rt=>30+300+36+54+54*(Math.ceil(rt.Y.length/2)-1)+84;
+const rotaYolBoy=rt=>{const B=rotaBoy(rt);return B.n===3?30+34+3*B.h+2*B.ara+36+54+B.sat*rt.Y.length+84:30+300+36+54+54*(Math.ceil(rt.Y.length/2)-1)+84};
 async function kisaResim(R,sec,m,rt){
   const al=u=>new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=u}),yb=document.documentElement.classList.contains('yl');
   const[alev,ust,alt]=await Promise.all([al('veri/alev.png'),yb?al('veri/yb_ust.png'):null,yb?al(Date.now()<Date.parse('2027-01-01T00:00:00+03:00')?'veri/yb_alt1.png':'veri/yb_alt2.png'):null]);
@@ -1904,7 +1908,7 @@ async function kisaResim(R,sec,m,rt){
   yz(rt?'Rota, oranın maça kadarki yolu':[['Açılış','Kapanış','Canlı','Oran Akışı'][MODE],kay,MODE===2&&iyc?'İY '+iyc:''].filter(Boolean).join(', '),M,ub+62,F(500,30),'#e0a273');
   let bf=54;const bt=m?m.ev+' - '+m.dep:'Oranlar: '+orn;while(bf>40&&en(bt,F(700,bf))>E-M)bf-=2;yz(kis(bt,F(700,bf),E-M),M,ub+122,F(700,bf),'#fff');
   yz(kis(m?[m.saat,m.ulke,m.lig].filter(Boolean).join(', '):'',F(400,30),E-M),M,ub+170,F(400,30),'#b9bec6');
-  let y=BH+44+38;if(rt)y=rotaYolCiz(x,rt,M,E,y,{yz,sag,F,YZ,MU,CZ})+84;yz(rt?'Bu yola en çok benzeyenler':'İkiz maçlar',M,y,F(700,40));sag('en benzer '+R.length,E,y,F(400,28),MU);y+=58;
+  let y=BH+44+38;if(rt)y=rotaYolCiz(x,rt,M,E,y,{yz,sag,orta,F,YZ,MU,CZ})+84;yz(rt?'Bu yola en çok benzeyenler':'İkiz maçlar',M,y,F(700,40));sag('en benzer '+R.length,E,y,F(400,28),MU);y+=58;
   const O=[612,728,858],IK=918;yz('Ev sahibi',M+12,y,F(400,28),MU);['İY','MS','İY/MS'].forEach((t,i)=>orta(t,O[i],y,F(400,28),MU));y+=18;cizgi(y);y+=2;
   for(const r of R){const o=isaret(r),al=r.s[2]+r.s[3]>=6,dn=r.h==='1/2'||r.h==='2/1',bx=r.h==='1/X'||r.h==='2/X',tb=y+41,f=F(o?600:400,32);
     if(o)kut(M,y,E-M,SY-2,12,'#f6ebe4');yz(kis(r.ad,f,O[0]-60-M-14),M+(o?16:12),tb,f);orta(r.iy,O[0],tb,F(o?600:400,32));
@@ -2231,7 +2235,7 @@ $('#cikis').addEventListener('click',()=>{try{localStorage.removeItem('pxk')}cat
 @media(max-width:380px){.yeni .alt button{font-size:10.5px}}
 body.rota #oaGorus,body.rota #kaynakSec,body.rota #formKart,body.rota #yldKart{display:none!important}
 .rt select{width:100%;margin:0 0 8px;padding:11px;font-size:16px}.rt-m{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:6px}.rt-m b{font-size:17px;line-height:1.3}.rt-m span{flex:none;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
-.rt-y{display:grid;grid-template-columns:repeat(3,1fr)}.rt-y button,.yeni .rt-y button{margin:0;padding:10px 4px;font-size:14px;background:none}.rt svg{display:block;width:100%;height:250px;touch-action:pan-y}.rt text{font-size:12px;fill:var(--mut)}
+.rt-y{display:grid;grid-template-columns:repeat(4,1fr)}.rt .rt-uc td,.rt .rt-uc th{text-align:center;padding:8px 2px}.rt .rt-uc td:first-child,.rt .rt-uc th:first-child{text-align:left}.rt-uc small{display:block;color:var(--mut);font-size:12px}.rt-uc u{text-decoration:none;font-size:11px;margin-left:3px}.rt-uc .dus{color:var(--iyi,#4ade80)}.rt-uc .cik{color:var(--kotu,#f0a46d)}.rt-y button,.yeni .rt-y button{margin:0;padding:10px 4px;font-size:14px;background:none}.rt svg{display:block;width:100%;height:250px;touch-action:pan-y}.rt text{font-size:12px;fill:var(--mut)}
 .rt-z{display:flex;align-items:center;gap:12px;margin-top:6px}.rt-z button,.yeni .rt-z button{flex:none;width:92px;margin:0;min-height:44px;padding:9px;font-size:15px;border-radius:10px;background:var(--acc);color:#fff}.rt-z input{flex:1;min-width:0;height:36px;accent-color:var(--acc)}
 .rt table{font-variant-numeric:tabular-nums;font-size:14.5px}.rt td,.rt th{text-align:right;padding:8px 3px}.rt td:first-child,.rt th:first-child{text-align:left}.rt th{font-weight:400;color:var(--mut);font-size:13px}.rt td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}
 .rt-e,.yeni .rt-e{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;margin:0;padding:11px 0;text-align:left;background:none;color:var(--fg);border-radius:0;border-top:1px solid var(--line);font-size:14.5px;font-weight:500;line-height:1.3}.rt-e small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}.rt-e>span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -2240,7 +2244,7 @@ body.rota #oaGorus,body.rota #kaynakSec,body.rota #formKart,body.rota #yldKart{d
 /* ---------- 🧭 Rota: her büronun oranının maç saatine kadarki yolu ----------
    Veri: veri dalı kv/rota_<gün>.json (veri/rota.mjs her oran değişimini yazar; 10–31 Aralık geçmiş kayıttan geri çıkarıldı). Nokta: [sn,1,X,2,ust,alt] */
 const RT_B=[['b3','Bet365','#257de0'],['bw','Bwin','#f47230'],['bf','Betfair','#00a383'],['pn','Pinnacle','#d08c00'],['cr','Crown','#d6538b'],['i','İddaa','#7a5cd6']];
-let RT={d:'',k:'',y:0,z:200,L:null},rtOyna=null;
+let RT={d:'',k:'',y:3,z:200,L:null},rtOyna=null;
 // Maç listesi (Kırılma Anı + Rota): hep saat sırasıyla; biten → oynanan → sıradaki → yarın. M: {t: başlama ms, bitti, y: yarın mı, h: option html}
 function macGrup(M){const n=Date.now(),A=[...M].sort((a,b)=>a.t-b.t),G=[['✓ Biten maçlar',[]],['● Oynanan maçlar',[]],['Sıradaki maçlar',[]],['Yarın',[]]];for(const m of A)G[m.y?3:m.bitti||n-m.t>35e5*3?0:m.t<=n?1:2][1].push(m.h);
   const D=G.filter(g=>g[1].length);return D.length<2&&(!D.length||D[0]!==G[3])?A.map(m=>m.h).join(''):D.map(([a,o])=>`<optgroup label="${a}">${o.join('')}</optgroup>`).join('')}
@@ -2287,19 +2291,28 @@ async function rotaCiz(sessiz){if(!RT.d)RT.d=bulGun(0);const d=RT.d,b0=bulGun(0)
   const n=Date.now()/1e3;if(!RT.L.some(m=>m.k===RT.k)){const q=RT.L.filter(m=>m.h).sort((a,b)=>Math.abs(b.h[1])-Math.abs(a.h[1]));RT.k=((d===b0&&q.find(m=>m.ko>n))||q[0]||RT.L[0]||{}).k||'';RT.z=200}
   const en=RT.L.filter(m=>m.h&&Math.abs(m.h[1])>=.015&&(d!==b0||m.ko>n)).sort((a,b)=>Math.abs(b.h[1])-Math.abs(a.h[1])).slice(0,6),odak=document.activeElement&&document.activeElement.id;
   $('#out').innerHTML=`<div class="rt"><div class="card"><select id="rtGun" aria-label="Gün seç">${g.map(([x,a])=>`<option value="${x}"${x===d?' selected':''}>${a?a+' · ':''}${x.split('-').reverse().join('.')}</option>`).join('')}</select>${RT.L.length?`${araKutu('rtAra','rtMac')}<select id="rtMac" aria-label="Maç seç">${macGrup(RT.L.map(m=>({t:m.ko*1e3,bitti:m.bitti,h:`<option value="${esc(m.k)}"${m.k===RT.k?' selected':''}>${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)}${m.bitti&&m.ms?' ('+esc(m.ms)+')':''} · ${esc(m.lig)}</option>`})))}</select><div id="rtB"></div>`:`<div class="mut">${L?'Bu gün için oran yolu kaydı yok.':'Oran yolları şu an alınamadı, biraz sonra tekrar dene.'}</div>`}</div>
-${RT.L.length?`<div class="kaynak rt-y" id="rtY">${['Ev (1)','Beraberlik (X)','Dep (2)'].map((a,i)=>`<button class="kb2${RT.y===i?' on':''}" data-ry="${i}">${a}</button>`).join('')}</div><div class="card"><svg id="rtC" role="img" aria-label="Büro büro oran yolu"></svg><div class="rt-z"><button id="rtOy">Oynat</button><input type="range" id="rtZ" min="0" max="200" aria-label="Zaman"></div><div class="mut" id="rtT"></div><table id="rtTb" style="margin-top:8px"></table></div>
+${RT.L.length?`<div class="kaynak rt-y" id="rtY">${[[3,'Tümü'],[0,'Ev (1)'],[1,'Ber. (X)'],[2,'Dep (2)']].map(([i,a])=>`<button class="kb2${RT.y===i?' on':''}" data-ry="${i}">${a}</button>`).join('')}</div><div class="card"><svg id="rtC" role="img" aria-label="Büro büro oran yolu"></svg><div class="rt-z"><button id="rtOy">Oynat</button><input type="range" id="rtZ" min="0" max="200" aria-label="Zaman"></div><div class="mut" id="rtT"></div><table id="rtTb" style="margin-top:8px"></table></div>
 <div class="card" id="rtO" style="line-height:1.5"></div><div class="card" id="rtIk"></div>${en.length?`<div class="card"><div class="rd-ttl">🧭 ${d===b0?'Sıradaki maçlarda':'O gün'} en çok oynayan oranlar</div>${en.map(m=>`<button class="rt-e" data-rk="${esc(m.k)}"><span class="mut">${esc(m.s)}</span><span>${esc(m.ev)} - ${esc(m.dep)}<small>${esc(m.lig)}${m.bitti&&m.ms?' · İY '+esc(m.iy||'-')+' MS '+esc(m.ms)+(bulBuyuk(m.T)?' 🔥':''):''}</small></span><span>${m.h[0]?'Dep':'Ev'} ${m.h[1]>0?'güçlendi':'zayıfladı'}<small>${m.h[1]>0?'+':'−'}${Math.abs(m.h[1]*100).toFixed(1).replace('.',',')} puan</small></span></button>`).join('')}</div>`:''}
 <div class="card mut">Oranlar yaklaşık 30 dakikada bir, maça 10 dakika kala bir kez daha okunur; yol maçın bültene girdiği andan başlar. Puan, büroların kazanma ihtimalindeki ortalama değişimdir. Oranın düşmesi o tarafın kazanacağı anlamına gelmez.</div>`:''}</div>`;
   if(odak&&$('#'+odak))$('#'+odak).focus({preventScroll:true});rtYaz();rtIkizYaz();tgDugme()}
+// Üç oran birlikte: tarafların kaç büroda düştüğü + ortak (marjsız) ihtimaldeki net değişim
+const rtUcSay=(m,k)=>m.Y.reduce((a,x)=>{const f=x.v[x.v.length-1][k]-x.v[0][k];if(f<-.004)a[0]++;else if(f>.004)a[1]++;return a},[0,0]);
+function rtUcYon(m){const o=[0,1,2].map(i=>m.Y.reduce((s,x)=>{const a=rtP(x.v[0]),b=rtP(x.v[x.v.length-1]);return s+b[i]-a[i]},0)/m.Y.length),f=x=>(x>=0?'+':'−')+Math.abs(x*100).toFixed(1).replace('.',',');return`İhtimal değişimi: Ev ${f(o[0])} · X ${f(o[1])} · Dep ${f(o[2])} puan`}
+function rtUcOz(m){const n=m.Y.length,S=[1,2,3].map(k=>rtUcSay(m,k)),ad=['Ev','X','Dep'],y=S.map(([a,b],i)=>a>b&&a>=n/2?ad[i]+' düşüyor':b>a&&b>=n/2?ad[i]+' yükseliyor':ad[i]+' sabit ya da karışık');return'Oranlar: '+y.join(', ')+'.'}
 function rtYaz(){const m=(RT.L||[]).find(x=>x.k===RT.k);if(!m||!$('#rtC'))return;const y=RT.y,now=Date.now()/1e3,t0=Math.min(...m.Y.map(x=>x.v[0][0])),t1=Math.max(t0+600,Math.min(m.ko,now)),z=t0+(t1-t0)*RT.z/200;
   $('#rtB').innerHTML=`<div class="rt-m"><div><b>${esc(m.ev)}<br>${esc(m.dep)}</b><div class="mut">${esc(m.lig)} · ${esc(m.s)}</div></div>${m.bitti&&m.ms?`<span>İY ${esc(m.iy||'-')}<br><b>MS ${esc(m.ms)}</b>${m.T.length?'<br>'+m.T.map(t=>esc(t[1])).join(' ')+(bulBuyuk(m.T)?' 🔥':''):''}</span>`:''}</div>`;
-  const S=$('#rtC'),W=S.clientWidth||320,H=250,l=40,r=9,u=12,d=24,A=m.Y.flatMap(x=>x.v.map(p=>p[y+1]));let lo=Math.min(...A),hi=Math.max(...A);const pay=Math.max((hi-lo)*.1,.03);lo-=pay;hi+=pay;
-  const X=t=>l+(W-l-r)*Math.min(1,(t-t0)/(t1-t0)),Y=v=>H-d-(H-d-u)*(v-lo)/(hi-lo);let s='';
-  for(let i=0;i<5;i++){const v=lo+(hi-lo)*i/4;s+=`<path d="M${l} ${Y(v)}H${W-r}" stroke="var(--line)"/><text x="${l-5}" y="${Y(v)+4}" text-anchor="end">${rtS(v)}</text>`}
-  s+=`<text x="${l}" y="${H-5}">${rtZ(t0)}</text><text x="${W-r}" y="${H-5}" text-anchor="end">${t1>=m.ko?'maç '+rtZ(m.ko).slice(-5):'şimdi'}</text>`;
-  const son=m.Y.map(x=>{let p='',q=null,c=0;for(const n of x.v){if(n[0]>z+1)break;p+=q?`H${X(n[0]).toFixed(1)}V${Y(n[y+1]).toFixed(1)}`:`M${X(n[0]).toFixed(1)} ${Y(n[y+1]).toFixed(1)}`;if(q&&q[y+1]!==n[y+1])c++;q=n}
-    if(q)s+=`<path d="${p}H${X(z).toFixed(1)}" fill="none" stroke="${x.c}" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${X(z)}" cy="${Y(q[y+1])}" r="4.5" fill="${x.c}" stroke="var(--card)" stroke-width="2"/>`;return{x,q,c}});
+  const S=$('#rtC'),W=S.clientWidth||320,uc=y===3,YS=uc?[0,1,2]:[y],l=40,r=9,ph=uc?118:214,ara=uc?34:0,us=uc?26:12,H=us+YS.length*ph+(YS.length-1)*ara+24,X=t=>l+(W-l-r)*Math.min(1,(t-t0)/(t1-t0));let s='';S.style.height=H+'px';
+  YS.forEach((k,n)=>{const u=us+n*(ph+ara),A=m.Y.flatMap(x=>x.v.map(p=>p[k+1]));let lo=Math.min(...A),hi=Math.max(...A);const pay=Math.max((hi-lo)*.1,.03);lo-=pay;hi+=pay;const Y=v=>u+ph-ph*(v-lo)/(hi-lo),c=uc?2:4;
+    if(uc)s+=`<text x="${l}" y="${u-9}" style="fill:var(--fg);font-weight:600;font-size:13.5px">${['Ev (1)','Beraberlik (X)','Dep (2)'][k]}</text>`;
+    for(let i=0;i<=c;i++){const v=lo+(hi-lo)*i/c;s+=`<path d="M${l} ${Y(v)}H${W-r}" stroke="var(--line)"/><text x="${l-5}" y="${Y(v)+4}" text-anchor="end">${rtS(v)}</text>`}
+    for(const x of m.Y){let p='',q=null;for(const n of x.v){if(n[0]>z+1)break;p+=q?`H${X(n[0]).toFixed(1)}V${Y(n[k+1]).toFixed(1)}`:`M${X(n[0]).toFixed(1)} ${Y(n[k+1]).toFixed(1)}`;q=n}
+      if(q)s+=`<path d="${p}H${X(z).toFixed(1)}" fill="none" stroke="${x.c}" stroke-width="${uc?1.9:2.2}" stroke-linejoin="round"/><circle cx="${X(z)}" cy="${Y(q[k+1])}" r="${uc?3.8:4.5}" fill="${x.c}" stroke="var(--card)" stroke-width="2"/>`}});
+  s+=`<path d="M${X(z)} ${us}V${H-24}" stroke="var(--mut)" stroke-dasharray="2 4" opacity=".6"/><text x="${l}" y="${H-5}">${rtZ(t0)}</text><text x="${W-r}" y="${H-5}" text-anchor="end">${t1>=m.ko?'maç '+rtZ(m.ko).slice(-5):'şimdi'}</text>`;
+  const son=m.Y.map(x=>{let q=null,c=0;for(const n of x.v){if(n[0]>z+1)break;if(q&&!uc&&q[y+1]!==n[y+1])c++;q=n}return{x,q,c}});
   S.innerHTML=s;$('#rtZ').value=RT.z;$('#rtT').textContent=rtZ(z);
+  $('#rtTb').className=uc?'rt-uc':'';if(uc){const ok=(a,b)=>Math.abs(b-a)<.005?'<u>=</u>':b<a?'<u class="dus">▼</u>':'<u class="cik">▲</u>';
+    $('#rtTb').innerHTML='<tr><th>Büro</th><th>1</th><th>X</th><th>2</th></tr>'+son.map(({x,q})=>`<tr><td><i style="background:${x.c}"></i>${x.ad}</td>${[1,2,3].map(k=>q?`<td><b>${rtS(q[k])}</b>${ok(x.v[0][k],q[k])}<small>ilk ${rtS(x.v[0][k])}</small></td>`:'<td>-</td>').join('')}</tr>`).join('');
+    $('#rtO').innerHTML='<b>'+rtUcOz(m)+'</b><br>'+rtUcYon(m);return}
   $('#rtTb').innerHTML='<tr><th>Büro</th><th>İlk</th><th>O an</th><th>Fark</th><th>Oynama</th></tr>'+son.map(({x,q,c})=>{const f=q?q[y+1]-x.v[0][y+1]:0;return`<tr><td><i style="background:${x.c}"></i>${x.ad}</td>${q?`<td>${rtS(x.v[0][y+1])}</td><td><b>${rtS(q[y+1])}</b></td><td>${Math.abs(f)<.005?'0':(f>0?'+':'−')+rtS(Math.abs(f))}</td><td>${c} kez</td>`:'<td>-</td><td>-</td><td>-</td><td>-</td>'}</tr>`}).join('');
   const F=m.Y.map(x=>[x.ad,x.v[0][y+1],x.v[x.v.length-1][y+1]]),du=F.filter(f=>f[2]<f[1]-.004),ar=F.filter(f=>f[2]>f[1]+.004),en=[...F].sort((a,b)=>Math.abs(b[2]/b[1]-1)-Math.abs(a[2]/a[1]-1))[0],ad=['Ev','Beraberlik','Deplasman'][y];
   const ek=n=>n+"'"+['','inde','sinde','ünde','ünde','inde','sında'][n],nf=F.length,ne=nf<2?'tek büroda '+(du.length?'düştü':'yükseldi'):du.length===nf||ar.length===nf?nf+' büronun tümünde '+(du.length?'düştü':'yükseldi'):nf+' büronun '+[du.length?ek(du.length)+' düştü':'',ar.length?ek(ar.length)+' yükseldi':''].filter(Boolean).join(', ');
