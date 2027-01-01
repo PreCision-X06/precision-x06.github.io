@@ -1201,7 +1201,7 @@ function v2Filtre(o1,ox,o2){ // dinamik_filtre_hesapla
   const fd=ox<=3.40?ox*0.08:ox*0.12,r=x=>Math.round(x*100)/100;
   return[r(fh),r(fd),r(fa)]}
 // 30.12.2026: Klasik Analiz bandı olasılık uzayında (oran bandındaki 1.45/1.46 ve 3.40/3.41 sıçramaları yok); havuz HEDEF_K'nın altındaysa x1.5 genişler.
-// Yüzdeler en yakın 200 maça kadar (genis), tablo en yakın 20 maç (liste). Chrono-X ikizleri v2Filtre'yi kullanmaya devam eder.
+// Yüzdeler en yakın 200 maça kadar (genis), tablo en yakın 20 maç (liste).
 const V2_BANT=0.03,V2_MAKS_K=200,V2_LISTE_K=20;
 function v2Hesapla(X,o1,ox,o2){
   const n=X.n;
@@ -2030,7 +2030,7 @@ setInterval(()=>{if(rotaAcik()&&!document.hidden&&RT.d>=bulGun(0)&&RT.z>=200&&!r
 <style data-g data-kr>
 .sr-sec{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);margin:-4px 0 14px}.sr-sec button,.yeni .sr-sec button{margin:0 0 -1px;padding:11px 0;background:none;border-radius:0;border-bottom:2px solid transparent;color:var(--mut);font-size:15px;font-weight:500}.sr-sec button.on,.yeni .sr-sec button.on{color:var(--fg);font-weight:600;border-bottom-color:var(--acc)}
 .kr select,.kr .kr-o input{width:100%;margin:0;padding:11px;font-size:16px}.kr .mut{font-size:13px}.kr-sk{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;text-align:center;margin:16px 0 4px;font-weight:600;font-size:15px;line-height:1.25}.kr-sk b{display:block;font-size:42px;line-height:1;font-variant-numeric:tabular-nums}.kr-sk small{display:block;margin-top:5px;font-size:13px;color:var(--acc2)}
-.kr-o{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.kr-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}.kr-3 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:13.5px;font-weight:600}.kr-3 b{display:block;font-size:27px;line-height:1.2;font-variant-numeric:tabular-nums}.kr-3 small{font-weight:400;font-size:12.5px;color:var(--mut)}.kr-3 i,.kr-an i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.kr .kr-u{grid-template-columns:1fr 1fr}.kr-o{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.kr-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}.kr-3 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:13.5px;font-weight:600}.kr-3 b{display:block;font-size:27px;line-height:1.2;font-variant-numeric:tabular-nums}.kr-3 small{font-weight:400;font-size:12.5px;color:var(--mut)}.kr-3 i,.kr-an i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
 .kr-3 .kr-en{background:#22262c;border-color:#22262c;color:#fff}.kr-3 .kr-en small{color:#c6cad0}.kr svg{display:block;width:100%;height:220px;touch-action:pan-y}.kr text{font-size:12px;fill:var(--mut)}.kr input[type=range]{width:100%;height:36px;margin:4px 0;accent-color:var(--acc)}
 .kr-d{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.kr-d button,.yeni .kr-d button{flex:1 1 auto;width:auto;margin:0;min-height:44px;padding:9px 12px;font-size:14.5px;font-weight:600;border-radius:10px;background:var(--acc);color:#fff}.kr-d .s,.yeni .kr-d .s{background:var(--cip,#24252a);color:var(--fg);font-weight:500;flex-grow:0}.yeni .kr-d .s.on{box-shadow:inset 0 0 0 1.5px var(--acc)}
 .kr-sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 14px}.kr-sc span{display:flex;justify-content:space-between;align-items:baseline;gap:4px;background:var(--cip,#24252a);border-radius:10px;padding:9px 10px;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.kr-sc b{font-size:17px;color:var(--fg);white-space:nowrap}.kr-sc .ilk{box-shadow:inset 0 0 0 1.5px var(--acc)}
@@ -2039,57 +2039,60 @@ setInterval(()=>{if(rotaAcik()&&!document.hidden&&RT.d>=bulGun(0)&&RT.z>=200&&!r
 </style>
 <script data-g data-kr>
 /* ---------- ⚡ Kırılma Anı: kullanıcı maçın senaryosunu yazar (dakika + goller), 2/1 · 1/2 · 6+ ihtimali dakika dakika değişir ----------
-   Motor: skora/dakikaya bağlı gol süreci (krShin → krLambda → KR_TH), verilen andan başlatılır. 5 dakikalık adım.
-   Devre arası sınaması (Bet365 açılışı, 2023-06 – 2026-12, İY'yi önde kapatılan 37.492 maç), geriden gelip kazanma: %7,3 dedik → %8,2 · %17,1 → %18,6 · %35,4 → %33,9 */
-let SUR_G='l',KR={k:'',o:['','',''],g:[],m:0,sen:0,elle:0};
-const KR_R=['#257de0','#f47230','#00a383'],KR_AD=['İY/MS 2/1','İY/MS 1/2','6+ gol'],KR_B=[['acilis','Bet365'],['bwin','Bwin'],['betfair','Betfair'],['pinnacle','Pinnacle'],['crown','Crown']];
+   Motor: aşağıdaki gol motoru, verilen andan başlatılır. 5 dakikalık adım.
+   Devre arası sınaması: eğitim Temmuz 2025 öncesi, sınav sonrası, 5 büronun İY'yi geride kapatan 35.877 takım kaydı; geriden gelip kazanma:
+   %9,9 dedik → %10,6 · %19,1 → %20,4 (önceki motor %8,8 → %10,6 · %17,7 → %20,4). Geri dönüş, 6+ ve skor tahmininde ölçülen 7 değerin hepsinde öncekinden iyi. */
+let SUR_G='l',KR={k:'',o:['','',''],u:['',''],b:'b',g:[],m:0,sen:0,elle:0};
+const KR_R=['#257de0','#f47230','#00a383'],KR_AD=['İY/MS 2/1','İY/MS 1/2','6+ gol'],KR_B=[['acilis','Bet365','b'],['bwin','Bwin','w'],['betfair','Betfair','f'],['pinnacle','Pinnacle','p'],['crown','Crown','c']];
 const srSec=()=>`<div class="sr-sec">${[['l','Günün Listesi'],['k','⚡ Kırılma Anı']].map(([k,a])=>`<button data-sg="${k}"${SUR_G===k?' class="on"':''}>${a}</button>`).join('')}</div>`;
 // Kırmızı kart: 10 kişi kalanın gol hızı x0.5; rakibinki kart evdeyse x1.7, deplasmandaysa x1.5. Ara değer: 5 büyük lig, 1.826 maç (65. dk: x0.38/x1.82 ve x0.37/x1.49),
 // Dünya Kupası 1998–2014 (x0.53/x2.25), Hollanda 1991–92 (x1/x1.88). Olay kodu: 0 ev golü · 1 dep golü · 2 ev kırmızı · 3 dep kırmızı
 const KR_KK={on:.5,evK:1.7,depK:1.5},krKart=(G,t,once)=>G.filter(([m,e])=>e>1&&(once?m<t:m<=t));
 let krRun=null,krKey='';
-// Gol süreci: skora ve dakikaya bağlı gol hızı (Dixon-Robinson), Bet365 açılış arşivinden eğitildi. KR_TH katsayılar, KR_B0: K en çok gol, NS 5 dakikalık dilim sayısı
-const KR_TH=[1.085404,0.899691,-0.080059,-0.033086,0.173776,0.175671,0.023396,0.221737,0.068223,0.037198,0.11032,0.086757,0.100536,0.048476,0.199426,0.151596,0.042466],KR_B0={K:10,NS:18};
-function krShin(o){const q=o.map(x=>1/x),B=q[0]+q[1]+q[2];let lo=0,hi=0.5,p;
-  const pf=z=>q.map(v=>(Math.sqrt(z*z+4*(1-z)*v*v/B)-z)/(2*(1-z)));
-  for(let i=0;i<50;i++){const z=(lo+hi)/2,s=pf(z).reduce((a,b)=>a+b);if(s<1)hi=z;else lo=z}
-  p=pf((lo+hi)/2);const t=p[0]+p[1]+p[2];return p.map(v=>v/t)}
-let KR_TAB=null;
-function krTablo(){if(KR_TAB)return KR_TAB;const G=[];for(let v=0.05;v<4.995;v+=0.01)G.push(+v.toFixed(2));const n=G.length,pm=[],cs=[];
-  for(const l of G){const r=[];let f=Math.exp(-l);for(let k=0;k<15;k++){r.push(f);f*=l/(k+1)}pm.push(r);const c=[0];for(let k=0;k<14;k++)c.push(c[k]+r[k]);cs.push(c)}
-  const P1=new Float64Array(n*n),P2=new Float64Array(n*n);
-  for(let h=0;h<n;h++)for(let a=0;a<n;a++){let p1=0,px=0;for(let k=0;k<15;k++){p1+=pm[h][k]*cs[a][k];px+=pm[h][k]*pm[a][k]}P1[h*n+a]=p1;P2[h*n+a]=1-p1-px}
-  return KR_TAB={G,n,P1,P2}}
-function krLambda(p){const{G,n,P1,P2}=krTablo();let b=0,bd=1e9;for(let i=0;i<n*n;i++){const d=(P1[i]-p[0])**2+(P2[i]-p[2])**2;if(d<bd){bd=d;b=i}}return[G[Math.floor(b/n)],G[b%n]]}
-function krMotor(o){const[lh,la]=krLambda(krShin(o)),[s,kp,g1,g2,j2]=KR_TH,th=KR_TH,mh=[0,...th.slice(5,10)],ma=[0,...th.slice(10,15)],bh=th[15],ba=th[16],r=Math.log(lh/la),K=KR_B0.K,NS=KR_B0.NS,f=[];
-  for(let i=0;i<NS;i++){const t=(i+0.5)*5;f.push(t<45?Math.exp(g1*(t-22.5)/45):Math.exp(j2+g2*(t-67.5)/45))}const fm=f.reduce((a,b)=>a+b)/NS,Lh=s*lh**kp/NS,La=s*la**kp/NS,Mh=[],Ma=[];
-  for(let i=0;i<K;i++)for(let j=0;j<K;j++){const d=i-j,k=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5;Mh.push(Math.exp(mh[k]+(d<0?bh*r:0)));Ma.push(Math.exp(ma[k]-(d>0?ba*r:0)))}
-  return(P,a,b,C)=>{let ch=1,ca=1;for(const[,e]of C||[])if(e===2){ch*=KR_KK.on;ca*=KR_KK.evK}else{ca*=KR_KK.on;ch*=KR_KK.depK}
-    for(let st=a;st<b;st++){const N=new Float64Array(K*K),fh=f[st]/fm*ch,fa=f[st]/fm*ca;for(let i=0;i<K;i++)for(let j=0;j<K;j++){const q=i*K+j,x=P[q];if(!x)continue;const ph=1-Math.exp(-Lh*fh*Mh[q]),pa=1-Math.exp(-La*fa*Ma[q]),I=Math.min(i+1,K-1),J=Math.min(j+1,K-1);
-    N[q]+=x*(1-ph)*(1-pa);N[I*K+j]+=x*ph*(1-pa);N[i*K+J]+=x*pa*(1-ph);N[I*K+J]+=x*ph*pa}P=N}return P}}
+// Gol motoru (01.01.2027). 1) Gol beklentisi: büronun açılış 1X2 + 2.5 Alt/Üst oranından iki Poisson denklemi [ev, dep], büronun kendi arşivinden; 2.5 yoksa 'duz' (yalnız 1X2).
+// 2) Gol süreci: 5 dakikalık adımlarla; hız yarıya, skora, son eşitleyene ve takımın o maçta beklenenden çok ya da az atmasına bağlı.
+// KR_TH: [sabit, üs, 2. yarı | 1. yarı: ev skor etkisi ×5, dep ×5, geride × güç farkı ev, dep | ln(maç gidişatı) | 2. yarı: aynı 12 | eşitleyenin hızı, rakibinin | ln(2. yarı gidişatı)] beş büronun İY + MS skorlarından eğitildi.
+// KR_EG: yarı içi artış (1. yarı, 2. yarı); İY/MS skorundan ölçülemez, gollerin bilinen dakika dağılımından alındı. Test: veri/radar_test.mjs (test dalı)
+const KR_B0={K:10,NS:18},KR_EG=[.5,.3],KR_TH=[-0.0056,1.0422,0.2348,0.0952,0.0307,0.1464,0.0784,-0.4182,0.0541,0.0395,-0.5026,0.0221,0.1361,-0.0226,-0.0639,-3.285,0.0018,-0.0305,0.0735,0.1022,0.061,-0.0232,0.0831,0.0726,-0.0025,0.1134,0.0302,0.0032,0.1523,-0.0744,-2.42],KR_GOL={b:{au:[[0.2311,0.3314,0.2843,-0.1177,0.0594,-0.0277,-0.0092,-0.0119],[0.2552,0.3548,-0.2684,-0.117,0.0209,-0.0506,0.0046,0.0029]],duz:[[0.0035,0.2728,-0.0895,0.47,-0.1479,0.0296,-0.0936,0.0037],[0.0061,-0.2658,-0.057,0.4722,-0.1564,0.0145,-0.1037,-0.0138]]},p:{au:[[0.2611,0.3278,0.2873,-0.1142,0.0382,-0.0241,-0.0045,-0.0233],[0.2609,0.3089,-0.2826,-0.1165,0.0348,-0.0297,-0.0023,0.0219]],duz:[[0.029,0.2986,-0.0328,0.5791,-0.1148,-0.0556,-0.1236,-0.0434],[0.0485,-0.2937,0.0173,0.5643,-0.1317,-0.0866,-0.1339,0.0395]]},c:{au:[[0.2666,0.3428,0.292,-0.1232,0.0201,-0.0238,0.0076,-0.0329],[0.2227,0.3007,-0.2879,-0.1124,0.0773,-0.0247,-0.0029,0.0358]],duz:[[-0.1188,0.3208,-0.1597,0.5318,0.3131,0.0513,-0.1717,-0.0764],[-0.1102,-0.3179,-0.132,0.5195,0.2973,0.0465,-0.1813,0.0818]]},f:{au:[[0.2427,0.3134,0.273,-0.1024,0.0499,-0.0091,-0.0028,-0.0202],[0.2653,0.325,-0.2685,-0.0852,0.0173,-0.0354,0.0003,0.0217]],duz:[[-0.0279,0.2755,-0.0573,0.5827,-0.138,-0.0135,-0.095,-0.0246],[-0.0243,-0.2767,-0.0408,0.571,-0.1694,-0.011,-0.0959,0.0385]]},w:{au:[[0.256,0.3484,0.297,-0.1283,0.0435,-0.0104,-0.0125,-0.013],[0.2975,0.379,-0.2926,-0.1298,-0.0215,-0.0432,0.0124,0.0198]],duz:[[-0.0234,0.2803,-0.0519,0.5388,-0.1163,0.0071,-0.1315,-0.0098],[-0.022,-0.2782,-0.046,0.5418,-0.1944,-0.0053,-0.1071,0.0116]]}};
+function krBek(o,au,k){const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),d=q1-q2,u=q1+q2,a=Math.abs(d),w=(KR_GOL[k]||KR_GOL.b)[au?'au':'duz'];let f;
+  if(au){const L=lgt(guc2(au[0],au[1])[0]);f=[1,L,d,d*d/4,u,L*L,L*a,L*d]}else f=[1,d,d*d/4,u,u*u/4,a,a*u/2,d*u/2];
+  return w.map(c=>Math.min(1.8,Math.max(-2.5,c.reduce((t,v,i)=>t+v*f[i],0))))} // → [ln ev golü, ln dep golü]
+// dönen işlev: (P: skor dağılımı, a → b adımları, C: kartlar, I: ikinci yarıya başlanan skor, e: beraberliği yakalayan 0 ev / 1 dep / boş bilinmiyor)
+function krMotor(o,au,k){const[x,y]=krBek(o,au,k),T=KR_TH,{K,NS}=KR_B0,S=2*K*K,r=x-y,lH=Math.exp(T[0]+T[1]*x)/NS,lA=Math.exp(T[0]+T[1]*y)/NS,ph=Math.exp(T[15]),p2=Math.exp(T[30]),e2=Math.exp(T[2]),Hb=[],Ab=[];
+  for(const n of[3,16]){const mh=[0,...T.slice(n,n+5)],ma=[0,...T.slice(n+5,n+10)],h=new Float64Array(S),a=new Float64Array(S);for(let i=0;i<K;i++)for(let j=0;j<K;j++)for(let z=0;z<2;z++){const d=i-j,m=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5,q=2*(i*K+j)+z;
+    h[q]=lH*Math.exp(mh[m]+(d<0?T[n+10]*r:0)+(m===1?T[28+z]:0));a[q]=lA*Math.exp(ma[m]-(d>0?T[n+11]*r:0)+(m===1?T[29-z]:0))}Hb.push(h);Ab.push(a)}
+  let f=[];for(let i=0;i<NS;i++){const t=(i+.5)*5;f.push(Math.exp(t<45?KR_EG[0]*(t-22.5)/45:KR_EG[1]*(t-67.5)/45))}const ort=A=>A.reduce((a,b)=>a+b)/9,f1=ort(f.slice(0,9)),f2=ort(f.slice(9));f=f.map((v,i)=>(i<9?v/f1:v/f2*e2)*2/(1+e2));
+  const g=(l,c,E)=>Float64Array.from({length:K},(_,i)=>(1+c*i)/(1+c*l*E)),Gh=[],Ga=[],Ih=[],Ia=[];let bi=0,b2=0;for(let st=0;st<NS;st++){if(st===9)b2=0;const E=bi+f[st]/2,F=b2+f[st]/2;bi+=f[st];b2+=f[st];Gh.push(g(lH,ph,E));Ga.push(g(lA,ph,E));Ih.push(g(lH,st>8?p2:0,F));Ia.push(g(lA,st>8?p2:0,F))}
+  return(P0,a,b,C,Y,e)=>{let ch=1,ca=1;for(const[,z]of C||[])if(z===2){ch*=KR_KK.on;ca*=KR_KK.evK}else{ca*=KR_KK.on;ch*=KR_KK.depK}
+    let P=new Float64Array(S);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=P0[i*K+j],q=2*(i*K+j);if(!v)continue;if(i===j&&e==null)P[q]=P[q+1]=v/2;else P[q+(i===j&&e?1:0)]=v}
+    for(let st=a;st<b;st++){const N=new Float64Array(S),y2=st>8?1:0,H=Hb[y2],W=Ab[y2];for(let i=0;i<K;i++)for(let j=0;j<K;j++)for(let z=0;z<2;z++){const q=2*(i*K+j)+z,v=P[q];if(v<1e-12)continue;
+      const X=H[q]*f[st]*ch*Gh[st][i]*(y2&&Y?Ih[st][Math.max(0,i-Y[0])]:1),V=W[q]*f[st]*ca*Ga[st][j]*(y2&&Y?Ia[st][Math.max(0,j-Y[1])]:1),p=1-Math.exp(-X),w=1-Math.exp(-V),I=Math.min(i+1,K-1),J=Math.min(j+1,K-1);
+      N[q]+=v*(1-p)*(1-w);N[2*(I*K+j)]+=v*p*(1-w);N[2*(i*K+J)+(i===J?1:0)]+=v*w*(1-p);N[2*(I*K+J)+(I===J?z:0)]+=v*p*w}P=N}
+    const O=new Float64Array(K*K);for(let q=0;q<K*K;q++)O[q]=P[2*q]+P[2*q+1];return O}}
 const krSkor=(G,t,once)=>{let h=0,a=0;for(const[m,s]of G)if(s<2&&(once?m<t:m<=t))s?a++:h++;return[h,a]};
+// O yarıda beraberliği son yakalayan: 0 ev, 1 dep; yoksa null
+function krEsit(G,t,once){let h=0,a=0,e=null;for(const[m,x]of G)if(x<2&&(once?m<t:m<=t)){x?a++:h++;e=h===a&&(t<=45||m>45)?x:null}return e}
+// O andaki durumdan olası (İY skoru, olasılık, maç sonu dağılımı) parçaları
+function krYol(G,t,once){const K=KR_B0.K,[h,a]=krSkor(G,t,once),st=t/5,C=krKart(G,t,once),P=new Float64Array(K*K);P[h*K+a]=1;if(t>45||(t===45&&!once)){const y=krSkor(G,45);return[[y,1,krRun(P,st,KR_B0.NS,C,y,t>45?krEsit(G,t,once):null)]]}
+  const H=krRun(P,st,9,C,null,krEsit(G,t,once)),L=[];let top=0;for(let q=0;q<K*K;q++)if(H[q]>1e-4)top+=H[q];for(let q=0;q<K*K;q++)if(H[q]>1e-4){const B=new Float64Array(K*K),y=[Math.floor(q/K),q%K];B[q]=1;L.push([y,H[q]/top,krRun(B,9,KR_B0.NS,C,y)])}return L}
 // G: [[dakika, 0 ev | 1 dep]]; t anındaki durumdan maç sonuna → [2/1, 1/2, 6+]. once: o dakikanın golünden hemen önce
-function krOlas(G,t,once){const K=KR_B0.K,[h,a]=krSkor(G,t,once),st=t/5,C=krKart(G,t,once);let P=new Float64Array(K*K),x=0,y=0,z=0;P[h*K+a]=1;
-  const son=(F,c)=>{for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];if(c<0&&i>j)x+=v;if(c>0&&j>i)y+=v;if(i+j>=6)z+=v}};
-  if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,KR_B0.NS,C),Math.sign(p-q))}
-  else{P=krRun(P,st,9,C);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,KR_B0.NS,C),c)}}return[x,y,z]}
+function krOlas(G,t,once){const K=KR_B0.K;let x=0,y=0,z=0;for(const[[p,q],w,F]of krYol(G,t,once))for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=w*F[i*K+j];if(p<q&&i>j)x+=v;if(p>q&&j>i)y+=v;if(i+j>=6)z+=v}return[x,y,z]}
 // O andan sonra olabilecek skorlar: ms / iy olasılıkları ve İY → MS yolları
-function krSkorlar(G,t){const K=KR_B0.K,[h,a]=krSkor(G,t),st=t/5,C=krKart(G,t),ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
-  const bas=t>=45?[[krSkor(G,45),1,P]]:[];if(t<45){const H=krRun(P,st,9,C);for(let q=0;q<K*K;q++)if(H[q]>1e-5){const B=new Float64Array(K*K);B[q]=1;bas.push([[Math.floor(q/K),q%K],H[q],B])}}
-  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),KR_B0.NS,C);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
+function krSkorlar(G,t){const K=KR_B0.K,ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);
+  for(const[[x,y],p,F]of krYol(G,t)){if(t<45)iy.set(x+'-'+y,p);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
   const sira=M=>[...M].sort((a,b)=>b[1]-a[1]),en=f=>yol.filter(f).sort((a,b)=>b[4]-a[4]).slice(0,3);
   return{ms:sira(ms),iy:sira(iy),s:[en(y=>y[0]<y[1]&&y[2]>y[3]),en(y=>y[0]>y[1]&&y[2]<y[3]),en(y=>y[2]+y[3]>=6)]}}
-function krMaclar(){const G=GUNLER.b||{},L=[];for(const g of[G.bugun,G.yarin])for(const m of(g&&g.maclar)||[]){let o=null,b='';for(const[k,ad]of KR_B){const q=k==='acilis'?m.acilis:m[k]&&m[k].acilis;if(q&&q.every(x=>x>1)){o=q;b=ad;break}}
-    if(o)L.push({k:g.tarih+'|'+m.ev+'|'+m.dep,ev:m.ev,dep:m.dep,lig:(m.ulke?m.ulke+' · ':'')+m.lig,s:m.saat,o,b,y:g===G.yarin,bitti:m.durum==='bitti',ms:m.ms,t:koMs({tarih:g.tarih,saat:m.saat})})}return L}
+function krMaclar(){const G=GUNLER.b||{},L=[];for(const g of[G.bugun,G.yarin])for(const m of(g&&g.maclar)||[]){let o=null,b='',bk='b',au=null;for(const[k,ad,kk]of KR_B){const z=k==='acilis'?m:m[k]||{},q=z.acilis,w=rdOran(z.acilisAltUst,2);if(q&&q.every(x=>x>1)&&(!o||w)){o=q;b=ad;bk=kk;au=w;if(w)break}}
+    if(o)L.push({k:g.tarih+'|'+m.ev+'|'+m.dep,ev:m.ev,dep:m.dep,lig:(m.ulke?m.ulke+' · ':'')+m.lig,s:m.saat,o,b,bk,au,y:g===G.yarin,bitti:m.durum==='bitti',ms:m.ms,t:koMs({tarih:g.tarih,saat:m.saat})})}return L}
 const KR_SEN=[['Favori geriye düşerse',d=>[[[20,1-d]],30]],['Favori öne geçerse',d=>[[[15,d]],30]],['İlk 20 dakikada iki gol',d=>[[[10,d],[20,1-d]],25]],['Golsüz ilk yarı',()=>[[],45]],['🟥 Favoriye erken kırmızı',d=>[[[25,2+d]],30]],['🟥 Favori geride, rakip 10 kişi',d=>[[[20,1-d],[35,3-d]],40]]];
 function krSenaryo(i){KR.sen=i;const o=KR.o.map(krSayi),d=o[0]<=o[2]?0:1,[g,m]=KR_SEN[i][1](d);KR.g=g;KR.m=m}
 const krSayi=x=>+String(x).replace(',','.'),krYz=x=>x<5e-4?'%0':'%'+(x*100).toFixed(x<.0995?1:0).replace('.',',');
-function krSec(k){const m=krMaclar().find(x=>x.k===k);KR.k=m?k:'';KR.elle=m?0:1;if(m)KR.o=m.o.map(x=>(+x).toFixed(2));krSenaryo(KR.sen<0?0:KR.sen)}
+function krSec(k){const m=krMaclar().find(x=>x.k===k);KR.k=m?k:'';KR.elle=m?0:1;if(m){KR.o=m.o.map(x=>(+x).toFixed(2));KR.u=m.au?m.au.map(x=>x.toFixed(2)):['',''];KR.b=m.bk}krSenaryo(KR.sen<0?0:KR.sen)}
 const krListe=L=>'<option value="">✍️ Oranı elle yaz</option>'+macGrup(L.map(m=>({t:m.t,bitti:m.bitti,y:m.y,h:`<option value="${esc(m.k)}"${m.k===KR.k?' selected':''}>${esc(m.s)} ${esc(m.ev)} - ${esc(m.dep)}${m.bitti&&m.ms?' ('+esc(m.ms)+')':''} · ${esc(m.lig)}</option>`})));
 function kirilmaCiz(){const L=krMaclar(),n=Date.now();
   if(!KR.elle&&!L.some(m=>m.k===KR.k)){const ilk=L.filter(m=>m.t>n).sort((a,b)=>a.t-b.t)[0]||L[0];if(ilk)krSec(ilk.k);else{KR.elle=1;if(!KR.o[0]){KR.o=['2.10','3.40','3.40'];krSenaryo(0)}}}
   $('#out').innerHTML=srSec()+`<div class="kr"><div class="card">${araKutu('krAra','krMac')}<select id="krMac" aria-label="Maç seç">${krListe(L)}</select>
-<div class="kr-o">${['1','X','2'].map((a,i)=>`<input id="krO${i}" type="text" inputmode="decimal" aria-label="${a} oranı" value="${esc(KR.o[i])}">`).join('')}</div><div class="mut" id="krNot" style="margin-top:8px"></div>
+<div class="kr-o">${['1','X','2'].map((a,i)=>`<input id="krO${i}" type="text" inputmode="decimal" aria-label="${a} oranı" value="${esc(KR.o[i])}">`).join('')}</div><div class="kr-o kr-u">${['2.5 Üst','2.5 Alt'].map((a,i)=>`<input id="krU${i}" type="text" inputmode="decimal" placeholder="${a}" aria-label="${a} oranı" value="${esc(KR.u[i])}">`).join('')}</div><div class="mut" style="margin-top:8px">Üstte 1 · X · 2, altta 2.5 Üst · 2.5 Alt oranı</div><div class="mut" id="krNot" style="margin-top:2px"></div>
 <div class="kr-sk"><span id="krEv"></span><span><b id="krSk"></b><small id="krDk"></small></span><span id="krDep"></span></div></div>
 <div class="kr-3" id="krUc" aria-live="polite"></div>
 <div class="card"><div class="rd-ttl" style="margin-bottom:4px">Senaryoyu sen yaz</div><svg id="krC" role="img" aria-label="Dakikaya göre 2/1, 1/2 ve 6+ ihtimali"></svg>
@@ -2098,11 +2101,11 @@ function kirilmaCiz(){const L=krMaclar(),n=Date.now();
 <div class="card kr-an" id="krAn"></div>
 <div class="card" id="krSc"></div>
 <div class="card"><div class="rd-ttl">Hazır senaryolar</div><div class="kr-d" id="krS"></div></div>
-<div class="card mut">Bu bir senaryo hesabıdır, maçın canlı skoru değildir. Açılış oranı, dakika, skor ve kırmızı kart kullanılır; baskı, sakatlık ve oyuncu değişikliği hesaba katılmaz. Kırmızı kartın etkisi yayımlanmış maç araştırmalarından alınan ortalama değerdir; takımdan takıma değişir. Devre arası hesabı 37.492 eski maçta sınandı: geri dönüş için %17,1 dediklerimizin %18,6'sı çıktı. Diğer dakikalar henüz ayrıca sınanmadı.</div></div>`;
+<div class="card mut">Bu bir senaryo hesabıdır, maçın canlı skoru değildir. Açılış oranları (1X2 ve 2.5 Alt/Üst), dakika, skor ve kırmızı kart kullanılır; baskı, sakatlık ve oyuncu değişikliği hesaba katılmaz. Kırmızı kartın etkisi yayımlanmış maç araştırmalarından alınan ortalama değerdir; takımdan takıma değişir. Devre arası hesabı, formülün eğitimde görmediği 35.877 kayıtta sınandı: geri dönüş için %19 dediklerimizin %20'si çıktı. Diğer dakikalar çok daha az maçla sınandı.</div></div>`;
   krYaz()}
-function krYaz(){if(!$('#krC'))return;const o=KR.o.map(krSayi),t=o.reduce((s,x)=>s+1/x,0),ok=o.every(x=>x>1&&x<200)&&t>1&&t<1.5,M=krMaclar().find(m=>m.k===KR.k);
-  $('#krNot').textContent=!ok?'Üç oranı da 1.01 üstünde ve aynı maçtan yaz. Sonuçlar son geçerli orandan.':M&&!KR.elle?`${M.b} açılış · ${M.lig} · ${M.s}`:'Oranlar elle yazıldı';
-  if(ok&&o.join()!==krKey){krKey=o.join();krRun=krMotor(o)}if(!krRun)return;
+function krYaz(){if(!$('#krC'))return;const o=KR.o.map(krSayi),t=o.reduce((s,x)=>s+1/x,0),ok=o.every(x=>x>1&&x<200)&&t>1&&t<1.5,M=krMaclar().find(m=>m.k===KR.k),uo=KR.u.map(krSayi),ut=1/uo[0]+1/uo[1],au=uo.every(x=>x>1.01&&x<50)&&ut>1&&ut<1.4?uo:null;
+  $('#krNot').textContent=!ok?'Üç oranı da 1.01 üstünde ve aynı maçtan yaz. Sonuçlar son geçerli orandan.':M&&!KR.elle?`${M.b} açılış · ${M.lig} · ${M.s}`:'Oranlar elle yazıldı'+(au?'':'. 2.5 Üst ve Alt oranını da yazarsan hesap daha isabetli olur');
+  const ky=[o,au||'-',KR.b].join('|');if(ok&&ky!==krKey){krKey=ky;krRun=krMotor(o,au,KR.b)}if(!krRun)return;
   const[h,a]=krSkor(KR.g,KR.m),q=krOlas(KR.g,KR.m),b=krOlas(KR.g,0,true),iy=krSkor(KR.g,45);
   const kk=krKart(KR.g,KR.m),kr=e=>' '+'🟥'.repeat(kk.filter(g=>g[1]===e).length);$('#krEv').textContent=(M&&!KR.elle?M.ev:'Ev sahibi')+kr(2);$('#krDep').textContent=(M&&!KR.elle?M.dep:'Deplasman')+kr(3);$('#krSk').textContent=h+' - '+a;$('#krDk').textContent=KR.m+'. dakika'+(KR.m>=45?' · İY '+iy.join('-'):'');$('#krM').value=KR.m;
   const kat=q.map((v,i)=>v/b[i]),en=q.reduce((e,v,i)=>v>=.01&&kat[i]>1.15&&(e<0||kat[i]>kat[e])?i:e,-1);
@@ -2126,8 +2129,8 @@ $('#out').addEventListener('click',e=>{if(MODE!==8)return;const b=e.target.close
   if(b&&b.dataset.gol!==undefined){const y=+b.dataset.gol;if(y>1?KR.g.filter(g=>g[1]===y).length<2:KR.g.filter(g=>g[1]<2).length<8){KR.m=Math.max(5,KR.m);KR.g=[...KR.g,[KR.m,y]].sort((x,y)=>x[0]-y[0]);KR.sen=-1}}
   else if(b&&b.dataset.sil!==undefined){KR.g=[];KR.m=0;KR.sen=-1}else if(b&&b.dataset.gs)KR.g=KR.g.filter((_,i)=>i!=b.dataset.gs),KR.sen=-1;else if(b&&b.dataset.sen)krSenaryo(+b.dataset.sen);
   else if(e.target.closest('#krC')){const r=$('#krC').getBoundingClientRect();KR.m=Math.max(0,Math.min(18,Math.round((e.clientX-r.left-36)/(r.width-44)*18)))*5}else return;krYaz()});
-$('#out').addEventListener('input',e=>{if(MODE!==8||SUR_G!=='k')return;const i=e.target.id;if(i==='krM')KR.m=+e.target.value;else if(/^krO\d$/.test(i)){KR.o[i.slice(3)]=e.target.value;KR.elle=1;KR.k='';$('#krMac').value=''}else return;krYaz()});
-$('#out').addEventListener('change',e=>{if(e.target.id!=='krMac')return;krSec(e.target.value);[0,1,2].forEach(i=>$('#krO'+i).value=KR.o[i]);krYaz();if(!e.target.value)$('#krO0').focus()});
+$('#out').addEventListener('input',e=>{if(MODE!==8||SUR_G!=='k')return;const i=e.target.id;if(i==='krM')KR.m=+e.target.value;else if(/^krO\d$/.test(i)){KR.o[i.slice(3)]=e.target.value;if(!KR.elle){KR.u=['',''];[0,1].forEach(n=>$('#krU'+n).value='')}KR.elle=1;KR.b='b';KR.k='';$('#krMac').value=''}else if(/^krU\d$/.test(i)){KR.u[i.slice(3)]=e.target.value;KR.elle=1;KR.k='';$('#krMac').value=''}else return;krYaz()});
+$('#out').addEventListener('change',e=>{if(e.target.id!=='krMac')return;krSec(e.target.value);[0,1,2].forEach(i=>$('#krO'+i).value=KR.o[i]);[0,1].forEach(i=>$('#krU'+i).value=KR.u[i]);krYaz();if(!e.target.value)$('#krO0').focus()});
 addEventListener('resize',()=>{if(MODE===8&&SUR_G==='k')krYaz()});
 </script>
 <style data-g>
