@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
-import { motorKur } from './secki_motor.mjs';
+import { motorKur } from './site_motor.mjs';
 
 // isler: [{id, kay:'b'|'i'|'f', faz:'ac'|'kp', o:[1,X,2], au:[üst,alt], gun:'YYYY-AA-GG'}] → {id: {r:[[takım,İY,MS,İY/MS,6+mı]], iy:[[skor,adet]], ms:[[skor,adet]]}}
 export async function tablolar(kok, isler) {

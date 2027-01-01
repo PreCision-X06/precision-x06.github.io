@@ -1191,107 +1191,8 @@ document.querySelectorAll('.og').forEach(b=>b.addEventListener('click',()=>{
   OA_GORUS=b.dataset.g;document.querySelectorAll('.og').forEach(x=>x.classList.toggle('on',x===b));q25Goster();if(rotaAyar())return;if(SECKEY||OA_EL)run();else $('#out').innerHTML=''}));
 
 
-/* ---------- ⏱️ Chrono-X: Shin marj silme + skora/dakikaya bağlı gol süreci (Dixon-Robinson) + kalibrasyon denklemi ----------
-   Bet365 arşivinden (açılış) eğitildi. Test (6.041 maç, 5 büro): 2/1 ilk %5 isabeti ort. %6.0, 6+ ort. %19, MS skor %12. 1/2 zayıf sinyal. */
-const CHRONO={"th":[1.085404,0.899691,-0.080059,-0.033086,0.173776,0.175671,0.023396,0.221737,0.068223,0.037198,0.11032,0.086757,0.100536,0.048476,0.199426,0.151596,0.042466],"lr":{"12":{"w":[0.39456,0.078785,0.070964,0.211238,0.193864,-0.175385,0.06872,0.033571,0.112204,-0.018025,0.124407,-0.103639,-0.237808],"b":-0.071505},"21":{"w":[0.096324,0.371994,0.111078,0.188313,0.21089,0.060156,-0.152792,0.026671,0.091708,-0.007941,-0.218569,-0.097141,0.105445],"b":-0.068361},"6":{"w":[0.046028,0.038065,0.595717,0.057362,0.162286,0.229031,0.278803,0.419718,0.097818,0.030767,-0.198982,-0.071964,-0.219074],"b":0.269889}},"base":{"12":0.02106,"21":0.02515,"6":0.06223},"lrK6":{"w":[0.019911,0.073915,0.678953,0.008715,0.001589,0.393295,0.330874,0.393508,0.093164,0.1225,-0.2969,-0.131203,-0.415975],"b":0.240868},"baseK6":0.07313};
-const CX={K:10,NS:18};
-function cxShin(o){const q=o.map(x=>1/x),B=q[0]+q[1]+q[2];let lo=0,hi=0.5,p;
-  const pf=z=>q.map(v=>(Math.sqrt(z*z+4*(1-z)*v*v/B)-z)/(2*(1-z)));
-  for(let i=0;i<50;i++){const z=(lo+hi)/2,s=pf(z).reduce((a,b)=>a+b);if(s<1)hi=z;else lo=z}
-  p=pf((lo+hi)/2);const t=p[0]+p[1]+p[2];return p.map(v=>v/t)}
-let CX_TAB=null;
-function cxTablo(){if(CX_TAB)return CX_TAB;const G=[];for(let v=0.05;v<4.995;v+=0.01)G.push(+v.toFixed(2));const n=G.length,pm=[],cs=[];
-  for(const l of G){const r=[];let f=Math.exp(-l);for(let k=0;k<15;k++){r.push(f);f*=l/(k+1)}pm.push(r);const c=[0];for(let k=0;k<14;k++)c.push(c[k]+r[k]);cs.push(c)}
-  const P1=new Float64Array(n*n),P2=new Float64Array(n*n);
-  for(let h=0;h<n;h++)for(let a=0;a<n;a++){let p1=0,px=0;for(let k=0;k<15;k++){p1+=pm[h][k]*cs[a][k];px+=pm[h][k]*pm[a][k]}P1[h*n+a]=p1;P2[h*n+a]=1-p1-px}
-  return CX_TAB={G,n,P1,P2}}
-function cxLambda(p){const{G,n,P1,P2}=cxTablo();let b=0,bd=1e9;for(let i=0;i<n*n;i++){const d=(P1[i]-p[0])**2+(P2[i]-p[2])**2;if(d<bd){bd=d;b=i}}return[G[Math.floor(b/n)],G[b%n]]}
-function cxZincir(lh,la){const th=CHRONO.th,K=CX.K,NS=CX.NS,[s,kp,g1,g2,j2]=th,mh=[0,...th.slice(5,10)],ma=[0,...th.slice(10,15)],bh=th[15],ba=th[16],r=Math.log(lh/la);
-  const f=[];for(let i=0;i<NS;i++){const t=(i+0.5)*5;f.push(t<45?Math.exp(g1*(t-22.5)/45):Math.exp(j2+g2*(t-67.5)/45))}const fm=f.reduce((a,b)=>a+b)/NS;
-  const Lh=s*lh**kp/NS,La=s*la**kp/NS,Mh=new Float64Array(K*K),Ma=new Float64Array(K*K);
-  for(let i=0;i<K;i++)for(let j=0;j<K;j++){const d=i-j,k=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5;
-    Mh[i*K+j]=Math.exp(mh[k]+(d<0?bh*r:0));Ma[i*K+j]=Math.exp(ma[k]-(d>0?ba*r:0))}
-  const kos=(P,a,b)=>{for(let st=a;st<b;st++){const N=new Float64Array(K*K),ff=f[st]/fm;
-    for(let i=0;i<K;i++)for(let j=0;j<K;j++){const x=P[i*K+j];if(!x)continue;const ph=1-Math.exp(-Lh*ff*Mh[i*K+j]),pa=1-Math.exp(-La*ff*Ma[i*K+j]),i2=Math.min(i+1,K-1),j2_=Math.min(j+1,K-1);
-      N[i*K+j]+=x*(1-ph)*(1-pa);N[i2*K+j]+=x*ph*(1-pa);N[i*K+j2_]+=x*pa*(1-ph);N[i2*K+j2_]+=x*ph*pa}P=N}return P};
-  const H=new Float64Array(K*K);H[0]=1;const PH=kos(H,0,NS/2),HF=new Array(9).fill(0),PF=new Float64Array(K*K);
-  for(let c=0;c<3;c++){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const cc=i>j?0:i===j?1:2;if(cc===c)B[i*K+j]=PH[i*K+j]}
-    const F=kos(B,NS/2,NS);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];PF[i*K+j]+=v;HF[c*3+(i>j?0:i===j?1:2)]+=v}}
-  return{PH,PF,HF}}
-function chronoHesapla(o,kapanis){const p=cxShin(o),[lh,la]=cxLambda(p),{PH,PF,HF}=cxZincir(lh,la),K=CX.K;
-  const top=(P,ko)=>{let s=0;for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(ko(i,j))s+=P[i*K+j];return s};
-  const m={ms1:HF[0]+HF[3]+HF[6],msx:HF[1]+HF[4]+HF[7],ms2:HF[2]+HF[5]+HF[8],kg:top(PF,(i,j)=>i>0&&j>0),iy05:top(PH,(i,j)=>i+j>=1),iy15:top(PH,(i,j)=>i+j>=2),
-    ms25:top(PF,(i,j)=>i+j>=3),ms35:top(PF,(i,j)=>i+j>=4),alti:top(PF,(i,j)=>i+j>=6),t21:HF[6],t12:HF[2],t1x:HF[1],t2x:HF[7]};
-  const lg=x=>{x=Math.min(Math.max(x,1e-6),1-1e-6);return Math.log(x/(1-x))},mar=1/o[0]+1/o[1]+1/o[2]-1;
-  const X=[lg(m.t12),lg(m.t21),lg(m.alti),lg(m.t1x),lg(m.t2x),Math.log(lh),Math.log(la),Math.log(lh/la)**2,lg(p[1]),mar,Math.log(o[0]),Math.log(o[1]),Math.log(o[2])];
-  const lr=k=>{const c=CHRONO.lr[k];let z=c.b;for(let i=0;i<X.length;i++)z+=c.w[i]*X[i];return 1/(1+Math.exp(-z))};
-  const kal={t21:lr('21'),alti:kapanis?(()=>{const c=CHRONO.lrK6;let z=c.b;for(let i=0;i<X.length;i++)z+=c.w[i]*X[i];return 1/(1+Math.exp(-z))})():lr('6')};
-  const skor=(P)=>{const L=[];for(let i=0;i<K;i++)for(let j=0;j<K;j++)L.push([`${i}-${j}`,P[i*K+j]]);return L.sort((a,b)=>b[1]-a[1])};
-  return{p,lh,la,m,kal,HF,ms:skor(PF),iy:skor(PH)}}
-
-// Chrono-X ikizleri: arşivdeki her maç Chrono-X uzayına (ev gol beklentisi, dep gol beklentisi, beraberlik olasılığı) çevrilir;
-// en yakın 20 maç (aynı maç tek kez) listelenir. Arşiv başına bir kez hesaplanır.
-let CX_KOVA=null;
-function cxKova(){if(CX_KOVA)return CX_KOVA;const{G,n,P1,P2}=cxTablo(),B=200,best=new Float64Array(B*B).fill(1e9),lh=new Float32Array(B*B),la=new Float32Array(B*B),dolu=new Uint8Array(B*B);
-  for(let i=0;i<n*n;i++){const x=P1[i],y=P2[i];if(!(x>=0&&y>=0&&x<1&&y<1))continue;const a=Math.floor(x*B),b=Math.floor(y*B),k=a*B+b,d=(x*B-a-0.5)**2+(y*B-b-0.5)**2;
-    if(d<best[k]){best[k]=d;lh[k]=G[Math.floor(i/n)];la[k]=G[i%n];dolu[k]=1}}
-  for(let tur=0;tur<60;tur++){let bos=0;const d2=dolu.slice();for(let a=0;a<B;a++)for(let b=0;b<B;b++){const k=a*B+b;if(dolu[k])continue;bos++;
-      for(const[u,v]of[[1,0],[-1,0],[0,1],[0,-1]]){const a2=a+u,b2=b+v;if(a2<0||b2<0||a2>=B||b2>=B)continue;const k2=a2*B+b2;if(dolu[k2]){lh[k]=lh[k2];la[k]=la[k2];d2[k]=1;break}}}
-    dolu.set(d2);if(!bos)break}
-  return CX_KOVA={B,lh,la}}
-const cxShinHizli=(a,b,c)=>{const q1=1/a,qx=1/b,q2=1/c,Bs=q1+qx+q2;let lo=0,hi=0.5,p1,px,p2;
-  for(let i=0;i<30;i++){const z=(lo+hi)/2,f=v=>(Math.sqrt(z*z+4*(1-z)*v*v/Bs)-z)/(2*(1-z));p1=f(q1);px=f(qx);p2=f(q2);if(p1+px+p2<1)hi=z;else lo=z}
-  const t=p1+px+p2;return[p1/t,px/t,p2/t]};
-function cxNokta(p){const{B,lh,la}=cxKova(),k=Math.min(B-1,Math.floor(p[0]*B))*B+Math.min(B-1,Math.floor(p[2]*B)),lg=x=>Math.log(x/(1-x));return[Math.log(lh[k]),Math.log(la[k]),lg(Math.min(Math.max(p[1],1e-4),1-1e-4))]}
-function cxArsiv(X){const HX=haricMaske(X);if(X._cx&&X._cx.n===X.n)return X._cx;const n=X.n,A=new Float32Array(n),Bv=new Float32Array(n),C=new Float32Array(n),ok=new Uint8Array(n);
-  for(let i=0;i<n;i++){const a=X.O[0][i],b=X.O[1][i],c=X.O[2][i];if(!(a>1.01&&b>1.01&&c>1.01)||HX[i])continue;const v=cxNokta(cxShinHizli(a,b,c));A[i]=v[0];Bv[i]=v[1];C[i]=v[2];ok[i]=1}
-  return X._cx={n,A,B:Bv,C,ok,ligli:X._haric.ligli}}
-function cxIkiz(X,o){ // V2 + Chrono-X tek çatıda: V2'nin dinamik oran bandı (gerekirse x1.5 genişler) → bant içinde Chrono-X uzayında
-  // (ev/dep gol beklentisi + beraberlik olasılığı) mesafe ÷ V2 zaman ağırlığı → en yakın 15/20 maç (V2 kuralı), eşitlikte yeni maç önce
-  const n=X.n,Z=cxArsiv(X),[o1,ox,o2]=o,[fh0,fd0,fa0]=v2Filtre(o1,ox,o2);
-  if(!X.O2||X.O2[0].length!==n)X.O2=X.O.map(A=>Float64Array.from(A,v=>Math.round(v*100)/100));const O=X.O2;
-  let c=1,g=0,idx=[];
-  while(g<=V2.MAKS_GENISLETME){const fh=fh0*c,fd=fd0*c,fa=fa0*c;idx=[];
-    for(let i=0;i<n;i++){if(!Z.ok[i])continue;const a=O[0][i],b=O[1][i],d=O[2][i];if(a>=o1-fh&&a<=o1+fh&&b>=ox-fd&&b<=ox+fd&&d>=o2-fa&&d<=o2+fa)idx.push(i)}
-    if(idx.length>=V2.MIN_ORNEKLEM||g===V2.MAKS_GENISLETME)break;c*=1.5;g++}
-  if(!idx.length)return{L:[],havuz:0,carpan:c};
-  const q=cxNokta(cxShinHizli(o1,ox,o2)),M=idx.map(i=>[((Z.A[i]-q[0])**2+(Z.B[i]-q[1])**2+(Z.C[i]-q[2])**2)/(X.W[i]||1),i]);
-  M.sort((a,b)=>a[0]-b[0]||(X.dt?X.dt[b[1]]-X.dt[a[1]]:0)||b[1]-a[1]);
-  const h=M.length;let k=h<V2.HEDEF_K?h:V2.HEDEF_K;if(h>=V2.HEDEF_K*3)k=Math.min(h,20);
-  return{L:tekil(X,M.map(x=>x[1]),k),havuz:h,carpan:c}}
-function cxIkizKart(X,o){const IK=cxIkiz(X,o),L=IK.L,S=X.S,iyL=[],msL=[];let rows='';
-  for(const i of L){const a=S[4*i],b=S[4*i+1],c=S[4*i+2],d=S[4*i+3],it=a>b?'1':b>a?'2':'X',mt=c>d?'1':d>c?'2':'X',hf=it+'/'+mt,ates=hf==='2/1'||hf==='1/2'||c+d>=6,yil=hf==='1/X'||hf==='2/X';
-    iyL.push(a+'-'+b);msL.push(c+'-'+d);rows+=`<tr class="${ates?'hot':''}"><td>${esc(X.team?X.team[i]:'').slice(0,18)}</td><td>${a}-${b}</td><td>${c}-${d}</td><td>${hf}${ates?' 🔥':yil?' ***':''}</td></tr>`}
-  const nl=L.length,say=Lx=>{const c={};Lx.forEach(x=>c[x]=(c[x]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5)};
-  const skorK=Lx=>say(Lx).map(([s,a])=>`<div><span>${s}</span><b>${a} maç <small>(%${Math.round(a/nl*100)})</small></b></div>`).join('');
-  return{iyTop:say(iyL).slice(0,3).map(x=>x[0]),msTop:say(msL).slice(0,3).map(x=>x[0]),html:nl?`<div class="card"><div class="mut">İKİZ MAÇLAR · V2 + Chrono-X (en yakın ${nl})</div><table><tr><th>Ev sahibi</th><th>İY</th><th>MS</th><th>İY/MS</th></tr>${rows}</table></div>
-<div class="card"><div class="g">${col('İY skor olasılığı',skorK(iyL))}${col('MS skor olasılığı',skorK(msL))}</div>
-<div class="mut tg-gizle" style="margin-top:6px">V2 + Chrono-X: V2 oran bandındaki ${IK.havuz.toLocaleString('tr-TR')} maç${IK.carpan>1?` (bant x${IK.carpan.toFixed(1)} genişletildi)`:''} içinden, gol beklentisi + beraberlik olasılığı bu maça en yakın ${nl} maç (yakın tarih öncelikli). Skor olasılığı bu listeden.</div></div>`:''}}
-function chronoPanel(X,o,etiket,kapanis){
-  const r=chronoHesapla(o,kapanis),{m,kal}=r,B={...CHRONO.base,...(kapanis?{'6':CHRONO.baseK6}:{})};
-  const oran={...m,t21:kal.t21,alti:kal.alti};
-  // 20 ikiz maç + listeden İY/MS skor olasılığı: V3 havuzundan (aynı maç tek kez)
-  let ikiz='',v4s=null;try{const k=cxIkizKart(X,o);ikiz=k.html;if(k.html)v4s=k}catch(e){console.warn(e)}
-  globalThis.SON={oran,genel:{t21:B['21'],t12:B['12'],alti:B['6']},ne:0,probs:r.p,katlar:{},iyTop:v4s?v4s.iyTop:r.iy.slice(0,3).map(x=>x[0]),msTop:v4s?v4s.msTop:r.ms.slice(0,3).map(x=>x[0]),canli:null};
-  const sat=(ad,k)=>`<div><span>${ad}</span><b>%${(oran[k]*100).toFixed(0)}</b></div>`;
-  let radar='';
-  for(const[k,ad,g,not]of[['alti','6+ GOL',B['6'],''],['t21','İY/MS 2/1',B['21'],''],['t12','İY/MS 1/2',B['12'],'']]){
-    const t=oran[k],kat=t/g;globalThis.SON.katlar[k]=kat;
-    const is=kat>=2?' 🔥 GÜÇLÜ':kat>=1.5?' ⬆ YÜKSEK':'';
-    radar+=`<tr><td>${ad}${not}</td><td>%${(t*100).toFixed(1)}</td><td>%${(g*100).toFixed(1)}</td><td>${kat.toFixed(1)}x${is}</td></tr>`}
-  const skT=`<table><tr><th>İY skor (model)</th><th></th><th>MS skor (model)</th><th></th></tr>${[0,1,2,3,4].map(j=>`<tr><td>${r.iy[j][0]}</td><td>%${(r.iy[j][1]*100).toFixed(0)}</td><td>${r.ms[j][0]}</td><td>%${(r.ms[j][1]*100).toFixed(0)}</td></tr>`).join('')}</table>`;
-  return`<div class="card"><div class="mut">⏱️ Chrono-X · ${esc(etiket)}</div>
-<div class="mut">Shin olasılık → 1: %${(r.p[0]*100).toFixed(0)} X: %${(r.p[1]*100).toFixed(0)} 2: %${(r.p[2]*100).toFixed(0)} · Beklenen gol ${r.lh.toFixed(2)}-${r.la.toFixed(2)}</div>
-<div class="g" style="margin-top:8px">${sat('MS1','ms1')}${sat('MSX','msx')}${sat('MS2','ms2')}${sat('KG VAR','kg')}${sat('İY 0.5+','iy05')}${sat('İY 1.5+','iy15')}${sat('MS 2.5+','ms25')}${sat('MS 3.5+','ms35')}</div>
-<div class="mut tg-gizle" style="margin-top:6px">Maç 5'er dakikalık dilimlerle simüle edilir; gol hızı skora, dakikaya ve takım gücüne göre değişir.</div></div>
-<div class="card"><div class="mut">🎯 SÜRPRİZ RADARI · Chrono-X</div><table><tr><th>Olay</th><th>Tahmin</th><th>Genel</th><th>Kat</th></tr>${radar}</table>
-<div class="mut tg-gizle" style="margin-top:6px">2/1 ve 6+ kalibrasyon denkleminden. Geriye dönük testte ilk %5'te ${kapanis?'(kapanış oranlarıyla) 2/1 ≈ %5.5, 6+ ≈ %24':'2/1 ≈ %6, 6+ ≈ %19'} isabet.</div></div>
-${iymsKart(r.HF,v2GenelHF(X),0,'Chrono-X').replace('<div class="card"','<div class="card tg-gizle"')}
-${ikiz}
-<div class="card tg-gizle"><div class="mut">⏱️ CHRONO-X SKOR OLASILIĞI (simülasyondan)</div>${skT}</div>`}
-
 /* ---------- 🎯 Reversal v2 · Bant filtresi (v68 REVERSAL PRO v2, Python'dan birebir) ---------- */
-let AC_GORUS='b',KP_GORUS='p',V3SEKME=false,V3_SON='p'; // 20.12.2026: Chrono-X analiz ekranlarından kaldırıldı (Seçki'de duruyor). Açılış = Klasik Analiz; V3 / V3 Plus ayrı 'V3 Plus' sekmesinde (MODE 0 + V3SEKME)
+let AC_GORUS='b',KP_GORUS='p',V3SEKME=false,V3_SON='p'; // Açılış = Klasik Analiz; V3 / V3 Plus ayrı 'V3 Plus' sekmesinde (MODE 0 + V3SEKME)
 const V2={MIN_ORNEKLEM:8,HEDEF_K:15,MAKS_GENISLETME:3};
 function v2Filtre(o1,ox,o2){ // dinamik_filtre_hesapla
   const fav=Math.min(o1,o2),evFav=o1<o2;
@@ -1472,7 +1373,7 @@ function guc2(o1,o2){const l=[Math.log(1/o1),Math.log(1/o2)];let lo=1,hi=8;for(l
 const lgt=p=>{p=Math.min(Math.max(p,1e-4),1-1e-4);return Math.log(p/(1-p))};
 /* ---------- 🛰️ Radar (01.01.2027): bütün bürolar tek havuzda, yalnız iddaa bültenindeki maçlar ----------
    Formül: büronun açılış 1X2 + 2.5 Alt/Üst oranlarının marjsız olasılıklarından lojistik denklem; katsayılar her büronun kendi arşivinden.
-   Test (veri/radar_test.mjs, claude/radar-test-wevxxx dalı): eğitim 1 Tem 2025 öncesi, sınav sonrası. V3, V3 Plus, İdeal ve Chrono-X ile aynı maçlarda yarıştı:
+   Test (veri/radar_test.mjs, claude/radar-test-wevxxx dalı): eğitim 1 Tem 2025 öncesi, sınav sonrası. V3, V3 Plus, İdeal ve eski skor simülasyonuyla aynı maçlarda yarıştı:
    ayırma gücü en iyi grupta, yüzdeleri gerçekleşene en yakınlardan. KG oranını eklemek isabeti artırmadı. Siteye konan katsayılar bütün arşivle yeniden eğitildi.
    Havuz: her büro en yüksek yüzdeli 3 maçını verir; eşleşen maç sırada önce gelen büroda kalır, diğerinden düşer, yerine maç konmaz; tabanın altındakiler girmez. */
 const RD_KAT={ // [sabit, L, |s|, s²/4, q1+q2, L², L·|s|, s]  L = logit(2.5 Üst), q1 = ln(p1/pX), q2 = ln(p2/pX), s = q1−q2
@@ -1494,7 +1395,7 @@ async function rdBulten(){ // tek süzgeç: iddaa bülteninde + seçili lig + ka
   const K=await nesineKodlar();if(!K)return{hata:'iddaa bülteni alınamadı, biraz sonra tekrar dene.'};
   const BL={},tarih=(radarGunu('b')||radarGunu('i')||{}).tarih,say=new Set();if(!tarih)return{hata:'Günün bülteni alınamadı, biraz sonra tekrar dene.'};
   for(const k of RD_SIRA){const B=radarGunu(k);if(!B||!B.maclar||B.tarih!==tarih)continue;const gor=new Set();
-    for(const m of B.maclar){const kod=String(k==='i'?m.kod:m.iddaa),o=rdOran(m.acilis,3),au=rdOran(m.acilisAltUst,2);if(!o||!au||!K.has(kod)||gor.has(kod)||!SECKI_UYGUN(m.ev,m.dep,m.lig,o))continue;
+    for(const m of B.maclar){const kod=String(k==='i'?m.kod:m.iddaa),o=rdOran(m.acilis,3),au=rdOran(m.acilisAltUst,2);if(!o||!au||!K.has(kod)||gor.has(kod)||!MAC_UYGUN(m.ev,m.dep,m.lig,o))continue;
       gor.add(kod);say.add(kod);(BL[k]=BL[k]||[]).push({...m,kod,p:rdFormul(k,o,au)})}}
   return{BL,n:say.size,gun:String(tarih).split('-').reverse().join('.')}}
 // Sonuç: true/false; uzatmalı ya da şüpheli skorda null
@@ -1567,63 +1468,17 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 setInterval(alKontrol,60e3);alSayac();setTimeout(alKontrol,3000);
 
 
-/* ---------- 💎 Günün Seçkisi (ekranı 01.01.2027'de kalktı; aşağıdaki hesabı yalnız sunucudaki karne, veri/secki.mjs kullanır): Chrono-X kat eşiklerini geçen az sayıda maç; kapanışta yeniden onay ----------
-   Eşikler Bwin arşivinde 2024–2026 (922 gün) walk-forward testiyle seçildi; site Chrono-X ölçeğine çevrildi.
-   Testte: 6+ ≈ %28 (sabah) / %30 (kapanış onaylı), 2/1 ≈ %4.6, 1/2 ≈ %3.8 / %4.8. veri/secki.mjs aynı eşikleri buradan okur. */
-const SECKI_YENI_GUN='2026-12-21';let SECKI_YENI=true; // bu tarihten önceki bültenlerde eski kural (Chrono-X, Nesine süzgeçsiz)
-const SECKI_ESIK_ESKI={sabah:{alti:3.45,t21:1.55,t12:2.0},kapanis:{alti:3.5,t21:1.5,t12:1.9}};
-const SECKI_ESIK={sabah:{alti:2.6,t21:1.591,t12:2.0},sabahV3:{alti:2.6,t21:1.573},kapanis:{alti:2.07,t21:1.275,t12:1.9}};
-/* 20.12.2026: 6+ ve 2/1 artık V3 Plus'tan (Bet365 + 2.5 açılışı; yoksa ya da diğer bürolarda kendi arşiviyle v68 V3), 1/2 Chrono-X'te kaldı.
-   Test (Bet365, 2024-07 sonrası 20 bin maç, havuz 2015-2024/06): 6+ kat ≥2.6 → 239 maç %23 isabet (genel %6.2; Chrono-X aynı hacimde %13.7);
-   2/1 kat ≥1.59 → %3.4 (Chrono-X ile aynı), V3 kapanış onaylıda %5.0; 1/2'de V3 Plus zayıf (%2.5 / Chrono-X %7.5) → 1/2 Chrono-X.
-   Eşik "kat" = olasılık / arşiv genel oranı. sabahV3 = 2.5 açılışı olmayan maçlar ve diğer bürolar; kapanış onayı kapanış arşivinde v68 V3 (1/2: Chrono-X). */
-// Seçkiye girmeyenler: kadın/genç/rezerv maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar (amatör kupa eşleşmeleri)
-const SECKI_UYGUN=(ev,dep,lig,o)=>!(RD_DIS.test(lig||'')||/\((K|W|U\d{2})\)|\bU\d{2}\b|Kadın|Women|Ladies/i.test((ev||'')+' '+(dep||'')+' '+(lig||''))||HAZIRLIK_RE.test(lig||'')||Math.min(+o[0],+o[2])<1.10);
-// 20.12.2026: Radar ve Seçki'de büro bültenleri (Maçkolik kaynaklı) Nesine bültenine göre süzülür: maç iddaa koduyla Nesine'de olmalı,
+/* ---------- iddaa bülteni süzgeci ---------- */
+// Radar'a girmeyenler: kadın/genç/rezerv maçları ve favori oranı 1.10'un altındaki aşırı dengesiz maçlar (amatör kupa eşleşmeleri)
+const MAC_UYGUN=(ev,dep,lig,o)=>!(RD_DIS.test(lig||'')||/\((K|W|U\d{2})\)|\bU\d{2}\b|Kadın|Women|Ladies/i.test((ev||'')+' '+(dep||'')+' '+(lig||''))||HAZIRLIK_RE.test(lig||'')||Math.min(+o[0],+o[2])<1.10);
+// 20.12.2026: Radar'da büro bültenleri (Maçkolik kaynaklı) Nesine bültenine göre süzülür: maç iddaa koduyla Nesine'de olmalı,
 // ligi Radar'ın iddaa lig filtresinden geçmeli; kadın/genç/hazırlık maçları ve favori oranı 1.10'un altındaki maçlar girmez.
 let NES_KOD=null,NES_Z=0;
 async function nesineKodlar(){if(NES_KOD&&Date.now()-NES_Z<3e5)return NES_KOD;const S=new Set();let ok=false;
   for(const f of['iddaa_dun.json','iddaa_bugun.json','iddaa_yarin.json']){try{const r=await fetch(VERI_URL+'/'+f+'?v='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)continue;const j=await r.json();ok=true;
-    for(const m of j.maclar||[])if(ligUygun(m.lig||'')&&SECKI_UYGUN(m.ev,m.dep,m.lig,[9,9,9]))S.add(String(m.kod))}catch(_){}}
+    for(const m of j.maclar||[])if(ligUygun(m.lig||'')&&MAC_UYGUN(m.ev,m.dep,m.lig,[9,9,9]))S.add(String(m.kod))}catch(_){}}
   if(ok){NES_KOD=S;NES_Z=Date.now()}return NES_KOD}
 
-function seckiKat(o,kap){const r=chronoHesapla(o.map(Number),kap),B=CHRONO.base,b6=kap?CHRONO.baseK6:B['6'];return{r,kat:{alti:r.kal.alti/b6,t21:r.kal.t21/B['21'],t12:r.m.t12/B['12']},p:{alti:r.kal.alti,t21:r.kal.t21,t12:r.m.t12}}}
-async function seckiArsiv(kap){ // Seçki'nin V3 arşivi: büronun açılış ya da kapanış arşivi
-  if(KAYNAK==='i'){if(kap||typeof DB4==='undefined'){if(!D3){D3=await loadDB(DB3,DN3,N3);if(EKI.length)D3=ekle(D3,EKI,11)}return D3}
-    if(!D4){D4=await loadDB(DB4,DN4,N4);if(EKI.length)D4=ekle(D4,EKI,8)}return D4}
-  if(!(await arsivSec(KAYNAK)))return null;
-  if(kap){if(KAYNAK==='b'&&!D2){D2=await loadDB(DB2,DN2,N2);if(EK.length)D2=ekle(D2,EK,11)}return D2||null}
-  return D}
-const SECKI_ON=new Map();
-function seckiHizli(X,o,au){ // olayDoldur: e[10]=6+ gol, e[8]=İY/MS 2/1 — v4Hesapla (au yok) / v3PlusHesapla (au var) ile aynı sonuç
-  const H=v4Hazirla(X),S=X.S,n=X.n,plus=!!au;let C=X._skH;
-  if(!C||C.H!==H){C=X._skH={H};const e=new Uint8Array(OLN);
-    const kur=(ok)=>{const I=[];for(let i=0;i<n;i++)if(H.gecerli[i]&&ok(i))I.push(i);const m=I.length,a=new Float64Array(m),b=new Float64Array(m),z=new Float64Array(m),ea=new Uint8Array(m),et=new Uint8Array(m);
-      I.forEach((i,j)=>{a[j]=H.a1[i];b[j]=H.a2[i];z[j]=H.z[i];olayDoldur(S,i,e);ea[j]=e[10];et[j]=e[8]});return{I,m,a,b,z,ea,et,d:new Float64Array(m)}};
-    C.duz=kur(()=>true);C.kur=kur}
-  if(plus&&!C.p){const L=lg25(X);C.p=C.kur(i=>L[i]===L[i]);C.p.l=Float64Array.from(C.p.I,i=>L[i])}
-  const T=plus?C.p:C.duz,m=T.m;if(m<50)return null;
-  const[p1,pX,p2]=guc(o[0],o[1],o[2]),q1=Math.log(p1/pX),q2=Math.log(p2/pX),c25=plus?sk25(X,H.a1,H.a2,lg25(X),H.gecerli):0,ql=plus?lgt(guc2(au[0],au[1])[0]):0,d=T.d;
-  for(let j=0;j<m;j++){const x=T.a[j]-q1,y=T.b[j]-q2;let v=x*x+y*y;if(plus){const w=(T.l[j]-ql)*c25;v+=w*w}d[j]=v}
-  const k=Math.max(1,Math.min(X.havuzK||V4.HAVUZ_K,m)),sigma=Math.max(V4.SIGMA_CARPANI*Math.sqrt(kKucuk(d,k)),V4.SIGMA_TABAN),s2=2*sigma*sigma;
-  let sw=0,ta=0,tt=0;for(let j=0;j<m;j++){const x=Math.exp(-d[j]/s2)*T.z[j];if(!(x>0))continue;sw+=x;if(T.ea[j])ta+=x;if(T.et[j])tt+=x}
-  if(!(sw>0))return null;return{oran:{alti:ta/sw,t21:tt/sw},genel:{alti:H.genel[10],t21:H.genel[8]}}}
-async function seckiKat2(m,kap){ // 6+ / 2/1: V3 Plus ya da v68 V3 · 1/2: Chrono-X
-  const ak=[KAYNAK,kap?1:0,SECKI_YENI?1:0,(kap?m.kapanis:m.acilis).join(','),(m.acilisAltUst||[]).join(',')].join('|');if(SECKI_ON.has(ak))return SECKI_ON.get(ak);const k0=KAYNAK,sonuc=await seckiKat2_(m,kap);if(KAYNAK===k0)SECKI_ON.set(ak,sonuc);return sonuc}
-async function seckiKat2_(m,kap){
-  const o=(kap?m.kapanis:m.acilis).map(Number),cx=seckiKat(o,kap);if(!SECKI_YENI)return{p:cx.p,kat:cx.kat,yontem:'Chrono-X',eski:1};const X=await seckiArsiv(kap);let r=null,yontem='Chrono-X';
-  const au=!kap&&KAYNAK==='b'&&m.acilisAltUst&&m.acilisAltUst.length===2&&m.acilisAltUst.every(v=>+v>1.01)?m.acilisAltUst.map(Number):null;
-  if(X){if(au&&X===D){await v25Yukle();r=seckiHizli(X,o,au);if(r)yontem='V3 Plus'}if(!r){r=seckiHizli(X,o,null);if(r)yontem='V3'}}
-  const p={t12:cx.p.t12},kat={t12:cx.kat.t12};
-  for(const ol of['alti','t21']){if(r&&r.genel[ol]>0){p[ol]=r.oran[ol];kat[ol]=r.oran[ol]/r.genel[ol]}else{p[ol]=cx.p[ol];kat[ol]=0}}
-  return{p,kat,yontem}}
-const seckiKapEsik=ol=>(SECKI_YENI?SECKI_ESIK:SECKI_ESIK_ESKI).kapanis[ol];
-const seckiEsik=(s,ol)=>s.eski?SECKI_ESIK_ESKI.sabah[ol]:ol==='t12'?SECKI_ESIK.sabah.t12:(s.yontem==='V3 Plus'?SECKI_ESIK.sabah[ol]:SECKI_ESIK.sabahV3[ol]);
-async function seckiSunucu(k,ac,kp,au){KAYNAK=k;SECKI_YENI=true;const m={acilis:ac,kapanis:kp,acilisAltUst:au},out={};
-  for(const faz of['sabah','kapanis']){const o=faz==='sabah'?ac:kp;if(!o||!o.every(v=>+v>1.01))continue;
-    if(faz==='kapanis'&&!(out.sabah&&(out.sabah.alti||out.sabah.t21||out.sabah.t12)))continue; // onay yalnız sabah seçilenlere bakılır
-    const s=await seckiKat2(m,faz==='kapanis');out[faz]={};for(const ol of['alti','t21','t12'])out[faz][ol]=faz==='sabah'?s.kat[ol]>=seckiEsik(s,ol):s.kat[ol]>=seckiKapEsik(ol)}
-  return out}
 document.querySelectorAll('.rg').forEach(b=>b.addEventListener('click',()=>{RD_SEKME=b.dataset.r;document.querySelectorAll('.rg').forEach(x=>x.classList.toggle('on',x===b));run()}));
 
 
@@ -2171,7 +2026,7 @@ setInterval(()=>{if(rotaAcik()&&!document.hidden&&RT.d>=bulGun(0)&&RT.z>=200&&!r
 </style>
 <script data-g data-kr>
 /* ---------- ⚡ Kırılma Anı: kullanıcı maçın senaryosunu yazar (dakika + goller), 2/1 · 1/2 · 6+ ihtimali dakika dakika değişir ----------
-   Motor: Chrono-X'in skora/dakikaya bağlı gol süreci (cxShin → cxLambda → CHRONO.th), verilen andan başlatılır. 5 dakikalık adım.
+   Motor: skora/dakikaya bağlı gol süreci (krShin → krLambda → KR_TH), verilen andan başlatılır. 5 dakikalık adım.
    Devre arası sınaması (Bet365 açılışı, 2023-06 – 2026-12, İY'yi önde kapatılan 37.492 maç), geriden gelip kazanma: %7,3 dedik → %8,2 · %17,1 → %18,6 · %35,4 → %33,9 */
 let SUR_G='l',KR={k:'',o:['','',''],g:[],m:0,sen:0,elle:0};
 const KR_R=['#257de0','#f47230','#00a383'],KR_AD=['İY/MS 2/1','İY/MS 1/2','6+ gol'],KR_B=[['acilis','Bet365'],['bwin','Bwin'],['betfair','Betfair'],['pinnacle','Pinnacle'],['crown','Crown']];
@@ -2180,7 +2035,20 @@ const srSec=()=>`<div class="sr-sec">${[['l','Günün Listesi'],['k','⚡ Kırı
 // Dünya Kupası 1998–2014 (x0.53/x2.25), Hollanda 1991–92 (x1/x1.88). Olay kodu: 0 ev golü · 1 dep golü · 2 ev kırmızı · 3 dep kırmızı
 const KR_KK={on:.5,evK:1.7,depK:1.5},krKart=(G,t,once)=>G.filter(([m,e])=>e>1&&(once?m<t:m<=t));
 let krRun=null,krKey='';
-function krMotor(o){const[lh,la]=cxLambda(cxShin(o)),[s,kp,g1,g2,j2]=CHRONO.th,th=CHRONO.th,mh=[0,...th.slice(5,10)],ma=[0,...th.slice(10,15)],bh=th[15],ba=th[16],r=Math.log(lh/la),K=CX.K,NS=CX.NS,f=[];
+// Gol süreci: skora ve dakikaya bağlı gol hızı (Dixon-Robinson), Bet365 açılış arşivinden eğitildi. KR_TH katsayılar, KR_B0: K en çok gol, NS 5 dakikalık dilim sayısı
+const KR_TH=[1.085404,0.899691,-0.080059,-0.033086,0.173776,0.175671,0.023396,0.221737,0.068223,0.037198,0.11032,0.086757,0.100536,0.048476,0.199426,0.151596,0.042466],KR_B0={K:10,NS:18};
+function krShin(o){const q=o.map(x=>1/x),B=q[0]+q[1]+q[2];let lo=0,hi=0.5,p;
+  const pf=z=>q.map(v=>(Math.sqrt(z*z+4*(1-z)*v*v/B)-z)/(2*(1-z)));
+  for(let i=0;i<50;i++){const z=(lo+hi)/2,s=pf(z).reduce((a,b)=>a+b);if(s<1)hi=z;else lo=z}
+  p=pf((lo+hi)/2);const t=p[0]+p[1]+p[2];return p.map(v=>v/t)}
+let KR_TAB=null;
+function krTablo(){if(KR_TAB)return KR_TAB;const G=[];for(let v=0.05;v<4.995;v+=0.01)G.push(+v.toFixed(2));const n=G.length,pm=[],cs=[];
+  for(const l of G){const r=[];let f=Math.exp(-l);for(let k=0;k<15;k++){r.push(f);f*=l/(k+1)}pm.push(r);const c=[0];for(let k=0;k<14;k++)c.push(c[k]+r[k]);cs.push(c)}
+  const P1=new Float64Array(n*n),P2=new Float64Array(n*n);
+  for(let h=0;h<n;h++)for(let a=0;a<n;a++){let p1=0,px=0;for(let k=0;k<15;k++){p1+=pm[h][k]*cs[a][k];px+=pm[h][k]*pm[a][k]}P1[h*n+a]=p1;P2[h*n+a]=1-p1-px}
+  return KR_TAB={G,n,P1,P2}}
+function krLambda(p){const{G,n,P1,P2}=krTablo();let b=0,bd=1e9;for(let i=0;i<n*n;i++){const d=(P1[i]-p[0])**2+(P2[i]-p[2])**2;if(d<bd){bd=d;b=i}}return[G[Math.floor(b/n)],G[b%n]]}
+function krMotor(o){const[lh,la]=krLambda(krShin(o)),[s,kp,g1,g2,j2]=KR_TH,th=KR_TH,mh=[0,...th.slice(5,10)],ma=[0,...th.slice(10,15)],bh=th[15],ba=th[16],r=Math.log(lh/la),K=KR_B0.K,NS=KR_B0.NS,f=[];
   for(let i=0;i<NS;i++){const t=(i+0.5)*5;f.push(t<45?Math.exp(g1*(t-22.5)/45):Math.exp(j2+g2*(t-67.5)/45))}const fm=f.reduce((a,b)=>a+b)/NS,Lh=s*lh**kp/NS,La=s*la**kp/NS,Mh=[],Ma=[];
   for(let i=0;i<K;i++)for(let j=0;j<K;j++){const d=i-j,k=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5;Mh.push(Math.exp(mh[k]+(d<0?bh*r:0)));Ma.push(Math.exp(ma[k]-(d>0?ba*r:0)))}
   return(P,a,b,C)=>{let ch=1,ca=1;for(const[,e]of C||[])if(e===2){ch*=KR_KK.on;ca*=KR_KK.evK}else{ca*=KR_KK.on;ch*=KR_KK.depK}
@@ -2188,14 +2056,14 @@ function krMotor(o){const[lh,la]=cxLambda(cxShin(o)),[s,kp,g1,g2,j2]=CHRONO.th,t
     N[q]+=x*(1-ph)*(1-pa);N[I*K+j]+=x*ph*(1-pa);N[i*K+J]+=x*pa*(1-ph);N[I*K+J]+=x*ph*pa}P=N}return P}}
 const krSkor=(G,t,once)=>{let h=0,a=0;for(const[m,s]of G)if(s<2&&(once?m<t:m<=t))s?a++:h++;return[h,a]};
 // G: [[dakika, 0 ev | 1 dep]]; t anındaki durumdan maç sonuna → [2/1, 1/2, 6+]. once: o dakikanın golünden hemen önce
-function krOlas(G,t,once){const K=CX.K,[h,a]=krSkor(G,t,once),st=t/5,C=krKart(G,t,once);let P=new Float64Array(K*K),x=0,y=0,z=0;P[h*K+a]=1;
+function krOlas(G,t,once){const K=KR_B0.K,[h,a]=krSkor(G,t,once),st=t/5,C=krKart(G,t,once);let P=new Float64Array(K*K),x=0,y=0,z=0;P[h*K+a]=1;
   const son=(F,c)=>{for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];if(c<0&&i>j)x+=v;if(c>0&&j>i)y+=v;if(i+j>=6)z+=v}};
-  if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,CX.NS,C),Math.sign(p-q))}
-  else{P=krRun(P,st,9,C);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,CX.NS,C),c)}}return[x,y,z]}
+  if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,KR_B0.NS,C),Math.sign(p-q))}
+  else{P=krRun(P,st,9,C);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,KR_B0.NS,C),c)}}return[x,y,z]}
 // O andan sonra olabilecek skorlar: ms / iy olasılıkları ve İY → MS yolları
-function krSkorlar(G,t){const K=CX.K,[h,a]=krSkor(G,t),st=t/5,C=krKart(G,t),ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
+function krSkorlar(G,t){const K=KR_B0.K,[h,a]=krSkor(G,t),st=t/5,C=krKart(G,t),ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
   const bas=t>=45?[[krSkor(G,45),1,P]]:[];if(t<45){const H=krRun(P,st,9,C);for(let q=0;q<K*K;q++)if(H[q]>1e-5){const B=new Float64Array(K*K);B[q]=1;bas.push([[Math.floor(q/K),q%K],H[q],B])}}
-  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),CX.NS,C);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
+  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),KR_B0.NS,C);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
   const sira=M=>[...M].sort((a,b)=>b[1]-a[1]),en=f=>yol.filter(f).sort((a,b)=>b[4]-a[4]).slice(0,3);
   return{ms:sira(ms),iy:sira(iy),s:[en(y=>y[0]<y[1]&&y[2]>y[3]),en(y=>y[0]>y[1]&&y[2]<y[3]),en(y=>y[2]+y[3]>=6)]}}
 function krMaclar(){const G=GUNLER.b||{},L=[];for(const g of[G.bugun,G.yarin])for(const m of(g&&g.maclar)||[]){let o=null,b='';for(const[k,ad]of KR_B){const q=k==='acilis'?m.acilis:m[k]&&m[k].acilis;if(q&&q.every(x=>x>1)){o=q;b=ad;break}}
@@ -2360,7 +2228,7 @@ setInterval(()=>{if(MODE===11&&!document.hidden&&BUL.d===bulGun(0)&&!(document.a
 <script data-g>
 /* ---------- Maç raporu: panellerin ürettiği kartları tek sayfada toplar. Eklenen her şey "rp-" sınıflıdır, Telegram resmi çekilirken (yeni sınıfı yokken) görünmez ---------- */
 (()=>{const out=$('#out'),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e},yz=s=>+(String(s).match(/%\s*([\d.,]+)/)||[0,NaN])[1].toString().replace(',','.');
-  const cumle=t=>{let x=t.replace(/^[^\p{L}\p{N}]+/u,'').trim();if(x===x.toLocaleUpperCase('tr'))x=x.toLocaleLowerCase('tr').replace(/(^|[\s/])(iy|ms|kg|prx|ht|ft|v\d+)(?=$|[\s/])/g,(_,a,b)=>a+b.toLocaleUpperCase('tr'));x=x.replace(/chrono-x/i,'Chrono-X');return x.charAt(0).toLocaleUpperCase('tr')+x.slice(1)};
+  const cumle=t=>{let x=t.replace(/^[^\p{L}\p{N}]+/u,'').trim();if(x===x.toLocaleUpperCase('tr'))x=x.toLocaleLowerCase('tr').replace(/(^|[\s/])(iy|ms|kg|prx|ht|ft|v\d+)(?=$|[\s/])/g,(_,a,b)=>a+b.toLocaleUpperCase('tr'));return x.charAt(0).toLocaleUpperCase('tr')+x.slice(1)};
   const oranHucre=(ad,o,alt,f)=>`<span class="${f?'f':''}"><small>${ad}</small><b>${o}</b>${alt?`<s>${alt}</s>`:''}</span>`;
   function baslik(bas){const sm=MACLAR.find(x=>mkey(x)===SECKEY),kp=bas.querySelector('.kp-o').textContent,bl=bas.querySelectorAll('.kp-t span')[1].textContent,sy=a=>{const m=kp.match(new RegExp('^'+a+'[^:\\n]*:\\s*(.+)$','m'));return m?m[1].trim().split(/\s+/):null};
     const yon=MODE===0?(AC_GORUS==='p'?'V3 Plus':AC_GORUS==='b'?'Klasik Analiz':'v68 V3'):MODE===1&&KP_GORUS==='p'?'V3 Plus':MODE===3?(OA_GORUS==='x'?'Prx':OA_GORUS==='p'?'Panorama':'Mercek'):MODE<3?'v68 V3':'',iy=MODE===2&&$('#iy').value.trim();

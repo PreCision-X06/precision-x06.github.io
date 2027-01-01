@@ -1,5 +1,5 @@
-// Seçki motoru (sunucu): sitenin kodunu (index.html) tarayıcısız çalıştırır; böylece Seçki karnesi sitedeki
-// V3 Plus / v68 V3 / Chrono-X kuralıyla birebir aynı hesaplanır. Arşivler repo kökündeki şifreli dosyalardan, şifre PX_SIFRE sırrından.
+// Site motoru (sunucu): sitenin kodunu (index.html) tarayıcısız çalıştırır; ikiz maç ve devre arası tabloları sitedekiyle birebir aynı hesaplanır.
+// Arşivler repo kökündeki şifreli dosyalardan, şifre PX_SIFRE sırrından.
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -26,5 +26,5 @@ export async function motorKur() {
   vm.createContext(ctx);
   vm.runInContext(kod, ctx, { filename: 'index.js' });
   await vm.runInContext(`(async()=>{const c=await anahtarAc(__sifre);ANAHTAR=await crypto.subtle.importKey('raw',c,'AES-GCM',false,['decrypt']);D=await loadDB(DB,DN,N);AKTIF='b';KAYNAK='b'})()`, ctx);
-  return { ctx, degerlendir: (k, ac, kp, au) => ctx.seckiSunucu(k, ac, kp, au) };
+  return { ctx };
 }

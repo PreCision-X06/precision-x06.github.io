@@ -9,7 +9,6 @@ import { iddaaCalis } from './iddaa.mjs';
 import { mackolikCalis } from './mackolik.mjs';
 import { flashCalis } from './flash.mjs';
 import { titanCalis } from './titan.mjs';
-import { seckiCalis } from './secki.mjs';
 import { canliCalis } from './canli.mjs';
 import { basketCalis } from './basket.mjs';
 import { basket365Calis } from './basket365.mjs';
@@ -68,7 +67,6 @@ try { console.log('basketbol:', JSON.stringify(await basketCalis(kok, globalThis
 try { console.log('basketbol bet365:', JSON.stringify(await basket365Calis(kok))); } catch (e) { console.error('basketbol bet365 hatası', e); }
 try { console.log('iy/ms oran arşivi:', JSON.stringify(iymsCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('iy/ms arşiv hatası', e); }
 try { console.log('sürpriz pazarları:', JSON.stringify(pazarCalis(kok, globalThis.PX_NESINE))); } catch (e) { console.error('sürpriz pazarı hatası', e); }
-try { console.log('seçki karnesi:', JSON.stringify(await seckiCalis(kok))); } catch (e) { console.error('seçki hatası', e); }
 // Canlı istatistik kaydı + gol sinyali: veri.yml'de ayrı ve hızlı döngüde (canli_tur.mjs) çalışır; CANLI_AYRI=1 değilse burada
 if (process.env.CANLI_AYRI !== '1') { try { console.log('canlı kayıt:', JSON.stringify(await canliCalis(kok))); } catch (e) { console.error('canlı kayıt hatası', e); } }
 

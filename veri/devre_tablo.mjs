@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
-import { motorKur } from './secki_motor.mjs';
+import { motorKur } from './site_motor.mjs';
 let M = null;
 async function devreTablo(kok, is) {
   M = M || (async () => { const { ctx } = await motorKur(), ek = f => { try { return JSON.parse(fs.readFileSync(path.join(kok, 'public', f), 'utf8')); } catch { return []; } };
