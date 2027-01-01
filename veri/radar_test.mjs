@@ -33,7 +33,7 @@ const B=['c','p','b','f','w','i'],M=new Map(),lgI=p=>Math.log(p/(1-p)),sg=z=>1/(
 for(const k of B){const R=await yukle(k),A=[model(R,ac,V0)[0],model(R,ac,T0)[0]],K=k==='b'||k==='i'?[null,null]:[model(R,kp,V0)[0],model(R,kp,T0)[0]];
   for(const x of R){if(x.t<V0||!x.au)continue;const g=x.t<T0?0:1;if(!A[g])continue;const a=x.t+'|'+x.s.join('-')+'|'+sade(x.h);let v=M.get(a);if(!v)M.set(a,v={t:x.t,s:x.s,a:{},k:{}});
     const f=oz(x.o,x.au);v.a[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],f))]));if(k==='i'){v.i=x;v.l=String(x.l).split('|').map(q=>q.trim()).join(' - ').replace(/(\d)\.Lig/,'$1. Lig').replace('LaLiga','La Liga').replace('Portekiz - Premier Lig','Portekiz - Primeira Liga').replace('Belçika - Pro Lig','Belçika - 1. Lig A').replace('Eerste Divisie','2. Lig').replace('J1 Lig','Japon 1. Ligi')}
-    if(K[g]&&x.ko&&x.kau){const q=oz(x.ko,x.kau);v.k[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(K[g][ol],q))]))}}}
+    if(K[g]&&x.ko&&x.kau){const q=oz(x.ko,x.kau);v.k[k]=Object.fromEntries(OL.map(ol=>[ol,lgI(uyg(A[g][ol],q))]))}}}
 const tumI=[...M.values()].filter(v=>v.i),H=tumI.filter(v=>uy(v.l)&&mu(v.i.h,'',v.l,v.i.o)&&['c','p','b','f','w'].some(k=>v.a[k]));
 m+=`iddaa arşivinde ${tumI.length} maç, büro eşleşmeli + süzgeçten geçen ${H.length}; büro sayısı: ${[1,2,3,4,5].map(n=>n+':'+H.filter(v=>['c','p','b','f','w'].filter(k=>v.a[k]).length===n).length).join(' ')}\n`;
 {const r={},g={};for(const v of tumI){const q=uy(v.l)?g:r;q[v.l]=(q[v.l]||0)+1}const en=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,40).map(e=>e.join(':')).join(', ');m+='geçen: '+en(g)+'\ngeçmeyen: '+en(r)+'\n'}
