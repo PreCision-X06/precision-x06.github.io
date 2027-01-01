@@ -7,3 +7,5 @@
 {"olay":"sinyal","id":"KnyWb5AT","kod":"3420659","mac":"Middlesbrough - Preston","lig":"İngiltere - Championship","tur":"B","dk":19,"sk":[1,0],"v":{"xg":0.96,"sut":8,"isb":5,"bf":2,"krn":2},"gonderildi":true,"t":1798816702092,"gt":1798816705120}
 {"olay":"sinyal","id":"hbrWnNLt","kod":"3420658","mac":"Southampton - Cardiff City","lig":"İngiltere - Championship","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.43,"sut":4,"isb":1,"bf":2,"krn":3},"gonderildi":true,"t":1798816747965,"gt":1798816751495}
 {"olay":"sinyal","id":"MkfSdIvq","kod":"3420665","mac":"W. Bromwich - Stoke City","lig":"İngiltere - Championship","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.48,"sut":4,"isb":4,"bf":1,"krn":1},"gonderildi":true,"t":1798816747965,"gt":1798816754000}
+{"olay":"sinyal","id":"pd7a5Xth","kod":"3420673","mac":"Leyton Orient - Oxford","lig":"İngiltere - 1. Lig","tur":"A","dk":20,"sk":[0,0],"v":{"xg":0.8,"sut":6,"isb":1,"bf":1,"krn":2},"gonderildi":true,"t":1798816747965,"gt":1798816756894}
+{"olay":"gol","id":"KnyWb5AT","kod":"3420659","tur":"B","dk":20,"sk":[2,0],"t":1798816747965,"gt":1798816758189}
