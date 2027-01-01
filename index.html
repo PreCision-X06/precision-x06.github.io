@@ -2292,27 +2292,31 @@ setInterval(()=>{if(rotaAcik()&&!document.hidden&&RT.d>=bulGun(0)&&RT.z>=200&&!r
 let SUR_G='l',KR={k:'',o:['','',''],g:[],m:0,sen:0,elle:0};
 const KR_R=['#257de0','#f47230','#00a383'],KR_AD=['İY/MS 2/1','İY/MS 1/2','6+ gol'],KR_B=[['acilis','Bet365'],['bwin','Bwin'],['betfair','Betfair'],['pinnacle','Pinnacle'],['crown','Crown']];
 const srSec=()=>`<div class="sr-sec">${[['l','Günün Listesi'],['k','⚡ Kırılma Anı']].map(([k,a])=>`<button data-sg="${k}"${SUR_G===k?' class="on"':''}>${a}</button>`).join('')}</div>`;
+// Kırmızı kart: 10 kişi kalanın gol hızı x0.5; rakibinki kart evdeyse x1.7, deplasmandaysa x1.5. Ara değer: 5 büyük lig, 1.826 maç (65. dk: x0.38/x1.82 ve x0.37/x1.49),
+// Dünya Kupası 1998–2014 (x0.53/x2.25), Hollanda 1991–92 (x1/x1.88). Olay kodu: 0 ev golü · 1 dep golü · 2 ev kırmızı · 3 dep kırmızı
+const KR_KK={on:.5,evK:1.7,depK:1.5},krKart=(G,t,once)=>G.filter(([m,e])=>e>1&&(once?m<t:m<=t));
 let krRun=null,krKey='';
 function krMotor(o){const[lh,la]=cxLambda(cxShin(o)),[s,kp,g1,g2,j2]=CHRONO.th,th=CHRONO.th,mh=[0,...th.slice(5,10)],ma=[0,...th.slice(10,15)],bh=th[15],ba=th[16],r=Math.log(lh/la),K=CX.K,NS=CX.NS,f=[];
   for(let i=0;i<NS;i++){const t=(i+0.5)*5;f.push(t<45?Math.exp(g1*(t-22.5)/45):Math.exp(j2+g2*(t-67.5)/45))}const fm=f.reduce((a,b)=>a+b)/NS,Lh=s*lh**kp/NS,La=s*la**kp/NS,Mh=[],Ma=[];
   for(let i=0;i<K;i++)for(let j=0;j<K;j++){const d=i-j,k=d===0&&i===0?0:d===0?1:d===1?2:d>=2?3:d===-1?4:5;Mh.push(Math.exp(mh[k]+(d<0?bh*r:0)));Ma.push(Math.exp(ma[k]-(d>0?ba*r:0)))}
-  return(P,a,b)=>{for(let st=a;st<b;st++){const N=new Float64Array(K*K),ff=f[st]/fm;for(let i=0;i<K;i++)for(let j=0;j<K;j++){const q=i*K+j,x=P[q];if(!x)continue;const ph=1-Math.exp(-Lh*ff*Mh[q]),pa=1-Math.exp(-La*ff*Ma[q]),I=Math.min(i+1,K-1),J=Math.min(j+1,K-1);
+  return(P,a,b,C)=>{let ch=1,ca=1;for(const[,e]of C||[])if(e===2){ch*=KR_KK.on;ca*=KR_KK.evK}else{ca*=KR_KK.on;ch*=KR_KK.depK}
+    for(let st=a;st<b;st++){const N=new Float64Array(K*K),fh=f[st]/fm*ch,fa=f[st]/fm*ca;for(let i=0;i<K;i++)for(let j=0;j<K;j++){const q=i*K+j,x=P[q];if(!x)continue;const ph=1-Math.exp(-Lh*fh*Mh[q]),pa=1-Math.exp(-La*fa*Ma[q]),I=Math.min(i+1,K-1),J=Math.min(j+1,K-1);
     N[q]+=x*(1-ph)*(1-pa);N[I*K+j]+=x*ph*(1-pa);N[i*K+J]+=x*pa*(1-ph);N[I*K+J]+=x*ph*pa}P=N}return P}}
-const krSkor=(G,t,once)=>{let h=0,a=0;for(const[m,s]of G)if(once?m<t:m<=t)s?a++:h++;return[h,a]};
+const krSkor=(G,t,once)=>{let h=0,a=0;for(const[m,s]of G)if(s<2&&(once?m<t:m<=t))s?a++:h++;return[h,a]};
 // G: [[dakika, 0 ev | 1 dep]]; t anındaki durumdan maç sonuna → [2/1, 1/2, 6+]. once: o dakikanın golünden hemen önce
-function krOlas(G,t,once){const K=CX.K,[h,a]=krSkor(G,t,once),st=t/5;let P=new Float64Array(K*K),x=0,y=0,z=0;P[h*K+a]=1;
+function krOlas(G,t,once){const K=CX.K,[h,a]=krSkor(G,t,once),st=t/5,C=krKart(G,t,once);let P=new Float64Array(K*K),x=0,y=0,z=0;P[h*K+a]=1;
   const son=(F,c)=>{for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=F[i*K+j];if(c<0&&i>j)x+=v;if(c>0&&j>i)y+=v;if(i+j>=6)z+=v}};
-  if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,CX.NS),Math.sign(p-q))}
-  else{P=krRun(P,st,9);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,CX.NS),c)}}return[x,y,z]}
+  if(t>45||(t===45&&!once)){const[p,q]=krSkor(G,45);son(krRun(P,st,CX.NS,C),Math.sign(p-q))}
+  else{P=krRun(P,st,9,C);for(const c of[-1,0,1]){const B=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++)if(Math.sign(i-j)===c)B[i*K+j]=P[i*K+j];son(krRun(B,9,CX.NS,C),c)}}return[x,y,z]}
 // O andan sonra olabilecek skorlar: ms / iy olasılıkları ve İY → MS yolları
-function krSkorlar(G,t){const K=CX.K,[h,a]=krSkor(G,t),st=t/5,ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
-  const bas=t>=45?[[krSkor(G,45),1,P]]:[];if(t<45){const H=krRun(P,st,9);for(let q=0;q<K*K;q++)if(H[q]>1e-5){const B=new Float64Array(K*K);B[q]=1;bas.push([[Math.floor(q/K),q%K],H[q],B])}}
-  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),CX.NS);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
+function krSkorlar(G,t){const K=CX.K,[h,a]=krSkor(G,t),st=t/5,C=krKart(G,t),ms=new Map(),iy=new Map(),yol=[],ek=(M,k,v)=>M.set(k,(M.get(k)||0)+v);let P=new Float64Array(K*K);P[h*K+a]=1;
+  const bas=t>=45?[[krSkor(G,45),1,P]]:[];if(t<45){const H=krRun(P,st,9,C);for(let q=0;q<K*K;q++)if(H[q]>1e-5){const B=new Float64Array(K*K);B[q]=1;bas.push([[Math.floor(q/K),q%K],H[q],B])}}
+  for(const[[x,y],p,B]of bas){if(t<45)iy.set(x+'-'+y,p);const F=krRun(B,Math.max(st,9),CX.NS,C);for(let i=0;i<K;i++)for(let j=0;j<K;j++){const v=p*F[i*K+j];if(v<1e-7)continue;ek(ms,i+'-'+j,v);yol.push([x,y,i,j,v])}}
   const sira=M=>[...M].sort((a,b)=>b[1]-a[1]),en=f=>yol.filter(f).sort((a,b)=>b[4]-a[4]).slice(0,3);
   return{ms:sira(ms),iy:sira(iy),s:[en(y=>y[0]<y[1]&&y[2]>y[3]),en(y=>y[0]>y[1]&&y[2]<y[3]),en(y=>y[2]+y[3]>=6)]}}
 function krMaclar(){const G=GUNLER.b||{},L=[];for(const g of[G.bugun,G.yarin])for(const m of(g&&g.maclar)||[]){let o=null,b='';for(const[k,ad]of KR_B){const q=k==='acilis'?m.acilis:m[k]&&m[k].acilis;if(q&&q.every(x=>x>1)){o=q;b=ad;break}}
     if(o)L.push({k:g.tarih+'|'+m.ev+'|'+m.dep,ev:m.ev,dep:m.dep,lig:(m.ulke?m.ulke+' · ':'')+m.lig,s:m.saat,o,b,y:g===G.yarin,bitti:m.durum==='bitti',ms:m.ms,t:koMs({tarih:g.tarih,saat:m.saat})})}return L}
-const KR_SEN=[['Favori geriye düşerse',d=>[[[20,1-d]],30]],['Favori öne geçerse',d=>[[[15,d]],30]],['İlk 20 dakikada iki gol',d=>[[[10,d],[20,1-d]],25]],['Golsüz ilk yarı',()=>[[],45]]];
+const KR_SEN=[['Favori geriye düşerse',d=>[[[20,1-d]],30]],['Favori öne geçerse',d=>[[[15,d]],30]],['İlk 20 dakikada iki gol',d=>[[[10,d],[20,1-d]],25]],['Golsüz ilk yarı',()=>[[],45]],['🟥 Favoriye erken kırmızı',d=>[[[25,2+d]],30]],['🟥 Favori geride, rakip 10 kişi',d=>[[[20,1-d],[35,3-d]],40]]];
 function krSenaryo(i){KR.sen=i;const o=KR.o.map(krSayi),d=o[0]<=o[2]?0:1,[g,m]=KR_SEN[i][1](d);KR.g=g;KR.m=m}
 const krSayi=x=>+String(x).replace(',','.'),krYz=x=>x<5e-4?'%0':'%'+(x*100).toFixed(x<.0995?1:0).replace('.',',');
 function krSec(k){const m=krMaclar().find(x=>x.k===k);KR.k=m?k:'';KR.elle=m?0:1;if(m)KR.o=m.o.map(x=>(+x).toFixed(2));krSenaryo(KR.sen<0?0:KR.sen)}
@@ -2324,24 +2328,24 @@ function kirilmaCiz(){const L=krMaclar(),n=Date.now();
 <div class="kr-sk"><span id="krEv"></span><span><b id="krSk"></b><small id="krDk"></small></span><span id="krDep"></span></div></div>
 <div class="kr-3" id="krUc" aria-live="polite"></div>
 <div class="card"><div class="rd-ttl" style="margin-bottom:4px">Senaryoyu sen yaz</div><svg id="krC" role="img" aria-label="Dakikaya göre 2/1, 1/2 ve 6+ ihtimali"></svg>
-<input type="range" id="krM" min="0" max="90" step="5" aria-label="Dakika"><div class="mut">Dakikayı kaydır, sonra gol ekle. Kesikli çizgi: o andan sonra gol olmazsa.</div>
-<div class="kr-d"><button data-gol="0">⚽ Ev golü</button><button data-gol="1">⚽ Dep golü</button><button class="s" data-sil>Sıfırla</button></div><div class="kr-d" id="krG"></div></div>
+<input type="range" id="krM" min="0" max="90" step="5" aria-label="Dakika"><div class="mut">Dakikayı kaydır, sonra gol ya da kırmızı kart ekle. Kesikli çizgi: o andan sonra gol olmazsa.</div>
+<div class="kr-d"><button data-gol="0">⚽ Ev golü</button><button data-gol="1">⚽ Dep golü</button></div><div class="kr-d"><button class="s" data-gol="2">🟥 Ev kırmızı</button><button class="s" data-gol="3">🟥 Dep kırmızı</button><button class="s" data-sil>Sıfırla</button></div><div class="kr-d" id="krG"></div></div>
 <div class="card kr-an" id="krAn"></div>
 <div class="card" id="krSc"></div>
 <div class="card"><div class="rd-ttl">Hazır senaryolar</div><div class="kr-d" id="krS"></div></div>
-<div class="card mut">Bu bir senaryo hesabıdır, maçın canlı skoru değildir. Açılış oranı, dakika ve skor kullanılır; kırmızı kart ve baskı hesaba katılmaz. Devre arası hesabı 37.492 eski maçta sınandı: geri dönüş için %17,1 dediklerimizin %18,6'sı çıktı. Diğer dakikalar henüz ayrıca sınanmadı.</div></div>`;
+<div class="card mut">Bu bir senaryo hesabıdır, maçın canlı skoru değildir. Açılış oranı, dakika, skor ve kırmızı kart kullanılır; baskı, sakatlık ve oyuncu değişikliği hesaba katılmaz. Kırmızı kartın etkisi yayımlanmış maç araştırmalarından alınan ortalama değerdir; takımdan takıma değişir. Devre arası hesabı 37.492 eski maçta sınandı: geri dönüş için %17,1 dediklerimizin %18,6'sı çıktı. Diğer dakikalar henüz ayrıca sınanmadı.</div></div>`;
   krYaz()}
 function krYaz(){if(!$('#krC'))return;const o=KR.o.map(krSayi),t=o.reduce((s,x)=>s+1/x,0),ok=o.every(x=>x>1&&x<200)&&t>1&&t<1.5,M=krMaclar().find(m=>m.k===KR.k);
   $('#krNot').textContent=!ok?'Üç oranı da 1.01 üstünde ve aynı maçtan yaz. Sonuçlar son geçerli orandan.':M&&!KR.elle?`${M.b} açılış · ${M.lig} · ${M.s}`:'Oranlar elle yazıldı';
   if(ok&&o.join()!==krKey){krKey=o.join();krRun=krMotor(o)}if(!krRun)return;
   const[h,a]=krSkor(KR.g,KR.m),q=krOlas(KR.g,KR.m),b=krOlas(KR.g,0,true),iy=krSkor(KR.g,45);
-  $('#krEv').textContent=M&&!KR.elle?M.ev:'Ev sahibi';$('#krDep').textContent=M&&!KR.elle?M.dep:'Deplasman';$('#krSk').textContent=h+' - '+a;$('#krDk').textContent=KR.m+'. dakika'+(KR.m>=45?' · İY '+iy.join('-'):'');$('#krM').value=KR.m;
+  const kk=krKart(KR.g,KR.m),kr=e=>' '+'🟥'.repeat(kk.filter(g=>g[1]===e).length);$('#krEv').textContent=(M&&!KR.elle?M.ev:'Ev sahibi')+kr(2);$('#krDep').textContent=(M&&!KR.elle?M.dep:'Deplasman')+kr(3);$('#krSk').textContent=h+' - '+a;$('#krDk').textContent=KR.m+'. dakika'+(KR.m>=45?' · İY '+iy.join('-'):'');$('#krM').value=KR.m;
   const kat=q.map((v,i)=>v/b[i]),en=q.reduce((e,v,i)=>v>=.01&&kat[i]>1.15&&(e<0||kat[i]>kat[e])?i:e,-1);
   $('#krUc').innerHTML=q.map((v,i)=>`<div${i===en?' class="kr-en"':''}><i style="background:${KR_R[i]}"></i>${KR_AD[i]}<b>${krYz(v)}</b><small>başta ${krYz(b[i])}</small></div>`).join('');
-  $('#krG').innerHTML=KR.g.map(([m,s],i)=>`<button class="s" data-gs="${i}" aria-label="${m}. dakika golünü sil">${m}' ${s?'Dep':'Ev'} ✕</button>`).join('');
+  $('#krG').innerHTML=KR.g.map(([m,s],i)=>`<button class="s" data-gs="${i}" aria-label="${m}. dakika ${s>1?'kırmızı kartını':'golünü'} sil">${m}' ${s>1?'🟥 ':'⚽ '}${s%2?'Dep':'Ev'} ✕</button>`).join('');
   $('#krS').innerHTML=KR_SEN.map((x,i)=>`<button class="s${KR.sen===i?' on':''}" data-sen="${i}">${x[0]}</button>`).join('');
   let z=null;for(const t of new Set(KR.g.map(g=>g[0])))if(t<=KR.m){const e=krOlas(KR.g,t,true),s=krOlas(KR.g,t);s.forEach((v,i)=>{const f=v-e[i];if(f>.005&&(!z||f>z.f))z={f,i,t,e:e[i],s:v}})}
-  $('#krAn').innerHTML=z?`<strong>⚡ Kırılma anı: ${z.t}. dakika</strong><i style="background:${KR_R[z.i]}"></i>Bu golle ${KR_AD[z.i]} ihtimali ${krYz(z.e)} iken ${krYz(z.s)} oldu${z.e>.002?` (${(z.s/z.e).toFixed(1).replace('.',',')} kat)`:''}.`:'<strong>⚡ Henüz kırılma yok</strong>Gol ekleyince ihtimalleri en çok değiştiren an burada görünür.';
+  $('#krAn').innerHTML=z?`<strong>⚡ Kırılma anı: ${z.t}. dakika</strong><i style="background:${KR_R[z.i]}"></i>${(E=>E.every(g=>g[1]<2)?'Bu golle':E.every(g=>g[1]>1)?'Bu kırmızı kartla':'Bu anda')(KR.g.filter(g=>g[0]===z.t))} ${KR_AD[z.i]} ihtimali ${krYz(z.e)} iken ${krYz(z.s)} oldu${z.e>.002?` (${(z.s/z.e).toFixed(1).replace('.',',')} kat)`:''}.`:'<strong>⚡ Henüz kırılma yok</strong>Gol ya da kırmızı kart ekleyince ihtimalleri en çok değiştiren an burada görünür.';
   const sc=krSkorlar(KR.g,KR.m),kut=(L,n)=>`<div class="kr-sc">${L.slice(0,n).map(([k,v],i)=>`<span${i?'':' class="ilk"'}><b>${k}</b>${krYz(v)}</span>`).join('')}</div>`,yl=sc.s.map((L,i)=>{const M=L.filter(y=>y[4]>=5e-4);return M.length?`<div class="kr-yl"><b><i style="background:${KR_R[i]}"></i>${KR_AD[i]} 🔥</b>${M.map(y=>`<span>İY ${y[0]}-${y[1]} → MS ${y[2]}-${y[3]}</span><span>${krYz(y[4])}</span>`).join('')}</div>`:''}).join('');
   $('#krSc').innerHTML=KR.m>=90?`<div class="rd-ttl">🎯 Maç ${h}-${a} bitti</div><div class="mut">Skor senaryoları için dakikayı geri al.</div>`:`<div class="rd-ttl">🎯 Buradan nasıl biter?</div><div class="mut">En olası maç sonu skorları</div>${kut(sc.ms,6)}${sc.iy.length?`<div class="mut">En olası ilk yarı skorları</div>${kut(sc.iy,3)}`:''}${yl?`<div class="mut" style="margin-bottom:6px">Sürprize giden en olası yollar</div>${yl}`:''}`;
   const S=$('#krC'),W=S.clientWidth||320,H=220,l=36,r=8,u=10,d=24,p=[];for(let t=0;t<=90;t+=5){if(KR.g.some(g=>g[0]===t))p.push([t,krOlas(KR.g,t,true)]);p.push([t,krOlas(KR.g,t)])}
@@ -2351,10 +2355,10 @@ function krYaz(){if(!$('#krC'))return;const o=KR.o.map(krSayi),t=o.reduce((s,x)=
   for(const t of[0,15,30,45,60,75,90])s+=`<text x="${X(t)}" y="${H-5}" text-anchor="${t===90?'end':'middle'}">${t===45?'İY':t+"'"}</text>`;
   s+=`<path d="M${X(45)} ${u}V${H-d}" stroke="var(--mut)" opacity=".45"/>`;const yol=(A,i)=>A.map((x,n)=>(n?'L':'M')+X(x[0]).toFixed(1)+' '+Y(x[1][i]).toFixed(1)).join('');
   KR_R.forEach((c,i)=>s+=`<path d="${yol(sn,i)}" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="3 5"/><path d="${yol(on,i)}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`);
-  s+=`<path d="M${X(KR.m)} ${u}V${H-d}" stroke="var(--acc)" stroke-width="1.5"/>`+KR_R.map((c,i)=>`<circle cx="${X(KR.m)}" cy="${Y(q[i])}" r="5" fill="${c}" stroke="var(--card)" stroke-width="2"/>`).join('');S.innerHTML=s}
+  s+=`<path d="M${X(KR.m)} ${u}V${H-d}" stroke="var(--acc)" stroke-width="1.5"/>`+KR.g.filter(g=>g[1]>1&&g[0]<=KR.m).map(g=>`<rect x="${X(g[0])-4}" y="${u-8}" width="8" height="11" rx="1.5" fill="#d0342c"/>`).join('')+KR_R.map((c,i)=>`<circle cx="${X(KR.m)}" cy="${Y(q[i])}" r="5" fill="${c}" stroke="var(--card)" stroke-width="2"/>`).join('');S.innerHTML=s}
 $('#out').addEventListener('click',e=>{if(MODE!==8)return;const b=e.target.closest('button');
   if(b&&b.dataset.sg){SUR_G=b.dataset.sg;if(SUR_G==='k')kirilmaCiz();else{$('#out').innerHTML=srSec();surprizCiz()}return}if(SUR_G!=='k')return;
-  if(b&&b.dataset.gol!==undefined){if(KR.g.length<8){KR.m=Math.max(5,KR.m);KR.g=[...KR.g,[KR.m,+b.dataset.gol]].sort((x,y)=>x[0]-y[0]);KR.sen=-1}}
+  if(b&&b.dataset.gol!==undefined){const y=+b.dataset.gol;if(y>1?KR.g.filter(g=>g[1]===y).length<2:KR.g.filter(g=>g[1]<2).length<8){KR.m=Math.max(5,KR.m);KR.g=[...KR.g,[KR.m,y]].sort((x,y)=>x[0]-y[0]);KR.sen=-1}}
   else if(b&&b.dataset.sil!==undefined){KR.g=[];KR.m=0;KR.sen=-1}else if(b&&b.dataset.gs)KR.g=KR.g.filter((_,i)=>i!=b.dataset.gs),KR.sen=-1;else if(b&&b.dataset.sen)krSenaryo(+b.dataset.sen);
   else if(e.target.closest('#krC')){const r=$('#krC').getBoundingClientRect();KR.m=Math.max(0,Math.min(18,Math.round((e.clientX-r.left-36)/(r.width-44)*18)))*5}else return;krYaz()});
 $('#out').addEventListener('input',e=>{if(MODE!==8||SUR_G!=='k')return;const i=e.target.id;if(i==='krM')KR.m=+e.target.value;else if(/^krO\d$/.test(i)){KR.o[i.slice(3)]=e.target.value;KR.elle=1;KR.k='';$('#krMac').value=''}else return;krYaz()});
