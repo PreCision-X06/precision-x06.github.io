@@ -21,3 +21,10 @@
 {"olay":"devre","id":"GMQZlCdB","kod":"3420674","mac":"Blackpool - Doncaster","lig":"İngiltere - 1. Lig","sk":[2,1],"g":1,"p":0.406,"tur":"dengeli","ideal":null,"xg":[0.46,0.65],"st":{"xg":[0.46,0.65],"top":[55,45],"sut":[9,4],"isb":[3,2],"bf":[1,2],"krn":[5,1],"sk":[1,1],"xgot":[0.58,0.51],"isz":[4,1],"blk":[2,1],"sic":[5,4],"dir":[0,1],"cs":[14,9],"kur":[1,2]},"gitti":false,"neden":"xG desteklemiyor","t":1798819111718}
 {"olay":"sonuc","id":"OUWw2eLN","kod":"3420680","sk":[0,2],"ms":[3,2],"son":"2/1","ideal":["2.5 Üst",true],"gitti":true,"t":1798822564669}
 {"olay":"sonuc","id":"zqPJhfcn","kod":"3420669","sk":[0,1],"ms":[0,3],"son":"2/2","ideal":null,"gitti":false,"t":1798822564669}
+{"olay":"sonuc","id":"xKcc24F6","kod":"3420685","sk":[1,2],"ms":[3,2],"son":"2/1","ideal":["3.5 Üst",true],"gitti":true,"t":1798822684673}
+{"olay":"sonuc","id":"WrW749th","kod":"3420657","sk":[0,1],"ms":[1,2],"son":"2/2","ideal":null,"gitti":false,"t":1798822684673}
+{"olay":"sonuc","id":"hbrWnNLt","kod":"3420658","sk":[1,0],"ms":[2,1],"son":"1/1","ideal":null,"gitti":false,"t":1798822684673}
+{"olay":"sonuc","id":"GjSfFQfA","kod":"3420660","sk":[0,1],"ms":[0,1],"son":"2/2","ideal":null,"gitti":false,"t":1798822684673}
+{"olay":"sonuc","id":"rwUnHnQc","kod":"3420661","sk":[1,0],"ms":[3,0],"son":"1/1","ideal":null,"gitti":false,"t":1798822684673}
+{"olay":"sonuc","id":"p60wo1jg","kod":"3420667","sk":[3,1],"ms":[3,1],"son":"1/1","ideal":null,"gitti":false,"t":1798822684673}
+{"olay":"sonuc","id":"rglmGleA","kod":"3420675","sk":[0,1],"ms":[0,2],"son":"2/2","ideal":null,"gitti":false,"t":1798822684673}
