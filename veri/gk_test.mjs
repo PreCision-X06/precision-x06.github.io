@@ -38,7 +38,7 @@ const nk=(w,f)=>{let z=0;for(let i=0;i<w.length;i++)z+=w[i]*f[i];return z};
 const ust=(A,h)=>{let s=0;for(let k=Math.floor(h)+1;k<A.length;k++)s+=A[k];return s},rast=(s0=7)=>{let s=s0;return()=>(s=(s*1103515245+12345)%2147483648)/2147483648};
 if(NE.startsWith('gol')){ // Gol Motoru: arşiv ikizi (yalnız Tem 2025 öncesi) ile Kırılma Anı gol motoru yarışı
   const R=(await yukle('b')).filter(x=>x.s.every(v=>v>=0)),E=R.filter(x=>x.t<T0),W={au:0,duz:0};for(const a of['au','duz']){const X=E.filter(x=>a==='duz'||x.au),F=X.map(x=>oz2(x.o,a==='au'?x.au:null));W[a]=[pois(F,X.map(x=>x.s[2])),pois(F,X.map(x=>x.s[3]))]}
-  js('0;__W=null');ctx.__W=W;js(`KR_GOL.b=__W;globalThis.__H=v4Hazirla(D);for(let i=0;i<D.n;i++)if(!(D.dt[i]>0&&D.dt[i]<${T0}))__H.gecerli[i]=0`);
+  {const h=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8'),i=h.indexOf('const KR_B0='),j=h.indexOf('const krSkor=',i);js('const KR_KK={on:.5,evK:1.7,depK:1.5};var krRun;'+h.slice(i,j))}ctx.__W=W;js(`KR_GOL.b=__W;globalThis.__H=v4Hazirla(D);for(let i=0;i<D.n;i++)if(!(D.dt[i]>0&&D.dt[i]<${T0}))__H.gecerli[i]=0`);
   const rad=model(R.filter(x=>x.t<T0),x=>[x.o,x.au,null],T0),rnd=rast(),X=R.filter(x=>x.t>=T0&&x.au).map(x=>[rnd(),x]).sort((a,b)=>a[0]-b[0]).slice(0,NE==='gol1'?2500:2500).map(x=>x[1]),pay=NE==='gol2';
   const gd=js('golDagilim'),D=js('D'),kr=js('krMotor'),K=10;
   const mot=(o,au)=>{const run=kr(o,au,'b'),P=new Float64Array(100);P[0]=1;const H=run(P,0,9),F=new Float64Array(100);for(let q=0;q<100;q++)if(H[q]>1e-5){const B=new Float64Array(100);B[q]=H[q];const Z=run(B,9,18,[],[Math.floor(q/10),q%10]);for(let z=0;z<100;z++)F[z]+=Z[z]}
