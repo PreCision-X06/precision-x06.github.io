@@ -1,0 +1,15 @@
+name: Ek kapanis denemesi (gondermez)
+on: {push: {branches: [ek-dene]}}
+permissions: {contents: write}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: veri, path: veri-dal}
+      - env: {SURPRIZ_KEY: "${{ secrets.SURPRIZ_KEY }}", PX_SIFRE: "${{ secrets.PX_SIFRE }}"}
+        run: |
+          pip install -q pillow; mkdir -p /tmp/y; time node veri/surpriz_tur.mjs veri-dal /tmp/y dene | tee /tmp/cikti.txt
+          git config user.name px; git config user.email px@users.noreply.github.com; git checkout -q --orphan ek-cikti; git rm -rqf --cached . ; cp /tmp/dene_*.png /tmp/cikti.txt . ; git add -f dene_*.png cikti.txt; git commit -qm cikti; git push -qf origin ek-cikti
