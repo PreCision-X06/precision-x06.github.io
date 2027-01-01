@@ -188,7 +188,6 @@ export async function canliCalis(kok, yaz = kok) {
   if (bit.length) fs.appendFileSync(path.join(dir, 'bitti_' + gun + '.jsonl'), bit.map(x => JSON.stringify(x)).join('\n') + '\n');
   ozet.kayit = snap.length;
   try { dv.kapat(); } catch (e) { console.error('devre kayıt hatası', e.message); }
-  try { await sig.karne(); } catch (e) { console.error('karne hatası', e.message); }
   try { ozet.sinyal = sig.kapat(); } catch (e) { console.error('sinyal kayıt hatası', e.message); }
   // 3 günden eski eşleme / bitti kayıtlarını temizle
   for (const [k, t] of Object.entries(d.bitti)) if (now - t > 3 * 864e5) delete d.bitti[k];
