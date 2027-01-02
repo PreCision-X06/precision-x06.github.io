@@ -29,10 +29,10 @@ export async function ekKapanis(N, yaz, { dene = false } = {}) {
     if (!m || m.iptal || D[an]) continue;
     if (!dene && (kal > 10 * DK || kal < -2 * DK)) continue;
     if (!dene && kal > 5 * DK && m.ko - (m.fsGuZ || 0) > 10.6 * DK) continue; // son 10 dakikanın taze oranı gelsin
-    const o = m.kp || m.gu; if (!gecerli(o, 3)) continue;
-    const oran = { b: { o, au: [m.kpAU, m.guAU].find(x => gecerli(x, 2)) } }, i = IM.find(x => String(x.iddaa || x.kod || '') === String(m.iddaa)) || IM.find(x => x.saat === m.s && (x.ev === m.h || x.dep === m.a));
+    const o = m.kp || m.gu, oran = gecerli(o, 3) ? { b: { o, au: [m.kpAU, m.guAU].find(x => gecerli(x, 2)) } } : {}, i = IM.find(x => String(x.iddaa || x.kod || '') === String(m.iddaa)) || IM.find(x => x.saat === m.s && (x.ev === m.h || x.dep === m.a));
     if (i && gecerli(i.kapanis, 3)) oran.i = { o: i.kapanis.map(Number), au: gecerli(i.kapanisAltUst, 2) ? i.kapanisAltUst : null };
     const c = m.cr && (m.cr.kp || m.cr.gu); if (gecerli(c, 3)) oran.c = { o: c, au: [m.cr.kpAU, m.cr.guAU].find(x => gecerli(x, 2)) };
+    if (!Object.keys(oran).length) continue; // hiçbir büroda oran yok
     M.push({ m, an, oran }); for (const k of Object.keys(oran)) is.push({ id: an + '#' + k, kay: k, faz: 'kp', o: oran[k].o.map(Number), au: oran[k].au || null, gun });
   }
   if (!M.length) return;
