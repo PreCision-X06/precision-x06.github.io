@@ -1,0 +1,36 @@
+name: Fikstur temasi (yoneticiye ozel liste)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 21 * * *' # 00:25 (İstanbul): yeni günün listesi
+    - cron: '25 0,4,7,10,13,16,19 * * *' # bültene sonradan eklenen maçlar ve sonuçlar
+  push:
+    branches: [main]
+    paths: ['arsiv/temas.mjs', 'veri/temas_kural.mjs', '.github/workflows/temas.yml']
+permissions:
+  contents: write
+concurrency:
+  group: temas
+  cancel-in-progress: false
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Arşivler
+        run: |
+          mkdir -p /tmp/ar /tmp/vd
+          for b in betfair-ham bwin-ham wh-ham; do git fetch -q --depth 1 origin $b && mkdir -p /tmp/ar/$b && git archive FETCH_HEAD ham | tar x -C /tmp/ar/$b; done
+          git fetch -q --depth 1 origin veri && git archive FETCH_HEAD kv | tar x -C /tmp/vd
+      - name: Liste
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+        run: mkdir -p /tmp/cik && node --max-old-space-size=5000 arsiv/temas.mjs /tmp/ar /tmp/vd /tmp/cik/temas.json
+      - name: Yayınla (tek kayıtlık ayrı dal)
+        run: |
+          cd /tmp/cik && git init -q -b temas && git config user.name px-arsiv-bot && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add temas.json && git commit -qm "fikstür teması $(TZ=Europe/Istanbul date '+%d.%m %H:%M')"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" temas
