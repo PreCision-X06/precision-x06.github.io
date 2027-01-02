@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir -p /tmp/ar /tmp/vd
           for b in betfair-ham bwin-ham wh-ham; do git fetch -q --depth 1 origin $b && mkdir -p /tmp/ar/$b && git archive FETCH_HEAD ham | tar x -C /tmp/ar/$b; done
-          git fetch -q --depth 1 origin veri && git archive FETCH_HEAD kv | tar x -C /tmp/vd
+          git fetch -q --depth 1 origin veri && git archive FETCH_HEAD kv tum | tar x -C /tmp/vd
       - name: Liste
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
