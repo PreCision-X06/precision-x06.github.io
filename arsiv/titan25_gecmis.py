@@ -53,7 +53,7 @@ if __name__ == '__main__':
             except ValueError: return None
             except Exception: time.sleep(4)
         return None
-    n = au = 0
+    n = au = kalan = 0
     with ThreadPoolExecutor(6) as ex:
         for yol in sorted(glob.glob(os.path.join(HAM, '*.json')), reverse=True):
             if time.time() > BITIS or engel[0] > 25: break
@@ -64,5 +64,7 @@ if __name__ == '__main__':
                 P = L[k:k + 120]
                 for i, o in zip(P, ex.map(al, P)):
                     if o is not None: V[i] = o; n += 1; au += 1 if o else 0
+                    else: kalan += 1
             json.dump(V, open(cik, 'w'), separators=(',', ':')); print(os.path.basename(yol), len(V), '/', len(H), flush=True)
+    if not n and not kalan and not engel[0] and time.time() < BITIS: open(os.path.join(OUT, 'TAMAM'), 'w').write('tamam\n')  # yeni maç kalmadı: zincir durur
     print(f'{n} maç tarandı, 2.5 bulunan {au}, engel {engel[0]}')
